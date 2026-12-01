@@ -4,7 +4,7 @@ import { strict as assert } from "node:assert";
 import { loadSiteConfig } from "./lib/site-config.mjs";
 import { PRODUCT_PATHS, VERIFICATION_FILES } from "./lib/search-routes.mjs";
 
-const { canonicalOrigin: origin, brandName, contentModified } = loadSiteConfig();
+const { canonicalOrigin: origin, brandName, contentModified, cloudflare } = loadSiteConfig();
 const googlebot = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
 const results = [];
 const get = (path, options = {}) => fetch(new URL(path, origin), {
@@ -113,6 +113,15 @@ for (const url of [origin.replace("https:", "http:") + "/", origin.replace("http
     const response = await get(url);
     assert.ok([301, 308].includes(response.status));
     assert.equal(new URL(response.headers.get("location"), url).href, origin + "/");
+  });
+}
+
+const pagesOrigin = "https://" + cloudflare.projectName + ".pages.dev";
+for (const path of ["/", "/tienda?utm_source=brave", "/tienda.md", "/robots.txt"]) {
+  await check("Copia de Pages consolidada: " + path, async () => {
+    const response = await get(pagesOrigin + path);
+    assert.equal(response.status, 301);
+    assert.equal(response.headers.get("location"), origin + path);
   });
 }
 

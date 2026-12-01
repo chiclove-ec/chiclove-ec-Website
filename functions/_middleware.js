@@ -11,6 +11,9 @@ import {
 } from "../scripts/lib/markdown-negotiation.mjs";
 import { legacyProductRoute, mergeVary, searchHeaders } from "../scripts/lib/search-indexing.mjs";
 import { VERIFICATION_FILES } from "../scripts/lib/search-routes.mjs";
+import siteConfig from "../site.config.json" with { type: "json" };
+
+const pagesHost = siteConfig.cloudflare.projectName + ".pages.dev";
 
 // Los enlaces de recuperación salen del origen de la propia petición: así el
 // mensaje sigue siendo correcto en cualquier dominio o preview, sin configurar nada.
@@ -36,11 +39,23 @@ function withNegotiationHeaders(headers, markdownPath) {
 }
 
 export async function onRequest(context) {
+  const url = new URL(context.request.url);
+  // El host público de Pages no debe servir otra copia de la tienda. Se hace
+  // aquí porque _redirects no se aplica a las rutas atendidas por Functions.
+  if (url.hostname === pagesHost && url.origin !== siteConfig.canonicalOrigin) {
+    const destination = new URL(siteConfig.canonicalOrigin);
+    destination.pathname = url.pathname;
+    destination.search = url.search;
+    return new Response(null, { status: 301, headers: { Location: destination.href } });
+  }
   const response = await respond(context);
+  const headers = searchHeaders(url, response.status, response.headers);
+  // Las previews siguen disponibles para revisar cambios, sin entrar al índice.
+  if (url.hostname.endsWith("." + pagesHost)) headers.set("X-Robots-Tag", "noindex");
   return new Response(context.request.method === "HEAD" ? null : response.body, {
     status: response.status,
     statusText: response.statusText,
-    headers: searchHeaders(new URL(context.request.url), response.status, response.headers)
+    headers
   });
 }
 
