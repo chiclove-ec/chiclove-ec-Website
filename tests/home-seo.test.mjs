@@ -29,8 +29,7 @@ test("la portada identifica claramente la tienda de vitaminas y sus productos", 
   );
   assert.match(html, /"image":"https:\/\/chiclove-ec\.com\/assets\/img\/share-square\.jpg"/);
   assert.match(html, /<meta property="og:image:alt" content="Colección de frascos de vitaminas y gummies Chic&amp;Love">/);
-  const [heading] = [...html.matchAll(/<h1>(.*?)<\/h1>/g)].map(([, text]) => text.replace(/<[^>]+>/g, ""));
-  assert.equal(heading, "Chic&amp;Love Ecuador");
+  assert.match(html, /<h1>Chic&amp;Love <span class="accent-word">Ecuador<\/span><\/h1>/);
   assert.match(html, /<span class="eyebrow">Vitaminas y complementos en gummies<\/span>/);
   assert.doesNotMatch(html, /productos de moda y estilo|nueva colección de productos de moda/i);
 });

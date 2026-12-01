@@ -67,8 +67,9 @@ for (let index = 0; index < locations.length; index += 3) {
     assert.ok(html.match(/<title>([^<]+)<\/title>/)?.[1].includes(encodedBrand));
     if (new URL(url).pathname === "/") {
       assert.ok(html.includes('<meta name="google-site-verification"'));
-      const heading = html.match(/<h1>(.*?)<\/h1>/)?.[1].replace(/<[^>]+>/g, "");
-      assert.equal(heading, encodedBrand);
+      const heading = html.match(/<h1>([^<]*)<span class="accent-word">([^<]*)<\/span><\/h1>/);
+      assert.ok(heading, "falta el encabezado principal de la portada");
+      assert.equal(heading[1] + heading[2], encodedBrand);
       const websites = ofType(html, "WebSite");
       assert.equal(websites.length, 1);
       assert.equal(websites[0].name, brandName);
