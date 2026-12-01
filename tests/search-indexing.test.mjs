@@ -3,12 +3,14 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { after, before, test } from "node:test";
 
-import { onRequest } from "../functions/_middleware.js";
+import { createPagesMiddleware } from "../scripts/lib/cloudflare-middleware.mjs";
 import { projectRoot } from "../scripts/lib/catalog.mjs";
 import { loadSiteConfig } from "../scripts/lib/site-config.mjs";
 import { createSiteServer } from "../scripts/lib/static-site.mjs";
 
-const origin = loadSiteConfig().canonicalOrigin;
+const config = loadSiteConfig();
+const origin = config.canonicalOrigin;
+const onRequest = createPagesMiddleware(config);
 const productIds = ["hair-nails-forte", "radiant-skin", "vinagre-de-manzana", "sleep-vitamins",
   "sexual-booster-women", "sexual-booster-men", "anti-stress"];
 

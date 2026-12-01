@@ -3,7 +3,7 @@
 import { strict as assert } from "node:assert";
 import { test } from "node:test";
 
-import { onRequest } from "../functions/_middleware.js";
+import { createPagesMiddleware } from "../scripts/lib/cloudflare-middleware.mjs";
 import { loadSiteConfig } from "../scripts/lib/site-config.mjs";
 
 const assets = {
@@ -15,6 +15,7 @@ const assets = {
 };
 
 const config = loadSiteConfig();
+const onRequest = createPagesMiddleware(config);
 const pagesOrigin = "https://" + config.cloudflare.projectName + ".pages.dev";
 
 const call = (path, accept, { nextStatus = 200, method = "GET", origin = config.canonicalOrigin } = {}) =>
