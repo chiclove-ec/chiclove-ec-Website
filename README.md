@@ -562,6 +562,38 @@ GitHub Pages está desactivado en *Settings → Pages* y no existe ningún workf
 publique allí. `tests/cloudflare-deploy-workflow.test.mjs` falla si alguien vuelve a
 añadir las acciones de Pages, el objetivo `github-pages` del build o `.nojekyll`.
 
+El host público `chiclove-ec.pages.dev` redirige con **301** al dominio canónico,
+conservando la ruta y los parámetros. La redirección vive en
+`functions/_middleware.js`: Cloudflare no aplica `_redirects` a las peticiones
+atendidas por Functions. Las previews de ramas siguen disponibles y responden con
+`X-Robots-Tag: noindex`. El dominio y el proyecto salen de `site.config.json`.
+`npm run audit:search` comprueba también la redirección del host de Pages.
+
+### Resultados antiguos de github.io en los buscadores
+
+El antiguo `https://chiclove-ec.github.io/` devuelve **404** y el repositorio se
+llama ahora `chiclove-ec/chiclove-ec-Website`; la URL anterior del repositorio
+redirige al nombre actual. Son dos resultados distintos: la web retirada y su
+código fuente. No hay que volver a activar GitHub Pages para ocultar esos resultados.
+
+Los índices de Brave y Google se actualizan por separado. Para acelerar la limpieza:
+
+- **Brave:** enviar la URL retirada en <https://search.brave.com/submit-url> y
+  solicitar también una nueva lectura de <https://chiclove-ec.com/>. Brave explica
+  que retira las páginas 404/410 cuando vuelve a rastrearlas en su
+  [ayuda sobre páginas retiradas](https://search.brave.com/help/not-found).
+- **Google:** si se conserva la propiedad verificada de `github.io` en Search
+  Console, usar **Retiradas → Nueva solicitud → Retirar todas las URLs con este
+  prefijo**, con `https://chiclove-ec.github.io/`. Esa retirada es temporal;
+  mantener el 404 es la medida permanente. Solicitar la indexación de la portada
+  del `.com` en su propia propiedad y enviar `https://chiclove-ec.com/sitemap.xml`.
+  Si no se dispone de la propiedad antigua, usar la herramienta de
+  [actualización de contenido obsoleto](https://search.google.com/search-console/remove-outdated-content).
+
+No se puede garantizar una fecha ni forzar el nombre que el buscador mostrará.
+Una auditoría HTTP correcta no prueba que una solicitud de retirada se haya enviado
+ni que el índice ya esté actualizado.
+
 ### Cómo está montado Cloudflare Pages
 
 Cloudflare no despliega por GitHub Actions, sino por su **integración Git nativa**:

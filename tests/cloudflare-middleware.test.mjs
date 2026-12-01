@@ -3,7 +3,7 @@
 import { strict as assert } from "node:assert";
 import { test } from "node:test";
 
-import { onRequest } from "../functions/_middleware.js";
+import { createPagesMiddleware } from "../scripts/lib/cloudflare-middleware.mjs";
 import { loadSiteConfig } from "../scripts/lib/site-config.mjs";
 
 const assets = {
@@ -14,9 +14,13 @@ const assets = {
     })
 };
 
-const call = (path, accept, { nextStatus = 200, method = "GET" } = {}) =>
+const config = loadSiteConfig();
+const onRequest = createPagesMiddleware(config);
+const pagesOrigin = "https://" + config.cloudflare.projectName + ".pages.dev";
+
+const call = (path, accept, { nextStatus = 200, method = "GET", origin = config.canonicalOrigin } = {}) =>
   onRequest({
-    request: new Request(loadSiteConfig().canonicalOrigin + path, {
+    request: new Request(origin + path, {
       method,
       headers: accept ? { accept } : {}
     }),
@@ -75,4 +79,44 @@ test("HEAD no devuelve cuerpo", async () => {
   const response = await call("/", "text/markdown", { method: "HEAD" });
   assert.equal(response.status, 200);
   assert.equal(await response.text(), "");
+});
+
+test("el host público de Pages redirige al dominio oficial conservando ruta y consulta", async () => {
+  for (const method of ["GET", "HEAD"]) {
+    for (const accept of ["text/html", "text/markdown"]) {
+      for (const path of ["/", "/tienda?utm_source=brave&ref=a%26b", "/tienda.md",
+        "/producto.html?id=anti-stress", "/robots.txt", "/sitemap.xml", "/css/styles.css",
+        "/googlee70d0e2c8fe95f2c.html", "/no-existe", "//external.example/path"]) {
+        const response = await call(path, accept, { method, origin: pagesOrigin });
+        assert.equal(response.status, 301, path);
+        assert.equal(response.headers.get("location"), config.canonicalOrigin + path);
+        assert.equal(await response.text(), "");
+      }
+    }
+  }
+});
+
+test("la redirección de dominio se resuelve antes de consultar archivos o negociar contenido", async () => {
+  const unexpected = () => assert.fail("no debe consultar la copia de Pages");
+  const response = await onRequest({
+    request: new Request(pagesOrigin + "/tienda", { headers: { Accept: "application/json" } }),
+    env: { ASSETS: { fetch: unexpected } },
+    next: unexpected
+  });
+  assert.equal(response.status, 301);
+  assert.equal(response.headers.get("location"), config.canonicalOrigin + "/tienda");
+});
+
+test("las previews se pueden revisar pero no se indexan; el dominio oficial sigue indexable", async () => {
+  const previewOrigin = pagesOrigin.replace("https://", "https://revision.");
+  for (const path of ["/", "/tienda.md", "/css/styles.css"]) {
+    const preview = await call(path, "text/markdown", { origin: previewOrigin });
+    assert.equal(preview.status, 200);
+    assert.equal(preview.headers.get("location"), null);
+    assert.equal(preview.headers.get("x-robots-tag"), "noindex");
+    const production = await call(path, "text/markdown");
+    assert.equal(production.status, 200);
+    assert.equal(production.headers.get("location"), null);
+    assert.equal(production.headers.get("x-robots-tag"), null);
+  }
 });
