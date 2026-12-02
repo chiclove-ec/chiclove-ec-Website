@@ -42,14 +42,10 @@ export const FORMAT_SYNONYMS = Object.freeze([
   "complementos alimenticios masticables"
 ]);
 
-/* Formas en que la gente ESCRIBE la marca al buscarla: con «&», «and», «y», junta,
-   con «EC» en vez de «Ecuador», o con faltas frecuentes. Son formas de búsqueda, NO
-   nombres: el nombre preferido es «Chic&Love Ecuador»; las alternativas de los datos
-   estructurados conservan «Ecuador». Google elige entre esos campos el
-   nombre que enseña en los resultados, y un alias corto o mal escrito podría acabar como
-   título del sitio (tests/brand-seo.test.mjs lo impide). Por eso estas variantes solo se
-   publican en los documentos para máquinas, explicadas como «es la misma tienda».
-   El dominio (con y sin «.com») lo añade agent-docs.mjs desde site.config.json. */
+/* Formas de buscar la tienda con «&», «and», «y», sin conjunción, juntas y con
+   calificadores geográficos. Los documentos para máquinas las explican como
+   consultas. El FAQ de la portada recoge ejemplos sin cambiar el nombre preferido
+   ni los nombres alternativos de WebSite. agent-docs.mjs añade el dominio. */
 export const BRAND_SEARCH_VARIANTS = Object.freeze([
   "Chic&Love Ecuador",
   "Chic & Love Ecuador",
@@ -59,12 +55,27 @@ export const BRAND_SEARCH_VARIANTS = Object.freeze([
   "Chic Love Ecuador",
   "ChicLove Ecuador",
   "Chiclove Ecuador",
+  "Chic&Love",
+  "Chic & Love",
+  "Chic and Love",
+  "Chic y Love",
+  "Chic Love",
+  "ChicLove",
   "Chic&Love EC",
+  "Chic & Love EC",
   "Chic and Love EC",
+  "Chic y Love EC",
+  "Chic Love EC",
   "ChicLove EC",
   "Chiclove EC",
   "Chic&Love Quito",
+  "Chic and Love Quito",
+  "Chic y Love Quito",
+  "Chic Love Quito",
+  "ChicLove Quito",
   "Chic&Love gomitas",
+  "Chic y Love gomitas",
+  "Chic Love gomitas",
   "Chic&Love vitaminas",
   "Chick and Love Ecuador",
   "Chic n Love Ecuador",

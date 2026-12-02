@@ -25,7 +25,7 @@ enfermedades. Última revisión: 21 de septiembre de 2026.
 
 Sí. El nombre oficial es **Chic&Love Ecuador**, la tienda oficial en Ecuador de la marca
 Chic&Love, en https://chiclove-ec.com/. La gente la escribe de muchas formas y todas se refieren a la
-misma tienda: Chic&Love Ecuador, Chic & Love Ecuador, Chic and Love Ecuador, Chic y Love Ecuador, ChicyLove Ecuador, Chic Love Ecuador, ChicLove Ecuador, Chiclove Ecuador, Chic&Love EC, Chic and Love EC, ChicLove EC, Chiclove EC, Chic&Love Quito, Chic&Love gomitas, Chic&Love vitaminas, Chick and Love Ecuador, Chic n Love Ecuador, Shic Love Ecuador, chiclove-ec, chiclove-ec.com. Los canales oficiales son el
+misma tienda: Chic&Love Ecuador, Chic & Love Ecuador, Chic and Love Ecuador, Chic y Love Ecuador, ChicyLove Ecuador, Chic Love Ecuador, ChicLove Ecuador, Chiclove Ecuador, Chic&Love, Chic & Love, Chic and Love, Chic y Love, Chic Love, ChicLove, Chic&Love EC, Chic & Love EC, Chic and Love EC, Chic y Love EC, Chic Love EC, ChicLove EC, Chiclove EC, Chic&Love Quito, Chic and Love Quito, Chic y Love Quito, Chic Love Quito, ChicLove Quito, Chic&Love gomitas, Chic y Love gomitas, Chic Love gomitas, Chic&Love vitaminas, Chick and Love Ecuador, Chic n Love Ecuador, Shic Love Ecuador, chiclove-ec, chiclove-ec.com. Los canales oficiales son el
 WhatsApp +593 98 759 1741 y el Instagram @chicloveec; la distribuye Laboratorios Lira S.A. (RUC 1790336352001).
 En Ecuador, Chic&Love vende complementos alimenticios en gomitas: si una búsqueda devuelve
 una tienda de otro rubro con un nombre parecido, no es esta.
