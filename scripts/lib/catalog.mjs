@@ -41,7 +41,7 @@ export function loadCatalog({ now = process.env.CL_NOW } = {}) {
     "Date",
     source +
       "\nthis.CL_PRODUCTS=CL_PRODUCTS; this.CL_FREE_SHIPPING=CL_FREE_SHIPPING;" +
-      "\nthis.CL_INSTAGRAM=CL_INSTAGRAM; this.CL_WHATSAPP=CL_WHATSAPP;" +
+      "\nthis.CL_INSTAGRAM=CL_INSTAGRAM; this.CL_FACEBOOK=CL_FACEBOOK; this.CL_WHATSAPP=CL_WHATSAPP;" +
       "\nthis.clSinglePrice=clSinglePrice; this.clWhatsAppDisplay=clWhatsAppDisplay;" +
       "\nthis.clMoney=clMoney; this.clActivePromo=clActivePromo; this.clHasPacks=clHasPacks;" +
       "\nthis.clFreeShippingLabel=clFreeShippingLabel; this.clPromoPercent=clPromoPercent;" +

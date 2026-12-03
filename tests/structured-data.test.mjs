@@ -222,7 +222,8 @@ test("la Organization declara alias de marca, contacto y ubicación", () => {
   assert.equal(org.taxID, catalog.CL_LEGAL.ruc, "RUC");
   // Solo formas con «Ecuador»: «Chic&Love» a secas es la marca global (ver brand-seo.test.mjs).
   assert.deepEqual(org.alternateName, ["Chic & Love Ecuador", "Chic and Love Ecuador"], "alias de marca");
-  assert.ok(org.sameAs.includes("https://www.instagram.com/" + catalog.CL_INSTAGRAM));
+  // Los dos perfiles oficiales enlazan a este sitio; declararlos une las tres en una entidad.
+  assert.deepEqual(org.sameAs, ["https://www.instagram.com/" + catalog.CL_INSTAGRAM, catalog.CL_FACEBOOK]);
   assert.equal(org.areaServed.name, "Ecuador");
   assert.equal(org.address.addressCountry, "EC");
   assert.equal(org.address.streetAddress, catalog.CL_LEGAL.streetAddress);
