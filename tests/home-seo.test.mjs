@@ -10,10 +10,10 @@ const read = (file) => readFileSync(resolve(projectRoot, file), "utf8");
 test("la portada identifica claramente la tienda de vitaminas y sus productos", () => {
   const html = read("index.html");
 
-  assert.match(html, /<title>Chic&amp;Love Ecuador — Vitaminas y complementos en gummies<\/title>/);
+  assert.match(html, /<title>Chic&amp;Love Ecuador — Gomitas de vitaminas y complementos<\/title>/);
   assert.match(
     html,
-    /<meta name="description" content="Tienda oficial en Ecuador de complementos alimenticios en formato gummy: vitaminas para cabello, piel, sueño, digestión, energía y calma\. Envíos a todo el país\.\">/
+    /<meta name="description" content="Tienda oficial de Chic&amp;Love en Ecuador\. Gomitas de vitaminas y complementos[^"]+">/
   );
   assert.match(
     html,
@@ -31,7 +31,31 @@ test("la portada identifica claramente la tienda de vitaminas y sus productos", 
   assert.match(html, /<meta property="og:image:alt" content="Colección de frascos de vitaminas y gummies Chic&amp;Love">/);
   assert.match(html, /<h1>Chic&amp;Love <span class="accent-word">Ecuador<\/span><\/h1>/);
   assert.match(html, /<span class="eyebrow">Vitaminas y complementos en gummies<\/span>/);
+  assert.match(html, /<p class="hero-sub">Siete fórmulas en gomitas para cabello y uñas/);
   assert.doesNotMatch(html, /productos de moda y estilo|nueva colección de productos de moda/i);
+});
+
+test("el catálogo y las fichas usan términos de búsqueda descriptivos", () => {
+  const store = read("tienda.html");
+  assert.match(store, /<h1>Gomitas de vitaminas y complementos<\/h1>/);
+  assert.match(store, /<p>[^<]*Quito, Guayaquil, Cuenca[^<]*Ecuador\.<\/p>/);
+
+  const terms = new Map([
+    ["hair-nails-forte", "gomitas de biotina"],
+    ["radiant-skin", "gomitas de colágeno"],
+    ["vinagre-de-manzana", "gomitas con jengibre"],
+    ["sleep-vitamins", "gomitas de melatonina"],
+    ["sexual-booster-women", "maca y damiana para mujeres"],
+    ["sexual-booster-men", "maca y fenogreco para hombres"],
+    ["anti-stress", "gomitas de ashwagandha y melisa"]
+  ]);
+  for (const [page, term] of terms) {
+    const html = read(page + ".html");
+    const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
+    assert.ok(title?.includes(term), page + " necesita un título descriptivo");
+    assert.ok(html.includes('<meta property="og:title" id="pd-og-title" content="' + title + '">'));
+    assert.match(html, /<h2 class="eyebrow" id="as-title">Ingredientes de las gomitas<\/h2>/);
+  }
 });
 
 test("la portada prioriza solo la imagen hero del primer render", () => {

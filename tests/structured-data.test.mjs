@@ -177,19 +177,7 @@ test("cada página de producto publica oferta, envío y vendedor", () => {
     assert.equal("transitTime" in conditions, false, `${product.id}: no inventar plazos`);
     assert.equal("handlingTime" in shipping, false, `${product.id}: no inventar preparación`);
 
-    const returns = node.offers.hasMerchantReturnPolicy;
-    assert.equal(returns.applicableCountry, "EC", `${product.id}: país de la política`);
-    assert.equal(
-      returns.returnPolicyCategory,
-      "https://schema.org/MerchantReturnFiniteReturnWindow",
-      `${product.id}: la política publicada debe ser la ventana de devolución`
-    );
-    assert.equal(
-      returns.merchantReturnDays,
-      catalog.CL_LEGAL.returnDays,
-      `${product.id}: los días de devolución deben salir del catálogo`
-    );
-    assert.equal(returns.merchantReturnLink, BASE + pagePath("terms.html"), `${product.id}: enlace`);
+    assert.equal("hasMerchantReturnPolicy" in node.offers, false, `${product.id}: aplica la política de la tienda`);
   }
 });
 
@@ -257,7 +245,7 @@ test("cada Product publica identidad, imagen, precio, envío y devoluciones", ()
     assert.equal(offer.priceSpecification.priceCurrency, "USD", `${product.id}: moneda del precio`);
     assert.equal(offer.priceSpecification.valueAddedTaxIncluded, true, `${product.id}: IVA`);
     assert.equal(offer.seller["@type"], "Organization", `${product.id}: vendedor con política estándar`);
-    assert.ok(offer.hasMerchantReturnPolicy, `${product.id}: política de devoluciones`);
+    assert.ok(offer.seller.hasMerchantReturnPolicy, `${product.id}: política de devoluciones`);
   }
 });
 
@@ -270,6 +258,23 @@ test("la misma política condicionada se declara en la portada y en cada vendedo
     assert.equal(seller.name, loadSiteConfig().brandName);
     assert.deepEqual(seller.hasShippingService, policy, product.id);
     assert.equal("shippingRate" in policy, false, "la tarifa debe vivir dentro de sus condiciones");
+  }
+});
+
+test("la política estándar de devoluciones enlaza sus condiciones desde la portada y las fichas", () => {
+  const policy = byType("index.html", "Organization").hasMerchantReturnPolicy;
+  assert.deepEqual(policy, {
+    "@type": "MerchantReturnPolicy",
+    "@id": BASE + "#returns",
+    applicableCountry: "EC",
+    returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow",
+    merchantReturnDays: catalog.CL_LEGAL.returnDays,
+    merchantReturnLink: BASE + pagePath("terms.html") + "#devoluciones"
+  });
+  assert.match(read("terms.html"), /id="devoluciones"/);
+  for (const product of catalog.CL_PRODUCTS) {
+    const seller = byType(product.id + ".html", "Product").offers.seller;
+    assert.deepEqual(seller.hasMerchantReturnPolicy, policy, product.id);
   }
 });
 

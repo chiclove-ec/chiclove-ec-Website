@@ -33,9 +33,9 @@ const nodesOfType = (file, type) =>
 test("la identidad SEO usa exactamente Chic&Love Ecuador", () => {
   const home = read("index.html");
 
-  assert.match(home, /<title>Chic&amp;Love Ecuador — Vitaminas y complementos en gummies<\/title>/);
+  assert.match(home, /<title>Chic&amp;Love Ecuador — Gomitas de vitaminas y complementos<\/title>/);
   assert.match(home, /<meta property="og:site_name" content="Chic&amp;Love Ecuador">/);
-  assert.match(home, /<meta property="og:title" content="Chic&amp;Love Ecuador — Vitaminas y complementos en gummies">/);
+  assert.match(home, /<meta property="og:title" content="Chic&amp;Love Ecuador — Gomitas de vitaminas y complementos">/);
 
   const organization = nodesOfType("index.html", "Organization")[0];
   const website = nodesOfType("index.html", "WebSite")[0];

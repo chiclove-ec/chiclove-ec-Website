@@ -10,6 +10,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 
 import { loadCatalog, projectRoot as root } from "./lib/catalog.mjs";
+import { returnPolicy } from "./lib/return-policy.mjs";
 import { loadSiteConfig, pagePath } from "./lib/site-config.mjs";
 import { shippingPolicy } from "./lib/shipping-policy.mjs";
 
@@ -145,6 +146,7 @@ organization.image = BASE + "assets/img/share-square.jpg";
 organization.sameAs = BRAND_PROFILES;
 website.alternateName = REGIONAL_ALIASES;
 organization.hasShippingService = shippingPolicy({ base: BASE, freeShipping: catalog.CL_FREE_SHIPPING });
+organization.hasMerchantReturnPolicy = returnPolicy({ base: BASE, returnDays: catalog.CL_LEGAL.returnDays });
 organization.hasOfferCatalog = {
   "@type": "OfferCatalog",
   name: "Colección " + SITE_NAME,

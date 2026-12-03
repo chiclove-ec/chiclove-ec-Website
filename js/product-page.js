@@ -6,8 +6,8 @@
 (function initProductPage() {
   var params = new URLSearchParams(window.location.search);
   // La página dedicada (/<id>) lleva el id en el body; la antigua /producto usa ?id=
-  var pageId = (document.body && document.body.getAttribute("data-product-id")) || params.get("id") || "";
-  var product = clFindProduct(pageId);
+  var staticProductId = document.body && document.body.getAttribute("data-product-id");
+  var product = clFindProduct(staticProductId || params.get("id") || "");
 
   // id inválido o ausente → primer producto del catálogo como fallback amable
   if (!product) {
@@ -24,19 +24,22 @@
   document.documentElement.style.setProperty("--a-dark", product.accentDark);
   document.documentElement.style.setProperty("--a-soft", product.soft);
 
-  document.title = product.name + " — Chic&Love Ecuador";
-  var pdDescription = document.getElementById("pd-description");
-  if (pdDescription) pdDescription.content = product.desc + " Sabor " + product.flavor.toLowerCase() + ", 60 gummies. Envíos a todo Ecuador.";
-  var canonicalUrl = "https://chiclove-ec.com/" + product.id;
-  document.getElementById("pd-canonical").href = canonicalUrl;
-  document.getElementById("pd-og-title").content = product.name + " — Chic&Love Ecuador";
-  document.getElementById("pd-og-description").content = product.tagline + " " + product.desc;
-  document.getElementById("pd-og-url").content = canonicalUrl;
-  document.getElementById("pd-og-image").content = "https://chiclove-ec.com/" + product.hero;
-  var pdOgImageAlt = document.getElementById("pd-og-image-alt");
-  if (pdOgImageAlt) pdOgImageAlt.content = "Frasco de " + product.name;
-  var pdTwImage = document.getElementById("pd-tw-image");
-  if (pdTwImage) pdTwImage.content = "https://chiclove-ec.com/" + product.hero;
+  // Las fichas dedicadas ya contienen sus metadatos en el HTML generado.
+  if (!staticProductId) {
+    document.title = product.name + " — Chic&Love Ecuador";
+    var pdDescription = document.getElementById("pd-description");
+    if (pdDescription) pdDescription.content = product.desc + " Sabor " + product.flavor.toLowerCase() + ", 60 gummies. Envíos a todo Ecuador.";
+    var canonicalUrl = "https://chiclove-ec.com/" + product.id;
+    document.getElementById("pd-canonical").href = canonicalUrl;
+    document.getElementById("pd-og-title").content = product.name + " — Chic&Love Ecuador";
+    document.getElementById("pd-og-description").content = product.tagline + " " + product.desc;
+    document.getElementById("pd-og-url").content = canonicalUrl;
+    document.getElementById("pd-og-image").content = "https://chiclove-ec.com/" + product.hero;
+    var pdOgImageAlt = document.getElementById("pd-og-image-alt");
+    if (pdOgImageAlt) pdOgImageAlt.content = "Frasco de " + product.name;
+    var pdTwImage = document.getElementById("pd-tw-image");
+    if (pdTwImage) pdTwImage.content = "https://chiclove-ec.com/" + product.hero;
+  }
 
   // Textos (todo con textContent: cero riesgo de inyección)
   document.getElementById("pd-crumb").textContent = product.name;

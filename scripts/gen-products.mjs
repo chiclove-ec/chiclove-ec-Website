@@ -19,6 +19,7 @@ import { loadCatalog, projectRoot as root } from "./lib/catalog.mjs";
 import { anchorFor, createAgentDocs } from "./lib/agent-docs.mjs";
 import { AGENT_CONTENT_REVIEWED, BRAND_FACTS, CATEGORY_QUERIES, EXAMPLE_CITIES, FORMAT_SYNONYMS, PRODUCT_NOTES, ROUTINES, ACTIVE_CAUTIONS } from "./lib/agent-knowledge.mjs";
 import { renderProductGrid } from "./lib/product-card.mjs";
+import { returnPolicy } from "./lib/return-policy.mjs";
 import { loadSiteConfig, pagePath } from "./lib/site-config.mjs";
 import { shippingPolicy } from "./lib/shipping-policy.mjs";
 
@@ -30,6 +31,16 @@ const CONTENT_MODIFIED = siteConfig.contentModified;
 const INDEXABLE_ROBOTS = "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1";
 const AVAILABILITY_NOTE = "Disponibilidad confirmada por WhatsApp; no hay stock en tiempo real.";
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+const productSearchTitles = {
+  "hair-nails-forte": "gomitas de biotina para cabello y uñas",
+  "radiant-skin": "gomitas de colágeno para la piel",
+  "vinagre-de-manzana": "gomitas con jengibre",
+  "sleep-vitamins": "gomitas de melatonina con vitamina B6",
+  "sexual-booster-women": "gomitas de maca y damiana para mujeres",
+  "sexual-booster-men": "gomitas de maca y fenogreco para hombres",
+  "anti-stress": "gomitas de ashwagandha y melisa"
+};
 
 const catalog = loadCatalog();
 const { clMoney, clSinglePrice, clActivePromo, clHasPacks, clFreeShippingLabel, clPromoPercent } = catalog;
@@ -1291,8 +1302,10 @@ let count = 0;
 const promoted = [];
 for (const p of catalog.CL_PRODUCTS) {
   const url = BASE + pagePath(p.id + ".html");
-  const title = p.name + " — " + SITE_NAME;
-  const metaDesc = p.desc + " Sabor " + p.flavor.toLowerCase() + ", 60 gummies. Envíos a todo Ecuador.";
+  const searchTitle = productSearchTitles[p.id];
+  const title = p.name + (searchTitle ? ": " + searchTitle : "") + " — " + SITE_NAME;
+  const metaDesc = p.name + (searchTitle ? ": " + searchTitle : "") + ". Frasco de " +
+    catalog.CL_SERVINGS + " gomitas sabor a " + p.flavor.toLowerCase() + ". Pide por WhatsApp con envío a todo Ecuador.";
   const ogDesc = p.tagline + " " + p.desc;
   const imgAlt = "Frasco de " + p.name;
   const promo = catalog.clActivePromo(p);
@@ -1365,7 +1378,7 @@ for (const p of catalog.CL_PRODUCTS) {
       },
       itemCondition: "https://schema.org/NewCondition",
       areaServed: { "@type": "Country", name: "Ecuador" },
-      // Es una condición estándar de la tienda, no una tarifa 0 de este frasco.
+      // El envío y las devoluciones son políticas de la tienda.
       // La Organization se identifica igual aquí y en la portada para que la
       // ficha sea autocontenida sin contradecir la entidad de la tienda.
       seller: {
@@ -1373,17 +1386,8 @@ for (const p of catalog.CL_PRODUCTS) {
         "@id": BASE + "#organization",
         name: SITE_NAME,
         url: BASE,
-        hasShippingService: shippingPolicy({ base: BASE, freeShipping: catalog.CL_FREE_SHIPPING })
-      },
-      // Devolución o cambio dentro de los 15 días posteriores a recibir el pedido,
-      // con el frasco cerrado y el sello intacto (ver /terms.html).
-      hasMerchantReturnPolicy: {
-        "@type": "MerchantReturnPolicy",
-        applicableCountry: "EC",
-        returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow",
-        merchantReturnDays: catalog.CL_LEGAL.returnDays,
-        returnMethod: "https://schema.org/ReturnByMail",
-        merchantReturnLink: BASE + pagePath("terms.html")
+        hasShippingService: shippingPolicy({ base: BASE, freeShipping: catalog.CL_FREE_SHIPPING }),
+        hasMerchantReturnPolicy: returnPolicy({ base: BASE, returnDays: catalog.CL_LEGAL.returnDays })
       }
     }
   };
