@@ -134,9 +134,11 @@ const organization = graph["@graph"].find((node) => [].concat(node["@type"]).inc
 const website = graph["@graph"].find((node) => node["@type"] === "WebSite");
 if (!organization || !website) throw new Error("El grafo de la portada no declara Organization y WebSite");
 organization.name = SITE_NAME;
-organization.alternateName = ["Chic&Love", "Chic & Love", "Chic and Love Ecuador"];
+// Una sola identidad ecuatoriana; no proponer el nombre de la tienda española. «Chic&Love» y
+// «Chic & Love» a secas son el nombre que Google ya da a chiclove.com: declararlos aquí funde
+// esta tienda con la marca global, cuya web es otra, y Google responde mostrando el dominio.
+organization.alternateName = REGIONAL_ALIASES;
 organization.image = BASE + "assets/img/share-square.jpg";
-// Una sola identidad ecuatoriana; no proponer el nombre de la tienda española.
 website.alternateName = REGIONAL_ALIASES;
 organization.hasShippingService = shippingPolicy({ base: BASE, freeShipping: catalog.CL_FREE_SHIPPING });
 organization.hasOfferCatalog = {
@@ -299,6 +301,8 @@ function normalizeOrganizations(value) {
     delete value.currenciesAccepted;
     delete value.priceRange;
     delete value.dateModified;
+    // También la Organization anidada (about.html la publica como mainEntity).
+    if (value.alternateName) value.alternateName = REGIONAL_ALIASES;
   }
   for (const child of Object.values(value)) normalizeOrganizations(child);
 }
@@ -313,12 +317,7 @@ for (const file of allIndexablePages) {
     const nodes = data["@graph"] ?? [data];
     for (const node of nodes) {
       const types = [].concat(node["@type"]);
-      if (types.includes("Organization")) {
-        node.name = SITE_NAME;
-        if (node.alternateName) {
-          node.alternateName = ["Chic&Love", "Chic & Love", "Chic and Love Ecuador"];
-        }
-      }
+      if (types.includes("Organization")) node.name = SITE_NAME;
       if (types.includes("WebSite")) node.name = SITE_NAME;
       if (types.some((type) => ["WebPage", "AboutPage", "ContactPage", "CollectionPage"].includes(type)) && typeof node.name === "string") {
         node.name = node.name.replaceAll("Chic & Love Ecuador", SITE_NAME).replaceAll("Chic&Love Ecuador", SITE_NAME);

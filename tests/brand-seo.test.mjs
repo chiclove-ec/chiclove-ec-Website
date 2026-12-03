@@ -75,6 +75,28 @@ test("todas las páginas publican el nombre oficial en Open Graph y Organization
   }
 });
 
+test("la tienda no se presenta con el nombre de la marca global", () => {
+  // «Chic&Love» y «Chic & Love» a secas son el nombre que Google da a chiclove.com. Si la
+  // Organization los declara, Google funde la tienda con esa entidad y, como su web es otra,
+  // muestra el dominio en vez de Chic&Love Ecuador como nombre del sitio.
+  const GLOBAL_BRAND = /^chic\s*(?:&|and|y)?\s*love$/i;
+  // Recorre también los nodos anidados: about.html publica la Organization como mainEntity.
+  const organizations = (value) =>
+    !value || typeof value !== "object"
+      ? []
+      : [
+          ...([].concat(value["@type"] ?? []).includes("Organization") ? [value] : []),
+          ...Object.values(value).flatMap(organizations)
+        ];
+  for (const page of htmlPages) {
+    for (const organization of organizations(jsonLd(page))) {
+      const names = [].concat(organization.alternateName ?? []);
+      assert.ok(names.every((name) => !GLOBAL_BRAND.test(name.trim())), `${page}: ${names.join(", ")}`);
+      assert.ok(names.every((name) => name.endsWith(" Ecuador")), `${page}: alias sin Ecuador`);
+    }
+  }
+});
+
 test("el catálogo para máquinas no ofrece ChicLove EC como nombre de marca", () => {
   const data = JSON.parse(read("catalog.json"));
   assert.equal(data.brand.storefront, SEARCH_NAME);

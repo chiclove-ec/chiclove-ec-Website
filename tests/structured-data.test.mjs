@@ -220,8 +220,8 @@ test("la Organization declara alias de marca, contacto y ubicación", () => {
   const org = byType("index.html", "Organization");
   assert.equal(org.legalName, catalog.CL_LEGAL.company, "razón social");
   assert.equal(org.taxID, catalog.CL_LEGAL.ruc, "RUC");
-  assert.ok(org.alternateName.includes("Chic&Love"), "faltan alias de marca");
-  assert.ok(org.alternateName.length >= 3, "pocos alias para desambiguar la marca");
+  // Solo formas con «Ecuador»: «Chic&Love» a secas es la marca global (ver brand-seo.test.mjs).
+  assert.deepEqual(org.alternateName, ["Chic & Love Ecuador", "Chic and Love Ecuador"], "alias de marca");
   assert.ok(org.sameAs.includes("https://www.instagram.com/" + catalog.CL_INSTAGRAM));
   assert.equal(org.areaServed.name, "Ecuador");
   assert.equal(org.address.addressCountry, "EC");
