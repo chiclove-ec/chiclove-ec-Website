@@ -4,6 +4,9 @@
 
 const CL_WHATSAPP = "593987591741"; // formato internacional sin espacios
 const CL_INSTAGRAM = "chicloveec";
+// Página oficial en Facebook. Enlaza a este sitio, así que los datos estructurados la
+// declaran en `sameAs` junto a Instagram: perfiles de la misma marca, en las dos direcciones.
+const CL_FACEBOOK = "https://www.facebook.com/profile.php?id=61563750220058";
 const CL_FREE_SHIPPING = 49.99;
 const CL_SERVINGS = 60; // gummies por frasco, igual en todo el catálogo
 const CL_VAT_NOTE = "IVA incluido";

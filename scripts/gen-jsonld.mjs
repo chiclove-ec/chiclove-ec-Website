@@ -22,6 +22,9 @@ const REGIONAL_ALIASES = ["Chic & Love Ecuador", "Chic and Love Ecuador"];
 const CONTENT_MODIFIED = siteConfig.contentModified;
 const catalog = loadCatalog();
 const { clSinglePrice, clFreeShippingLabel } = catalog;
+// Los perfiles oficiales que enlazan de vuelta a este sitio: así Google une la web, el
+// Instagram y el Facebook en una sola entidad de marca.
+const BRAND_PROFILES = ["https://www.instagram.com/" + catalog.CL_INSTAGRAM, catalog.CL_FACEBOOK];
 
 const HTML_ENTITIES = Object.freeze({ amp: "&", quot: '"', lt: "<", gt: ">" });
 function plainText(html) {
@@ -139,6 +142,7 @@ organization.name = SITE_NAME;
 // esta tienda con la marca global, cuya web es otra, y Google responde mostrando el dominio.
 organization.alternateName = REGIONAL_ALIASES;
 organization.image = BASE + "assets/img/share-square.jpg";
+organization.sameAs = BRAND_PROFILES;
 website.alternateName = REGIONAL_ALIASES;
 organization.hasShippingService = shippingPolicy({ base: BASE, freeShipping: catalog.CL_FREE_SHIPPING });
 organization.hasOfferCatalog = {
@@ -303,6 +307,7 @@ function normalizeOrganizations(value) {
     delete value.dateModified;
     // También la Organization anidada (about.html la publica como mainEntity).
     if (value.alternateName) value.alternateName = REGIONAL_ALIASES;
+    if (value.sameAs) value.sameAs = BRAND_PROFILES;
   }
   for (const child of Object.values(value)) normalizeOrganizations(child);
 }
