@@ -23,6 +23,9 @@ const REGIONAL_ALIASES = ["Chic & Love Ecuador", "Chic and Love Ecuador"];
 const CONTENT_MODIFIED = siteConfig.contentModified;
 const catalog = loadCatalog();
 const { clSinglePrice, clFreeShippingLabel } = catalog;
+// Los perfiles oficiales que enlazan de vuelta a este sitio: así Google une la web, el
+// Instagram y el Facebook en una sola entidad de marca.
+const BRAND_PROFILES = ["https://www.instagram.com/" + catalog.CL_INSTAGRAM, catalog.CL_FACEBOOK];
 
 const HTML_ENTITIES = Object.freeze({ amp: "&", quot: '"', lt: "<", gt: ">" });
 function plainText(html) {
@@ -135,9 +138,12 @@ const organization = graph["@graph"].find((node) => [].concat(node["@type"]).inc
 const website = graph["@graph"].find((node) => node["@type"] === "WebSite");
 if (!organization || !website) throw new Error("El grafo de la portada no declara Organization y WebSite");
 organization.name = SITE_NAME;
-organization.alternateName = ["Chic&Love", "Chic & Love", "Chic and Love Ecuador"];
+// Una sola identidad ecuatoriana; no proponer el nombre de la tienda española. «Chic&Love» y
+// «Chic & Love» a secas son el nombre que Google ya da a chiclove.com: declararlos aquí funde
+// esta tienda con la marca global, cuya web es otra, y Google responde mostrando el dominio.
+organization.alternateName = REGIONAL_ALIASES;
 organization.image = BASE + "assets/img/share-square.jpg";
-// Una sola identidad ecuatoriana; no proponer el nombre de la tienda española.
+organization.sameAs = BRAND_PROFILES;
 website.alternateName = REGIONAL_ALIASES;
 organization.hasShippingService = shippingPolicy({ base: BASE, freeShipping: catalog.CL_FREE_SHIPPING });
 organization.hasMerchantReturnPolicy = returnPolicy({ base: BASE, returnDays: catalog.CL_LEGAL.returnDays });
@@ -301,6 +307,9 @@ function normalizeOrganizations(value) {
     delete value.currenciesAccepted;
     delete value.priceRange;
     delete value.dateModified;
+    // También la Organization anidada (about.html la publica como mainEntity).
+    if (value.alternateName) value.alternateName = REGIONAL_ALIASES;
+    if (value.sameAs) value.sameAs = BRAND_PROFILES;
   }
   for (const child of Object.values(value)) normalizeOrganizations(child);
 }
@@ -315,12 +324,7 @@ for (const file of allIndexablePages) {
     const nodes = data["@graph"] ?? [data];
     for (const node of nodes) {
       const types = [].concat(node["@type"]);
-      if (types.includes("Organization")) {
-        node.name = SITE_NAME;
-        if (node.alternateName) {
-          node.alternateName = ["Chic&Love", "Chic & Love", "Chic and Love Ecuador"];
-        }
-      }
+      if (types.includes("Organization")) node.name = SITE_NAME;
       if (types.includes("WebSite")) node.name = SITE_NAME;
       if (types.some((type) => ["WebPage", "AboutPage", "ContactPage", "CollectionPage"].includes(type)) && typeof node.name === "string") {
         node.name = node.name.replaceAll("Chic & Love Ecuador", SITE_NAME).replaceAll("Chic&Love Ecuador", SITE_NAME);

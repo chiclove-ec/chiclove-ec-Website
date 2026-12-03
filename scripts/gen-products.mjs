@@ -261,8 +261,9 @@ function homeMarkdown() {
       catalog.clWhatsAppDisplay() + ") y envíos a todo el país.",
     "",
     "Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.",
-    "El nombre se escribe también Chic&Love Ecuador, Chic and Love Ecuador, ChicyLove, ChicLove",
-    "o Chic&Love EC: todas son esta misma tienda.",
+    "Si buscaste Chic y Love, Chic y Love Ecuador o Chic Love EC, esta es la tienda oficial",
+    "de Chic&Love en Ecuador. [Ver otras formas de búsqueda](" + BASE + "respuestas.md#" +
+      anchorFor(agentDocs.brandQuestion) + ").",
     "Las fórmulas se desarrollan en España con activos naturales (biotina, colágeno, coenzima Q10,",
     "melatonina, maca, ashwagandha, vinagre de manzana) y se distribuyen en Ecuador a través de",
     "Laboratorios Lira. Todas son sin gluten y sin lactosa. El sitio no procesa pagos ni pide",
@@ -1140,7 +1141,7 @@ function llmsIndex() {
       catalog.clWhatsAppDisplay() + "." + promoNote + " La distribuye " + catalog.CL_LEGAL.companyShort +
       " (RUC " + catalog.CL_LEGAL.ruc + "), laboratorio ecuatoriano fundado en " +
       BRAND_FACTS.distributorFounded + "; la marca es de " + BRAND_FACTS.parentCountry + "." +
-      " El nombre se escribe también Chic and Love, ChicyLove, ChicLove o Chic&Love EC: es la misma tienda." +
+      " Chic and Love, Chic y Love, Chic Love EC, ChicyLove, ChicLove y Chic&Love EC son formas de buscar esta tienda." +
       " Sitio estático en español (es-EC), sin " +
       "cuentas y sin pasarela de pago; la analítica de uso es opcional y requiere consentimiento.",
     "",

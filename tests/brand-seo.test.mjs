@@ -7,7 +7,7 @@ import { loadCatalog, projectRoot } from "../scripts/lib/catalog.mjs";
 import { loadSiteConfig } from "../scripts/lib/site-config.mjs";
 
 const SEARCH_NAME = "Chic&Love Ecuador";
-const FORBIDDEN_ALIAS = /Chic&Love EC|ChicLove EC/;
+const SHORT_BRAND_ALIAS = /\bchic\s*(?:(?:&|and|y)\s*)?love\s+ec\b/i;
 const catalog = loadCatalog();
 const read = (file) => readFileSync(resolve(projectRoot, file), "utf8");
 const htmlPages = [
@@ -42,8 +42,7 @@ test("la identidad SEO usa exactamente Chic&Love Ecuador", () => {
   assert.equal(loadSiteConfig().brandName, SEARCH_NAME);
   assert.equal(organization.name, SEARCH_NAME);
   assert.equal(website.name, SEARCH_NAME);
-  assert.ok(!organization.alternateName.includes("Chic&Love EC"));
-  assert.ok(!FORBIDDEN_ALIAS.test(home));
+  assert.doesNotMatch(organization.alternateName.join(" "), SHORT_BRAND_ALIAS);
 });
 
 test("Google recibe un solo WebSite canónico y alternativas de la tienda ecuatoriana", () => {
@@ -60,6 +59,8 @@ test("Google recibe un solo WebSite canónico y alternativas de la tienda ecuato
   const body = read("index.html").split("</head>")[1];
   assert.match(body, /<p class="manifesto-sign">Chic&amp;Love Ecuador<\/p>/);
   assert.match(body, /alt="Chic&amp;Love Ecuador"/);
+  assert.match(body, /<summary>¿Chic y Love es la misma tienda que Chic&amp;Love Ecuador\?<\/summary>/);
+  assert.match(body, /«Chic y Love Ecuador» o «Chic Love EC»/);
 });
 
 test("todas las páginas publican el nombre oficial en Open Graph y Organization", () => {
@@ -67,9 +68,31 @@ test("todas las páginas publican el nombre oficial en Open Graph y Organization
     const html = read(page);
     assert.match(html, /<meta property="og:site_name" content="Chic&amp;Love Ecuador">/, page);
     assert.match(html, /<title>[^<]*Chic&amp;Love Ecuador[^<]*<\/title>/, `${page}: título sin nombre oficial completo`);
-    assert.ok(!FORBIDDEN_ALIAS.test(html), `${page}: alias corto no permitido`);
     for (const organization of nodesOfType(page, "Organization")) {
       assert.equal(organization.name, SEARCH_NAME, `${page}: Organization.name`);
+      assert.doesNotMatch([].concat(organization.alternateName ?? []).join(" "), SHORT_BRAND_ALIAS, page);
+    }
+  }
+});
+
+test("la tienda no se presenta con el nombre de la marca global", () => {
+  // «Chic&Love» y «Chic & Love» a secas son el nombre que Google da a chiclove.com. Si la
+  // Organization los declara, Google funde la tienda con esa entidad y, como su web es otra,
+  // muestra el dominio en vez de Chic&Love Ecuador como nombre del sitio.
+  const GLOBAL_BRAND = /^chic\s*(?:&|and|y)?\s*love$/i;
+  // Recorre también los nodos anidados: about.html publica la Organization como mainEntity.
+  const organizations = (value) =>
+    !value || typeof value !== "object"
+      ? []
+      : [
+          ...([].concat(value["@type"] ?? []).includes("Organization") ? [value] : []),
+          ...Object.values(value).flatMap(organizations)
+        ];
+  for (const page of htmlPages) {
+    for (const organization of organizations(jsonLd(page))) {
+      const names = [].concat(organization.alternateName ?? []);
+      assert.ok(names.every((name) => !GLOBAL_BRAND.test(name.trim())), `${page}: ${names.join(", ")}`);
+      assert.ok(names.every((name) => name.endsWith(" Ecuador")), `${page}: alias sin Ecuador`);
     }
   }
 });
@@ -83,5 +106,6 @@ test("el catálogo para máquinas no ofrece ChicLove EC como nombre de marca", (
   // elegir el título del sitio. Se comprueba todo el JSON salvo esas listas de búsqueda.
   const { searchVariants, searchVariantsNote, categoryQueries, ...brand } = data.brand;
   assert.ok(searchVariants.includes("Chic&Love EC"), "faltan las formas de búsqueda con EC");
-  assert.ok(!FORBIDDEN_ALIAS.test(JSON.stringify({ ...data, brand })));
+  assert.ok(searchVariants.includes("Chic Love EC"), "falta la consulta con espacios y EC");
+  assert.doesNotMatch(JSON.stringify({ ...data, brand }), SHORT_BRAND_ALIAS);
 });
