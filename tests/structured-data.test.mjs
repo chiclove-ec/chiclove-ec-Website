@@ -193,6 +193,18 @@ test("la política de devoluciones se dice en texto allí donde se busca", () =>
   for (const file of files) {
     assert.match(read(file), window, `${file} no declara la ventana de devolución`);
   }
+  // La ley la da en días hábiles (término del art. 45 de la LODC): «15 días» a secas
+  // daría menos de lo que la ley exige.
+  const calendar = new RegExp("(devolución|devoluciones|cambio)[^.]{0,120}" + catalog.CL_LEGAL.returnDays + " días(?! hábiles)", "i");
+  for (const file of [...files, "llms.txt", "llms-full.txt", "agents.md", "respuestas.md", "catalog.json"]) {
+    assert.ok(!calendar.test(read(file)), `${file} da la ventana en días naturales`);
+  }
+  // El producto abierto no se devuelve por desistimiento, pero el defectuoso sí, aunque esté abierto.
+  for (const file of ["terms.html", "terms.md", "contact.html", "contact.md", "index.html"]) {
+    assert.match(read(file), /sin abrir/i, `${file} no dice que el producto debe estar sin abrir`);
+    assert.match(read(file), /aunque (el frasco )?ya esté abierto|salvo que llegue dañado/i, `${file} pierde la excepción por defecto`);
+  }
+  assert.match(read("terms.html"), /notas de crédito/, "el reembolso es en dinero (art. 45 LODC)");
   // La excepción por pedido dañado no puede perderse: es lo que evita dejar sin salida.
   for (const file of ["contact.html", "contact.md", "terms.html", "terms.md"]) {
     assert.match(read(file), /dañado, incompleto o/i, `${file} no explica la excepción`);
@@ -269,6 +281,9 @@ test("la política estándar de devoluciones enlaza sus condiciones desde la por
     applicableCountry: "EC",
     returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow",
     merchantReturnDays: catalog.CL_LEGAL.returnDays,
+    returnMethod: "https://schema.org/ReturnByMail",
+    itemCondition: "https://schema.org/NewCondition",
+    itemDefectReturnFees: "https://schema.org/FreeReturn",
     merchantReturnLink: BASE + pagePath("terms.html") + "#devoluciones"
   });
   assert.match(read("terms.html"), /id="devoluciones"/);

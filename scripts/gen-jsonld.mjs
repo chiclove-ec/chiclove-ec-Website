@@ -70,6 +70,13 @@ function upsertJsonLd(html, type, data) {
 const indexPath = resolve(root, "index.html");
 let indexHtml = readFileSync(indexPath, "utf8");
 
+// Las respuestas del FAQ pueden llevar el umbral de envío gratis en un span que main.js
+// reescribe; aquí se deja con el valor del catálogo para que el FAQPage diga lo mismo.
+indexHtml = indexHtml.replace(
+  /(<span data-free-shipping-short>)[^<]*(<\/span>)/g,
+  (_, open, close) => open + "Envío gratis en compras desde " + clFreeShippingLabel() + ". IVA incluido." + close
+);
+
 const questions = [
   ...indexHtml.matchAll(
     /<details>\s*<summary>([\s\S]*?)<\/summary>\s*<div class="faq-body"([^>]*)>([\s\S]*?)<\/div>\s*<\/details>/g

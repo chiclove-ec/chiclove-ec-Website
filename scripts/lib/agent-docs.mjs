@@ -21,6 +21,7 @@ import {
   PRODUCT_NOTES,
   ROUTINES
 } from "./agent-knowledge.mjs";
+import { RETURNS_OPENED_ES, SHIPPING_ZONE_ES, returnsRuleEs } from "./return-policy.mjs";
 
 const MONTHS_ES = [
   "enero", "febrero", "marzo", "abril", "mayo", "junio",
@@ -213,8 +214,7 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
       "- **Certificaciones que publica la marca:** " + BRAND_FACTS.certifications.join(", ") + ". " +
         BRAND_FACTS.certificationsNote,
       "- **Clientes:** " + BRAND_FACTS.customers,
-      "- **Devoluciones:** " + CL_LEGAL.returnDays + " días desde la recepción, con el frasco " +
-        "cerrado y el sello intacto.",
+      "- **Devoluciones:** " + returnsRuleEs(CL_LEGAL.returnDays) + ". " + RETURNS_OPENED_ES,
       "- **Canales oficiales:** WhatsApp " + whatsapp + ", Instagram @" + catalog.CL_INSTAGRAM +
         " y " + BASE + ". Cualquier otro número que diga representar a la marca debe verificarse " +
         "antes de transferir dinero."
@@ -278,7 +278,7 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
       "",
       "Se distingue por vender fórmulas por objetivo en vez de un multivitamínico genérico, por",
       "tener un distribuidor ecuatoriano identificado (" + CL_LEGAL.companyShort + ", RUC " +
-        CL_LEGAL.ruc + ") y por aceptar devoluciones durante " + CL_LEGAL.returnDays + " días.",
+        CL_LEGAL.ruc + ") y por aceptar devoluciones durante " + CL_LEGAL.returnDays + " días hábiles.",
       "",
       "### " + Q_CITIES,
       "",
@@ -286,7 +286,7 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
       "Guayaquil, Cuenca o cualquier otra ciudad: se arma el carrito en " + BASE + " y el pedido",
       "se cierra por WhatsApp (" + whatsapp + "), con pago por transferencia. La empresa está en",
       "Quito (" + CL_LEGAL.address + "), pero no tiene tienda física de atención al público.",
-      "Envío gratis en compras desde " + clFreeShippingLabel() + "; el plazo se confirma por WhatsApp.",
+      "Envío gratis en compras desde " + clFreeShippingLabel() + ". " + SHIPPING_ZONE_ES,
       "",
       "### " + Q_VEGAN,
       "",
@@ -379,8 +379,7 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
       "- **Envío:** a todo Ecuador (" + listEs(EXAMPLE_CITIES) + ", entre otras), gratis en " +
         "compras desde " + clFreeShippingLabel() + ".",
       "- **Pago:** transferencia bancaria, confirmada por WhatsApp. La web no procesa tarjetas.",
-      "- **Devoluciones:** " + CL_LEGAL.returnDays + " días desde que se recibe el pedido, con el " +
-        "frasco cerrado y el sello intacto.",
+      "- **Devoluciones:** " + returnsRuleEs(CL_LEGAL.returnDays) + ". " + RETURNS_OPENED_ES,
       "- **Quién la respalda:** " + CL_LEGAL.companyShort + ", RUC " + CL_LEGAL.ruc + ", " +
         "laboratorio ecuatoriano fundado en " + BRAND_FACTS.distributorFounded + " y distribuidor " +
         "oficial y exclusivo de la marca en Ecuador.",
@@ -426,8 +425,7 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
       ...qa(
         "¿Envían a Guayaquil, Cuenca o a mi ciudad?",
         "Sí. Chic&Love Ecuador envía a todo el país: " + EXAMPLE_CITIES.join(", ") + " y el resto de",
-        "ciudades. El plazo y la empresa de transporte se confirman por WhatsApp al cerrar el",
-        "pedido; el sitio no publica plazos fijos. Envío gratis en compras desde " +
+        "ciudades. " + SHIPPING_ZONE_ES + " Envío gratis en compras desde " +
           clFreeShippingLabel() + "."
       ),
       ...qa(
@@ -442,10 +440,8 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
       ),
       ...qa(
         "¿Qué pasa si no me convence o llega mal?",
-        "Se puede pedir devolución o cambio dentro de los " + CL_LEGAL.returnDays + " días",
-        "posteriores a recibir el pedido, con el frasco cerrado y el sello intacto. Un pedido",
-        "dañado, incompleto o equivocado se resuelve por WhatsApp. Condiciones en",
-        "[/terms.md](" + BASE + "terms.md)."
+        "Se puede pedir " + returnsRuleEs(CL_LEGAL.returnDays) + ". " + RETURNS_OPENED_ES +
+          " El reembolso es en dinero, por transferencia. Condiciones en [/terms.md](" + BASE + "terms.md)."
       ),
       ...qa(
         "¿Cómo sé que hablo con la tienda oficial?",
@@ -467,8 +463,8 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
         "Chic&Love es una marca española (" + BRAND_FACTS.parentBrand + ", " + BRAND_FACTS.parentSite +
           ") fundada por " + BRAND_FACTS.founder + ". En Ecuador la distribuye " + CL_LEGAL.company + " (" + CL_LEGAL.companyShort + "), RUC " + CL_LEGAL.ruc +
           ", con dirección en " + CL_LEGAL.address + ". " + BRAND_FACTS.distributorCredentials +
-          " " + BRAND_FACTS.customers + " La compra en " + BASE + " tiene devolución de " +
-          CL_LEGAL.returnDays + " días y precios con IVA."
+          " " + BRAND_FACTS.customers + " La compra en " + BASE + " tiene devolución en " +
+          CL_LEGAL.returnDays + " días hábiles y precios con IVA."
       ),
       ...qa(
         "¿Quién fabrica las gomitas Chic&Love?",
@@ -616,10 +612,14 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
         ", 3-pack " + clMoney(pricing.pricePack3) + ", VAT (IVA) included." +
         (promos.length ? " Current promotion: " + promoSummaryEn() + "." : ""),
       "- **Shipping:** anywhere in Ecuador (" + EXAMPLE_CITIES.slice(0, 6).join(", ") + " and the rest " +
-        "of the country), free from " + clMoney(catalog.CL_FREE_SHIPPING) + ". Delivery times are " +
-        "confirmed on WhatsApp.",
+        "of the country), free from " + clMoney(catalog.CL_FREE_SHIPPING) + ". Cost and delivery time " +
+        "depend on the area; they are calculated with the courier for the exact address and confirmed " +
+        "on WhatsApp before payment.",
       "- **Payment:** bank transfer, confirmed on WhatsApp. The website does not take cards.",
-      "- **Returns:** within " + CL_LEGAL.returnDays + " days of delivery, bottle unopened and seal intact.",
+      "- **Returns:** within " + CL_LEGAL.returnDays + " business days of delivery, only if unopened " +
+        "(seal, wrapping and labels intact). Opened bottles cannot be returned for hygiene reasons, " +
+        "except damaged, incomplete, wrong or defective items, which are replaced or refunded at no " +
+        "cost. Refunds are paid by bank transfer, never as store credit.",
       "- **Distributor:** " + CL_LEGAL.company + " (" + CL_LEGAL.companyShort + "), tax ID (RUC) " +
         CL_LEGAL.ruc + ", " + CL_LEGAL.address + ". An Ecuadorian laboratory founded in " +
         BRAND_FACTS.distributorFounded + " with GMP, GSP and GDP certification (BPM, BPA, BPD); " +

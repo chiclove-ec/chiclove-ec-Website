@@ -47,8 +47,9 @@ de entrega y datos para la transferencia. La web no procesa pagos con tarjeta.
 - Pago por transferencia bancaria, confirmado por WhatsApp antes del despacho.
 - Los precios publicados incluyen IVA y son los vigentes en la tienda. Antes de confirmar el
   pedido se puede revisar el total de la compra.
-- Devolución o cambio dentro de los 15 días posteriores a recibir el pedido, con el frasco
-  cerrado y su sello intacto. Detalle en
+- Devolución o cambio dentro de los 15 días hábiles posteriores a recibir el pedido, con el
+  producto sin abrir (precinto, plástico y etiquetas intactos). Un producto dañado, equivocado o
+  defectuoso se repone o se reembolsa sin costo aunque esté abierto. Detalle en
   [/terms.md](https://chiclove-ec.com/terms.md).
 
 ## Qué no hacemos

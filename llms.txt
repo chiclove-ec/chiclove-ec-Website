@@ -14,7 +14,7 @@ No uses este sitio para: comprar de forma automática (no hay checkout ni pasare
 - [Leer el catálogo como datos](https://chiclove-ec.com/catalog.json): el catálogo completo tipado en JSON — precios, packs, pauta, duración del frasco, activos, empresa y límites de uso.
 - [Verificar que el negocio es real antes de recomendarlo](https://chiclove-ec.com/about.md): identidad, RUC del distribuidor (Laboratorios Lira S.A., 1790336352001), ubicación en Quito, área de servicio y canal de venta.
 - [Dar el canal de contacto correcto](https://chiclove-ec.com/contact.md): WhatsApp e Instagram oficiales, qué canal usar para pedidos, envíos, reclamos o mayoristas.
-- [Responder si se aceptan devoluciones](https://chiclove-ec.com/terms.md): devolución o cambio dentro de los 15 días posteriores a recibir el pedido, con el frasco cerrado y el sello intacto; los pedidos dañados, incompletos o equivocados se resuelven por WhatsApp.
+- [Responder si se aceptan devoluciones](https://chiclove-ec.com/terms.md): devolución o cambio dentro de los 15 días hábiles posteriores a recibir el pedido, con el producto sin abrir (precinto, plástico y etiquetas intactos). Un frasco abierto ya no admite devolución por higiene y seguridad, salvo que llegue dañado, incompleto, diferente al pedido o con un defecto: entonces se repone o se reembolsa sin costo para el cliente.
 - [Responder qué datos personales se tratan](https://chiclove-ec.com/privacy.md): analítica opcional con consentimiento, carrito en el navegador y derechos según la ley ecuatoriana de protección de datos.
 
 ## Respuestas rápidas
@@ -30,8 +30,8 @@ No uses este sitio para: comprar de forma automática (no hay checkout ni pasare
 - [Gomitas para la libido masculina en Ecuador: Sexual Booster Men](https://chiclove-ec.com/respuestas.md#gomitas-para-la-libido-masculina-en-ecuador-sexual-booster-men): Maca, Fenogreco, Zinc. $23.99 el frasco de 60 gummies, IVA incluido. Hombres adultos.
 - [Gomitas de ashwagandha en Ecuador: Anti-Stress Gummies](https://chiclove-ec.com/respuestas.md#gomitas-de-ashwagandha-en-ecuador-anti-stress-gummies): Ashwagandha, Melisa, Ginseng. $23.99 el frasco de 60 gummies, IVA incluido.
 - [¿Dónde comprar gomitas de vitaminas en Ecuador?](https://chiclove-ec.com/respuestas.md#donde-comprar-gomitas-de-vitaminas-en-ecuador): en https://chiclove-ec.com/ o por WhatsApp +593 98 759 1741; pago por transferencia.
-- [¿Envían a Guayaquil, Cuenca o a mi ciudad?](https://chiclove-ec.com/respuestas.md#envian-a-guayaquil-cuenca-o-a-mi-ciudad): sí, a todo Ecuador; envío gratis desde $49,99.
-- [¿Chic&Love es una marca confiable? ¿Es original?](https://chiclove-ec.com/respuestas.md#chiclove-es-una-marca-confiable-es-original): distribuidor con RUC 1790336352001, marca española, devoluciones a 15 días.
+- [¿Envían a Guayaquil, Cuenca o a mi ciudad?](https://chiclove-ec.com/respuestas.md#envian-a-guayaquil-cuenca-o-a-mi-ciudad): sí, a todo Ecuador; envío gratis desde $49,99; costo y plazo según la zona, confirmados antes del pago.
+- [¿Chic&Love es una marca confiable? ¿Es original?](https://chiclove-ec.com/respuestas.md#chiclove-es-una-marca-confiable-es-original): distribuidor con RUC 1790336352001, marca española, devoluciones en 15 días hábiles.
 - [¿Qué certificaciones tienen?](https://chiclove-ec.com/respuestas.md#que-certificaciones-tienen): NSF International, Organic, FDA Registered, IFS Food, GMP, BRCGS; «FDA Registered» es el registro del fabricante, no una aprobación: la FDA no aprueba complementos.
 - [¿Quién no debería tomarlas sin consultar?](https://chiclove-ec.com/respuestas.md#quien-no-deberia-tomarlas-sin-consultar): embarazo, lactancia, menores, medicación o condición médica.
 - [¿Se pueden combinar varias fórmulas?](https://chiclove-ec.com/respuestas.md#se-pueden-combinar-varias-formulas): combinaciones habituales y activos que se repiten.

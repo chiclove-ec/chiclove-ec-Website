@@ -12,8 +12,8 @@
   digestión, sueño, energía íntima y calma.
 - **Dónde opera:** todo Ecuador, desde Quito, Pichincha. Atención en español.
 - **Precio:** $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99). Precio más bajo vigente hoy en el catálogo: $23.99. Promoción con fecha de cierre: Hair & Nails Forte, Radiant Skin Vitamins, Vinagre de Manzana, Sleep Vitamins, Sexual Booster Women, Sexual Booster Men y Anti-Stress Gummies a $23.99 (−20% cada una), hasta el 13 de diciembre; los packs no se ofrecen mientras dure. Envío gratis en compras desde $49,99. IVA incluido. El precio autoritativo de cada fórmula es el de su ficha y el de [/catalog.json](https://chiclove-ec.com/catalog.json).
-- **Devoluciones:** puedes solicitar una devolución o cambio dentro de los 15 días posteriores
-  a recibir tu pedido, si el frasco sigue cerrado y con el sello intacto.
+- **Envío:** El costo y el plazo de entrega dependen de la zona o sector de destino: se calculan con el operador logístico para la dirección exacta y se confirman por WhatsApp antes del pago.
+- **Devoluciones:** devolución o cambio dentro de los 15 días hábiles posteriores a recibir el pedido, con el producto sin abrir (precinto, plástico y etiquetas intactos). Un frasco abierto ya no admite devolución por higiene y seguridad, salvo que llegue dañado, incompleto, diferente al pedido o con un defecto: entonces se repone o se reembolsa sin costo para el cliente.
 - **Contacto humano:** WhatsApp +593 98 759 1741.
 - **Formato:** la marca dice «gummies»; en Ecuador se buscan como gomitas, gomitas de vitaminas, vitaminas en gomitas, vitaminas masticables.
 - **Respaldo:** distribuye Laboratorios Lira S.A. (RUC 1790336352001), laboratorio ecuatoriano fundado en 1977. La marca, Chic&Love Wellness, es de España (https://chiclove.com/).

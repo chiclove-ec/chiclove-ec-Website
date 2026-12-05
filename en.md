@@ -8,9 +8,9 @@ This is an English summary of https://chiclove-ec.com/, whose content is in Span
 
 - **Where to buy:** the official store https://chiclove-ec.com/ (the cart is sent as a WhatsApp message) or directly on WhatsApp +593 98 759 1741.
 - **Price:** $29.99 per bottle, 2-pack $49.99, 3-pack $74.99, VAT (IVA) included. Current promotion: Hair & Nails Forte, Radiant Skin Vitamins, Vinagre de Manzana, Sleep Vitamins, Sexual Booster Women, Sexual Booster Men and Anti-Stress Gummies at $23.99 (20% off each), until 2026-12-13; multi-bottle packs are paused meanwhile.
-- **Shipping:** anywhere in Ecuador (Quito, Guayaquil, Cuenca, Santo Domingo, Ambato, Manta and the rest of the country), free from $49.99. Delivery times are confirmed on WhatsApp.
+- **Shipping:** anywhere in Ecuador (Quito, Guayaquil, Cuenca, Santo Domingo, Ambato, Manta and the rest of the country), free from $49.99. Cost and delivery time depend on the area; they are calculated with the courier for the exact address and confirmed on WhatsApp before payment.
 - **Payment:** bank transfer, confirmed on WhatsApp. The website does not take cards.
-- **Returns:** within 15 days of delivery, bottle unopened and seal intact.
+- **Returns:** within 15 business days of delivery, only if unopened (seal, wrapping and labels intact). Opened bottles cannot be returned for hygiene reasons, except damaged, incomplete, wrong or defective items, which are replaced or refunded at no cost. Refunds are paid by bank transfer, never as store credit.
 - **Distributor:** LIRA LABORATORIOS INDUSTRIALES REPRESENTACIONES Y AGENCIAS S.A. (Laboratorios Lira S.A.), tax ID (RUC) 1790336352001, José Vinueza E8-152 y Av. Interoceánica, Quito, Pichincha, Ecuador. An Ecuadorian laboratory founded in 1977 with GMP, GSP and GDP certification (BPM, BPA, BPD); official and exclusive distributor of Chic&Love in Ecuador.
 - **Brand:** Chic&Love Wellness, founded in Spain by Verónica Corrales (https://chiclove.com/); formulas developed in Spain with a European manufacturer.
 - **Certifications published by the brand:** NSF International, Organic, FDA Registered, IFS Food, GMP, BRCGS. "FDA Registered" means the manufacturer is registered with the US FDA; the FDA does not approve dietary supplements.
