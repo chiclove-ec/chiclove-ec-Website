@@ -67,3 +67,22 @@ test("la portada prioriza solo la imagen hero del primer render", () => {
     /href="assets\/img\/splash-hair-nails-640\.webp"[^>]*imagesrcset="assets\/img\/splash-hair-nails-640\.webp 640w, assets\/img\/splash-hair-nails\.webp 1107w"[^>]*imagesizes="\(max-width: 720px\) 58vw, \(max-width: 1024px\) 330px, 455px"[^>]*fetchpriority="high"/
   );
 });
+
+test("los resultados de Google dan precio y envío para elegir este enlace", async () => {
+  const { loadCatalog } = await import("../scripts/lib/catalog.mjs");
+  const catalog = loadCatalog();
+  const shipping = catalog.clFreeShippingLabel();
+  const unescape = (text) => text.replace(/&amp;/g, "&");
+
+  const home = read("index.html").match(/<meta name="description" content="([^"]+)">/)[1];
+  assert.ok(home.endsWith("Envío gratis desde " + shipping + "."), "la portada no anuncia el envío gratis del catálogo");
+
+  for (const p of catalog.CL_PRODUCTS) {
+    const html = read(p.id + ".html");
+    const desc = unescape(html.match(/<meta name="description" id="pd-description" content="([^"]+)">/)[1]);
+    const price = "$" + catalog.clSinglePrice(p).toFixed(2).replace(".", ",");
+    assert.ok(desc.includes(price + " el frasco de " + catalog.CL_SERVINGS + " gomitas, IVA incluido."), p.id + ": sin precio vigente");
+    assert.ok(desc.includes("Tienda oficial en Ecuador, envío gratis desde " + shipping + "."), p.id + ": sin tienda oficial ni envío");
+    assert.ok(desc.length <= 165, p.id + ": descripción demasiado larga para el resultado (" + desc.length + ")");
+  }
+});

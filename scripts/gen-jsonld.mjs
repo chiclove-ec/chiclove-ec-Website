@@ -96,6 +96,13 @@ const questions = [
 
 if (questions.length === 0) throw new Error("No se encontró el FAQ de la portada");
 
+// La descripción de la portada anuncia el umbral de envío gratis: se resuelve desde el
+// catálogo para que nunca prometa un importe distinto del que aplica la tienda.
+indexHtml = indexHtml.replace(
+  /(<meta name="description" content="[^"]*gratis desde )\$\d+(?:[.,]\d+)?/,
+  (_, head) => head + clFreeShippingLabel()
+);
+
 indexHtml = upsertJsonLd(indexHtml, "FAQPage", {
   "@context": "https://schema.org",
   "@type": "FAQPage",
