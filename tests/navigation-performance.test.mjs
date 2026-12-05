@@ -2,6 +2,7 @@ import { strict as assert } from "node:assert";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { test } from "node:test";
+import { runInNewContext } from "node:vm";
 
 const mainSource = readFileSync(resolve("js/main.js"), "utf8");
 
@@ -26,6 +27,33 @@ test("intent prefetch rejects unsafe or irrelevant URLs", () => {
 test("scroll work is coalesced with requestAnimationFrame", () => {
   assert.match(mainSource, /function createScrollScheduler\(/);
   assert.match(mainSource, /requestAnimationFrame\(flush\)/);
+});
+
+test("scroll and pending animation writes share a frame, in that order", () => {
+  const frames = [];
+  const calls = [];
+  const schedulerSource = mainSource.slice(
+    mainSource.indexOf("function createScrollScheduler("),
+    mainSource.indexOf("var clScrollScheduler ="),
+  );
+  const scheduler = runInNewContext(schedulerSource + "\ncreateScrollScheduler()", {
+    window: { requestAnimationFrame: (callback) => frames.push(callback) },
+  });
+  scheduler.subscribe((time) => calls.push(["scroll", time]));
+  scheduler.requestAnimation((time) => {
+    calls.push(["animation", time]);
+    scheduler.requestAnimation((nextTime) => calls.push(["animation", nextTime]));
+  });
+  scheduler.request();
+  scheduler.request();
+
+  assert.equal(frames.length, 1);
+  frames.shift()(16);
+  assert.deepEqual(calls, [["scroll", 16], ["animation", 16]]);
+  assert.equal(frames.length, 1);
+  frames.shift()(32);
+  assert.deepEqual(calls, [["scroll", 16], ["animation", 16], ["animation", 32]]);
+  assert.equal(frames.length, 0);
 });
 
 test("the hydration contract compares product order, limit, and exclusion", () => {

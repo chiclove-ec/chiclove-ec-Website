@@ -26,24 +26,36 @@
   var SMOOTH_TAU = 90;
   var smoothRecords = new WeakMap();
   var smoothActive = [];
-  var smoothFrame = 0;
+  var smoothPending = false;
   var smoothLast = 0;
-  function writeVar(record) { record.el.style.setProperty(record.name, record.cur.toFixed(4)); }
+  function writeVar(record) {
+    var value = record.cur.toFixed(4);
+    if (value === record.written) return;
+    record.el.style.setProperty(record.name, value);
+    record.written = value;
+  }
   function smoothStep(now) {
+    smoothPending = false;
     var dt = smoothLast ? Math.min(64, now - smoothLast) : 16;
     smoothLast = now;
     var k = 1 - Math.exp(-dt / SMOOTH_TAU);
-    var still = [];
+    var remaining = 0;
     for (var i = 0; i < smoothActive.length; i++) {
       var r = smoothActive[i];
       var diff = r.target - r.cur;
       if (Math.abs(diff) < 0.0006) { r.cur = r.target; r.active = false; }
-      else { r.cur += diff * k; still.push(r); }
+      else { r.cur += diff * k; smoothActive[remaining++] = r; }
       writeVar(r);
     }
-    smoothActive = still;
-    smoothFrame = still.length ? window.requestAnimationFrame(smoothStep) : 0;
-    if (!smoothFrame) smoothLast = 0;
+    smoothActive.length = remaining;
+    if (remaining) requestSmoothStep();
+    else smoothLast = 0;
+  }
+  function requestSmoothStep() {
+    if (smoothPending) return;
+    smoothPending = true;
+    if (scheduler) scheduler.requestAnimation(smoothStep);
+    else window.requestAnimationFrame(smoothStep);
   }
   function setVar(el, name, value) {
     var byName = smoothRecords.get(el);
@@ -59,7 +71,7 @@
     if (r.active || Math.abs(value - r.cur) < 0.0006) return;
     r.active = true;
     smoothActive.push(r);
-    if (!smoothFrame) smoothFrame = window.requestAnimationFrame(smoothStep);
+    requestSmoothStep();
   }
 
   /* Progreso de un elemento alto con un hijo fijado (sticky): 0 cuando su borde
@@ -74,32 +86,41 @@
     return clamp((viewportH - rect.top) / (viewportH + rect.height), 0, 1);
   }
 
-  function addScrubber(el, update) {
+  function addScrubber(el, update, measure) {
     if (!el) return;
-    scrubbers.push({ el: el, update: update });
+    scrubbers.push({ el: el, update: update, measure: measure, rect: null, data: null });
   }
 
-  function runScrubbers() {
-    for (var i = 0; i < scrubbers.length; i++) {
-      var item = scrubbers[i];
+  // Se mide la geometría de todo el fotograma antes de cambiar clases o estilos.
+  // Así las escrituras de una escena no fuerzan otro recálculo al medir la siguiente.
+  function measureScrubbers() {
+    scrubbers.forEach(function (item) {
       var rect = item.el.getBoundingClientRect();
       // Fuera de pantalla (con margen) no hay nada que recalcular.
-      if (rect.bottom < -viewportH * 0.5 || rect.top > viewportH * 1.5) continue;
-      item.update(rect);
-    }
+      item.rect = rect.bottom < -viewportH * 0.5 || rect.top > viewportH * 1.5 ? null : rect;
+      item.data = item.rect && item.measure ? item.measure() : null;
+    });
+  }
+
+  function updateScrubbers() {
+    scrubbers.forEach(function (item) {
+      if (item.rect) item.update(item.rect, item.data);
+    });
   }
 
   /* ---------- hero: los frascos se separan y la portada se aleja (sin reacción al cursor) ---------- */
   function initHero() {
     var hero = document.querySelector("[data-hero-scrub]");
     if (!hero) return;
-    addScrubber(hero, function (rect) {
-      setVar(hero, "--hp", clamp(-rect.top / rect.height, 0, 1));
-    });
     // La píldora fija de «Desliza» no debe recibir clics cuando ya es invisible.
     var cue = hero.querySelector(".scroll-cue");
-    if (cue) addScrubber(hero, function (rect) {
-      cue.style.visibility = -rect.top / rect.height > 0.14 ? "hidden" : "";
+    addScrubber(hero, function (rect) {
+      var progress = -rect.top / rect.height;
+      setVar(hero, "--hp", clamp(progress, 0, 1));
+      if (cue) {
+        var visibility = progress > 0.14 ? "hidden" : "";
+        if (cue.style.visibility !== visibility) cue.style.visibility = visibility;
+      }
     });
   }
 
@@ -133,14 +154,19 @@
     if (!section) return;
     var text = section.querySelector("[data-words]");
     var words = text ? splitWords(text) : [];
+    var floating = section.querySelector(".manifesto-float");
+    var sign = section.querySelector(".manifesto-sign");
     var lit = -1;
     addScrubber(section, function (rect) {
       var p = pinnedProgress(rect);
-      setVar(section, "--mp", p);
+      if (floating) setVar(floating, "--mp", p);
+      if (sign) setVar(sign, "--mp", p);
       // Las palabras terminan de encenderse al 82 %: el resto del tramo es para leer.
       var target = Math.round(clamp(p / 0.82, 0, 1) * words.length) - 1;
       if (target === lit) return;
-      for (var i = 0; i < words.length; i++) words[i].classList.toggle("on", i <= target);
+      for (var i = Math.min(lit, target) + 1; i <= Math.max(lit, target); i++) {
+        words[i].classList.toggle("on", i <= target);
+      }
       lit = target;
     });
   }
@@ -382,7 +408,10 @@
       syncHash(index);
       var active = scenes[index];
       setVar(active, "--lp", clamp(exact - index, 0, 1));
-      if (bar) bar.style.transform = "scaleX(" + p.toFixed(4) + ")";
+      if (bar) {
+        var transform = "scaleX(" + p.toFixed(4) + ")";
+        if (bar.style.transform !== transform) bar.style.transform = transform;
+      }
     });
   }
 
@@ -475,7 +504,7 @@
     addScrubber(section, function (rect) {
       var p = pinnedProgress(rect);
       activate(clamp(Math.floor(p * total), 0, total - 1));
-      setVar(section, "--ap", p);
+      if (bottle) setVar(bottle, "--ap", p);
     });
   }
 
@@ -536,18 +565,23 @@
   function initCardTilt() {
     if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
     var active = null;
+    var latest = null;
+    var frame = null;
     function reset(card) {
       card.classList.remove("is-tilting");
       ["--rx", "--ry", "--gx", "--gy", "--px", "--py"].forEach(function (name) { card.style.removeProperty(name); });
     }
-    document.addEventListener("pointermove", function (event) {
-      var card = event.target.closest ? event.target.closest(".pcard") : null;
+    function update() {
+      frame = null;
+      var event = latest;
+      latest = null;
+      var card = event.target.isConnected && event.target.closest ? event.target.closest(".pcard") : null;
+      var box = card && card.getBoundingClientRect();
       if (active && active !== card) { reset(active); active = null; }
-      if (!card) return;
-      var box = card.getBoundingClientRect();
+      if (!box || !box.width || !box.height) return;
       var x = clamp((event.clientX - box.left) / box.width, 0, 1);
       var y = clamp((event.clientY - box.top) / box.height, 0, 1);
-      card.classList.add("is-tilting");
+      if (!active) card.classList.add("is-tilting");
       card.style.setProperty("--ry", ((x - 0.5) * 9).toFixed(2) + "deg");
       card.style.setProperty("--rx", ((0.5 - y) * 7).toFixed(2) + "deg");
       card.style.setProperty("--gx", (x * 100).toFixed(1) + "%");
@@ -555,8 +589,17 @@
       card.style.setProperty("--px", ((x - 0.5) * 12).toFixed(1) + "px");
       card.style.setProperty("--py", ((y - 0.5) * 10).toFixed(1) + "px");
       active = card;
+    }
+    document.addEventListener("pointermove", function (event) {
+      latest = event;
+      if (frame === null) frame = window.requestAnimationFrame(update);
     }, { passive: true });
-    function release() { if (active) { reset(active); active = null; } }
+    function release() {
+      if (frame !== null) window.cancelAnimationFrame(frame);
+      frame = null;
+      latest = null;
+      if (active) { reset(active); active = null; }
+    }
     // Con la rueda la tarjeta se mueve bajo un cursor quieto (no hay pointermove), y al
     // salir de la ventana no siempre llega un evento al documento: en ambos casos se suelta.
     window.addEventListener("scroll", release, { passive: true });
@@ -627,16 +670,22 @@
     });
     // Se comprueba en cada fotograma de scroll (no con IntersectionObserver): así un
     // scroll rápido o un salto por ancla nunca deja un titular sin revelar por encima.
-    var pending = heads.slice();
-    return function () {
-      if (!pending.length) return;
-      pending = pending.filter(function (head) {
-        if (head.getBoundingClientRect().top < viewportH * 0.88) {
-          head.classList.add("is-in");
+    var pending = heads;
+    var visible = [];
+    return {
+      measure: function () {
+        if (!pending.length) return;
+        var limit = viewportH * 0.88;
+        pending = pending.filter(function (head) {
+          if (head.getBoundingClientRect().top >= limit) return true;
+          visible.push(head);
           return false;
-        }
-        return true;
-      });
+        });
+      },
+      update: function () {
+        visible.forEach(function (head) { head.classList.add("is-in"); });
+        visible.length = 0;
+      }
     };
   }
 
@@ -664,10 +713,15 @@
   /* ---------- parallax de fotografías ---------- */
   function initParallax() {
     document.querySelectorAll("[data-promo-band]").forEach(function (mount) {
-      addScrubber(mount, function () {
-        mount.querySelectorAll(".promo-band-media").forEach(function (media) {
-          media.setAttribute("data-parallax", "");
-          setVar(media, "--pp", passProgress(media.getBoundingClientRect()) * 2 - 1);
+      addScrubber(mount, function (rect, mediaFrames) {
+        mediaFrames.forEach(function (entry) {
+          if (!entry.el.hasAttribute("data-parallax")) entry.el.setAttribute("data-parallax", "");
+          setVar(entry.el, "--pp", passProgress(entry.rect) * 2 - 1);
+        });
+      }, function () {
+        // Las bandas pueden reemplazarse al cambiar una promoción o un filtro.
+        return Array.from(mount.querySelectorAll(".promo-band-media"), function (media) {
+          return { el: media, rect: media.getBoundingClientRect() };
         });
       });
     });
@@ -690,26 +744,26 @@
     if (!items.length || !split || !list) return;
     section.classList.add("is-story");
     var lit = -2;
-    addScrubber(section, function (rect) {
-      var pinned = pinsOnDesktop();
+    addScrubber(section, function (rect, box) {
       var steps;
-      if (pinned) {
+      if (!box) {
         var p = pinnedProgress(rect);
         // 0–0,22: la foto se coloca; 0,22–0,92: los puntos; al final, el producto.
         setVar(section, "--bp", p);
         setVar(section, "--bi", ease(clamp(p / 0.22, 0, 1)));
         steps = clamp((p - 0.2) / 0.68, 0, 1) * items.length;
       } else {
-        var box = list.getBoundingClientRect();
         steps = clamp((viewportH * 0.72 - box.top) / Math.max(box.height, 1), 0, 1) * items.length;
         setVar(section, "--bi", 1);
       }
-      setVar(section, "--bl", steps / items.length);
+      setVar(list, "--bl", steps / items.length);
       var index = Math.min(items.length - 1, Math.floor(steps + 0.15)) - (steps < 0.05 ? 1 : 0);
       if (index === lit) return;
       lit = index;
       items.forEach(function (item, i) { item.classList.toggle("is-lit", i <= index); });
       section.classList.toggle("is-complete", index === items.length - 1);
+    }, function () {
+      return pinsOnDesktop() ? null : list.getBoundingClientRect();
     });
   }
 
@@ -732,10 +786,11 @@
       var split = section.querySelector(".split");
       if (!split) return;
       section.classList.add("is-story");
-      addScrubber(section, function (rect) {
-        var box = split.getBoundingClientRect();
+      addScrubber(section, function (rect, box) {
         // 0 cuando la escena asoma por abajo, 1 cuando su centro llega a ~60 % de la pantalla.
         setVar(section, "--si", ease(clamp((viewportH * 1.02 - box.top) / (viewportH * 0.72), 0, 1)));
+      }, function () {
+        return split.getBoundingClientRect();
       });
     });
   }
@@ -747,29 +802,27 @@
     var section = document.querySelector(".page-home .promo-band-section");
     if (!section) return;
     function setup() {
-      var bands = Array.from(section.querySelectorAll(".promo-band"));
-      if (!bands.length) return false;
+      if (!section.querySelector(".promo-band")) return false;
       section.classList.add("is-story");
-      setVar(section, "--pn", bands.length);
+      var head = section.querySelector(".promo-head");
       var wrap = section.querySelector(".wrap");
-      addScrubber(section, function (rect) {
-        var pinned = !!wrap && pinsOnDesktop();
+      addScrubber(section, function (rect, data) {
         // El encabezado abre la escena; las bandas llegan justo detrás.
         var entry = clamp((viewportH - rect.top) / viewportH, 0, 1);
-        setVar(section, "--ph", ease(clamp(entry * 1.3 - 0.05, 0, 1)));
-        section.querySelectorAll(".promo-band").forEach(function (band, i) {
-          var pe;
-          if (pinned) {
-            var p = pinnedProgress(rect);
-            // Entrada antes de fijarse + recorrido fijado, con un pequeño escalonado.
-            var before = clamp((viewportH - rect.top) / viewportH, 0, 1);
-            pe = clamp(before * 0.85 + p * 1.1 - 0.1 - i * 0.12, 0, 1);
-          } else {
-            var r = band.getBoundingClientRect();
-            pe = clamp((viewportH * 0.98 - r.top) / (viewportH * 0.62), 0, 1);
-          }
-          setVar(band, "--pe", ease(pe));
+        if (head) setVar(head, "--ph", ease(clamp(entry * 1.3 - 0.05, 0, 1)));
+        var p = pinnedProgress(rect);
+        data.bands.forEach(function (band, i) {
+          // Entrada antes de fijarse + recorrido fijado, con un pequeño escalonado.
+          var progress = data.tops ? (viewportH * 0.98 - data.tops[i]) / (viewportH * 0.62) :
+            entry * 0.85 + p * 1.1 - 0.1 - i * 0.12;
+          setVar(band, "--pe", ease(clamp(progress, 0, 1)));
         });
+      }, function () {
+        var currentBands = Array.from(section.querySelectorAll(".promo-band"));
+        var tops = wrap && pinsOnDesktop() ? null : currentBands.map(function (band) {
+          return band.getBoundingClientRect().top;
+        });
+        return { bands: currentBands, tops: tops };
       });
       return true;
     }
@@ -788,21 +841,22 @@
     var wrap = section.querySelector(".wrap");
     if (!items.length || !wrap) return;
     section.classList.add("is-story");
-    addScrubber(section, function (rect) {
-      var pinned = pinsOnDesktop();
-      var p = pinned ? pinnedProgress(rect) : 0;
-      setVar(section, "--cp", p);
+    addScrubber(section, function (rect, tops) {
+      var p = tops ? 0 : pinnedProgress(rect);
       items.forEach(function (item, i) {
         var s;
-        if (pinned) {
+        if (!tops) {
           // El primer sello cae al fijarse; el último, poco antes de soltar la sección.
           var start = 0.04 + i * 0.12;
           s = clamp((p - start) / 0.16, 0, 1);
         } else {
-          var r = item.getBoundingClientRect();
-          s = clamp((viewportH * 0.95 - r.top) / (viewportH * 0.4), 0, 1);
+          s = clamp((viewportH * 0.95 - tops[i]) / (viewportH * 0.4), 0, 1);
         }
         setVar(item, "--s", s);
+      });
+    }, function () {
+      return pinsOnDesktop() ? null : items.map(function (item) {
+        return item.getBoundingClientRect().top;
       });
     });
   }
@@ -813,10 +867,11 @@
     cards.forEach(function (card, index) {
       var next = cards[index + 1];
       if (!next) return;
-      addScrubber(card, function (rect) {
-        var nextRect = next.getBoundingClientRect();
-        var covered = clamp(1 - (nextRect.top - rect.top) / Math.max(rect.height, 1), 0, 1);
+      addScrubber(card, function (rect, nextTop) {
+        var covered = clamp(1 - (nextTop - rect.top) / Math.max(rect.height, 1), 0, 1);
         setVar(card, "--sp", covered);
+      }, function () {
+        return next.getBoundingClientRect().top;
       });
     });
   }
@@ -856,17 +911,21 @@
       var r = el.getBoundingClientRect();
       return r.top < viewportH && r.bottom > 0;
     }
-    return function () {
-      var pastHero = hero ? hero.getBoundingClientRect().bottom < 0 : window.scrollY > viewportH;
-      var hide = (story && !story.hidden && inView(story)) || inView(cinema) || inView(footer) || inView(finalCta);
-      dock.classList.toggle("show", pastHero && !hide);
+    // Coincide con el punto de corte que muestra .home-dock en styles.css.
+    var narrow = window.matchMedia("(max-width: 900px)");
+    var visible;
+    return {
+      measure: function () {
+        var pastHero = narrow.matches && (hero ? hero.getBoundingClientRect().bottom < 0 : window.scrollY > viewportH);
+        visible = pastHero && !((story && !story.hidden && inView(story)) || inView(cinema) || inView(footer) || inView(finalCta));
+      },
+      update: function () { dock.classList.toggle("show", visible); }
     };
   }
 
   /* ---------- arranque ---------- */
   document.addEventListener("DOMContentLoaded", function () {
     document.documentElement.classList.add("story-ready");
-    var tick = [];
     measureSiteTop();
     initFormulaStory();
     initActivesStory();
@@ -874,13 +933,13 @@
     initShelfProgress();
     initFaqMore();
     var dock = initDock();
-    if (dock) tick.push(dock);
+    var marquee;
+    var headlines;
 
     if (!reduceMotion) {
-      var marquee = initMarqueeVelocity();
-      if (marquee) tick.push(marquee);
+      marquee = initMarqueeVelocity();
       initCardTilt();
-      tick.push(initHeadlineReveal());
+      headlines = initHeadlineReveal();
       initHero();
       initManifesto();
       initParallax();
@@ -896,19 +955,26 @@
     }
 
     function frame() {
-      runScrubbers();
-      tick.forEach(function (fn) { fn(); });
+      measureScrubbers();
+      if (dock) dock.measure();
+      if (headlines) headlines.measure();
+      if (marquee) marquee();
+      updateScrubbers();
+      if (dock) dock.update();
+      if (headlines) headlines.update();
     }
+    var requestFrame;
     if (scheduler) {
       scheduler.subscribe(frame);
-      window.addEventListener("scroll", scheduler.request, { passive: true });
+      requestFrame = scheduler.request;
     } else {
-      window.addEventListener("scroll", function () { window.requestAnimationFrame(frame); }, { passive: true });
+      requestFrame = function () { window.requestAnimationFrame(frame); };
     }
+    window.addEventListener("scroll", requestFrame, { passive: true });
     window.addEventListener("resize", function () {
       viewportH = window.innerHeight;
       measureSiteTop();
-      frame();
+      requestFrame();
     }, { passive: true });
     frame();
   });
