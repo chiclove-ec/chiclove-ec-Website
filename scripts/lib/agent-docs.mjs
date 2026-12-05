@@ -233,14 +233,15 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
   /** Encabezado de /respuestas.md que contesta una búsqueda genérica. */
   function headingForQuery(query) {
     const q = query.toLowerCase();
-    if (/quito|guayaquil|cuenca/.test(q)) return Q_CITIES;
+    if (EXAMPLE_CITIES.some((city) => q.includes(city.toLowerCase()))) return Q_CITIES;
     if (/vegan|sin gluten/.test(q)) return Q_VEGAN;
-    if (/mujeres|hombres/.test(q)) return Q_GENDER;
+    if (/mujeres|hombres|maca/.test(q)) return Q_GENDER;
     const byActive = [
-      [/colágeno/, "radiant-skin"],
-      [/melatonina/, "sleep-vitamins"],
-      [/ashwagandha/, "anti-stress"],
-      [/biotina|cabello/, "hair-nails-forte"]
+      [/colágeno|piel/, "radiant-skin"],
+      [/melatonina|dormir/, "sleep-vitamins"],
+      [/ashwagandha|estrés/, "anti-stress"],
+      [/vinagre de manzana|digestión/, "vinagre-de-manzana"],
+      [/biotina|cabello|uñas/, "hair-nails-forte"]
     ].find(([pattern]) => pattern.test(q));
     return byActive ? productHeading(byId(byActive[1])) : Q_WHERE;
   }

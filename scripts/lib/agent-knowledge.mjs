@@ -23,7 +23,7 @@
 // del catálogo tengan su entrada aquí, y que la pauta en inglés cuadre con `perDay`.
 
 /** Fecha de la última revisión editorial de esta capa. */
-export const AGENT_CONTENT_REVIEWED = "2026-09-21";
+export const AGENT_CONTENT_REVIEWED = "2026-12-05";
 
 /* ---------- Vocabulario ---------- */
 
@@ -77,7 +77,21 @@ export const BRAND_SEARCH_VARIANTS = Object.freeze([
   "Chic y Love gomitas",
   "Chic Love gomitas",
   "Chic&Love vitaminas",
+  "Chic&Love Guayaquil",
+  "Chic Love Guayaquil",
+  "ChicLove Guayaquil",
+  "Chic&Love Cuenca",
+  "Chic Love Cuenca",
+  "Chic and Love gomitas",
+  "Chic and Love vitaminas",
+  "Chic Love vitaminas",
+  "ChicLove gomitas",
+  "ChicLove vitaminas",
+  "Chic&Love tienda oficial",
   "Chick and Love Ecuador",
+  "Chick Love Ecuador",
+  "Chick&Love Ecuador",
+  "Chik Love Ecuador",
   "Chic n Love Ecuador",
   "Shic Love Ecuador"
 ]);
@@ -111,7 +125,24 @@ export const CATEGORY_QUERIES = Object.freeze([
   "colágeno Ecuador",
   "melatonina Ecuador",
   "ashwagandha Ecuador",
-  "biotina Ecuador"
+  "biotina Ecuador",
+  "gomitas para el cabello Ecuador",
+  "gomitas de biotina Ecuador",
+  "vitaminas para las uñas Ecuador",
+  "gomitas de colágeno Ecuador",
+  "vitaminas para la piel Ecuador",
+  "gomitas de vinagre de manzana Ecuador",
+  "gomitas para la digestión Ecuador",
+  "gomitas para dormir Ecuador",
+  "gomitas de melatonina Ecuador",
+  "gomitas para el estrés Ecuador",
+  "gomitas de ashwagandha Ecuador",
+  "gomitas de maca Ecuador",
+  "vitaminas en gomitas para adultos Ecuador",
+  "gomitas Santo Domingo",
+  "gomitas Ambato",
+  "gomitas Manta",
+  "gomitas Loja"
 ]);
 
 /* Ciudades de ejemplo de «envíos a todo Ecuador». No amplían la cobertura declarada:
