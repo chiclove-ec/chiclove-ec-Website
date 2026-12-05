@@ -60,7 +60,7 @@ const CL_PRODUCT_PRICING = Object.freeze({
    `group` junta en una sola banda de promoción las fórmulas que comparten descuento
    (ver CL_PROMO_GROUPS); sin `group`, la fórmula tiene banda propia. */
 /* Calendario 2026: precios finales solicitados, sin recalcularlos con porcentajes.
-   Cada producto comparte las tres ventanas consecutivas e inmutables. */
+   Cada producto comparte el mismo calendario de ventanas inmutables. */
 const CL_PROMO_CALENDAR = Object.freeze([
   Object.freeze({
     monthLabel: "noviembre",
@@ -93,6 +93,17 @@ const CL_PROMO_CALENDAR = Object.freeze([
     start: Date.parse("2026-12-01T00:00:00-05:00"),
     end: Date.parse("2026-12-03T00:00:00-05:00"),
     priceValidUntil: "2026-12-02"
+  }),
+  Object.freeze({
+    monthLabel: "diciembre",
+    campaignLabel: "Before Christmas",
+    endsLabel: "13 de diciembre",
+    price: 23.99,
+    singleOnly: true,
+    group: "coleccion",
+    start: Date.parse("2026-12-04T00:00:00-05:00"),
+    end: Date.parse("2026-12-14T00:00:00-05:00"),
+    priceValidUntil: "2026-12-13"
   })
 ]);
 
