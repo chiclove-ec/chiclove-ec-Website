@@ -60,7 +60,7 @@ test("Google recibe un solo WebSite canónico y alternativas de la tienda ecuato
   assert.match(body, /<p class="manifesto-sign">Chic&amp;Love Ecuador<\/p>/);
   assert.match(body, /alt="Chic&amp;Love Ecuador"/);
   assert.match(body, /<summary>¿Chic y Love es la misma tienda que Chic&amp;Love Ecuador\?<\/summary>/);
-  assert.match(body, /«Chic y Love Ecuador» o «Chic Love EC»/);
+  assert.match(body, /«Chic y Love Ecuador», «Chic and Love», «ChicLove» o «Chic Love EC»/);
 });
 
 test("todas las páginas publican el nombre oficial en Open Graph y Organization", () => {

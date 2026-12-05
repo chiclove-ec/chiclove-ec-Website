@@ -271,7 +271,7 @@ test("las formas de escribir la marca llegan a todos los archivos para máquinas
 
 test("las faltas de escritura se documentan sin publicarlas en las páginas HTML", () => {
   const pages = ["index.html", "tienda.html", "about.html", "contact.html", "nosotros.html", ...products.map((p) => p.id + ".html")];
-  const misspellings = ["ChicyLove Ecuador", "Chick and Love Ecuador", "Chic n Love Ecuador", "Shic Love Ecuador"];
+  const misspellings = ["ChicyLove Ecuador", "Chick and Love Ecuador", "Chick Love Ecuador", "Chick&Love Ecuador", "Chik Love Ecuador", "Chic n Love Ecuador", "Shic Love Ecuador"];
   for (const page of pages) {
     const html = read(page);
     for (const variant of misspellings) {
