@@ -26,8 +26,8 @@ Toda la configuración comercial de una promoción mensual vive en `js/products.
 Las promociones de un producto son una lista inmutable de ventanas, con inicio
 inclusivo y cierre exclusivo a las 00:00 de Ecuador (UTC−5). Cada ventana contiene
 `monthLabel`, `endsLabel`, `price`, `singleOnly`, `group`, `start`, `end` y
-`priceValidUntil`. `campaignLabel` es opcional: nombra Black Days o Cyber Days en
-las mismas ranuras de texto de la promoción mensual, sin cambiar su diseño.
+`priceValidUntil`. `campaignLabel` es opcional y muestra el nombre de la campaña en las mismas
+ranuras de texto de la promoción mensual.
 
 Calendario de 2026, válido para las siete fórmulas:
 
@@ -36,10 +36,11 @@ Calendario de 2026, válido para las siete fórmulas:
 | Noviembre | 1–26 de noviembre | 20% | $23.99 |
 | Black Days | 27–30 de noviembre | 30% | $20.99 |
 | Cyber Days | 1–2 de diciembre | 40% | $18.00 |
+| Before Christmas | 4–13 de diciembre | 20% | $23.99 |
 
 Los precios finales son explícitos; el porcentaje mostrado se deriva de ellos.
-No se publicitan campañas futuras. Desde el 3 de diciembre no hay promoción y
-vuelven $29.99 y los packs habituales.
+No se publicitan campañas futuras. El 3 de diciembre y a partir del 14 de diciembre
+se aplican $29.99 por frasco y los packs habituales.
 
 - `start` y `end` deben ser timestamps finitos, con `start < end`.
 - `priceValidUntil` es el día anterior al cierre exclusivo; `endsLabel` lo expresa en español.
@@ -48,8 +49,8 @@ vuelven $29.99 y los packs habituales.
 
 ### 2.2. Asignación de productos en `CL_PROMOS`
 
-Cada ID apunta a una lista de campañas. Como toda la colección comparte las tres
-ofertas, sus siete entradas reutilizan `CL_PROMO_CALENDAR`:
+Cada ID apunta a una lista de campañas. Las siete fórmulas comparten todas
+las ofertas y reutilizan `CL_PROMO_CALENDAR`:
 
 ```javascript
 const CL_PROMOS = Object.freeze({
@@ -295,7 +296,7 @@ ambas campañas tienen descuento.
 ### 5.3. Simulación de Fechas Futuras
 Para verificar cómo se verá el sitio al expirar la promoción o en una fecha específica:
 ```bash
-npm run refresh -- --now=2026-12-03T00:00:00-05:00
+npm run refresh -- --now=2026-12-14T00:00:00-05:00
 ```
 Permite comprobar localmente que al llegar las 00:00 del día posterior al cierre, todo el sitio retorna de forma limpia a los precios estándar de lista ($29.99, packs a $49.99 y $74.99) sin dejar residuos visuales.
 
