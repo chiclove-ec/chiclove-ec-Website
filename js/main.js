@@ -1066,15 +1066,34 @@ function closeMenu() {
 /* ---------- trabajo agrupado de scroll ---------- */
 function createScrollScheduler() {
   var subscribers = [];
+  var animations = [];
   var frame = null;
+  var scrollPending = false;
 
-  function flush() {
+  function flush(now) {
     frame = null;
-    subscribers.slice().forEach(function (subscriber) { subscriber(); });
+    var pendingAnimations = animations;
+    animations = [];
+    // Las animaciones pendientes escriben estilos después de las lecturas de scroll.
+    if (scrollPending) {
+      scrollPending = false;
+      subscribers.slice().forEach(function (subscriber) { subscriber(now); });
+    }
+    pendingAnimations.forEach(function (animate) { animate(now); });
+  }
+
+  function schedule() {
+    if (frame === null) frame = window.requestAnimationFrame(flush);
   }
 
   function request() {
-    if (frame === null) frame = window.requestAnimationFrame(flush);
+    scrollPending = true;
+    schedule();
+  }
+
+  function requestAnimation(animate) {
+    animations.push(animate);
+    schedule();
   }
 
   function subscribe(subscriber) {
@@ -1086,7 +1105,7 @@ function createScrollScheduler() {
     };
   }
 
-  return { request: request, subscribe: subscribe };
+  return { request: request, requestAnimation: requestAnimation, subscribe: subscribe };
 }
 
 var clScrollScheduler = createScrollScheduler();

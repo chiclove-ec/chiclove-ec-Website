@@ -2059,8 +2059,9 @@ body:has(> .cl-consent-banner) .footer { padding-bottom: 230px; }
    --sp, --cin, --ctext); aquí solo se consumen en transform/opacity.
    Sin JavaScript o con «reducir movimiento» todo queda estático y visible.
    ============================================================ */
-@property --fs-bg { syntax: "<color>"; inherits: true; initial-value: #f1ebfb; }
-@property --fs-tint { syntax: "<color>"; inherits: true; initial-value: #8c6fc9; }
+/* El degradado solo se usa en .fs-pin. Sus escenas no heredan los colores animados. */
+@property --fs-bg { syntax: "<color>"; inherits: false; initial-value: #f1ebfb; }
+@property --fs-tint { syntax: "<color>"; inherits: false; initial-value: #8c6fc9; }
 
 /* Navegación entre páginas con un fundido suave (navegadores compatibles). */
 @view-transition { navigation: auto; }
