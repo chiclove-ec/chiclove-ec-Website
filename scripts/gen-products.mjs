@@ -51,7 +51,8 @@ const template = readFileSync(resolve(root, "producto.html"), "utf8");
 const homeTemplate = readFileSync(resolve(root, "index.html"), "utf8");
 const storeTemplate = readFileSync(resolve(root, "tienda.html"), "utf8");
 const setMeta = (html, id, value) =>
-  html.replace(new RegExp('(<meta [^>]*id="' + id + '"[^>]*content=")[^"]*(")'), "$1" + esc(value) + "$2");
+  // Reemplazo por función: un precio como «$29,99» no debe leerse como el patrón «$2».
+  html.replace(new RegExp('(<meta [^>]*id="' + id + '"[^>]*content=")[^"]*(")'), (_, open, close) => open + esc(value) + close);
 
 // La plantilla trae el contenido de Hair & Nails Forte; cada ficha debe sobrescribirlo
 // para que el HTML servido ya sea el del producto correcto, sin esperar a JavaScript.
@@ -1304,12 +1305,17 @@ for (const p of catalog.CL_PRODUCTS) {
   const url = BASE + pagePath(p.id + ".html");
   const searchTitle = productSearchTitles[p.id];
   const title = p.name + (searchTitle ? ": " + searchTitle : "") + " — " + SITE_NAME;
-  const metaDesc = p.name + (searchTitle ? ": " + searchTitle : "") + ". Frasco de " +
-    catalog.CL_SERVINGS + " gomitas sabor a " + p.flavor.toLowerCase() + ". Pide por WhatsApp con envío a todo Ecuador.";
-  const ogDesc = p.tagline + " " + p.desc;
-  const imgAlt = "Frasco de " + p.name;
   const promo = catalog.clActivePromo(p);
   const price = catalog.clSinglePrice(p).toFixed(2);
+  // Lo que Google muestra bajo el título: precio vigente del catálogo, que es oficial y el
+  // umbral de envío gratis. Son los motivos para elegir este resultado frente a Instagram,
+  // un revendedor o la marca global. El precio sale del catálogo (también el de promoción)
+  // y refresh-catalog lo regenera cuando cambia.
+  const metaDesc = p.name + (searchTitle ? ": " + searchTitle : "") + ". $" + price.replace(".", ",") +
+    " el frasco de " + catalog.CL_SERVINGS + " gomitas, IVA incluido. Tienda oficial en Ecuador, envío gratis desde " +
+    clFreeShippingLabel() + ".";
+  const ogDesc = p.tagline + " " + p.desc;
+  const imgAlt = "Frasco de " + p.name;
   if (promo) promoted.push(p.id + " a $" + price + " hasta " + promo.priceValidUntil);
 
   const siblings = catalog.CL_PRODUCTS.filter((other) => other.goal === p.goal && other.id !== p.id);
