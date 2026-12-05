@@ -209,7 +209,8 @@
       "Ibarra",
       "Esmeraldas"
     ],
-    "deliveryTime": "Se confirma por WhatsApp al cerrar el pedido; el sitio no publica plazos fijos.",
+    "deliveryTime": "El costo y el plazo de entrega dependen de la zona o sector de destino: se calculan con el operador logístico para la dirección exacta y se confirman por WhatsApp antes del pago.",
+    "shippingCostBelowFreeThreshold": "Depende de la zona o sector de entrega; se confirma antes del pago.",
     "paymentMethods": [
       "Transferencia bancaria"
     ],
@@ -218,7 +219,9 @@
     "orderingFlow": "El carrito se arma en el navegador y el pedido se cierra en una conversación de WhatsApp con una persona, que confirma disponibilidad, dirección y pago.",
     "returns": {
       "days": 15,
-      "conditions": "Frasco cerrado y con el sello intacto. Los pedidos dañados, incompletos o equivocados se resuelven por WhatsApp.",
+      "dayType": "Días hábiles desde la recepción (término del artículo 45 de la Ley Orgánica de Defensa del Consumidor).",
+      "conditions": "Producto sin abrir, con el precinto, el plástico y las etiquetas intactos; el retiro se coordina con el operador logístico. Un frasco abierto ya no admite devolución por higiene y seguridad, salvo que llegue dañado, incompleto, diferente al pedido o con un defecto: entonces se repone o se reembolsa sin costo para el cliente.",
+      "refund": "En dinero, por transferencia bancaria, en un plazo máximo de 30 días. Sin notas de crédito.",
       "url": "https://chiclove-ec.com/terms"
     }
   },

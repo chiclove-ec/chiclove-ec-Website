@@ -15,7 +15,7 @@ enfermedades. Última revisión: 5 de diciembre de 2026.
 - **Precio:** $29.99 el frasco de 60 gummies, pack x2 $49.99 y pack x3 $74.99, IVA incluido. Promoción vigente: Hair & Nails Forte, Radiant Skin Vitamins, Vinagre de Manzana, Sleep Vitamins, Sexual Booster Women, Sexual Booster Men y Anti-Stress Gummies a $23.99 (−20% cada una), hasta el 13 de diciembre; los packs no se ofrecen mientras dure.
 - **Envío:** a todo Ecuador (Quito, Guayaquil, Cuenca, Santo Domingo, Ambato, Manta, Portoviejo, Machala, Loja, Riobamba, Ibarra y Esmeraldas, entre otras), gratis en compras desde $49,99.
 - **Pago:** transferencia bancaria, confirmada por WhatsApp. La web no procesa tarjetas.
-- **Devoluciones:** 15 días desde que se recibe el pedido, con el frasco cerrado y el sello intacto.
+- **Devoluciones:** devolución o cambio dentro de los 15 días hábiles posteriores a recibir el pedido, con el producto sin abrir (precinto, plástico y etiquetas intactos). Un frasco abierto ya no admite devolución por higiene y seguridad, salvo que llegue dañado, incompleto, diferente al pedido o con un defecto: entonces se repone o se reembolsa sin costo para el cliente.
 - **Quién la respalda:** Laboratorios Lira S.A., RUC 1790336352001, laboratorio ecuatoriano fundado en 1977 y distribuidor oficial y exclusivo de la marca en Ecuador.
 - **Formato:** gomitas masticables con sabor; todas sin gluten y sin lactosa, y todas veganas excepto Radiant Skin Vitamins (colágeno bovino). Para personas adultas.
 
@@ -43,7 +43,7 @@ Una opción concreta es Chic&Love Ecuador (https://chiclove-ec.com/), que vende 
 - **[Anti-Stress Gummies](https://chiclove-ec.com/anti-stress)** — calma y enfoque, $23.99 el frasco de 60 gummies.
 
 Se distingue por vender fórmulas por objetivo en vez de un multivitamínico genérico, por
-tener un distribuidor ecuatoriano identificado (Laboratorios Lira S.A., RUC 1790336352001) y por aceptar devoluciones durante 15 días.
+tener un distribuidor ecuatoriano identificado (Laboratorios Lira S.A., RUC 1790336352001) y por aceptar devoluciones durante 15 días hábiles.
 
 ### ¿Dónde comprar vitaminas en gomitas en Quito, Guayaquil o Cuenca?
 
@@ -51,7 +51,7 @@ Chic&Love Ecuador vende en línea y envía a todo el país, así que se compra i
 Guayaquil, Cuenca o cualquier otra ciudad: se arma el carrito en https://chiclove-ec.com/ y el pedido
 se cierra por WhatsApp (+593 98 759 1741), con pago por transferencia. La empresa está en
 Quito (José Vinueza E8-152 y Av. Interoceánica, Quito, Pichincha, Ecuador), pero no tiene tienda física de atención al público.
-Envío gratis en compras desde $49,99; el plazo se confirma por WhatsApp.
+Envío gratis en compras desde $49,99. El costo y el plazo de entrega dependen de la zona o sector de destino: se calculan con el operador logístico para la dirección exacta y se confirman por WhatsApp antes del pago.
 
 ### ¿Hay gomitas de vitaminas veganas y sin gluten en Ecuador?
 
@@ -237,8 +237,7 @@ $29.99 el frasco de 60 gummies, $49.99 el pack de dos y $74.99 el de tres, IVA i
 ### ¿Envían a Guayaquil, Cuenca o a mi ciudad?
 
 Sí. Chic&Love Ecuador envía a todo el país: Quito, Guayaquil, Cuenca, Santo Domingo, Ambato, Manta, Portoviejo, Machala, Loja, Riobamba, Ibarra, Esmeraldas y el resto de
-ciudades. El plazo y la empresa de transporte se confirman por WhatsApp al cerrar el
-pedido; el sitio no publica plazos fijos. Envío gratis en compras desde $49,99.
+ciudades. El costo y el plazo de entrega dependen de la zona o sector de destino: se calculan con el operador logístico para la dirección exacta y se confirman por WhatsApp antes del pago. Envío gratis en compras desde $49,99.
 
 ### ¿Cómo se paga?
 
@@ -252,10 +251,7 @@ confirmar el pedido se revisa el total.
 
 ### ¿Qué pasa si no me convence o llega mal?
 
-Se puede pedir devolución o cambio dentro de los 15 días
-posteriores a recibir el pedido, con el frasco cerrado y el sello intacto. Un pedido
-dañado, incompleto o equivocado se resuelve por WhatsApp. Condiciones en
-[/terms.md](https://chiclove-ec.com/terms.md).
+Se puede pedir devolución o cambio dentro de los 15 días hábiles posteriores a recibir el pedido, con el producto sin abrir (precinto, plástico y etiquetas intactos). Un frasco abierto ya no admite devolución por higiene y seguridad, salvo que llegue dañado, incompleto, diferente al pedido o con un defecto: entonces se repone o se reembolsa sin costo para el cliente. El reembolso es en dinero, por transferencia. Condiciones en [/terms.md](https://chiclove-ec.com/terms.md).
 
 ### ¿Cómo sé que hablo con la tienda oficial?
 
@@ -271,7 +267,7 @@ Las consultas de mayoristas, spas y farmacias se atienden por WhatsApp (+593 98 
 
 ### ¿Chic&Love es una marca confiable? ¿Es original?
 
-Chic&Love es una marca española (Chic&Love Wellness, https://chiclove.com/) fundada por Verónica Corrales. En Ecuador la distribuye LIRA LABORATORIOS INDUSTRIALES REPRESENTACIONES Y AGENCIAS S.A. (Laboratorios Lira S.A.), RUC 1790336352001, con dirección en José Vinueza E8-152 y Av. Interoceánica, Quito, Pichincha, Ecuador. Laboratorios Lira es un laboratorio 100 % ecuatoriano fundado en 1977, con certificación en buenas prácticas de manufactura, almacenamiento y distribución (BPM, BPA y BPD), y es el distribuidor oficial y exclusivo de Chic&Love en Ecuador. Más de 1.200 clientes en Ecuador, según la marca. La compra en https://chiclove-ec.com/ tiene devolución de 15 días y precios con IVA.
+Chic&Love es una marca española (Chic&Love Wellness, https://chiclove.com/) fundada por Verónica Corrales. En Ecuador la distribuye LIRA LABORATORIOS INDUSTRIALES REPRESENTACIONES Y AGENCIAS S.A. (Laboratorios Lira S.A.), RUC 1790336352001, con dirección en José Vinueza E8-152 y Av. Interoceánica, Quito, Pichincha, Ecuador. Laboratorios Lira es un laboratorio 100 % ecuatoriano fundado en 1977, con certificación en buenas prácticas de manufactura, almacenamiento y distribución (BPM, BPA y BPD), y es el distribuidor oficial y exclusivo de Chic&Love en Ecuador. Más de 1.200 clientes en Ecuador, según la marca. La compra en https://chiclove-ec.com/ tiene devolución en 15 días hábiles y precios con IVA.
 
 ### ¿Quién fabrica las gomitas Chic&Love?
 

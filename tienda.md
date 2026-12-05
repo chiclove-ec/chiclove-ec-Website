@@ -6,8 +6,8 @@
 Los pedidos se cierran por WhatsApp (+593 98 759 1741) con pago por
 transferencia bancaria. Los precios publicados incluyen IVA y son los vigentes en la tienda.
 Antes de confirmar tu pedido podrás revisar el total de tu compra.
-Puedes solicitar una devolución o cambio dentro de los 15 días posteriores a recibir tu pedido,
-siempre que el frasco esté cerrado y conserve su sello intacto.
+El costo y el plazo de entrega dependen de la zona o sector de destino: se calculan con el operador logístico para la dirección exacta y se confirman por WhatsApp antes del pago.
+Puedes solicitar una devolución o cambio dentro de los 15 días hábiles posteriores a recibir el pedido, con el producto sin abrir (precinto, plástico y etiquetas intactos). Un frasco abierto ya no admite devolución por higiene y seguridad, salvo que llegue dañado, incompleto, diferente al pedido o con un defecto: entonces se repone o se reembolsa sin costo para el cliente.
 
 ## Hair & Nails Forte
 
