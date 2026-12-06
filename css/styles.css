@@ -3641,3 +3641,244 @@ html.story-ready .about-philosophy[data-benefits] .split-media img.cover { scale
 /* «Desliza» solo en escritorio: en tablet el hero va apilado y la indicación caía encima
    de la imagen de los frascos. */
 @media (max-width: 1024px) { .hero > .scroll-cue { display: none; } }
+
+/* ============================================================
+   Pulido de diciembre de 2026: la misma casa, más serena y más precisa.
+   - Igual en todos los sistemas: Android no agranda el texto por su cuenta, Firefox
+     suaviza la tipografía como Safari y Chrome, y los toques no dejan un recuadro gris.
+   - El aviso de privacidad se vuelve una nota discreta en una esquina (escritorio) o
+     una hoja baja y compacta (móvil): ya no tapa el titular ni media pantalla.
+   - Menú móvil editorial: numerales, entrada escalonada y una luz de color al fondo.
+   - Pie con firma: esquinas suaves, aura de la colección y la marca en grande.
+   ============================================================ */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  scrollbar-color: rgba(17, 17, 18, 0.22) transparent;
+}
+body { -webkit-tap-highlight-color: transparent; }
+:focus:not(:focus-visible) { outline: none; }
+:focus-visible { outline-color: var(--a-dark); }
+img { -webkit-user-drag: none; }
+h1, h2, h3 { font-kerning: normal; font-feature-settings: "kern" 1; }
+
+/* ---------- Aviso de privacidad: nota compacta ---------- */
+@keyframes cl-note-in { from { opacity: 0; translate: 0 18px; scale: 0.98; } to { opacity: 1; translate: 0 0; scale: 1; } }
+.cl-consent-banner {
+  left: 24px;
+  right: auto;
+  bottom: 24px;
+  transform: none;
+  width: min(452px, calc(100vw - 48px));
+  padding: 16px 16px 14px 18px;
+  border-radius: var(--r-md);
+  border-color: rgba(19, 19, 19, 0.07);
+  background: rgba(255, 253, 251, 0.9);
+  box-shadow: var(--shadow-2), 0 1px 0 rgba(255, 255, 255, 0.8) inset;
+  backdrop-filter: blur(20px) saturate(1.4);
+  -webkit-backdrop-filter: blur(20px) saturate(1.4);
+  animation: cl-note-in 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) 0.6s both;
+}
+.cl-consent-banner strong {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  text-align: left;
+  font-family: var(--font-display);
+  font-size: 15px;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.cl-consent-banner strong::before {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--grad-dopamine);
+  background-size: 400% 100%;
+  box-shadow: 0 0 0 4px rgba(140, 111, 201, 0.12);
+}
+.cl-consent-banner p { max-width: none; margin: 8px 0 0; text-align: left; font-size: 12.5px; line-height: 1.55; }
+.cl-consent-actions {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr) minmax(0, 1.3fr);
+  gap: 7px;
+  margin-top: 12px;
+}
+.cl-consent-actions .btn { min-width: 0; min-height: 44px; padding: 10px 10px; font-size: 12.5px; }
+@media (max-width: 480px) {
+  .cl-consent-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cl-consent-actions .btn:last-child { grid-column: 1 / -1; }
+  .cl-consent-banner {
+    left: 10px;
+    right: 10px;
+    bottom: max(10px, env(safe-area-inset-bottom, 0px));
+    width: auto;
+    padding: 15px 15px 13px;
+    border-radius: var(--r-md);
+  }
+  .cl-consent-banner strong { font-size: 14.5px; }
+  .cl-consent-banner p { margin-top: 6px; font-size: 11.75px; line-height: 1.5; }
+  .cl-consent-actions { margin-top: 12px; gap: 7px; }
+  .cl-consent-actions .btn { flex: initial; min-height: 44px; padding-block: 9px; font-size: 12.5px; }
+  .cl-consent-actions .btn:last-child { flex-basis: auto; }
+  body:has(> .cl-consent-banner) .footer { padding-bottom: 260px; }
+}
+/* Escritorio: una barra fina al pie (texto a la izquierda, decisiones a la derecha). Así
+   no tapa el titular ni los botones del hero, ni «Añadir» en las escenas de fórmulas. */
+@media (min-width: 900px) {
+  .cl-consent-banner {
+    left: 16px;
+    right: 16px;
+    bottom: 12px;
+    width: min(1140px, calc(100vw - 32px));
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "title actions" "text actions";
+    column-gap: 28px;
+    align-items: center;
+    padding: 10px 10px 10px 24px;
+    border-radius: var(--r-lg);
+  }
+  .cl-consent-banner strong { grid-area: title; font-size: 14.5px; line-height: 1.3; }
+  .cl-consent-banner p { grid-area: text; margin-top: 2px; font-size: 12px; line-height: 1.45; }
+  .cl-consent-actions { grid-area: actions; display: flex; margin-top: 0; gap: 7px; }
+  .cl-consent-actions .btn { padding-inline: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { .cl-consent-banner { animation: none; } }
+
+/* ---------- Menú móvil editorial ---------- */
+.mobile-menu {
+  padding: max(20px, env(safe-area-inset-top, 0px)) 24px max(24px, env(safe-area-inset-bottom, 0px));
+  background:
+    radial-gradient(60% 40% at 100% 0%, rgba(140, 111, 201, 0.16), rgba(140, 111, 201, 0) 100%),
+    radial-gradient(55% 35% at 0% 100%, rgba(242, 162, 174, 0.18), rgba(242, 162, 174, 0) 100%),
+    var(--paper);
+  transform: translateX(0);
+  clip-path: inset(0 0 0 100%);
+  transition: clip-path 0.55s cubic-bezier(0.7, 0, 0.2, 1), visibility 0s linear 0.55s;
+}
+.mobile-menu.open { transform: none; clip-path: inset(0 0 0 0); transition: clip-path 0.6s cubic-bezier(0.7, 0, 0.2, 1), visibility 0s; }
+.mobile-menu-head { margin-bottom: clamp(28px, 7vh, 56px); }
+.mobile-menu nav { gap: 0; counter-reset: cl-menu; }
+.mobile-menu nav a {
+  counter-increment: cl-menu;
+  justify-content: flex-start;
+  gap: 16px;
+  min-height: 64px;
+  padding: 12px 0;
+  font-size: clamp(28px, 8.2vw, 38px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  opacity: 0;
+  translate: 0 22px;
+  transition: opacity 0.5s ease, translate 0.7s cubic-bezier(0.2, 0.8, 0.2, 1), color 0.25s ease;
+}
+.mobile-menu nav a::before {
+  content: counter(cl-menu, decimal-leading-zero);
+  flex: none;
+  width: 26px;
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  translate: 0 -0.9em;
+}
+.mobile-menu nav a[aria-current="page"]::after { margin-left: auto; }
+.mobile-menu nav a:active { color: var(--a-dark); }
+.mobile-menu.open nav a { opacity: 1; translate: 0 0; }
+.mobile-menu.open nav a:nth-child(1) { transition-delay: 0.16s, 0.16s, 0s; }
+.mobile-menu.open nav a:nth-child(2) { transition-delay: 0.21s, 0.21s, 0s; }
+.mobile-menu.open nav a:nth-child(3) { transition-delay: 0.26s, 0.26s, 0s; }
+.mobile-menu.open nav a:nth-child(4) { transition-delay: 0.31s, 0.31s, 0s; }
+.mobile-menu.open nav a:nth-child(5) { transition-delay: 0.36s, 0.36s, 0s; }
+.mobile-menu.open nav a:nth-child(6) { transition-delay: 0.41s, 0.41s, 0s; }
+.mobile-menu > .btn { opacity: 0; translate: 0 16px; transition: opacity 0.5s ease 0s, translate 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) 0s; }
+.mobile-menu.open > .btn { opacity: 1; translate: 0 0; transition-delay: 0.44s; }
+@media (prefers-reduced-motion: reduce) {
+  .mobile-menu, .mobile-menu.open { clip-path: none; }
+  .mobile-menu nav a, .mobile-menu > .btn { opacity: 1; translate: 0 0; }
+}
+
+/* ---------- Cabecera: enlaces con subrayado de color ---------- */
+.nav-links a::after { height: 2px; background: var(--grad-dopamine); background-size: 300% 100%; }
+.nav-links a[aria-current="page"]::after { background: var(--ink); }
+.icon-btn { transition: background 0.25s ease, transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.icon-btn:active { transform: scale(0.94); }
+
+/* ---------- Pie con firma ---------- */
+.footer {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: var(--r-lg) var(--r-lg) 0 0;
+  background:
+    radial-gradient(42% 60% at 6% 0%, rgba(140, 111, 201, 0.2), rgba(140, 111, 201, 0) 100%),
+    radial-gradient(36% 50% at 96% 8%, rgba(242, 162, 174, 0.14), rgba(242, 162, 174, 0) 100%),
+    var(--ink);
+}
+.footer::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(200, 175, 255, 0.5), rgba(255, 180, 195, 0.45), rgba(125, 218, 141, 0.4), rgba(120, 190, 235, 0.45), transparent);
+}
+.footer::after {
+  content: "Chic&Love";
+  display: block;
+  margin: clamp(8px, 2vw, 24px) auto 0;
+  padding-bottom: 0.04em;
+  width: min(1180px, calc(100% - 48px));
+  font-family: var(--font-display);
+  font-size: clamp(54px, 16.2vw, 230px);
+  font-weight: 800;
+  line-height: 0.78;
+  letter-spacing: -0.06em;
+  text-align: center;
+  white-space: nowrap;
+  color: transparent;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.13) 10%, rgba(255, 255, 255, 0) 92%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  pointer-events: none;
+  user-select: none;
+}
+@supports (content: "x" / "y") { .footer::after { content: "Chic&Love" / ""; } }
+.footer a { color: rgba(255, 255, 255, 0.72); }
+.footer a:hover { color: #fff; }
+.footer li { color: rgba(255, 255, 255, 0.72); }
+.footer .about { color: rgba(255, 255, 255, 0.66); line-height: 1.65; }
+.footer h2 { color: rgba(255, 255, 255, 0.95); font-size: 11.5px; letter-spacing: 0.2em; }
+.footer-main a { position: relative; }
+.footer-main ul a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.footer-main ul a:hover::after { transform: scaleX(1); transform-origin: left; }
+.footer-bottom { border-top-color: rgba(255, 255, 255, 0.1); color: rgba(255, 255, 255, 0.5); }
+.footer-legal { color: rgba(255, 255, 255, 0.4); }
+@media (max-width: 720px) {
+  .footer { border-radius: 24px 24px 0 0; }
+  .footer::after { width: calc(100% - 32px); }
+}
+
+/* Móviles de 320 a 360 px: el rótulo del hero cabe en una sola línea, sin guion huérfano. */
+@media (max-width: 360px) {
+  .hero-copy .eyebrow { font-size: 10px; letter-spacing: 0.12em; }
+  .hero-copy .eyebrow::before { display: none; }
+}

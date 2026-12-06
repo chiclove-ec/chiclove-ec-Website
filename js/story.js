@@ -122,6 +122,18 @@
         if (cue.style.visibility !== visibility) cue.style.visibility = visibility;
       }
     });
+    // Lejos del hero el bucle de scroll no lo recalcula: al entrar por un ancla (/#faq), al
+    // restaurar la posición o al saltar al pie, la píldora fija quedaba visible sobre el
+    // contenido. Si el hero ya quedó por encima de la pantalla, se da por recorrido.
+    if (cue && "IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting || entry.boundingClientRect.top >= 0) return;
+          setVar(hero, "--hp", 1);
+          cue.style.visibility = "hidden";
+        });
+      }).observe(hero);
+    }
   }
 
   /* ---------- manifiesto: las palabras se encienden una a una ---------- */
