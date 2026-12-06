@@ -3833,18 +3833,21 @@ h1, h2, h3 { font-kerning: normal; font-feature-settings: "kern" 1; }
 .footer::after {
   content: "Chic&Love";
   display: block;
-  margin: clamp(8px, 2vw, 24px) auto 0;
-  padding-bottom: 0.04em;
+  /* Con background-clip: text el degradado solo pinta dentro de la caja de línea: con una
+     altura de línea menor que la tipografía se cortaban las astas altas (C, h, &, L). La
+     caja va a altura completa y el margen negativo conserva el mismo aire de antes. */
+  margin: calc(clamp(8px, 2vw, 24px) - 0.12em) auto -0.1em;
+  padding: 0.02em 0 0.04em;
   width: min(1180px, calc(100% - 48px));
   font-family: var(--font-display);
   font-size: clamp(54px, 16.2vw, 230px);
   font-weight: 800;
-  line-height: 0.78;
+  line-height: 1.04;
   letter-spacing: -0.06em;
   text-align: center;
   white-space: nowrap;
   color: transparent;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.13) 10%, rgba(255, 255, 255, 0) 92%);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.14) 18%, rgba(255, 255, 255, 0) 90%);
   -webkit-background-clip: text;
   background-clip: text;
   pointer-events: none;
