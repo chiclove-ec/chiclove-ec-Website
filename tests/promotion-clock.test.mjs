@@ -55,6 +55,11 @@ test("una pestaña suspendida recupera la campaña vigente y el cierre final", (
   clock.setNow("2026-12-14T00:00:00-05:00");
   clock.timer.fn();
   assert.equal(clock.refreshes, 4);
+  assert.equal(clock.timer.delay, 8 * 86400000);
+
+  clock.setNow("2026-12-22T00:00:00-05:00");
+  clock.timer.fn();
+  assert.equal(clock.refreshes, 5);
   assert.equal(clock.timer, undefined);
 });
 

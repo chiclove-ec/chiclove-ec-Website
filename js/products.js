@@ -104,6 +104,17 @@ const CL_PROMO_CALENDAR = Object.freeze([
     start: Date.parse("2026-12-04T00:00:00-05:00"),
     end: Date.parse("2026-12-14T00:00:00-05:00"),
     priceValidUntil: "2026-12-13"
+  }),
+  Object.freeze({
+    monthLabel: "diciembre",
+    campaignLabel: "Last Call para Navidad",
+    endsLabel: "21 de diciembre",
+    price: 20.99,
+    singleOnly: true,
+    group: "coleccion",
+    start: Date.parse("2026-12-14T00:00:00-05:00"),
+    end: Date.parse("2026-12-22T00:00:00-05:00"),
+    priceValidUntil: "2026-12-21"
   })
 ]);
 

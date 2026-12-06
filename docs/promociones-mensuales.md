@@ -37,9 +37,10 @@ Calendario de 2026, válido para las siete fórmulas:
 | Black Days | 27–30 de noviembre | 30% | $20.99 |
 | Cyber Days | 1–2 de diciembre | 40% | $18.00 |
 | Before Christmas | 4–13 de diciembre | 20% | $23.99 |
+| Last Call para Navidad | 14–21 de diciembre | 30% | $20.99 |
 
 Los precios finales son explícitos; el porcentaje mostrado se deriva de ellos.
-No se publicitan campañas futuras. El 3 de diciembre y a partir del 14 de diciembre
+No se publicitan campañas futuras. El 3 de diciembre y a partir del 22 de diciembre
 se aplican $29.99 por frasco y los packs habituales.
 
 - `start` y `end` deben ser timestamps finitos, con `start < end`.
@@ -296,7 +297,7 @@ ambas campañas tienen descuento.
 ### 5.3. Simulación de Fechas Futuras
 Para verificar cómo se verá el sitio al expirar la promoción o en una fecha específica:
 ```bash
-npm run refresh -- --now=2026-12-14T00:00:00-05:00
+npm run refresh -- --now=2026-12-22T00:00:00-05:00
 ```
 Permite comprobar localmente que al llegar las 00:00 del día posterior al cierre, todo el sitio retorna de forma limpia a los precios estándar de lista ($29.99, packs a $49.99 y $74.99) sin dejar residuos visuales.
 
