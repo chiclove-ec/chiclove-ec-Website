@@ -477,8 +477,8 @@
     title.textContent = "Tu privacidad importa";
     var copy = document.createElement("p");
     copy.textContent = state.consent === "granted" && !state.preferencesRecorded
-      ? "Ya aceptaste la analítica y la mantenemos activa. Puedes autorizar también que Google use estos datos para medir campañas, sin publicidad personalizada. Tu permiso anterior no incluye campañas."
-      : "Medimos visitas e interacciones solo con tu permiso. Puedes autorizar también que Google use estos datos para medir campañas, sin publicidad personalizada. No enviamos datos de contacto ni conversaciones.";
+      ? "Tu analítica sigue activa. Si quieres, Google puede medir también el resultado de nuestros anuncios, sin publicidad personalizada."
+      : "Solo medimos tu visita si lo permites. Con «Analítica y campañas», Google mide también el resultado de nuestros anuncios, sin publicidad personalizada. Nunca enviamos tus datos de contacto ni tus conversaciones.";
     var actions = document.createElement("div");
     actions.className = "cl-consent-actions";
     var reject = document.createElement("button");
