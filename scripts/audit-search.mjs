@@ -3,6 +3,7 @@
 import { strict as assert } from "node:assert";
 import { loadSiteConfig } from "./lib/site-config.mjs";
 import { PRODUCT_PATHS, VERIFICATION_FILES } from "./lib/search-routes.mjs";
+import { auditedSitemapLocations } from "./lib/search-sitemap-audit.mjs";
 
 const { canonicalOrigin: origin, brandName, contentModified, cloudflare } = loadSiteConfig();
 const googlebot = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
@@ -32,14 +33,7 @@ await check("Sitemap público: solo URLs canónicas y fecha publicada", async ()
   const response = await get("/sitemap.xml");
   assert.equal(response.status, 200);
   assert.match(response.headers.get("content-type") ?? "", /xml/);
-  const xml = await response.text();
-  locations = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => url);
-  assert.equal(locations.length, 14);
-  assert.equal(new Set(locations).size, locations.length);
-  assert.ok(locations.every((url) => new URL(url).origin === origin && !/\.html|\.md|\?/.test(url)));
-  const dates = [...xml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map(([, date]) => date);
-  assert.equal(dates.length, locations.length);
-  assert.ok(dates.every((date) => date === contentModified));
+  locations = auditedSitemapLocations(await response.text(), origin, contentModified);
 });
 
 await check("Robots permite Googlebot y declara el sitemap", async () => {
