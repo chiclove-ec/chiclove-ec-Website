@@ -6,7 +6,8 @@ const periods = [
   { start: "2026-11-01T00:00:00-05:00", end: "2026-11-27T00:00:00-05:00", price: 23.99, percent: 20, label: "noviembre", until: "2026-11-26" },
   { start: "2026-11-27T00:00:00-05:00", end: "2026-12-01T00:00:00-05:00", price: 20.99, percent: 30, label: "Black Days", until: "2026-11-30" },
   { start: "2026-12-01T00:00:00-05:00", end: "2026-12-03T00:00:00-05:00", price: 18, percent: 40, label: "Cyber Days", until: "2026-12-02" },
-  { start: "2026-12-04T00:00:00-05:00", end: "2026-12-14T00:00:00-05:00", price: 23.99, percent: 20, label: "Before Christmas", until: "2026-12-13" }
+  { start: "2026-12-04T00:00:00-05:00", end: "2026-12-14T00:00:00-05:00", price: 23.99, percent: 20, label: "Before Christmas", until: "2026-12-13" },
+  { start: "2026-12-14T00:00:00-05:00", end: "2026-12-22T00:00:00-05:00", price: 20.99, percent: 30, label: "Last Call para Navidad", until: "2026-12-21" }
 ];
 
 for (const period of periods) {
@@ -38,7 +39,7 @@ test("el catálogo conserva el precio de lista y los packs fuera de campaña", (
     Date.parse(periods[0].start) - 1,
     Date.parse(periods[2].end),
     Date.parse(periods[3].start) - 1,
-    Date.parse(periods[3].end),
+    Date.parse(periods.at(-1).end),
     Date.parse("2027-11-27T00:00:00-05:00")
   ];
   for (const now of regularPriceDates) {
@@ -59,5 +60,5 @@ test("el próximo cambio usa instantes absolutos y no se repite una frontera pas
     assert.equal(catalog.clNextPromoBoundary(Date.parse(period.start) - 1), Date.parse(period.start));
     assert.equal(catalog.clNextPromoBoundary(new Date(period.start)), Date.parse(period.end));
   }
-  assert.equal(catalog.clNextPromoBoundary(Date.parse(periods[3].end)), null);
+  assert.equal(catalog.clNextPromoBoundary(Date.parse(periods.at(-1).end)), null);
 });
