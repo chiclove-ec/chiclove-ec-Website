@@ -12,6 +12,7 @@ import { resolve } from "node:path";
 import { loadCatalog, projectRoot as root } from "./lib/catalog.mjs";
 import { returnPolicy } from "./lib/return-policy.mjs";
 import { loadSiteConfig, pagePath } from "./lib/site-config.mjs";
+import { collectionPageImages, SHARE_IMAGES } from "./lib/share-image.mjs";
 import { shippingPolicy } from "./lib/shipping-policy.mjs";
 
 // El dominio sale de site.config.json; el build lo reescribe si se publica en otro.
@@ -156,7 +157,7 @@ organization.name = SITE_NAME;
 // «Chic & Love» a secas son el nombre que Google ya da a chiclove.com: declararlos aquí funde
 // esta tienda con la marca global, cuya web es otra, y Google responde mostrando el dominio.
 organization.alternateName = REGIONAL_ALIASES;
-organization.image = BASE + "assets/img/share-square.jpg";
+organization.image = BASE + SHARE_IMAGES.square.path;
 organization.sameAs = BRAND_PROFILES;
 website.alternateName = REGIONAL_ALIASES;
 organization.hasShippingService = shippingPolicy({ base: BASE, freeShipping: catalog.CL_FREE_SHIPPING });
@@ -270,6 +271,7 @@ const storeHtml = upsertJsonLd(readFileSync(storePath, "utf8"), "CollectionPage"
   isPartOf: { "@id": BASE + "#website" },
   about: { "@id": BASE + "#organization" },
   publisher: { "@id": BASE + "#organization" },
+  ...collectionPageImages(BASE, BASE + pagePath("tienda.html")),
   mainEntity: {
     "@type": "ItemList",
     name: "Colección Chic&Love",
@@ -298,7 +300,9 @@ for (const [file, page] of Object.entries(editorialPages)) {
     isPartOf: { "@id": BASE + "#website" },
     about: { "@id": BASE + "#organization" },
     publisher: { "@id": BASE + "#organization" },
-    ...(file === "index.html" ? { mainEntity: { "@id": BASE + "#products" } } : {})
+    ...(file === "index.html"
+      ? { ...collectionPageImages(BASE, BASE), mainEntity: { "@id": BASE + "#products" } }
+      : {})
   }));
 }
 

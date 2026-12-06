@@ -21,14 +21,14 @@ test("la portada identifica claramente la tienda de vitaminas y sus productos", 
   );
   assert.match(
     html,
-    /<meta property="og:image" content="https:\/\/chiclove-ec\.com\/assets\/img\/share-wide\.jpg">/
+    /<meta property="og:image" content="https:\/\/chiclove-ec\.com\/assets\/img\/share-coleccion-wide\.jpg">/
   );
   assert.match(
     html,
-    /<meta name="twitter:image" content="https:\/\/chiclove-ec\.com\/assets\/img\/share-wide\.jpg">/
+    /<meta name="twitter:image" content="https:\/\/chiclove-ec\.com\/assets\/img\/share-coleccion-wide\.jpg">/
   );
-  assert.match(html, /"image":"https:\/\/chiclove-ec\.com\/assets\/img\/share-square\.jpg"/);
-  assert.match(html, /<meta property="og:image:alt" content="Colección de frascos de vitaminas y gummies Chic&amp;Love">/);
+  assert.match(html, /"image":"https:\/\/chiclove-ec\.com\/assets\/img\/share-coleccion-square\.jpg"/);
+  assert.match(html, /<meta property="og:image:alt" content="Los siete frascos de gomitas de vitaminas Chic&amp;Love">/);
   assert.match(html, /<h1>Chic&amp;Love <span class="accent-word">Ecuador<\/span><\/h1>/);
   assert.match(html, /<span class="eyebrow">Vitaminas y complementos en gummies<\/span>/);
   assert.match(html, /<p class="hero-sub">Siete fórmulas en gomitas para cabello y uñas/);

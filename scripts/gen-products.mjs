@@ -21,6 +21,7 @@ import { AGENT_CONTENT_REVIEWED, BRAND_FACTS, CATEGORY_QUERIES, EXAMPLE_CITIES, 
 import { renderProductGrid } from "./lib/product-card.mjs";
 import { RETURNS_OPENED_ES, SHIPPING_ZONE_ES, returnPolicy, returnsRuleEs } from "./lib/return-policy.mjs";
 import { loadSiteConfig, pagePath } from "./lib/site-config.mjs";
+import { SHARE_IMAGES } from "./lib/share-image.mjs";
 import { shippingPolicy } from "./lib/shipping-policy.mjs";
 
 // El dominio sale de site.config.json; el build lo reescribe si se publica en otro.
@@ -1539,8 +1540,8 @@ for (const p of catalog.CL_PRODUCTS) {
 
 function sitemapXml() {
   const pages = [
-    { path: "", image: "assets/img/share-square.jpg" },
-    { path: pagePath("tienda.html") },
+    { path: "", image: [SHARE_IMAGES.square.path, SHARE_IMAGES.wide.path] },
+    { path: pagePath("tienda.html"), image: [SHARE_IMAGES.square.path, SHARE_IMAGES.wide.path] },
     { path: pagePath("nosotros.html") },
     { path: pagePath("about.html") },
     { path: pagePath("contact.html") },
@@ -1553,11 +1554,11 @@ function sitemapXml() {
     }))
   ];
   const url = ({ path, image, title }) => {
-    const imageXml = image
-      ? "<image:image><image:loc>" + BASE + image + "</image:loc>" +
+    const imageXml = [].concat(image ?? []).map((loc) =>
+      "<image:image><image:loc>" + BASE + loc + "</image:loc>" +
         (title ? "<image:title>" + esc(title) + "</image:title>" : "") +
         "</image:image>"
-      : "";
+    ).join("");
     return "  <url><loc>" + BASE + path + "</loc><lastmod>" + CONTENT_MODIFIED + "</lastmod>" + imageXml + "</url>";
   };
   return [
