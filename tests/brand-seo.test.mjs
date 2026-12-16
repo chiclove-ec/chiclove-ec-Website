@@ -117,8 +117,8 @@ test("el propio dominio nunca llama a la tienda solo «Chic&Love»", () => {
   // Sobrevivía en el aviso sin JavaScript de todas las páginas y en la respuesta del FAQ.
   const STORE_AS_BARE_BRAND = /tienda(?: oficial)?(?: de)? Chic&amp;Love(?! Ecuador)/i;
   for (const page of [...htmlPages, "404.html", "producto.html"]) {
-    const body = read(page).split("</head>")[1].replace(/<script[\s\S]*?<\/script>/g, "");
-    assert.doesNotMatch(body, STORE_AS_BARE_BRAND, page);
+    // Solo el texto escapado del HTML: el JSON-LD escribe «&» y no entra en este patrón.
+    assert.doesNotMatch(read(page).split("</head>")[1], STORE_AS_BARE_BRAND, page);
   }
 
   // agents.md da los mismos nombres que el WebSite; la marca a secas solo como forma de búsqueda.
