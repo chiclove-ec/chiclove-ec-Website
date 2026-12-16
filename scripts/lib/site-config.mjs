@@ -61,6 +61,11 @@ export function assertContentModified(value) {
   return value;
 }
 
+// Los únicos otros nombres de la tienda: los que el WebSite y la Organization declaran como
+// alternateName y los que agents.md da como «también». Todos con «Ecuador»: «Chic&Love» a
+// secas es la marca de los productos y el nombre que Google da a chiclove.com.
+export const REGIONAL_ALIASES = Object.freeze(["Chic & Love Ecuador", "Chic and Love Ecuador"]);
+
 export function loadSiteConfig() {
   const raw = readFileSync(resolve(projectRoot, CONFIG_FILE), "utf8");
   let config;

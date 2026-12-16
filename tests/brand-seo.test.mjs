@@ -109,3 +109,24 @@ test("el catálogo para máquinas no ofrece ChicLove EC como nombre de marca", (
   assert.ok(searchVariants.includes("Chic Love EC"), "falta la consulta con espacios y EC");
   assert.doesNotMatch(JSON.stringify({ ...data, brand }), SHORT_BRAND_ALIAS);
 });
+
+test("el propio dominio nunca llama a la tienda solo «Chic&Love»", () => {
+  // Google elige el nombre del sitio con el WebSite y con el texto de la portada. «Chic&Love» a
+  // secas es la marca de los productos y el nombre que Google da a chiclove.com: la marca se
+  // puede citar, pero la TIENDA se llama Chic&Love Ecuador en cualquier texto que la nombre.
+  // Sobrevivía en el aviso sin JavaScript de todas las páginas y en la respuesta del FAQ.
+  const STORE_AS_BARE_BRAND = /tienda(?: oficial)?(?: de)? Chic&amp;Love(?! Ecuador)/i;
+  for (const page of [...htmlPages, "404.html", "producto.html"]) {
+    // Solo el texto escapado del HTML: el JSON-LD escribe «&» y no entra en este patrón.
+    assert.doesNotMatch(read(page).split("</head>")[1], STORE_AS_BARE_BRAND, page);
+  }
+
+  // agents.md da los mismos nombres que el WebSite; la marca a secas solo como forma de búsqueda.
+  const website = nodesOfType("index.html", "WebSite")[0];
+  const nameLine = read("agents.md").split("\n").find((line) => line.startsWith("- **Nombre:**"));
+  assert.equal(
+    nameLine,
+    "- **Nombre:** " + SEARCH_NAME + " (también " +
+      website.alternateName.map((name) => "«" + name + "»").join(", ") + ")."
+  );
+});
