@@ -20,7 +20,7 @@ import { anchorFor, createAgentDocs } from "./lib/agent-docs.mjs";
 import { AGENT_CONTENT_REVIEWED, BRAND_FACTS, CATEGORY_QUERIES, EXAMPLE_CITIES, FORMAT_SYNONYMS, PRODUCT_NOTES, ROUTINES, ACTIVE_CAUTIONS } from "./lib/agent-knowledge.mjs";
 import { renderProductGrid } from "./lib/product-card.mjs";
 import { RETURNS_OPENED_ES, SHIPPING_ZONE_ES, returnPolicy, returnsRuleEs } from "./lib/return-policy.mjs";
-import { loadSiteConfig, pagePath } from "./lib/site-config.mjs";
+import { REGIONAL_ALIASES, loadSiteConfig, pagePath } from "./lib/site-config.mjs";
 import { SHARE_IMAGES } from "./lib/share-image.mjs";
 import { shippingPolicy } from "./lib/shipping-policy.mjs";
 
@@ -920,7 +920,7 @@ function agentsMarkdown() {
     "",
     "## Identidad",
     "",
-    "- **Nombre:** " + SITE_NAME + " (también «Chic&Love», «Chic and Love Ecuador»).",
+    "- **Nombre:** " + SITE_NAME + " (también " + REGIONAL_ALIASES.map((name) => "«" + name + "»").join(", ") + ").",
     "- **Se escribe también:** " + agentDocs.searchVariants.filter((v) => v !== SITE_NAME).join(", ") +
       ". Son formas de buscar la misma tienda, no marcas distintas.",
     "- **Qué vende:** siete fórmulas de vitaminas en gummies para cabello y uñas, piel,",

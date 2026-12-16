@@ -11,7 +11,7 @@ import { resolve } from "node:path";
 
 import { loadCatalog, projectRoot as root } from "./lib/catalog.mjs";
 import { returnPolicy } from "./lib/return-policy.mjs";
-import { loadSiteConfig, pagePath } from "./lib/site-config.mjs";
+import { REGIONAL_ALIASES, loadSiteConfig, pagePath } from "./lib/site-config.mjs";
 import { collectionPageImages, SHARE_IMAGES } from "./lib/share-image.mjs";
 import { shippingPolicy } from "./lib/shipping-policy.mjs";
 
@@ -20,7 +20,6 @@ const siteConfig = loadSiteConfig();
 const BASE = siteConfig.base;
 const SITE_NAME = siteConfig.brandName;
 const SITE_NAME_HTML = SITE_NAME.replaceAll("&", "&amp;");
-const REGIONAL_ALIASES = ["Chic & Love Ecuador", "Chic and Love Ecuador"];
 const CONTENT_MODIFIED = siteConfig.contentModified;
 const catalog = loadCatalog();
 const { clSinglePrice, clFreeShippingLabel } = catalog;
@@ -156,10 +155,10 @@ organization.name = SITE_NAME;
 // Una sola identidad ecuatoriana; no proponer el nombre de la tienda española. «Chic&Love» y
 // «Chic & Love» a secas son el nombre que Google ya da a chiclove.com: declararlos aquí funde
 // esta tienda con la marca global, cuya web es otra, y Google responde mostrando el dominio.
-organization.alternateName = REGIONAL_ALIASES;
+organization.alternateName = [...REGIONAL_ALIASES];
 organization.image = BASE + SHARE_IMAGES.square.path;
 organization.sameAs = BRAND_PROFILES;
-website.alternateName = REGIONAL_ALIASES;
+website.alternateName = [...REGIONAL_ALIASES];
 organization.hasShippingService = shippingPolicy({ base: BASE, freeShipping: catalog.CL_FREE_SHIPPING });
 organization.hasMerchantReturnPolicy = returnPolicy({ base: BASE, returnDays: catalog.CL_LEGAL.returnDays });
 organization.hasOfferCatalog = {
@@ -326,7 +325,7 @@ function normalizeOrganizations(value) {
     delete value.priceRange;
     delete value.dateModified;
     // También la Organization anidada (about.html la publica como mainEntity).
-    if (value.alternateName) value.alternateName = REGIONAL_ALIASES;
+    if (value.alternateName) value.alternateName = [...REGIONAL_ALIASES];
     if (value.sameAs) value.sameAs = BRAND_PROFILES;
   }
   for (const child of Object.values(value)) normalizeOrganizations(child);

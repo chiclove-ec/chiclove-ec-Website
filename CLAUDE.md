@@ -214,9 +214,13 @@ Reglas de redacción de esa capa, vigiladas por `tests/agent-knowledge.test.mjs`
 
 - **«Gomitas».** La marca dice «gummies» en lo visible y eso no se toca, pero en Ecuador
   se busca «gomitas»: la capa para máquinas usa las dos palabras.
-- **Un nombre, muchas formas de buscarlo.** El nombre oficial es solo «Chic & Love
-  Ecuador» (Google elige el título del sitio entre `name` y `alternateName`, y
-  `tests/brand-seo.test.mjs` impide alias como «Chic&Love EC» ahí). «ChicyLove», «Chic and
+- **Un nombre, muchas formas de buscarlo.** El nombre oficial es solo «Chic&Love
+  Ecuador», sin espacios (`site.config.json → brandName`); sus únicas otras formas son
+  «Chic & Love Ecuador» y «Chic and Love Ecuador» (`REGIONAL_ALIASES`). Google elige el
+  nombre del sitio entre `name` y `alternateName`, y `tests/brand-seo.test.mjs` impide ahí
+  alias como «Chic&Love EC» y que cualquier texto llame a la tienda «Chic&Love» a secas,
+  que es el nombre que Google da a chiclove.com. No cambies la grafía para «forzar» a
+  Google: cada cambio reinicia su evaluación. «ChicyLove», «Chic and
   Love», «ChicLove EC»… van en `BRAND_SEARCH_VARIANTS` y solo en los archivos para
   máquinas, explicadas como «es la misma tienda». Nunca en el HTML: una lista oculta de
   variantes es *keyword stuffing*.
