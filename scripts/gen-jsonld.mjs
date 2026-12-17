@@ -54,6 +54,23 @@ function plainText(html) {
   return text.replace(/\s+/g, " ").trim();
 }
 
+// El número de WhatsApp y el usuario de Instagram que main.js escribe en los elementos
+// marcados se dejan también escritos en el HTML: quien lee sin JavaScript (rastreadores,
+// agentes, lectores con scripts bloqueados) no debe encontrar «escríbenos al  o …».
+// Siempre salen del catálogo, así que nunca contradicen lo que pinta el navegador.
+const CONTACT_PLACEHOLDERS = Object.freeze({
+  "data-whatsapp-number": catalog.clWhatsAppDisplay(),
+  "data-instagram-handle": "@" + catalog.CL_INSTAGRAM
+});
+function fillContactPlaceholders(html) {
+  let result = html;
+  for (const [attribute, value] of Object.entries(CONTACT_PLACEHOLDERS)) {
+    const element = new RegExp("(<([a-z]+)\\b[^>]*\\s" + attribute + "(?=[\\s>=])[^>]*>)[^<]*(</\\2>)", "g");
+    result = result.replace(element, (_, open, tag, close) => open + value + close);
+  }
+  return result;
+}
+
 // Reemplaza el bloque ld+json cuyo @type coincide, o lo inserta antes del favicon.
 function upsertJsonLd(html, type, data) {
   const block = '<script type="application/ld+json">' + JSON.stringify(data) + "</script>";
@@ -68,7 +85,7 @@ function upsertJsonLd(html, type, data) {
 /* ---------- FAQPage: se lee el FAQ visible de la portada ---------- */
 
 const indexPath = resolve(root, "index.html");
-let indexHtml = readFileSync(indexPath, "utf8");
+let indexHtml = fillContactPlaceholders(readFileSync(indexPath, "utf8"));
 
 // Las respuestas del FAQ pueden llevar el umbral de envío gratis en un span que main.js
 // reescribe; aquí se deja con el valor del catálogo para que el FAQPage diga lo mismo.
@@ -83,16 +100,13 @@ const questions = [
   )
 ].map(([, question, attrs, answer]) => {
   let text = plainText(answer);
-  // main.js completa estas dos respuestas desde el catálogo; aquí se dejan resueltas.
+  // main.js completa esta respuesta desde el catálogo; aquí se deja resuelta. El WhatsApp
+  // y el Instagram ya vienen escritos por fillContactPlaceholders.
   if (attrs.includes("data-free-shipping-faq")) {
     text =
       "Sí, enviamos a todo el país. Envío gratis en compras desde " +
       clFreeShippingLabel() +
       ". IVA incluido.";
-  } else if (text.includes("escríbenos al o por Instagram a")) {
-    text = text
-      .replace("escríbenos al o", "escríbenos al " + catalog.clWhatsAppDisplay() + " o")
-      .replace("por Instagram a .", "por Instagram a @" + catalog.CL_INSTAGRAM + ".");
   }
   return {
     "@type": "Question",
@@ -369,7 +383,7 @@ for (const file of allIndexablePages) {
   });
   const [head, body] = rewritten.split(/(?=<\/head>)/i);
   writeFileSync(path, head.replaceAll("Chic &amp; Love Ecuador", SITE_NAME_HTML)
-    .replaceAll("Chic&amp;Love Ecuador", SITE_NAME_HTML) + body);
+    .replaceAll("Chic&amp;Love Ecuador", SITE_NAME_HTML) + fillContactPlaceholders(body));
 }
 
 console.log(

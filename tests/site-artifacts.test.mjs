@@ -32,6 +32,26 @@ const htmlPages = Object.keys(MARKDOWN_TWINS).map((path) => path.slice(1));
 const markdownFiles = Object.values(MARKDOWN_TWINS).map((path) => path.slice(1));
 const TRUST_ANCHORS = ["about", "contact", "privacy", "terms"];
 
+/* ---------- Contacto legible sin JavaScript ---------- */
+
+// main.js rellena estos elementos, pero los rastreadores y quien navega sin scripts leen
+// el HTML tal cual: vacíos, la portada decía «escríbenos al  o por Instagram a .».
+test("el WhatsApp y el Instagram ya vienen escritos en el HTML, con el valor del catálogo", () => {
+  const expected = {
+    "data-whatsapp-number": catalog.clWhatsAppDisplay(),
+    "data-instagram-handle": "@" + catalog.CL_INSTAGRAM
+  };
+  for (const page of htmlPages) {
+    const html = read(page);
+    for (const [attribute, value] of Object.entries(expected)) {
+      const element = new RegExp("<([a-z]+)\\b[^>]*\\s" + attribute + "(?=[\\s>=])[^>]*>([^<]*)</\\1>", "g");
+      for (const [, , text] of html.matchAll(element)) {
+        assert.equal(text, value, `${page}: [${attribute}] debe decir ${value}`);
+      }
+    }
+  }
+});
+
 /* ---------- Gemelos markdown ---------- */
 
 test("cada página HTML publicada tiene su gemelo markdown", () => {
