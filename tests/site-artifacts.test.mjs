@@ -8,6 +8,7 @@ import { test } from "node:test";
 import { loadCatalog, projectRoot } from "../scripts/lib/catalog.mjs";
 import { loadSiteConfig, pagePath, pageFile } from "../scripts/lib/site-config.mjs";
 import { MARKDOWN_TWINS } from "../scripts/lib/markdown-negotiation.mjs";
+import { hasVisibleText } from "../scripts/lib/contact-links.mjs";
 
 const BASE = loadSiteConfig().base;
 const escapeRe = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -81,7 +82,7 @@ test("los enlaces de WhatsApp e Instagram funcionan sin JavaScript y dicen lo mi
       assert.equal(decode(href), expected, `${page}: el href no coincide con el catálogo`);
       assert.match(attributes, /\starget="_blank"/, `${page}: falta target="_blank"`);
       assert.match(attributes, /\srel="noopener noreferrer"/, `${page}: falta rel="noopener noreferrer"`);
-      const iconOnly = inner.replace(/<svg\b[\s\S]*?<\/svg>/g, "").replace(/<[^>]*>/g, "").trim() === "";
+      const iconOnly = !hasVisibleText(inner);
       if (iconOnly) {
         assert.match(
           attributes,

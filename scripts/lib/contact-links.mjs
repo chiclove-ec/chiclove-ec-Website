@@ -44,9 +44,16 @@ export function contactLinkFor(attributes, catalog, defaultMessage = whatsappCon
   return null;
 }
 
-// Un <a> sin texto (solo un SVG) necesita aria-label, igual que hace main.js.
-function hasVisibleText(inner) {
-  return inner.replace(/<svg\b[\s\S]*?<\/svg>/g, "").replace(/<[^>]*>/g, "").trim() !== "";
+// Un <a> sin texto (solo un SVG) necesita aria-label, igual que hace main.js, que mira
+// link.textContent: cualquier carácter visible fuera de las etiquetas cuenta como texto.
+export function hasVisibleText(inner) {
+  let inTag = false;
+  for (const character of inner) {
+    if (character === "<") inTag = true;
+    else if (character === ">") inTag = false;
+    else if (!inTag && character.trim() !== "") return true;
+  }
+  return false;
 }
 
 export function fillContactLinks(html, catalog) {
