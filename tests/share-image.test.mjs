@@ -14,9 +14,9 @@ import { SHARE_IMAGES } from "../scripts/lib/share-image.mjs";
 const read = (file) => readFileSync(resolve(projectRoot, file), "utf8");
 const { base } = loadSiteConfig();
 
-/** Etiquetas <img> visibles en el cuerpo, sin comentarios ni plantillas. */
+/** Etiquetas <img> del contenido de la página. */
 const bodyImages = (html) =>
-  html.slice(html.indexOf("<main")).replace(/<!--[\s\S]*?-->/g, "").match(/<img [^>]*>/g) ?? [];
+  html.slice(html.indexOf("<main")).match(/<img [^>]*>/g) ?? [];
 
 /** Ancho y alto de un JPEG leyendo su marcador SOF, sin dependencias. */
 function jpegSize(file) {
