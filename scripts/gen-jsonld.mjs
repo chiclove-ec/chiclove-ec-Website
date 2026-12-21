@@ -13,6 +13,7 @@ import { loadCatalog, projectRoot as root } from "./lib/catalog.mjs";
 import { returnPolicy } from "./lib/return-policy.mjs";
 import { REGIONAL_ALIASES, loadSiteConfig, pagePath } from "./lib/site-config.mjs";
 import { collectionPageImages, SHARE_IMAGES } from "./lib/share-image.mjs";
+import { fillContactLinks } from "./lib/contact-links.mjs";
 import { shippingPolicy } from "./lib/shipping-policy.mjs";
 
 // El dominio sale de site.config.json; el build lo reescribe si se publica en otro.
@@ -58,9 +59,12 @@ function plainText(html) {
 // marcados se dejan también escritos en el HTML: quien lee sin JavaScript (rastreadores,
 // agentes, lectores con scripts bloqueados) no debe encontrar «escríbenos al  o …».
 // Siempre salen del catálogo, así que nunca contradicen lo que pinta el navegador.
+// Lo mismo con los enlaces: fillContactLinks les escribe href, target, rel y aria-label.
 const CONTACT_PLACEHOLDERS = Object.freeze({
   "data-whatsapp-number": catalog.clWhatsAppDisplay(),
-  "data-instagram-handle": "@" + catalog.CL_INSTAGRAM
+  "data-instagram-handle": "@" + catalog.CL_INSTAGRAM,
+  "data-whatsapp-label": "WhatsApp: " + catalog.clWhatsAppDisplay(),
+  "data-instagram-label": "Instagram: @" + catalog.CL_INSTAGRAM
 });
 function fillContactPlaceholders(html) {
   let result = html;
@@ -68,7 +72,7 @@ function fillContactPlaceholders(html) {
     const element = new RegExp("(<([a-z]+)\\b[^>]*\\s" + attribute + "(?=[\\s>=])[^>]*>)[^<]*(</\\2>)", "g");
     result = result.replace(element, (_, open, tag, close) => open + value + close);
   }
-  return result;
+  return fillContactLinks(result, catalog);
 }
 
 // Reemplaza el bloque ld+json cuyo @type coincide, o lo inserta antes del favicon.
