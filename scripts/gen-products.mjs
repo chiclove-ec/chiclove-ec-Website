@@ -1529,7 +1529,7 @@ for (const p of catalog.CL_PRODUCTS) {
   html = setText(html, "pd-sticky-variant", "1 frasco");
   html = html.replace(
     /<img id="pd-sticky-img"[^>]*>/,
-    '<img id="pd-sticky-img" src="' + p.bottle + '" alt="' + esc(p.name) + '" width="463" height="900">'
+    '<img id="pd-sticky-img" src="' + p.bottle + '" alt="' + esc(p.name) + '" width="463" height="900" decoding="async">'
   );
   html = renderRelatedGrid(html, p);
 
