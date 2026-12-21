@@ -14,6 +14,10 @@ import { SHARE_IMAGES } from "../scripts/lib/share-image.mjs";
 const read = (file) => readFileSync(resolve(projectRoot, file), "utf8");
 const { base } = loadSiteConfig();
 
+/** Etiquetas <img> visibles en el cuerpo, sin comentarios ni plantillas. */
+const bodyImages = (html) =>
+  html.slice(html.indexOf("<main")).replace(/<!--[\s\S]*?-->/g, "").match(/<img [^>]*>/g) ?? [];
+
 /** Ancho y alto de un JPEG leyendo su marcador SOF, sin dependencias. */
 function jpegSize(file) {
   const bytes = readFileSync(resolve(projectRoot, file));
@@ -49,26 +53,37 @@ test("las imágenes de la colección existen, se publican y miden lo que declara
   assert.equal(SHARE_IMAGES.square.width, SHARE_IMAGES.square.height, "la miniatura debe ser cuadrada");
 });
 
-for (const [file, pageUrl] of [["index.html", base], ["tienda.html", base + "tienda"]]) {
+for (const [file, pageUrl, primary] of [["index.html", base, "square"], ["tienda.html", base + "tienda", "wide"]]) {
   test(file + " propone la imagen de la colección a Google y a las redes", () => {
     const html = read(file);
     const wide = base + SHARE_IMAGES.wide.path;
     const square = base + SHARE_IMAGES.square.path;
+    const main = base + SHARE_IMAGES[primary].path;
 
     const ogImages = [...html.matchAll(/<meta property="og:image" content="([^"]+)">/g)].map((m) => m[1]);
     assert.deepEqual(ogImages, [wide, square], "la tarjeta ancha va primero: es la que usan WhatsApp y Facebook");
     assert.ok(html.includes('<meta name="twitter:image" content="' + wide + '">'));
-    assert.ok(html.includes('<meta name="thumbnail" content="' + square + '">'));
+    assert.ok(html.includes('<meta name="thumbnail" content="' + main + '">'));
     assert.match(html, /<meta name="robots" content="[^"]*max-image-preview:large/);
 
     const page = jsonLd(html).find((node) => node["@id"] === pageUrl);
     assert.ok(page, file + " no publica su nodo de página");
-    assert.equal(page.primaryImageOfPage?.url, square);
-    assert.equal(page.primaryImageOfPage?.width, SHARE_IMAGES.square.width);
-    assert.deepEqual(page.image.map((image) => image.url), [square, wide]);
-    assert.equal(page.thumbnailUrl, square);
+    assert.equal(page.primaryImageOfPage?.url, main);
+    assert.equal(page.primaryImageOfPage?.width, SHARE_IMAGES[primary].width);
+    assert.deepEqual(page.image.map((image) => image.url), primary === "square" ? [square, wide] : [wide, square]);
+    assert.equal(page.thumbnailUrl, main);
   });
 }
+
+test("la imagen propuesta a Google se ve en la página, no solo en los metadatos", () => {
+  for (const [file, primary] of [["index.html", "square"], ["tienda.html", "wide"]]) {
+    const image = SHARE_IMAGES[primary];
+    const shown = bodyImages(read(file)).filter((tag) => tag.includes('src="' + image.path + '"'));
+    assert.equal(shown.length, 1, file + " debe mostrar " + image.path);
+    assert.match(shown[0], / alt="[^"]*siete frascos[^"]*"/);
+    assert.ok(shown[0].includes('width="' + image.width + '" height="' + image.height + '"'));
+  }
+});
 
 test("el sitemap de imágenes lista las dos para la portada y la tienda", () => {
   const sitemap = read("sitemap.xml");
