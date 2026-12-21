@@ -30,7 +30,9 @@ const token = nextToken(previous, ecuadorDate());
 const buildSource = readFileSync(resolve(projectRoot, "scripts/build.mjs"), "utf8");
 const pages = [...new Set([...buildSource.matchAll(/"([^"/]+\.html)"/g)].map(([, file]) => file))];
 
-const reference = new RegExp(`(\\.(?:css|js)\\?v=)${previous.replace(/[.-]/g, "\\$&")}(?=["&#])`, "g");
+// readManifest() ya garantiza la forma AAAAMMDD-N; se escapa igualmente todo carácter especial.
+const escapeRegExp = (text) => text.replace(/[\\^$.*+?()[\]{}|-]/g, "\\$&");
+const reference = new RegExp(`(\\.(?:css|js)\\?v=)${escapeRegExp(previous)}(?=["&#])`, "g");
 let touched = 0;
 for (const page of pages) {
   const file = resolve(projectRoot, page);
