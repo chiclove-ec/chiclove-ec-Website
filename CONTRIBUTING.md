@@ -28,9 +28,11 @@ Si editas el catálogo o el FAQ visible de la portada, ejecuta `npm run gen` y
 
 1. `npm run gen` — no debe dejar diferencias que no hayas incluido.
 2. `npm run check` — build y suite en verde.
-3. Si tocaste `css/styles.css` o cualquier `js/*.js`, **sube el token de
-   cache-busting** `?v=AAAAMMDD-N` en todas las páginas a la vez. Hay una prueba
-   que falla si una página se queda con un token distinto.
+3. Si tocaste `css/styles.css` o cualquier `js/*.js`, ejecuta
+   `npm run bump-assets`: sube el token de cache-busting `?v=AAAAMMDD-N` en todas
+   las páginas a la vez y anota la huella nueva en `asset-version.json`. El CSS y el
+   JS se sirven con caché inmutable de un año, así que hay una prueba que falla si
+   un archivo cambia sin token nuevo o si una página se queda con otro token.
 4. Si añadiste un archivo que el público debe poder descargar (una imagen, una
    página), añádelo a la lista blanca de `scripts/build.mjs`. Hay una prueba que
    falla si una página referencia algo que el build no copia.
@@ -104,7 +106,7 @@ Puntos esenciales para agentes y colaboradores:
 4. **Verificación técnica obligatoria:** Antes de abrir un PR:
    - `npm run gen`
    - `npm run check` (build + 100% pruebas de node:test en verde)
-   - Actualización del token `?v=AAAAMMDD-N` si se tocaron estilos o scripts.
+   - `npm run bump-assets` (token `?v=AAAAMMDD-N`) si se tocaron estilos o scripts.
 
 
 ## Promociones

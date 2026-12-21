@@ -43,8 +43,11 @@ npm run set-origin https://otro.dominio          # mudanza permanente (ver READM
    clases utilitarias de `css/styles.css` (`.pt-0`, `.center-cta`, `.av-*`).
 4. **La CSP está escrita tres veces** — `_headers`, `vercel.json` y el `<meta>` de
    cada página — y una prueba exige que sean idénticas. Cámbialas juntas.
-5. **Cache-busting manual.** Si tocas `css/styles.css` o un `js/*.js`, sube el
-   token `?v=AAAAMMDD-N` en **todas** las páginas a la vez.
+5. **Cache-busting con `npm run bump-assets`.** `/css/*` y `/js/*` se sirven con
+   caché **inmutable de un año**: si tocas `css/styles.css` o un `js/*.js`, ejecuta
+   `npm run bump-assets`, que sube el token `?v=AAAAMMDD-N` en **todas** las páginas y
+   anota la huella nueva en `asset-version.json`. `tests/asset-cache.test.mjs` falla si
+   un archivo cambia sin token nuevo; no edites esa huella a mano.
 6. **Lista blanca del build.** Un archivo nuevo que deba publicarse va en
    `scripts/build.mjs`, o no llegará a producción.
 7. **El dominio no se escribe a mano en el código.** Está en `site.config.json`;
@@ -104,7 +107,7 @@ especificación de [`docs/estandares-de-diseno-y-desarrollo.md`](docs/estandares
 - **Flujo de verificación del agente:**
   1. Realizar cambios sin `style=` ni `<script>` inline.
   2. `npm run gen` si se alteró el catálogo o contenido estructurado.
-  3. Subir token `?v=` si se modificó `css/styles.css` o `js/*.js`.
+  3. `npm run bump-assets` si se modificó `css/styles.css` o `js/*.js`.
   4. `npm run check` (build + suite 100% verde).
   5. Validar con la skill `verify`.
 

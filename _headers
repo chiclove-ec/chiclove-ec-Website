@@ -33,11 +33,14 @@
   Content-Type: application/json; charset=utf-8
   Cache-Control: public, max-age=0, must-revalidate
 
+# CSS y JS llevan siempre el token ?v= y ese token cambia con el contenido
+# (asset-version.json, npm run bump-assets, tests/asset-cache.test.mjs): una URL
+# nunca cambia de contenido, así que el navegador la guarda un año sin revalidar.
 /js/*
-  Cache-Control: public, max-age=604800, must-revalidate
+  Cache-Control: public, max-age=31536000, immutable
 
 /css/*
-  Cache-Control: public, max-age=604800, must-revalidate
+  Cache-Control: public, max-age=31536000, immutable
 
 /assets/*
   Cache-Control: public, max-age=604800, must-revalidate

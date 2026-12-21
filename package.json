@@ -23,6 +23,7 @@
     "gen:jsonld": "node scripts/gen-jsonld.mjs",
     "refresh": "node scripts/refresh-catalog.mjs",
     "set-origin": "node scripts/set-origin.mjs",
+    "bump-assets": "node scripts/bump-assets.mjs",
     "serve": "node scripts/serve.mjs",
     "audit:search": "node scripts/audit-search.mjs",
     "test": "node --test --test-concurrency=1 tests/*.test.mjs",

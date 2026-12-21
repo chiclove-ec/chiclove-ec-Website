@@ -240,7 +240,8 @@ Cualquier agente debe memorizar y acatar las siguientes restricciones de ingenie
    - Si se requiere modificar la CSP, debe actualizarse en los tres lugares de manera idéntica. La suite de pruebas falla si existe la más mínima discrepancia.
 
 5. **Token de Cache-Busting Sincronizado:**
-   - Al editar `css/styles.css` o cualquier script en `js/`, debe incrementarse el token de versión `?v=AAAAMMDD-N` en **todas** las páginas HTML públicas de manera unificada.
+   - Al editar `css/styles.css` o cualquier script en `js/`, debe incrementarse el token de versión `?v=AAAAMMDD-N` en **todas** las páginas HTML públicas de manera unificada, con `npm run bump-assets`.
+   - `/css/*` y `/js/*` se sirven con caché inmutable de un año: un archivo que cambia sin token nuevo dejaría la versión vieja a quien ya visitó el sitio. `tests/asset-cache.test.mjs` lo impide comparando cada archivo con su huella en `asset-version.json`.
 
 6. **Lista Blanca del Build (`scripts/build.mjs`):**
    - El sitio se despliega desde `dist/`, generado por lista blanca estricta. Todo archivo nuevo destinado a producción (imágenes, documentos) debe registrarse en `scripts/build.mjs`.
