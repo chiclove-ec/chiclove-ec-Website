@@ -32,11 +32,14 @@ export function shareImageObject(base, kind, id) {
   };
 }
 
-/** Propiedades de imagen de una página que muestra la colección completa. */
-export function collectionPageImages(base, pageUrl) {
+/** Propiedades de imagen de una página que muestra la colección completa. `primary` es la
+    foto que esa página enseña de verdad en su contenido: declararla solo en metadatos no
+    bastó (en diciembre de 2026 Google rastreó la portada y no la llegó a indexar). */
+export function collectionPageImages(base, pageUrl, primary) {
+  const other = primary === "square" ? "wide" : "square";
   return {
-    primaryImageOfPage: shareImageObject(base, "square", pageUrl + "#imagen-principal"),
-    image: [shareImageObject(base, "square"), shareImageObject(base, "wide")],
-    thumbnailUrl: base + SHARE_IMAGES.square.path
+    primaryImageOfPage: shareImageObject(base, primary, pageUrl + "#imagen-principal"),
+    image: [shareImageObject(base, primary), shareImageObject(base, other)],
+    thumbnailUrl: base + SHARE_IMAGES[primary].path
   };
 }

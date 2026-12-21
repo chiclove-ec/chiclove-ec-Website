@@ -1541,7 +1541,7 @@ for (const p of catalog.CL_PRODUCTS) {
 function sitemapXml() {
   const pages = [
     { path: "", image: [SHARE_IMAGES.square.path, SHARE_IMAGES.wide.path] },
-    { path: pagePath("tienda.html"), image: [SHARE_IMAGES.square.path, SHARE_IMAGES.wide.path] },
+    { path: pagePath("tienda.html"), image: [SHARE_IMAGES.wide.path, SHARE_IMAGES.square.path] },
     { path: pagePath("nosotros.html") },
     { path: pagePath("about.html") },
     { path: pagePath("contact.html") },

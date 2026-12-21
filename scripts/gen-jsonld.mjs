@@ -288,7 +288,7 @@ const storeHtml = upsertJsonLd(readFileSync(storePath, "utf8"), "CollectionPage"
   isPartOf: { "@id": BASE + "#website" },
   about: { "@id": BASE + "#organization" },
   publisher: { "@id": BASE + "#organization" },
-  ...collectionPageImages(BASE, BASE + pagePath("tienda.html")),
+  ...collectionPageImages(BASE, BASE + pagePath("tienda.html"), "wide"),
   mainEntity: {
     "@type": "ItemList",
     name: "Colección Chic&Love",
@@ -318,7 +318,7 @@ for (const [file, page] of Object.entries(editorialPages)) {
     about: { "@id": BASE + "#organization" },
     publisher: { "@id": BASE + "#organization" },
     ...(file === "index.html"
-      ? { ...collectionPageImages(BASE, BASE), mainEntity: { "@id": BASE + "#products" } }
+      ? { ...collectionPageImages(BASE, BASE, "square"), mainEntity: { "@id": BASE + "#products" } }
       : {})
   }));
 }

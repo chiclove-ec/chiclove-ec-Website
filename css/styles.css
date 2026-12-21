@@ -3885,3 +3885,15 @@ h1, h2, h3 { font-kerning: normal; font-feature-settings: "kern" 1; }
   .hero-copy .eyebrow { font-size: 10px; letter-spacing: 0.12em; }
   .hero-copy .eyebrow::before { display: none; }
 }
+
+/* Foto de la colección, la que se propone a Google: tarjeta 01 de «Tu momento» en la
+   portada y foto de familia bajo la rejilla en la tienda. En móvil la tarjeta crece para que se
+   vean los siete frascos. */
+.store-family { margin: 0 0 clamp(24px, 3vw, 40px); overflow: hidden; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--card); }
+.store-family img { display: block; width: 100%; height: auto; }
+@media (min-width: 721px) and (max-width: 900px) { .rc-1 .rc-media { height: auto; aspect-ratio: 1200 / 630; } }
+@media (max-width: 720px) {
+  /* La tarjeta queda fijada bajo la cabecera: más alta que la pantalla, se cortaría la foto. */
+  .rc-1 .rc-media { height: clamp(190px, calc(100svh - 428px), 290px); }
+  .store-family { border-radius: var(--r-md); }
+}
