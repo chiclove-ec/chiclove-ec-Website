@@ -31,7 +31,8 @@ al público: la venta y el seguimiento se hacen por WhatsApp.
   estrés) y el equipo recomienda fórmula y dosis.
 - **Estado de un envío:** escribir por WhatsApp con el nombre con el que se hizo el pedido.
 - **Pedido incompleto o dañado:** escribir por WhatsApp con una foto del paquete.
-- **Devoluciones y cambios:** 15 días desde que se recibe el pedido (ver abajo).
+- **Devoluciones y cambios:** 15 días hábiles desde que se recibe el pedido, con el producto sin
+  abrir (ver abajo).
 - **Mayoristas, spas y farmacias:** escribir por WhatsApp indicando negocio y ciudad.
 - **Privacidad y datos:** ver la [política de privacidad](https://chiclove-ec.com/privacy.md)
   y escribir por el mismo canal.
@@ -44,18 +45,22 @@ de entrega y datos para la **transferencia bancaria**. La web no procesa pagos c
 despacho se hace una vez confirmado el pago.
 
 - $29.99 por frasco de 60 gummies; packs de dos ($49.99) y tres frascos ($74.99).
-- Envíos a todo Ecuador. Envío gratis en compras desde $49,99. IVA incluido.
+- Envíos a todo Ecuador. Envío gratis en compras desde $49,99. IVA incluido. El costo y el plazo
+  de entrega dependen de la zona y se confirman antes del pago.
 - Los precios publicados incluyen IVA y son los vigentes en la tienda. Antes de confirmar el
   pedido se puede revisar el total de la compra.
 
 ## Devoluciones y cambios
 
-Queremos que compres con tranquilidad. Puedes solicitar una devolución o cambio dentro de los
-**15 días** posteriores a recibir tu pedido, siempre que el producto se encuentre en el mismo
-estado en que lo recibiste. Por seguridad e higiene, el frasco debe permanecer cerrado y con su
-sello intacto. Si recibes un producto dañado, incompleto o diferente al que pediste, escríbenos por
-WhatsApp y nos encargaremos de solucionarlo. Las condiciones completas están en los
-[términos de compra](https://chiclove-ec.com/terms.md).
+Puedes devolver o cambiar tu compra dentro de los **15 días hábiles** posteriores a recibirla,
+siempre que el producto esté **sin abrir**, con el precinto, el plástico y las etiquetas intactos.
+Coordinamos el retiro con nuestro operador logístico y te devolvemos el dinero por transferencia, o
+lo cambiamos por otra fórmula. Si el frasco ya se abrió, no admite devolución por higiene y
+seguridad.
+
+Si tu pedido llega dañado, incompleto o diferente al que pediste, o tiene un defecto, escríbenos
+aunque ya esté abierto: lo reponemos o te devolvemos el dinero sin costo para ti. Las condiciones
+completas están en los [términos de compra](https://chiclove-ec.com/terms.md).
 
 ## Enlaces
 

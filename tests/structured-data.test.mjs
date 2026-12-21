@@ -177,19 +177,7 @@ test("cada página de producto publica oferta, envío y vendedor", () => {
     assert.equal("transitTime" in conditions, false, `${product.id}: no inventar plazos`);
     assert.equal("handlingTime" in shipping, false, `${product.id}: no inventar preparación`);
 
-    const returns = node.offers.hasMerchantReturnPolicy;
-    assert.equal(returns.applicableCountry, "EC", `${product.id}: país de la política`);
-    assert.equal(
-      returns.returnPolicyCategory,
-      "https://schema.org/MerchantReturnFiniteReturnWindow",
-      `${product.id}: la política publicada debe ser la ventana de devolución`
-    );
-    assert.equal(
-      returns.merchantReturnDays,
-      catalog.CL_LEGAL.returnDays,
-      `${product.id}: los días de devolución deben salir del catálogo`
-    );
-    assert.equal(returns.merchantReturnLink, BASE + pagePath("terms.html"), `${product.id}: enlace`);
+    assert.equal("hasMerchantReturnPolicy" in node.offers, false, `${product.id}: aplica la política de la tienda`);
   }
 });
 
@@ -205,6 +193,18 @@ test("la política de devoluciones se dice en texto allí donde se busca", () =>
   for (const file of files) {
     assert.match(read(file), window, `${file} no declara la ventana de devolución`);
   }
+  // La ley la da en días hábiles (término del art. 45 de la LODC): «15 días» a secas
+  // daría menos de lo que la ley exige.
+  const calendar = new RegExp("(devolución|devoluciones|cambio)[^.]{0,120}" + catalog.CL_LEGAL.returnDays + " días(?! hábiles)", "i");
+  for (const file of [...files, "llms.txt", "llms-full.txt", "agents.md", "respuestas.md", "catalog.json"]) {
+    assert.ok(!calendar.test(read(file)), `${file} da la ventana en días naturales`);
+  }
+  // El producto abierto no se devuelve por desistimiento, pero el defectuoso sí, aunque esté abierto.
+  for (const file of ["terms.html", "terms.md", "contact.html", "contact.md", "index.html"]) {
+    assert.match(read(file), /sin abrir/i, `${file} no dice que el producto debe estar sin abrir`);
+    assert.match(read(file), /aunque (el frasco )?ya esté abierto|salvo que llegue dañado/i, `${file} pierde la excepción por defecto`);
+  }
+  assert.match(read("terms.html"), /notas de crédito/, "el reembolso es en dinero (art. 45 LODC)");
   // La excepción por pedido dañado no puede perderse: es lo que evita dejar sin salida.
   for (const file of ["contact.html", "contact.md", "terms.html", "terms.md"]) {
     assert.match(read(file), /dañado, incompleto o/i, `${file} no explica la excepción`);
@@ -220,9 +220,10 @@ test("la Organization declara alias de marca, contacto y ubicación", () => {
   const org = byType("index.html", "Organization");
   assert.equal(org.legalName, catalog.CL_LEGAL.company, "razón social");
   assert.equal(org.taxID, catalog.CL_LEGAL.ruc, "RUC");
-  assert.ok(org.alternateName.includes("Chic&Love"), "faltan alias de marca");
-  assert.ok(org.alternateName.length >= 3, "pocos alias para desambiguar la marca");
-  assert.ok(org.sameAs.includes("https://www.instagram.com/" + catalog.CL_INSTAGRAM));
+  // Solo formas con «Ecuador»: «Chic&Love» a secas es la marca global (ver brand-seo.test.mjs).
+  assert.deepEqual(org.alternateName, ["Chic & Love Ecuador", "Chic and Love Ecuador"], "alias de marca");
+  // Los dos perfiles oficiales enlazan a este sitio; declararlos une las tres en una entidad.
+  assert.deepEqual(org.sameAs, ["https://www.instagram.com/" + catalog.CL_INSTAGRAM, catalog.CL_FACEBOOK]);
   assert.equal(org.areaServed.name, "Ecuador");
   assert.equal(org.address.addressCountry, "EC");
   assert.equal(org.address.streetAddress, catalog.CL_LEGAL.streetAddress);
@@ -256,7 +257,7 @@ test("cada Product publica identidad, imagen, precio, envío y devoluciones", ()
     assert.equal(offer.priceSpecification.priceCurrency, "USD", `${product.id}: moneda del precio`);
     assert.equal(offer.priceSpecification.valueAddedTaxIncluded, true, `${product.id}: IVA`);
     assert.equal(offer.seller["@type"], "Organization", `${product.id}: vendedor con política estándar`);
-    assert.ok(offer.hasMerchantReturnPolicy, `${product.id}: política de devoluciones`);
+    assert.ok(offer.seller.hasMerchantReturnPolicy, `${product.id}: política de devoluciones`);
   }
 });
 
@@ -269,6 +270,26 @@ test("la misma política condicionada se declara en la portada y en cada vendedo
     assert.equal(seller.name, loadSiteConfig().brandName);
     assert.deepEqual(seller.hasShippingService, policy, product.id);
     assert.equal("shippingRate" in policy, false, "la tarifa debe vivir dentro de sus condiciones");
+  }
+});
+
+test("la política estándar de devoluciones enlaza sus condiciones desde la portada y las fichas", () => {
+  const policy = byType("index.html", "Organization").hasMerchantReturnPolicy;
+  assert.deepEqual(policy, {
+    "@type": "MerchantReturnPolicy",
+    "@id": BASE + "#returns",
+    applicableCountry: "EC",
+    returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow",
+    merchantReturnDays: catalog.CL_LEGAL.returnDays,
+    returnMethod: "https://schema.org/ReturnByMail",
+    itemCondition: "https://schema.org/NewCondition",
+    itemDefectReturnFees: "https://schema.org/FreeReturn",
+    merchantReturnLink: BASE + pagePath("terms.html") + "#devoluciones"
+  });
+  assert.match(read("terms.html"), /id="devoluciones"/);
+  for (const product of catalog.CL_PRODUCTS) {
+    const seller = byType(product.id + ".html", "Product").offers.seller;
+    assert.deepEqual(seller.hasMerchantReturnPolicy, policy, product.id);
   }
 });
 

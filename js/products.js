@@ -4,6 +4,9 @@
 
 const CL_WHATSAPP = "593987591741"; // formato internacional sin espacios
 const CL_INSTAGRAM = "chicloveec";
+// Página oficial en Facebook. Enlaza a este sitio, así que los datos estructurados la
+// declaran en `sameAs` junto a Instagram: perfiles de la misma marca, en las dos direcciones.
+const CL_FACEBOOK = "https://www.facebook.com/profile.php?id=61563750220058";
 const CL_FREE_SHIPPING = 49.99;
 const CL_SERVINGS = 60; // gummies por frasco, igual en todo el catálogo
 const CL_VAT_NOTE = "IVA incluido";
@@ -57,7 +60,7 @@ const CL_PRODUCT_PRICING = Object.freeze({
    `group` junta en una sola banda de promoción las fórmulas que comparten descuento
    (ver CL_PROMO_GROUPS); sin `group`, la fórmula tiene banda propia. */
 /* Calendario 2026: precios finales solicitados, sin recalcularlos con porcentajes.
-   Cada producto comparte las tres ventanas consecutivas e inmutables. */
+   Cada producto comparte el mismo calendario de ventanas inmutables. */
 const CL_PROMO_CALENDAR = Object.freeze([
   Object.freeze({
     monthLabel: "noviembre",
@@ -90,6 +93,28 @@ const CL_PROMO_CALENDAR = Object.freeze([
     start: Date.parse("2026-12-01T00:00:00-05:00"),
     end: Date.parse("2026-12-03T00:00:00-05:00"),
     priceValidUntil: "2026-12-02"
+  }),
+  Object.freeze({
+    monthLabel: "diciembre",
+    campaignLabel: "Before Christmas",
+    endsLabel: "13 de diciembre",
+    price: 23.99,
+    singleOnly: true,
+    group: "coleccion",
+    start: Date.parse("2026-12-04T00:00:00-05:00"),
+    end: Date.parse("2026-12-14T00:00:00-05:00"),
+    priceValidUntil: "2026-12-13"
+  }),
+  Object.freeze({
+    monthLabel: "diciembre",
+    campaignLabel: "Last Call para Navidad",
+    endsLabel: "21 de diciembre",
+    price: 20.99,
+    singleOnly: true,
+    group: "coleccion",
+    start: Date.parse("2026-12-14T00:00:00-05:00"),
+    end: Date.parse("2026-12-22T00:00:00-05:00"),
+    priceValidUntil: "2026-12-21"
   })
 ]);
 

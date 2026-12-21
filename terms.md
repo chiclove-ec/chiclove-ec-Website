@@ -1,7 +1,8 @@
 # Términos de compra — Chic&Love Ecuador
 
 > Condiciones de venta de Chic&Love Ecuador: identidad del distribuidor, precios con IVA,
-> pedidos por WhatsApp, pago por transferencia, envíos y devoluciones dentro de 15 días.
+> pedidos por WhatsApp, pago por transferencia, envíos según la zona y devoluciones dentro de 15
+> días hábiles.
 > Versión markdown de https://chiclove-ec.com/terms
 
 ## Quiénes somos
@@ -57,18 +58,37 @@ momento ni por ningún canal.
 ## Envíos
 
 Enviamos a todo Ecuador. Envío gratis en compras desde $49,99. IVA incluido. Por debajo de ese
-importe, el costo de envío se indica al confirmar el pedido. La dirección de entrega se coordina
-por WhatsApp; los plazos dependen de la ciudad de destino y del transportista.
+importe, el costo de envío depende de la zona de entrega.
+
+El costo y el plazo de entrega dependen de la zona o sector de Ecuador donde se entrega. Los
+calculamos con nuestro operador logístico para la dirección exacta y los confirmamos por WhatsApp
+antes de que confirmes y pagues el pedido. Después damos seguimiento por el mismo canal hasta la
+entrega.
 
 ## Devoluciones y cambios
 
-Queremos que compres con tranquilidad. Puedes solicitar una devolución o cambio dentro de los
-**15 días** posteriores a recibir tu pedido, siempre que el producto se encuentre en el mismo
-estado en que lo recibiste. Por seguridad e higiene, el frasco debe permanecer cerrado y con su
-sello intacto. Si recibes un producto dañado, incompleto o diferente al que pediste, escríbenos por
-WhatsApp y nos encargaremos de solucionarlo.
+Tienes derecho a devolver o cambiar tu compra dentro de los **15 días hábiles** posteriores a
+recibirla (de lunes a viernes, sin contar feriados), como establece el artículo 45 de la Ley
+Orgánica de Defensa del Consumidor.
 
-Para iniciar el proceso, escríbenos por WhatsApp con el nombre con el que hiciste el pedido.
+Por tratarse de un complemento alimenticio, el producto debe estar **sin abrir**: con el precinto
+de seguridad, el plástico y las etiquetas intactos, sin despegar ni romper. Si el frasco ya se
+abrió o le falta alguno de esos sellos, ya no admite devolución ni cambio, porque no podemos
+garantizar su seguridad para otra persona.
+
+Para devolverlo, escríbenos por WhatsApp con el nombre con el que hiciste el pedido. Coordinamos el
+retiro con nuestro operador logístico; el costo de ese envío depende de la zona y te lo indicamos
+antes de coordinarlo. Cuando recibimos el producto y comprobamos su estado, te devolvemos por
+transferencia bancaria el valor que pagaste por él, en un plazo máximo de 30 días, o lo cambiamos
+por otra fórmula si lo prefieres. No entregamos notas de crédito en lugar del reembolso.
+
+**Producto dañado, incompleto, equivocado o defectuoso.** Si tu pedido llega dañado, incompleto o
+diferente al que pediste, o el producto tiene un defecto de fabricación o de calidad, escríbenos
+por WhatsApp en cuanto lo notes, con una foto si puedes, aunque el frasco ya esté abierto. Lo
+reponemos o te devolvemos el dinero, a tu elección, en un plazo máximo de 30 días y sin ningún
+costo para ti, envío incluido, según los artículos 20 y 71 de la misma ley.
+
+Estas condiciones no limitan ningún derecho que la ley te reconozca como consumidor.
 
 ## Privacidad y tratamiento de datos
 

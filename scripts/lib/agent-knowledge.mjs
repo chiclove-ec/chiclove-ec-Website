@@ -23,7 +23,7 @@
 // del catálogo tengan su entrada aquí, y que la pauta en inglés cuadre con `perDay`.
 
 /** Fecha de la última revisión editorial de esta capa. */
-export const AGENT_CONTENT_REVIEWED = "2026-09-21";
+export const AGENT_CONTENT_REVIEWED = "2026-12-05";
 
 /* ---------- Vocabulario ---------- */
 
@@ -42,14 +42,10 @@ export const FORMAT_SYNONYMS = Object.freeze([
   "complementos alimenticios masticables"
 ]);
 
-/* Formas en que la gente ESCRIBE la marca al buscarla: con «&», «and», «y», junta,
-   con «EC» en vez de «Ecuador», o con faltas frecuentes. Son formas de búsqueda, NO
-   nombres: el nombre preferido es «Chic&Love Ecuador»; las alternativas de los datos
-   estructurados conservan «Ecuador». Google elige entre esos campos el
-   nombre que enseña en los resultados, y un alias corto o mal escrito podría acabar como
-   título del sitio (tests/brand-seo.test.mjs lo impide). Por eso estas variantes solo se
-   publican en los documentos para máquinas, explicadas como «es la misma tienda».
-   El dominio (con y sin «.com») lo añade agent-docs.mjs desde site.config.json. */
+/* Formas de buscar la tienda con «&», «and», «y», sin conjunción, juntas y con
+   calificadores geográficos. Los documentos para máquinas las explican como
+   consultas. El FAQ de la portada recoge ejemplos sin cambiar el nombre preferido
+   ni los nombres alternativos de WebSite. agent-docs.mjs añade el dominio. */
 export const BRAND_SEARCH_VARIANTS = Object.freeze([
   "Chic&Love Ecuador",
   "Chic & Love Ecuador",
@@ -59,14 +55,43 @@ export const BRAND_SEARCH_VARIANTS = Object.freeze([
   "Chic Love Ecuador",
   "ChicLove Ecuador",
   "Chiclove Ecuador",
+  "Chic&Love",
+  "Chic & Love",
+  "Chic and Love",
+  "Chic y Love",
+  "Chic Love",
+  "ChicLove",
   "Chic&Love EC",
+  "Chic & Love EC",
   "Chic and Love EC",
+  "Chic y Love EC",
+  "Chic Love EC",
   "ChicLove EC",
   "Chiclove EC",
   "Chic&Love Quito",
+  "Chic and Love Quito",
+  "Chic y Love Quito",
+  "Chic Love Quito",
+  "ChicLove Quito",
   "Chic&Love gomitas",
+  "Chic y Love gomitas",
+  "Chic Love gomitas",
   "Chic&Love vitaminas",
+  "Chic&Love Guayaquil",
+  "Chic Love Guayaquil",
+  "ChicLove Guayaquil",
+  "Chic&Love Cuenca",
+  "Chic Love Cuenca",
+  "Chic and Love gomitas",
+  "Chic and Love vitaminas",
+  "Chic Love vitaminas",
+  "ChicLove gomitas",
+  "ChicLove vitaminas",
+  "Chic&Love tienda oficial",
   "Chick and Love Ecuador",
+  "Chick Love Ecuador",
+  "Chick&Love Ecuador",
+  "Chik Love Ecuador",
   "Chic n Love Ecuador",
   "Shic Love Ecuador"
 ]);
@@ -100,7 +125,24 @@ export const CATEGORY_QUERIES = Object.freeze([
   "colágeno Ecuador",
   "melatonina Ecuador",
   "ashwagandha Ecuador",
-  "biotina Ecuador"
+  "biotina Ecuador",
+  "gomitas para el cabello Ecuador",
+  "gomitas de biotina Ecuador",
+  "vitaminas para las uñas Ecuador",
+  "gomitas de colágeno Ecuador",
+  "vitaminas para la piel Ecuador",
+  "gomitas de vinagre de manzana Ecuador",
+  "gomitas para la digestión Ecuador",
+  "gomitas para dormir Ecuador",
+  "gomitas de melatonina Ecuador",
+  "gomitas para el estrés Ecuador",
+  "gomitas de ashwagandha Ecuador",
+  "gomitas de maca Ecuador",
+  "vitaminas en gomitas para adultos Ecuador",
+  "gomitas Santo Domingo",
+  "gomitas Ambato",
+  "gomitas Manta",
+  "gomitas Loja"
 ]);
 
 /* Ciudades de ejemplo de «envíos a todo Ecuador». No amplían la cobertura declarada:

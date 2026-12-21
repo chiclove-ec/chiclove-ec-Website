@@ -17,7 +17,8 @@ ashwagandha y vinagre de manzana. Los productos son **sin gluten y sin lactosa**
 son aptos para dietas veganas; cada ficha de producto indica sus propios distintivos.
 
 En Ecuador la marca llega de la mano de **Laboratorios Lira**, laboratorio 100 % ecuatoriano
-fundado en 1977 y distribuidor oficial de Chic&Love en el país.
+fundado en 1977 y distribuidor oficial de Chic&Love en el país. Puedes consultar
+[la ficha de Chic&Love en Laboratorios Lira](https://www.laboratorioslira.com/chic-and-love/).
 
 ## Datos de la empresa
 
@@ -33,7 +34,7 @@ fundado en 1977 y distribuidor oficial de Chic&Love en el país.
 - **Teléfonos:** +593 2 237 9285 / +593 2 237 6425
 - **Moneda y pago:** dólar estadounidense (USD), transferencia bancaria
 - **Idioma de atención:** español (es-EC)
-- **Sitio oficial:** https://chiclove-ec.com/
+- **Sitio oficial:** [Chic&Love Ecuador](https://chiclove-ec.com/)
 
 ## Cómo se compra
 
@@ -46,8 +47,9 @@ de entrega y datos para la transferencia. La web no procesa pagos con tarjeta.
 - Pago por transferencia bancaria, confirmado por WhatsApp antes del despacho.
 - Los precios publicados incluyen IVA y son los vigentes en la tienda. Antes de confirmar el
   pedido se puede revisar el total de la compra.
-- Devolución o cambio dentro de los 15 días posteriores a recibir el pedido, con el frasco
-  cerrado y su sello intacto. Detalle en
+- Devolución o cambio dentro de los 15 días hábiles posteriores a recibir el pedido, con el
+  producto sin abrir (precinto, plástico y etiquetas intactos). Un producto dañado, equivocado o
+  defectuoso se repone o se reembolsa sin costo aunque esté abierto. Detalle en
   [/terms.md](https://chiclove-ec.com/terms.md).
 
 ## Qué no hacemos

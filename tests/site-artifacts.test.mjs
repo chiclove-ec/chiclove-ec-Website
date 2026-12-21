@@ -8,6 +8,7 @@ import { test } from "node:test";
 import { loadCatalog, projectRoot } from "../scripts/lib/catalog.mjs";
 import { loadSiteConfig, pagePath, pageFile } from "../scripts/lib/site-config.mjs";
 import { MARKDOWN_TWINS } from "../scripts/lib/markdown-negotiation.mjs";
+import { hasVisibleText } from "../scripts/lib/contact-links.mjs";
 
 const BASE = loadSiteConfig().base;
 const escapeRe = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -31,6 +32,68 @@ function visibleText(html) {
 const htmlPages = Object.keys(MARKDOWN_TWINS).map((path) => path.slice(1));
 const markdownFiles = Object.values(MARKDOWN_TWINS).map((path) => path.slice(1));
 const TRUST_ANCHORS = ["about", "contact", "privacy", "terms"];
+
+/* ---------- Contacto legible sin JavaScript ---------- */
+
+// main.js rellena estos elementos, pero los rastreadores y quien navega sin scripts leen
+// el HTML tal cual: vacíos, la portada decía «escríbenos al  o por Instagram a .».
+test("el WhatsApp y el Instagram ya vienen escritos en el HTML, con el valor del catálogo", () => {
+  const expected = {
+    "data-whatsapp-number": catalog.clWhatsAppDisplay(),
+    "data-instagram-handle": "@" + catalog.CL_INSTAGRAM,
+    "data-whatsapp-label": "WhatsApp: " + catalog.clWhatsAppDisplay(),
+    "data-instagram-label": "Instagram: @" + catalog.CL_INSTAGRAM
+  };
+  for (const page of htmlPages) {
+    const html = read(page);
+    for (const [attribute, value] of Object.entries(expected)) {
+      const element = new RegExp("<([a-z]+)\\b[^>]*\\s" + attribute + "(?=[\\s>=])[^>]*>([^<]*)</\\1>", "g");
+      for (const [, , text] of html.matchAll(element)) {
+        assert.equal(text, value, `${page}: [${attribute}] debe decir ${value}`);
+      }
+    }
+  }
+});
+
+// Sin href, un <a> no es un enlace: sin JavaScript (o antes de que cargue main.js) el
+// «Estado de mi pedido», el botón de WhatsApp del FAQ y los iconos del pie no llevaban a
+// ninguna parte ni se podían enfocar con el teclado. El HTML trae ya el mismo enlace que
+// main.js pondrá en el navegador, con el mensaje y el número del catálogo.
+test("los enlaces de WhatsApp e Instagram funcionan sin JavaScript y dicen lo mismo que main.js", () => {
+  const mainJs = read("js/main.js");
+  const defaultMessage = mainJs.match(/var whatsappContactMessage = "([^"\\]*)";/)?.[1];
+  assert.ok(defaultMessage, "main.js debe declarar whatsappContactMessage");
+  const decode = (value) => value.replaceAll("&quot;", '"').replaceAll("&lt;", "<").replaceAll("&gt;", ">")
+    .replaceAll("&amp;", "&");
+  let count = 0;
+  for (const page of htmlPages) {
+    const html = read(page);
+    for (const [element, attributes, inner] of html.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/g)) {
+      const whatsapp = /\sdata-whatsapp-link(?=[\s>=])/.test(attributes);
+      const instagram = /\sdata-instagram-link(?=[\s>=])/.test(attributes);
+      if (!whatsapp && !instagram) continue;
+      count += 1;
+      const text = attributes.match(/\sdata-whatsapp-text="([^"]*)"/)?.[1];
+      const expected = whatsapp
+        ? catalog.clWhatsAppUrl(text === undefined ? defaultMessage : decode(text))
+        : catalog.clInstagramUrl();
+      const href = attributes.match(/\shref="([^"]*)"/)?.[1];
+      assert.ok(href, `${page}: enlace de contacto sin href: ${element.slice(0, 90)}`);
+      assert.equal(decode(href), expected, `${page}: el href no coincide con el catálogo`);
+      assert.match(attributes, /\starget="_blank"/, `${page}: falta target="_blank"`);
+      assert.match(attributes, /\srel="noopener noreferrer"/, `${page}: falta rel="noopener noreferrer"`);
+      const iconOnly = !hasVisibleText(inner);
+      if (iconOnly) {
+        assert.match(
+          attributes,
+          new RegExp('\\saria-label="' + (whatsapp ? "WhatsApp" : "Instagram") + '"'),
+          `${page}: un icono de contacto sin texto necesita aria-label`
+        );
+      }
+    }
+  }
+  assert.ok(count >= htmlPages.length * 4, "cada página debe tener al menos cuatro enlaces de contacto");
+});
 
 /* ---------- Gemelos markdown ---------- */
 

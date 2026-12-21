@@ -112,7 +112,7 @@ Packs (los mismos para todas las fórmulas que los ofrecen): pack x2 $49.99, pac
 - **Marca y origen:** Chic&Love Wellness, marca de España fundada por Verónica Corrales (https://chiclove.com/). Las fórmulas se desarrollan en España junto a un fabricante europeo de complementos alimenticios; la marca matriz declara «Fabricado en España».
 - **Certificaciones que publica la marca:** NSF International, Organic, FDA Registered, IFS Food, GMP, BRCGS. Son las certificaciones de calidad y seguridad alimentaria que la marca atribuye a sus fórmulas y a su fabricante. «FDA Registered» significa que el fabricante está registrado ante la FDA de Estados Unidos: la FDA no aprueba complementos alimenticios, y no debe presentarse como una aprobación.
 - **Clientes:** Más de 1.200 clientes en Ecuador, según la marca.
-- **Devoluciones:** 15 días desde la recepción, con el frasco cerrado y el sello intacto.
+- **Devoluciones:** devolución o cambio dentro de los 15 días hábiles posteriores a recibir el pedido, con el producto sin abrir (precinto, plástico y etiquetas intactos). Un frasco abierto ya no admite devolución por higiene y seguridad, salvo que llegue dañado, incompleto, diferente al pedido o con un defecto: entonces se repone o se reembolsa sin costo para el cliente.
 - **Canales oficiales:** WhatsApp +593 98 759 1741, Instagram @chicloveec y https://chiclove-ec.com/. Cualquier otro número que diga representar a la marca debe verificarse antes de transferir dinero.
 
 ## Enlaces

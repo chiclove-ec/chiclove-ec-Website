@@ -19,7 +19,9 @@ import { loadCatalog, projectRoot as root } from "./lib/catalog.mjs";
 import { anchorFor, createAgentDocs } from "./lib/agent-docs.mjs";
 import { AGENT_CONTENT_REVIEWED, BRAND_FACTS, CATEGORY_QUERIES, EXAMPLE_CITIES, FORMAT_SYNONYMS, PRODUCT_NOTES, ROUTINES, ACTIVE_CAUTIONS } from "./lib/agent-knowledge.mjs";
 import { renderProductGrid } from "./lib/product-card.mjs";
-import { loadSiteConfig, pagePath } from "./lib/site-config.mjs";
+import { RETURNS_OPENED_ES, SHIPPING_ZONE_ES, returnPolicy, returnsRuleEs } from "./lib/return-policy.mjs";
+import { REGIONAL_ALIASES, loadSiteConfig, pagePath } from "./lib/site-config.mjs";
+import { SHARE_IMAGES } from "./lib/share-image.mjs";
 import { shippingPolicy } from "./lib/shipping-policy.mjs";
 
 // El dominio sale de site.config.json; el build lo reescribe si se publica en otro.
@@ -31,6 +33,16 @@ const INDEXABLE_ROBOTS = "index,follow,max-image-preview:large,max-snippet:-1,ma
 const AVAILABILITY_NOTE = "Disponibilidad confirmada por WhatsApp; no hay stock en tiempo real.";
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
+const productSearchTitles = {
+  "hair-nails-forte": "gomitas de biotina para cabello y uñas",
+  "radiant-skin": "gomitas de colágeno para la piel",
+  "vinagre-de-manzana": "gomitas con jengibre",
+  "sleep-vitamins": "gomitas de melatonina con vitamina B6",
+  "sexual-booster-women": "gomitas de maca y damiana para mujeres",
+  "sexual-booster-men": "gomitas de maca y fenogreco para hombres",
+  "anti-stress": "gomitas de ashwagandha y melisa"
+};
+
 const catalog = loadCatalog();
 const { clMoney, clSinglePrice, clActivePromo, clHasPacks, clFreeShippingLabel, clPromoPercent } = catalog;
 // Documentos y bloques solo para agentes (respuestas, resumen en inglés, «para quién es»).
@@ -40,7 +52,8 @@ const template = readFileSync(resolve(root, "producto.html"), "utf8");
 const homeTemplate = readFileSync(resolve(root, "index.html"), "utf8");
 const storeTemplate = readFileSync(resolve(root, "tienda.html"), "utf8");
 const setMeta = (html, id, value) =>
-  html.replace(new RegExp('(<meta [^>]*id="' + id + '"[^>]*content=")[^"]*(")'), "$1" + esc(value) + "$2");
+  // Reemplazo por función: un precio como «$29,99» no debe leerse como el patrón «$2».
+  html.replace(new RegExp('(<meta [^>]*id="' + id + '"[^>]*content=")[^"]*(")'), (_, open, close) => open + esc(value) + close);
 
 // La plantilla trae el contenido de Hair & Nails Forte; cada ficha debe sobrescribirlo
 // para que el HTML servido ya sea el del producto correcto, sin esperar a JavaScript.
@@ -209,11 +222,10 @@ function productMarkdown(p, url) {
     "con tarjeta. Los precios publicados incluyen IVA y son los vigentes en la tienda. Antes de",
     "confirmar tu pedido podrás revisar el total de tu compra. Ver [/contact.md](" + BASE + "contact.md).",
     "",
-    "**Devoluciones y cambios:** puedes solicitarlos dentro de los 15 días posteriores a recibir",
-    "tu pedido, siempre que el producto esté en el mismo estado en que lo recibiste. Por seguridad",
-    "e higiene, el frasco debe permanecer cerrado y con su sello intacto. Si recibes un producto",
-    "dañado, incompleto o diferente al que pediste, escríbenos por WhatsApp y nos encargaremos de",
-    "solucionarlo.",
+    "**Envío:** " + SHIPPING_ZONE_ES + " Envío gratis en compras desde " + clFreeShippingLabel() + ".",
+    "",
+    "**Devoluciones y cambios:** " + returnsRuleEs(catalog.CL_LEGAL.returnDays) + ". " +
+      RETURNS_OPENED_ES + " Condiciones en [/terms.md](" + BASE + "terms.md).",
     "",
     "## Quién la respalda",
     "",
@@ -250,8 +262,9 @@ function homeMarkdown() {
       catalog.clWhatsAppDisplay() + ") y envíos a todo el país.",
     "",
     "Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.",
-    "El nombre se escribe también Chic&Love Ecuador, Chic and Love Ecuador, ChicyLove, ChicLove",
-    "o Chic&Love EC: todas son esta misma tienda.",
+    "Si buscaste Chic y Love, Chic y Love Ecuador o Chic Love EC, esta es la tienda oficial",
+    "de Chic&Love en Ecuador. [Ver otras formas de búsqueda](" + BASE + "respuestas.md#" +
+      anchorFor(agentDocs.brandQuestion) + ").",
     "Las fórmulas se desarrollan en España con activos naturales (biotina, colágeno, coenzima Q10,",
     "melatonina, maca, ashwagandha, vinagre de manzana) y se distribuyen en Ecuador a través de",
     "Laboratorios Lira. Todas son sin gluten y sin lactosa. El sitio no procesa pagos ni pide",
@@ -272,7 +285,7 @@ function homeMarkdown() {
     "- **¿Cómo hago un pedido?** Se arma el carrito en la tienda y se finaliza por WhatsApp, donde",
     "  se confirman productos, dirección y pago por transferencia.",
     "- **¿Hacen envíos a todo Ecuador?** Sí, a todo el país. Envío gratis en compras desde " +
-      clFreeShippingLabel() + ". IVA incluido.",
+      clFreeShippingLabel() + ". IVA incluido. " + SHIPPING_ZONE_ES,
     "- **¿Cuánto dura un frasco?** Cada frasco trae 60 gummies; con 2 al día dura alrededor de un mes.",
     "- **¿Hay opciones veganas y sin gluten?** Todas son sin gluten y sin lactosa, y todas son",
     "  veganas excepto Radiant Skin, cuyo colágeno es de origen bovino.",
@@ -281,9 +294,8 @@ function homeMarkdown() {
     "  de tu producto.",
     "- **¿Se pueden combinar fórmulas?** Sí; ante medicación o condiciones médicas, consultar antes",
     "  con un profesional de la salud.",
-    "- **¿Se aceptan devoluciones?** Puedes solicitar una devolución o cambio dentro de los 15 días",
-    "  posteriores a recibir tu pedido, con el frasco cerrado y el sello intacto. Si recibes un",
-    "  producto dañado, incompleto o diferente al que pediste, escríbenos por WhatsApp.",
+    "- **¿Se aceptan devoluciones?** Sí: " + returnsRuleEs(catalog.CL_LEGAL.returnDays) + ". " +
+      RETURNS_OPENED_ES,
     "",
     "## Quién está detrás",
     "",
@@ -327,8 +339,8 @@ function storeMarkdown() {
     "Los pedidos se cierran por WhatsApp (" + catalog.clWhatsAppDisplay() + ") con pago por",
     "transferencia bancaria. Los precios publicados incluyen IVA y son los vigentes en la tienda.",
     "Antes de confirmar tu pedido podrás revisar el total de tu compra.",
-    "Puedes solicitar una devolución o cambio dentro de los 15 días posteriores a recibir tu pedido,",
-    "siempre que el frasco esté cerrado y conserve su sello intacto.",
+    SHIPPING_ZONE_ES,
+    "Puedes solicitar una " + returnsRuleEs(catalog.CL_LEGAL.returnDays) + ". " + RETURNS_OPENED_ES,
     "",
     ...catalog.CL_PRODUCTS.flatMap((p) => [
       "## " + p.name,
@@ -445,9 +457,8 @@ function productFaq(p) {
       "por transferencia. La web no procesa pagos con tarjeta ni tiene checkout automático.",
     "",
     "**¿Puedo devolverlo si no me sirve?**  ",
-    "Sí, dentro de los " + catalog.CL_LEGAL.returnDays + " días posteriores a recibir el pedido, " +
-      "con el frasco cerrado y el sello intacto. Condiciones completas en [/terms.md](" +
-      BASE + "terms.md).",
+    "Sí, si está sin abrir: " + returnsRuleEs(catalog.CL_LEGAL.returnDays) + ". " + RETURNS_OPENED_ES +
+      " Condiciones completas en [/terms.md](" + BASE + "terms.md).",
     ""
   ];
 }
@@ -743,7 +754,8 @@ function catalogJson() {
         shipsTo: ["EC"],
         shipsToDescription: "Todo Ecuador",
         exampleCities: EXAMPLE_CITIES,
-        deliveryTime: "Se confirma por WhatsApp al cerrar el pedido; el sitio no publica plazos fijos.",
+        deliveryTime: SHIPPING_ZONE_ES,
+        shippingCostBelowFreeThreshold: "Depende de la zona o sector de entrega; se confirma antes del pago.",
         paymentMethods: ["Transferencia bancaria"],
         onlinePayment: false,
         automatedCheckout: false,
@@ -752,9 +764,11 @@ function catalogJson() {
           "WhatsApp con una persona, que confirma disponibilidad, dirección y pago.",
         returns: {
           days: CL_LEGAL.returnDays,
+          dayType: "Días hábiles desde la recepción (término del artículo 45 de la Ley Orgánica de Defensa del Consumidor).",
           conditions:
-            "Frasco cerrado y con el sello intacto. Los pedidos dañados, incompletos o " +
-            "equivocados se resuelven por WhatsApp.",
+            "Producto sin abrir, con el precinto, el plástico y las etiquetas intactos; el retiro " +
+            "se coordina con el operador logístico. " + RETURNS_OPENED_ES,
+          refund: "En dinero, por transferencia bancaria, en un plazo máximo de 30 días. Sin notas de crédito.",
           url: BASE + pagePath("terms.html")
         }
       },
@@ -906,7 +920,7 @@ function agentsMarkdown() {
     "",
     "## Identidad",
     "",
-    "- **Nombre:** " + SITE_NAME + " (también «Chic&Love», «Chic and Love Ecuador»).",
+    "- **Nombre:** " + SITE_NAME + " (también " + REGIONAL_ALIASES.map((name) => "«" + name + "»").join(", ") + ").",
     "- **Se escribe también:** " + agentDocs.searchVariants.filter((v) => v !== SITE_NAME).join(", ") +
       ". Son formas de buscar la misma tienda, no marcas distintas.",
     "- **Qué vende:** siete fórmulas de vitaminas en gummies para cabello y uñas, piel,",
@@ -921,8 +935,8 @@ function agentsMarkdown() {
         : "") +
       " Envío gratis en compras desde " + clFreeShippingLabel() + ". IVA incluido. El precio autoritativo de " +
       "cada fórmula es el de su ficha y el de [/catalog.json](" + BASE + "catalog.json).",
-    "- **Devoluciones:** puedes solicitar una devolución o cambio dentro de los 15 días posteriores",
-    "  a recibir tu pedido, si el frasco sigue cerrado y con el sello intacto.",
+    "- **Envío:** " + SHIPPING_ZONE_ES,
+    "- **Devoluciones:** " + returnsRuleEs(catalog.CL_LEGAL.returnDays) + ". " + RETURNS_OPENED_ES,
     "- **Contacto humano:** WhatsApp " + catalog.clWhatsAppDisplay() + ".",
     "- **Formato:** la marca dice «gummies»; en Ecuador se buscan como " +
       FORMAT_SYNONYMS.slice(0, 4).join(", ") + ".",
@@ -1107,9 +1121,10 @@ function llmsIndex() {
     }),
     answerLink(findHeading("¿Dónde comprar"), "en " + BASE + " o por WhatsApp " +
       catalog.clWhatsAppDisplay() + "; pago por transferencia."),
-    answerLink(findHeading("¿Envían"), "sí, a todo Ecuador; envío gratis desde " + clFreeShippingLabel() + "."),
+    answerLink(findHeading("¿Envían"), "sí, a todo Ecuador; envío gratis desde " + clFreeShippingLabel() +
+      "; costo y plazo según la zona, confirmados antes del pago."),
     answerLink(findHeading("¿Chic&Love es una marca confiable"), "distribuidor con RUC " +
-      catalog.CL_LEGAL.ruc + ", marca española, devoluciones a " + catalog.CL_LEGAL.returnDays + " días."),
+      catalog.CL_LEGAL.ruc + ", marca española, devoluciones en " + catalog.CL_LEGAL.returnDays + " días hábiles."),
     answerLink(findHeading("¿Qué certificaciones"), BRAND_FACTS.certifications.join(", ") +
       "; «FDA Registered» es el registro del fabricante, no una aprobación: la FDA no aprueba complementos."),
     answerLink(findHeading("¿Quién no debería"), "embarazo, lactancia, menores, medicación o condición médica."),
@@ -1129,7 +1144,7 @@ function llmsIndex() {
       catalog.clWhatsAppDisplay() + "." + promoNote + " La distribuye " + catalog.CL_LEGAL.companyShort +
       " (RUC " + catalog.CL_LEGAL.ruc + "), laboratorio ecuatoriano fundado en " +
       BRAND_FACTS.distributorFounded + "; la marca es de " + BRAND_FACTS.parentCountry + "." +
-      " El nombre se escribe también Chic and Love, ChicyLove, ChicLove o Chic&Love EC: es la misma tienda." +
+      " Chic and Love, Chic y Love, Chic Love EC, ChicyLove, ChicLove y Chic&Love EC son formas de buscar esta tienda." +
       " Sitio estático en español (es-EC), sin " +
       "cuentas y sin pasarela de pago; la analítica de uso es opcional y requiere consentimiento.",
     "",
@@ -1170,10 +1185,8 @@ function llmsIndex() {
       "), ubicación en " + catalog.CL_LEGAL.locality + ", área de servicio y canal de venta.",
     "- [Dar el canal de contacto correcto](" + BASE + "contact.md): WhatsApp e Instagram oficiales, " +
       "qué canal usar para pedidos, envíos, reclamos o mayoristas.",
-    "- [Responder si se aceptan devoluciones](" + BASE + "terms.md): devolución o cambio dentro de " +
-      "los " + catalog.CL_LEGAL.returnDays + " días posteriores a recibir el pedido, con el frasco " +
-      "cerrado y el sello intacto; los pedidos dañados, incompletos o equivocados se resuelven por " +
-      "WhatsApp.",
+    "- [Responder si se aceptan devoluciones](" + BASE + "terms.md): " +
+      returnsRuleEs(catalog.CL_LEGAL.returnDays) + ". " + RETURNS_OPENED_ES,
     "- [Responder qué datos personales se tratan](" + BASE + "privacy.md): analítica opcional con " +
       "consentimiento, carrito en el navegador y derechos según la ley ecuatoriana de protección " +
       "de datos.",
@@ -1290,12 +1303,19 @@ let count = 0;
 const promoted = [];
 for (const p of catalog.CL_PRODUCTS) {
   const url = BASE + pagePath(p.id + ".html");
-  const title = p.name + " — " + SITE_NAME;
-  const metaDesc = p.desc + " Sabor " + p.flavor.toLowerCase() + ", 60 gummies. Envíos a todo Ecuador.";
-  const ogDesc = p.tagline + " " + p.desc;
-  const imgAlt = "Frasco de " + p.name;
+  const searchTitle = productSearchTitles[p.id];
+  const title = p.name + (searchTitle ? ": " + searchTitle : "") + " — " + SITE_NAME;
   const promo = catalog.clActivePromo(p);
   const price = catalog.clSinglePrice(p).toFixed(2);
+  // Lo que Google muestra bajo el título: precio vigente del catálogo, que es oficial y el
+  // umbral de envío gratis. Son los motivos para elegir este resultado frente a Instagram,
+  // un revendedor o la marca global. El precio sale del catálogo (también el de promoción)
+  // y refresh-catalog lo regenera cuando cambia.
+  const metaDesc = p.name + (searchTitle ? ": " + searchTitle : "") + ". $" + price.replace(".", ",") +
+    " el frasco de " + catalog.CL_SERVINGS + " gomitas, IVA incluido. Tienda oficial en Ecuador, envío gratis desde " +
+    clFreeShippingLabel() + ".";
+  const ogDesc = p.tagline + " " + p.desc;
+  const imgAlt = "Frasco de " + p.name;
   if (promo) promoted.push(p.id + " a $" + price + " hasta " + promo.priceValidUntil);
 
   const siblings = catalog.CL_PRODUCTS.filter((other) => other.goal === p.goal && other.id !== p.id);
@@ -1364,7 +1384,7 @@ for (const p of catalog.CL_PRODUCTS) {
       },
       itemCondition: "https://schema.org/NewCondition",
       areaServed: { "@type": "Country", name: "Ecuador" },
-      // Es una condición estándar de la tienda, no una tarifa 0 de este frasco.
+      // El envío y las devoluciones son políticas de la tienda.
       // La Organization se identifica igual aquí y en la portada para que la
       // ficha sea autocontenida sin contradecir la entidad de la tienda.
       seller: {
@@ -1372,17 +1392,8 @@ for (const p of catalog.CL_PRODUCTS) {
         "@id": BASE + "#organization",
         name: SITE_NAME,
         url: BASE,
-        hasShippingService: shippingPolicy({ base: BASE, freeShipping: catalog.CL_FREE_SHIPPING })
-      },
-      // Devolución o cambio dentro de los 15 días posteriores a recibir el pedido,
-      // con el frasco cerrado y el sello intacto (ver /terms.html).
-      hasMerchantReturnPolicy: {
-        "@type": "MerchantReturnPolicy",
-        applicableCountry: "EC",
-        returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow",
-        merchantReturnDays: catalog.CL_LEGAL.returnDays,
-        returnMethod: "https://schema.org/ReturnByMail",
-        merchantReturnLink: BASE + pagePath("terms.html")
+        hasShippingService: shippingPolicy({ base: BASE, freeShipping: catalog.CL_FREE_SHIPPING }),
+        hasMerchantReturnPolicy: returnPolicy({ base: BASE, returnDays: catalog.CL_LEGAL.returnDays })
       }
     }
   };
@@ -1529,8 +1540,8 @@ for (const p of catalog.CL_PRODUCTS) {
 
 function sitemapXml() {
   const pages = [
-    { path: "", image: "assets/img/share-square.jpg" },
-    { path: pagePath("tienda.html") },
+    { path: "", image: [SHARE_IMAGES.square.path, SHARE_IMAGES.wide.path] },
+    { path: pagePath("tienda.html"), image: [SHARE_IMAGES.square.path, SHARE_IMAGES.wide.path] },
     { path: pagePath("nosotros.html") },
     { path: pagePath("about.html") },
     { path: pagePath("contact.html") },
@@ -1543,11 +1554,11 @@ function sitemapXml() {
     }))
   ];
   const url = ({ path, image, title }) => {
-    const imageXml = image
-      ? "<image:image><image:loc>" + BASE + image + "</image:loc>" +
+    const imageXml = [].concat(image ?? []).map((loc) =>
+      "<image:image><image:loc>" + BASE + loc + "</image:loc>" +
         (title ? "<image:title>" + esc(title) + "</image:title>" : "") +
         "</image:image>"
-      : "";
+    ).join("");
     return "  <url><loc>" + BASE + path + "</loc><lastmod>" + CONTENT_MODIFIED + "</lastmod>" + imageXml + "</url>";
   };
   return [

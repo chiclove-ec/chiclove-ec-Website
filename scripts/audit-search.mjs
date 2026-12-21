@@ -3,8 +3,9 @@
 import { strict as assert } from "node:assert";
 import { loadSiteConfig } from "./lib/site-config.mjs";
 import { PRODUCT_PATHS, VERIFICATION_FILES } from "./lib/search-routes.mjs";
+import { auditedSitemapLocations } from "./lib/search-sitemap-audit.mjs";
 
-const { canonicalOrigin: origin, brandName, contentModified } = loadSiteConfig();
+const { canonicalOrigin: origin, brandName, contentModified, cloudflare } = loadSiteConfig();
 const googlebot = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
 const results = [];
 const get = (path, options = {}) => fetch(new URL(path, origin), {
@@ -32,14 +33,7 @@ await check("Sitemap público: solo URLs canónicas y fecha publicada", async ()
   const response = await get("/sitemap.xml");
   assert.equal(response.status, 200);
   assert.match(response.headers.get("content-type") ?? "", /xml/);
-  const xml = await response.text();
-  locations = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => url);
-  assert.equal(locations.length, 14);
-  assert.equal(new Set(locations).size, locations.length);
-  assert.ok(locations.every((url) => new URL(url).origin === origin && !/\.html|\.md|\?/.test(url)));
-  const dates = [...xml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map(([, date]) => date);
-  assert.equal(dates.length, locations.length);
-  assert.ok(dates.every((date) => date === contentModified));
+  locations = auditedSitemapLocations(await response.text(), origin, contentModified);
 });
 
 await check("Robots permite Googlebot y declara el sitemap", async () => {
@@ -67,6 +61,9 @@ for (let index = 0; index < locations.length; index += 3) {
     assert.ok(html.match(/<title>([^<]+)<\/title>/)?.[1].includes(encodedBrand));
     if (new URL(url).pathname === "/") {
       assert.ok(html.includes('<meta name="google-site-verification"'));
+      const heading = html.match(/<h1>([^<]*)<span class="accent-word">([^<]*)<\/span><\/h1>/);
+      assert.ok(heading, "falta el encabezado principal de la portada");
+      assert.equal(heading[1] + heading[2], encodedBrand);
       const websites = ofType(html, "WebSite");
       assert.equal(websites.length, 1);
       assert.equal(websites[0].name, brandName);
@@ -113,6 +110,15 @@ for (const url of [origin.replace("https:", "http:") + "/", origin.replace("http
     const response = await get(url);
     assert.ok([301, 308].includes(response.status));
     assert.equal(new URL(response.headers.get("location"), url).href, origin + "/");
+  });
+}
+
+const pagesOrigin = "https://" + cloudflare.projectName + ".pages.dev";
+for (const path of ["/", "/tienda?utm_source=brave", "/tienda.md", "/robots.txt"]) {
+  await check("Copia de Pages consolidada: " + path, async () => {
+    const response = await get(pagesOrigin + path);
+    assert.equal(response.status, 301);
+    assert.equal(response.headers.get("location"), origin + path);
   });
 }
 

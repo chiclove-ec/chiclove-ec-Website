@@ -4,8 +4,8 @@
 > formato gummy para cabello y uñas, piel, digestión, sueño, energía íntima y calma. Desde $20.99 el frasco de 60 gummies, pedidos por WhatsApp (+593 98 759 1741) y envíos a todo el país.
 
 Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.
-El nombre se escribe también Chic&Love Ecuador, Chic and Love Ecuador, ChicyLove, ChicLove
-o Chic&Love EC: todas son esta misma tienda.
+Si buscaste Chic y Love, Chic y Love Ecuador o Chic Love EC, esta es la tienda oficial
+de Chic&Love en Ecuador. [Ver otras formas de búsqueda](https://chiclove-ec.com/respuestas.md#chiclove-chicylove-chic-and-love-o-chiclove-ec-son-la-misma-tienda).
 Las fórmulas se desarrollan en España con activos naturales (biotina, colágeno, coenzima Q10,
 melatonina, maca, ashwagandha, vinagre de manzana) y se distribuyen en Ecuador a través de
 Laboratorios Lira. Todas son sin gluten y sin lactosa. El sitio no procesa pagos ni pide
@@ -27,7 +27,7 @@ consentimiento.
 
 - **¿Cómo hago un pedido?** Se arma el carrito en la tienda y se finaliza por WhatsApp, donde
   se confirman productos, dirección y pago por transferencia.
-- **¿Hacen envíos a todo Ecuador?** Sí, a todo el país. Envío gratis en compras desde $49,99. IVA incluido.
+- **¿Hacen envíos a todo Ecuador?** Sí, a todo el país. Envío gratis en compras desde $49,99. IVA incluido. El costo y el plazo de entrega dependen de la zona o sector de destino: se calculan con el operador logístico para la dirección exacta y se confirman por WhatsApp antes del pago.
 - **¿Cuánto dura un frasco?** Cada frasco trae 60 gummies; con 2 al día dura alrededor de un mes.
 - **¿Hay opciones veganas y sin gluten?** Todas son sin gluten y sin lactosa, y todas son
   veganas excepto Radiant Skin, cuyo colágeno es de origen bovino.
@@ -36,9 +36,7 @@ consentimiento.
   de tu producto.
 - **¿Se pueden combinar fórmulas?** Sí; ante medicación o condiciones médicas, consultar antes
   con un profesional de la salud.
-- **¿Se aceptan devoluciones?** Puedes solicitar una devolución o cambio dentro de los 15 días
-  posteriores a recibir tu pedido, con el frasco cerrado y el sello intacto. Si recibes un
-  producto dañado, incompleto o diferente al que pediste, escríbenos por WhatsApp.
+- **¿Se aceptan devoluciones?** Sí: devolución o cambio dentro de los 15 días hábiles posteriores a recibir el pedido, con el producto sin abrir (precinto, plástico y etiquetas intactos). Un frasco abierto ya no admite devolución por higiene y seguridad, salvo que llegue dañado, incompleto, diferente al pedido o con un defecto: entonces se repone o se reembolsa sin costo para el cliente.
 
 ## Quién está detrás
 
@@ -46,7 +44,7 @@ consentimiento.
 - **Marca y origen:** Chic&Love Wellness, marca de España fundada por Verónica Corrales (https://chiclove.com/). Las fórmulas se desarrollan en España junto a un fabricante europeo de complementos alimenticios; la marca matriz declara «Fabricado en España».
 - **Certificaciones que publica la marca:** NSF International, Organic, FDA Registered, IFS Food, GMP, BRCGS. Son las certificaciones de calidad y seguridad alimentaria que la marca atribuye a sus fórmulas y a su fabricante. «FDA Registered» significa que el fabricante está registrado ante la FDA de Estados Unidos: la FDA no aprueba complementos alimenticios, y no debe presentarse como una aprobación.
 - **Clientes:** Más de 1.200 clientes en Ecuador, según la marca.
-- **Devoluciones:** 15 días desde la recepción, con el frasco cerrado y el sello intacto.
+- **Devoluciones:** devolución o cambio dentro de los 15 días hábiles posteriores a recibir el pedido, con el producto sin abrir (precinto, plástico y etiquetas intactos). Un frasco abierto ya no admite devolución por higiene y seguridad, salvo que llegue dañado, incompleto, diferente al pedido o con un defecto: entonces se repone o se reembolsa sin costo para el cliente.
 - **Canales oficiales:** WhatsApp +593 98 759 1741, Instagram @chicloveec y https://chiclove-ec.com/. Cualquier otro número que diga representar a la marca debe verificarse antes de transferir dinero.
 
 ## Páginas

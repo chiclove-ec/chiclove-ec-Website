@@ -10,7 +10,10 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 
 import { loadCatalog, projectRoot as root } from "./lib/catalog.mjs";
-import { loadSiteConfig, pagePath } from "./lib/site-config.mjs";
+import { returnPolicy } from "./lib/return-policy.mjs";
+import { REGIONAL_ALIASES, loadSiteConfig, pagePath } from "./lib/site-config.mjs";
+import { collectionPageImages, SHARE_IMAGES } from "./lib/share-image.mjs";
+import { fillContactLinks } from "./lib/contact-links.mjs";
 import { shippingPolicy } from "./lib/shipping-policy.mjs";
 
 // El dominio sale de site.config.json; el build lo reescribe si se publica en otro.
@@ -18,10 +21,12 @@ const siteConfig = loadSiteConfig();
 const BASE = siteConfig.base;
 const SITE_NAME = siteConfig.brandName;
 const SITE_NAME_HTML = SITE_NAME.replaceAll("&", "&amp;");
-const REGIONAL_ALIASES = ["Chic & Love Ecuador", "Chic and Love Ecuador"];
 const CONTENT_MODIFIED = siteConfig.contentModified;
 const catalog = loadCatalog();
 const { clSinglePrice, clFreeShippingLabel } = catalog;
+// Los perfiles oficiales que enlazan de vuelta a este sitio: así Google une la web, el
+// Instagram y el Facebook en una sola entidad de marca.
+const BRAND_PROFILES = ["https://www.instagram.com/" + catalog.CL_INSTAGRAM, catalog.CL_FACEBOOK];
 
 const HTML_ENTITIES = Object.freeze({ amp: "&", quot: '"', lt: "<", gt: ">" });
 function plainText(html) {
@@ -50,6 +55,26 @@ function plainText(html) {
   return text.replace(/\s+/g, " ").trim();
 }
 
+// El número de WhatsApp y el usuario de Instagram que main.js escribe en los elementos
+// marcados se dejan también escritos en el HTML: quien lee sin JavaScript (rastreadores,
+// agentes, lectores con scripts bloqueados) no debe encontrar «escríbenos al  o …».
+// Siempre salen del catálogo, así que nunca contradicen lo que pinta el navegador.
+// Lo mismo con los enlaces: fillContactLinks les escribe href, target, rel y aria-label.
+const CONTACT_PLACEHOLDERS = Object.freeze({
+  "data-whatsapp-number": catalog.clWhatsAppDisplay(),
+  "data-instagram-handle": "@" + catalog.CL_INSTAGRAM,
+  "data-whatsapp-label": "WhatsApp: " + catalog.clWhatsAppDisplay(),
+  "data-instagram-label": "Instagram: @" + catalog.CL_INSTAGRAM
+});
+function fillContactPlaceholders(html) {
+  let result = html;
+  for (const [attribute, value] of Object.entries(CONTACT_PLACEHOLDERS)) {
+    const element = new RegExp("(<([a-z]+)\\b[^>]*\\s" + attribute + "(?=[\\s>=])[^>]*>)[^<]*(</\\2>)", "g");
+    result = result.replace(element, (_, open, tag, close) => open + value + close);
+  }
+  return fillContactLinks(result, catalog);
+}
+
 // Reemplaza el bloque ld+json cuyo @type coincide, o lo inserta antes del favicon.
 function upsertJsonLd(html, type, data) {
   const block = '<script type="application/ld+json">' + JSON.stringify(data) + "</script>";
@@ -64,7 +89,14 @@ function upsertJsonLd(html, type, data) {
 /* ---------- FAQPage: se lee el FAQ visible de la portada ---------- */
 
 const indexPath = resolve(root, "index.html");
-let indexHtml = readFileSync(indexPath, "utf8");
+let indexHtml = fillContactPlaceholders(readFileSync(indexPath, "utf8"));
+
+// Las respuestas del FAQ pueden llevar el umbral de envío gratis en un span que main.js
+// reescribe; aquí se deja con el valor del catálogo para que el FAQPage diga lo mismo.
+indexHtml = indexHtml.replace(
+  /(<span data-free-shipping-short>)[^<]*(<\/span>)/g,
+  (_, open, close) => open + "Envío gratis en compras desde " + clFreeShippingLabel() + ". IVA incluido." + close
+);
 
 const questions = [
   ...indexHtml.matchAll(
@@ -72,16 +104,13 @@ const questions = [
   )
 ].map(([, question, attrs, answer]) => {
   let text = plainText(answer);
-  // main.js completa estas dos respuestas desde el catálogo; aquí se dejan resueltas.
+  // main.js completa esta respuesta desde el catálogo; aquí se deja resuelta. El WhatsApp
+  // y el Instagram ya vienen escritos por fillContactPlaceholders.
   if (attrs.includes("data-free-shipping-faq")) {
     text =
       "Sí, enviamos a todo el país. Envío gratis en compras desde " +
       clFreeShippingLabel() +
       ". IVA incluido.";
-  } else if (text.includes("escríbenos al o por Instagram a")) {
-    text = text
-      .replace("escríbenos al o", "escríbenos al " + catalog.clWhatsAppDisplay() + " o")
-      .replace("por Instagram a .", "por Instagram a @" + catalog.CL_INSTAGRAM + ".");
   }
   return {
     "@type": "Question",
@@ -91,6 +120,13 @@ const questions = [
 });
 
 if (questions.length === 0) throw new Error("No se encontró el FAQ de la portada");
+
+// La descripción de la portada anuncia el umbral de envío gratis: se resuelve desde el
+// catálogo para que nunca prometa un importe distinto del que aplica la tienda.
+indexHtml = indexHtml.replace(
+  /(<meta name="description" content="[^"]*gratis desde )\$\d+(?:[.,]\d+)?/,
+  (_, head) => head + clFreeShippingLabel()
+);
 
 indexHtml = upsertJsonLd(indexHtml, "FAQPage", {
   "@context": "https://schema.org",
@@ -134,11 +170,15 @@ const organization = graph["@graph"].find((node) => [].concat(node["@type"]).inc
 const website = graph["@graph"].find((node) => node["@type"] === "WebSite");
 if (!organization || !website) throw new Error("El grafo de la portada no declara Organization y WebSite");
 organization.name = SITE_NAME;
-organization.alternateName = ["Chic&Love", "Chic & Love", "Chic and Love Ecuador"];
-organization.image = BASE + "assets/img/share-square.jpg";
-// Una sola identidad ecuatoriana; no proponer el nombre de la tienda española.
-website.alternateName = REGIONAL_ALIASES;
+// Una sola identidad ecuatoriana; no proponer el nombre de la tienda española. «Chic&Love» y
+// «Chic & Love» a secas son el nombre que Google ya da a chiclove.com: declararlos aquí funde
+// esta tienda con la marca global, cuya web es otra, y Google responde mostrando el dominio.
+organization.alternateName = [...REGIONAL_ALIASES];
+organization.image = BASE + SHARE_IMAGES.square.path;
+organization.sameAs = BRAND_PROFILES;
+website.alternateName = [...REGIONAL_ALIASES];
 organization.hasShippingService = shippingPolicy({ base: BASE, freeShipping: catalog.CL_FREE_SHIPPING });
+organization.hasMerchantReturnPolicy = returnPolicy({ base: BASE, returnDays: catalog.CL_LEGAL.returnDays });
 organization.hasOfferCatalog = {
   "@type": "OfferCatalog",
   name: "Colección " + SITE_NAME,
@@ -248,6 +288,7 @@ const storeHtml = upsertJsonLd(readFileSync(storePath, "utf8"), "CollectionPage"
   isPartOf: { "@id": BASE + "#website" },
   about: { "@id": BASE + "#organization" },
   publisher: { "@id": BASE + "#organization" },
+  ...collectionPageImages(BASE, BASE + pagePath("tienda.html")),
   mainEntity: {
     "@type": "ItemList",
     name: "Colección Chic&Love",
@@ -276,7 +317,9 @@ for (const [file, page] of Object.entries(editorialPages)) {
     isPartOf: { "@id": BASE + "#website" },
     about: { "@id": BASE + "#organization" },
     publisher: { "@id": BASE + "#organization" },
-    ...(file === "index.html" ? { mainEntity: { "@id": BASE + "#products" } } : {})
+    ...(file === "index.html"
+      ? { ...collectionPageImages(BASE, BASE), mainEntity: { "@id": BASE + "#products" } }
+      : {})
   }));
 }
 
@@ -299,6 +342,9 @@ function normalizeOrganizations(value) {
     delete value.currenciesAccepted;
     delete value.priceRange;
     delete value.dateModified;
+    // También la Organization anidada (about.html la publica como mainEntity).
+    if (value.alternateName) value.alternateName = [...REGIONAL_ALIASES];
+    if (value.sameAs) value.sameAs = BRAND_PROFILES;
   }
   for (const child of Object.values(value)) normalizeOrganizations(child);
 }
@@ -313,12 +359,7 @@ for (const file of allIndexablePages) {
     const nodes = data["@graph"] ?? [data];
     for (const node of nodes) {
       const types = [].concat(node["@type"]);
-      if (types.includes("Organization")) {
-        node.name = SITE_NAME;
-        if (node.alternateName) {
-          node.alternateName = ["Chic&Love", "Chic & Love", "Chic and Love Ecuador"];
-        }
-      }
+      if (types.includes("Organization")) node.name = SITE_NAME;
       if (types.includes("WebSite")) node.name = SITE_NAME;
       if (types.some((type) => ["WebPage", "AboutPage", "ContactPage", "CollectionPage"].includes(type)) && typeof node.name === "string") {
         node.name = node.name.replaceAll("Chic & Love Ecuador", SITE_NAME).replaceAll("Chic&Love Ecuador", SITE_NAME);
@@ -346,7 +387,7 @@ for (const file of allIndexablePages) {
   });
   const [head, body] = rewritten.split(/(?=<\/head>)/i);
   writeFileSync(path, head.replaceAll("Chic &amp; Love Ecuador", SITE_NAME_HTML)
-    .replaceAll("Chic&amp;Love Ecuador", SITE_NAME_HTML) + body);
+    .replaceAll("Chic&amp;Love Ecuador", SITE_NAME_HTML) + fillContactPlaceholders(body));
 }
 
 console.log(
