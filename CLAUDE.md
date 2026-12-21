@@ -223,7 +223,7 @@ Reglas de redacción de esa capa, vigiladas por `tests/agent-knowledge.test.mjs`
   nombre del sitio entre `name` y `alternateName`, y `tests/brand-seo.test.mjs` impide ahí
   alias como «Chic&Love EC» y que cualquier texto llame a la tienda «Chic&Love» a secas,
   que es el nombre que Google da a chiclove.com. No cambies la grafía para «forzar» a
-  Google: cada cambio reinicia su evaluación. «ChicyLove», «Chic and
+  Google: no hay prueba de que ayude y dejaría de coincidir con los perfiles externos. «ChicyLove», «Chic and
   Love», «ChicLove EC»… van en `BRAND_SEARCH_VARIANTS` y solo en los archivos para
   máquinas, explicadas como «es la misma tienda». Nunca en el HTML: una lista oculta de
   variantes es *keyword stuffing*.
