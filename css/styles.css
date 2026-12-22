@@ -4034,6 +4034,9 @@ html.story-ready .manifesto-copy { transform: translate3d(0, calc((1 - var(--me,
 .fs-scene.is-active .fs-orbit li:nth-child(3) { transition-delay: 0.65s, 0s; }
 .fs-scene.is-active .fs-orbit li:nth-child(4) { transition-delay: 0.75s, 0s; }
 @media (max-width: 1024px) {
+  .fs-orbit li { padding: 6px 11px; font-size: 11px; }
+}
+@media (max-width: 900px) {
   .fs-word { top: 0; bottom: auto; font-size: 27vw; }
   .fs-orbit li { padding: 6px 11px; font-size: 11px; }
   .fs-orbit li:nth-child(n+3) { display: none; }
@@ -4125,3 +4128,67 @@ html.story-ready .manifesto-copy { transform: translate3d(0, calc((1 - var(--me,
   .fs-word { right: 0; font-size: min(19vw, 170px); text-align: center; transform: translate3d(calc((0.5 - var(--lp, 0.5)) * 36px), 0, 0); }
 }
 @media (prefers-reduced-motion: reduce) { .fs-word { transform: none; } }
+
+/* --fs-bg y --fs-tint están registradas sin herencia: el pseudo-elemento las pide a mano o
+   todas las escenas se quedan con el color inicial. */
+.fs-pin::before { --fs-bg: inherit; --fs-tint: inherit; }
+
+/* Con «reducir movimiento» el manifiesto es solo el texto, sin la corona (quieta lo pisaba)
+   ni la pantalla entera de aire, y cada fórmula de la lista conserva su frasco. */
+@media (prefers-reduced-motion: reduce) {
+  .manifesto-float { display: none; }
+  html.story-ready .manifesto-pin { min-height: 0; padding: 96px 0; }
+  html.story-ready .manifesto-copy { padding-top: 0; }
+}
+.formula-story.is-static .fs-scene { grid-template-rows: auto auto; }
+.formula-story.is-static .fs-visual { height: min(380px, 60vh); }
+.formula-story.is-static .fs-bottle { position: relative; height: 100%; transform: none; }
+.formula-story.is-static .fs-orb { transform: none; }
+@media (min-width: 901px) { .formula-story.is-static .fs-scene { grid-template-rows: auto; } }
+
+/* La foto no aporta altura propia: su proporción intrínseca estiraba las tarjetas del
+   carrusel y dejaba un hueco entre el nombre y el precio. */
+.page-store .pcard-img, .page-product .pcard-img { position: relative; flex: none; }
+.page-store .pcard-img img, .page-product .pcard-img img { position: absolute; inset: 0; }
+
+/* Sin movimiento no hay recorrido: el manifiesto mide lo que su texto, y la píldora fija de
+   «Desliza», que nadie apagaría, no sale. */
+@media (prefers-reduced-motion: reduce) {
+  html.story-ready .manifesto { height: auto; }
+  .hero > .scroll-cue { display: none; }
+}
+
+/* La palabra de fondo cabe entera: a 19vw, «Digestión» se salía por el borde derecho. */
+@media (min-width: 901px) { .fs-word { font-size: clamp(110px, 13.5vw, 210px); } }
+
+/* En pantallas bajas el frasco se ajusta al alto de la escena en vez de salirse por abajo. */
+@media (min-width: 901px) {
+  .formula-story:not(.is-static) .fs-visual { min-height: 0; grid-template-rows: minmax(0, 1fr); }
+  .formula-story:not(.is-static) .fs-bottle { max-height: 100%; min-height: 0; }
+}
+
+/* Detalles de pantallas estrechas y bajas. */
+.nowrap, .variant-opt .save, .as-head .fs-counter { white-space: nowrap; }
+.as-head .fs-counter { flex: none; }
+@media (max-width: 900px) and (max-height: 660px) {
+  .as-pin { grid-template-rows: auto minmax(0, 0.7fr) minmax(0, 1fr) auto; row-gap: 14px; padding-bottom: 88px; }
+  .as-stage { --as-r: min(26vw, 10vh); margin-top: 14px; }
+  .as-bottle { max-height: 16vh; }
+  .as-name { margin-top: 4px; font-size: 26px; }
+  .as-what { margin-top: 6px; font-size: 13px; line-height: 1.4; }
+  .as-source { margin-top: 6px; font-size: 11.5px; }
+  .as-note { font-size: 9px; line-height: 1.4; }
+}
+@media (min-width: 601px) and (max-width: 900px) {
+  .fs-orbit li:nth-child(1) { left: calc(50% - 270px); }
+  .fs-orbit li:nth-child(2) { right: calc(50% - 270px); }
+}
+@media (max-width: 720px) {
+  .page-store .products-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; width: calc(50% - 6px); justify-self: center; }
+}
+
+/* En el teléfono, el encuadre de Comunidad entra casi a todo el ancho: recortado un 26 % por
+   lado quedaba una tira vertical con las caras partidas. */
+@media (max-width: 720px) {
+  .cinema-frame { clip-path: inset(calc((1 - var(--cin, 1)) * 12%) calc((1 - var(--cin, 1)) * 7%) round max(calc((1 - var(--cin, 1)) * 32px), var(--cin-r, 0px))); }
+}
