@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { auditedSitemapLocations } from "../scripts/lib/search-sitemap-audit.mjs";
 import { loadSiteConfig } from "../scripts/lib/site-config.mjs";
-import { PRODUCT_PATHS } from "../scripts/lib/search-routes.mjs";
+import { GUIDE_PATHS, PRODUCT_PATHS } from "../scripts/lib/search-routes.mjs";
 
 const { canonicalOrigin: origin, contentModified } = loadSiteConfig();
 const xml = readFileSync(new URL("../sitemap.xml", import.meta.url), "utf8");
@@ -12,7 +12,7 @@ const product = origin + PRODUCT_PATHS["anti-stress"];
 
 test("el sitemap generado contiene todas las fichas, sin confundir imágenes con páginas", () => {
   const locations = audit(xml);
-  assert.equal(locations.length, Object.keys(PRODUCT_PATHS).length + 7);
+  assert.equal(locations.length, Object.keys(PRODUCT_PATHS).length + GUIDE_PATHS.length + 7);
   assert.ok(locations.every((url) => !url.includes("/assets/")));
 });
 
