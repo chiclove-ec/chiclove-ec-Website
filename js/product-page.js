@@ -45,6 +45,8 @@
   document.getElementById("pd-crumb").textContent = product.name;
   document.getElementById("pd-goal").textContent = product.goalLabel;
   document.getElementById("pd-name").textContent = product.name;
+  var pdKeyword = document.getElementById("pd-kw");
+  if (pdKeyword && !staticProductId) pdKeyword.textContent = "";
   document.getElementById("pd-tagline").textContent = product.tagline;
   document.getElementById("pd-desc").textContent = product.desc;
   document.getElementById("pd-flavor").textContent = "Sabor " + product.flavor.toLowerCase();
