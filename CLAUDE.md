@@ -92,6 +92,15 @@ deduzcas ni prometas una fecha de llegada.
    horizontal (`scrollWidth - clientWidth === 0`). La guía canónica exhaustiva está en
    [`docs/estandares-de-diseno-y-desarrollo.md`](docs/estandares-de-diseno-y-desarrollo.md).
 
+## Guías para buscadores
+
+`/guias` y las páginas por activo (`/melatonina-en-gomitas`, etc.) salen de
+`scripts/lib/guides.mjs` con `npm run gen`; no edites su HTML. Son contenido de salud:
+cada afirmación lleva su fuente abierta y comprobada, se dice lo que **no** está
+demostrado y nunca se promete alivio ni curación (art. 46 de la normativa ARCSA de
+suplementos). Los precios salen del catálogo. Una guía nueva se añade también en
+`MARKDOWN_TWINS` y en `publicFiles`; `tests/guides.test.mjs` lo vigila.
+
 ## Estándares de diseño y estética para agentes
 
 Antes de proponer o tocar cualquier archivo de la interfaz, el agente debe verificar que cumple la

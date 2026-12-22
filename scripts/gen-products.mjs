@@ -18,6 +18,8 @@ import { resolve } from "node:path";
 import { loadCatalog, projectRoot as root } from "./lib/catalog.mjs";
 import { anchorFor, createAgentDocs, spanishDate } from "./lib/agent-docs.mjs";
 import { AGENT_CONTENT_REVIEWED, BRAND_FACTS, CATEGORY_QUERIES, EXAMPLE_CITIES, FORMAT_SYNONYMS, PRODUCT_NOTES, ROUTINES, ACTIVE_CAUTIONS } from "./lib/agent-knowledge.mjs";
+import { createGuidePages } from "./lib/guide-pages.mjs";
+import { GUIDES, GUIDES_HUB, guideForProduct } from "./lib/guides.mjs";
 import { renderProductGrid } from "./lib/product-card.mjs";
 import { RETURNS_OPENED_ES, SHIPPING_ZONE_ES, returnPolicy, returnsRuleEs } from "./lib/return-policy.mjs";
 import { REGIONAL_ALIASES, loadSiteConfig, pagePath } from "./lib/site-config.mjs";
@@ -43,14 +45,17 @@ function availabilityText(p) {
 const schemaAvailability = (p) => "https://schema.org/" + (catalog.clInStock(p) ? "InStock" : "OutOfStock");
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-const productSearchTitles = {
-  "hair-nails-forte": "gomitas de biotina para cabello y uñas",
-  "radiant-skin": "gomitas de colágeno para la piel",
-  "vinagre-de-manzana": "gomitas con jengibre",
-  "sleep-vitamins": "gomitas de melatonina con vitamina B6",
-  "sexual-booster-women": "gomitas de maca y damiana para mujeres",
-  "sexual-booster-men": "gomitas de maca y fenogreco para hombres",
-  "anti-stress": "gomitas de ashwagandha y melisa"
+/* La palabra con la que se busca cada fórmula va PRIMERO en el <title> y en el H1: Google
+   corta los títulos largos y lo primero es lo único que se lee siempre. `lead` es esa
+   frase; `name` añade el nombre de la fórmula cuando no la repite ya. */
+const productSearch = {
+  "hair-nails-forte": { lead: "Gomitas de biotina para cabello y uñas", name: "Hair & Nails Forte" },
+  "radiant-skin": { lead: "Gomitas de colágeno para la piel", name: "Radiant Skin" },
+  "vinagre-de-manzana": { lead: "Gomitas de vinagre de manzana con jengibre" },
+  "sleep-vitamins": { lead: "Gomitas de melatonina con vitamina B6", name: "Sleep Vitamins" },
+  "sexual-booster-women": { lead: "Gomitas de maca y damiana para mujeres" },
+  "sexual-booster-men": { lead: "Gomitas de maca y fenogreco para hombres" },
+  "anti-stress": { lead: "Gomitas de ashwagandha y melisa", name: "Anti-Stress" }
 };
 
 const catalog = loadCatalog();
@@ -480,6 +485,53 @@ function productFaq(p) {
       " Condiciones completas en [/terms.md](" + BASE + "terms.md).",
     ""
   ];
+}
+
+/* Las mismas preguntas, visibles en la ficha HTML. Es el texto que responde a las búsquedas
+   largas («cómo se toman las gomitas de melatonina», «cuánto cuestan en Ecuador») y sale
+   del catálogo: sin precios escritos a mano y sin afirmaciones que la marca no publique. */
+function productFaqMarkup(p) {
+  const notes = PRODUCT_NOTES[p.id];
+  const guide = guideForProduct(p.id);
+  const vegan = p.badges.includes("Vegano");
+  const lead = productSearch[p.id].lead.replace(/^Gomitas/, "las gomitas");
+  const items = [
+    ["¿Para quién son " + lead + "?", [esc(notes.idealFor), esc(notes.standout)]],
+    ["¿Cómo se toman?", [
+      esc(p.dose) + " Cada frasco trae " + catalog.CL_SERVINGS + " gomitas de sabor " +
+        esc(p.flavor.toLowerCase()) + ". " + esc(bottleDurationLabel(p)) + " con la pauta indicada."
+    ]],
+    ["¿Cuánto cuestan en Ecuador?", [
+      esc(p.name) + ": " + esc(packLadder(p)) + ". IVA incluido. " + (catalog.clInStock(p) ? "" : "Agotado por ahora: escríbenos por WhatsApp y te avisamos cuando vuelva. ") + "Envío gratis en compras desde " +
+        esc(clFreeShippingLabel()) + ". Si tu compra no llega a ese monto, el costo del envío depende de la zona y te lo confirmamos antes de pagar."
+    ]],
+    ["¿Hacen envíos a Quito, Guayaquil y Cuenca?", [
+      "Sí, enviamos a todo el Ecuador. " + esc(SHIPPING_ZONE_ES) + " El pedido se cierra por WhatsApp y se paga con transferencia bancaria."
+    ]],
+    ["¿Cuándo consultar antes de tomarlas?", [
+      esc(notes.notFor),
+      "Son un complemento alimenticio, no un medicamento: no tratan ni previenen enfermedades. No superes la dosis indicada y consulta a un profesional de la salud si estás en embarazo o lactancia, tomas medicación o tienes una condición médica."
+    ]],
+    ["¿Son veganas? ¿Tienen gluten o lactosa?", [
+      vegan
+        ? "Son veganas, sin gluten y sin lactosa."
+        : "Son sin gluten y sin lactosa, pero no son veganas: su colágeno es de origen bovino."
+    ]]
+  ];
+  return [
+    "",
+    '        <div class="section-head reveal">',
+    '          <span class="eyebrow">Antes de comprar</span>',
+    '          <h2 id="pd-faq-title">Preguntas sobre ' + esc(p.name) + "</h2>",
+    "        </div>",
+    '        <div class="faq reveal">',
+    ...items.map(([question, paragraphs]) =>
+      "          <details>\n            <summary>" + esc(question) + '</summary>\n            <div class="faq-body">' +
+      paragraphs.map((text) => "<p>" + text + "</p>").join("") + "</div>\n          </details>"),
+    "        </div>",
+    '        <p class="pd-faq-more reveal"><a href="' + guide.slug + '">' + esc(guide.linkText) + "</a></p>",
+    "      "
+  ].join("\n");
 }
 
 /* ---------- Glosario de activos (/ingredientes.md) ---------- */
@@ -1235,6 +1287,10 @@ function llmsIndex() {
         " Se busca como: " + PRODUCT_NOTES[p.id].searchTerms.slice(0, 3).join(", ") + ".";
     }),
     "",
+    "## Guías por activo (con fuentes médicas)",
+    "",
+    ...GUIDES.map((g) => "- [" + g.h1 + "](" + BASE + g.slug + ".md): " + g.summary),
+    "",
     "## Empresa y confianza",
     "",
     "- [Información de la empresa](" + BASE + "about.md): qué vendemos, dónde operamos, cómo se " +
@@ -1295,6 +1351,8 @@ function fullTextBundle() {
     "guia-de-eleccion.md",
     "ingredientes.md",
     ...catalog.CL_PRODUCTS.map((p) => p.id + ".md"),
+    "guias.md",
+    ...GUIDES.map((g) => g.slug + ".md"),
     "about.md",
     "contact.md",
     "privacy.md",
@@ -1331,8 +1389,8 @@ let count = 0;
 const promoted = [];
 for (const p of catalog.CL_PRODUCTS) {
   const url = BASE + pagePath(p.id + ".html");
-  const searchTitle = productSearchTitles[p.id];
-  const title = p.name + (searchTitle ? ": " + searchTitle : "") + " — " + SITE_NAME;
+  const search = productSearch[p.id];
+  const title = search.lead + (search.name ? ": " + search.name : "") + " — " + SITE_NAME;
   const promo = catalog.clActivePromo(p);
   const inStock = catalog.clInStock(p);
   const price = catalog.clSinglePrice(p).toFixed(2);
@@ -1340,7 +1398,7 @@ for (const p of catalog.CL_PRODUCTS) {
   // umbral de envío gratis. Son los motivos para elegir este resultado frente a Instagram,
   // un revendedor o la marca global. El precio sale del catálogo (también el de promoción)
   // y refresh-catalog lo regenera cuando cambia.
-  const metaDesc = p.name + (searchTitle ? ": " + searchTitle : "") + ". $" + price.replace(".", ",") +
+  const metaDesc = search.lead + ". $" + price.replace(".", ",") +
     " el frasco de " + catalog.CL_SERVINGS + " gomitas, IVA incluido. " + (inStock
       ? "Tienda oficial en Ecuador, envío gratis desde " + clFreeShippingLabel() + "."
       : "Agotado por ahora: te avisamos por WhatsApp.");
@@ -1562,6 +1620,8 @@ for (const p of catalog.CL_PRODUCTS) {
   html = setText(html, "pd-crumb", p.name);
   html = setText(html, "pd-goal", p.goalLabel);
   html = setText(html, "pd-name", p.name);
+  html = setText(html, "pd-kw", search.lead);
+  html = replaceInner(html, "pd-faq", productFaqMarkup(p));
   html = setText(html, "pd-tagline", p.tagline);
   html = setText(html, "pd-desc", p.desc);
   html = setText(html, "pd-flavor", "Sabor " + p.flavor.toLowerCase());
@@ -1631,6 +1691,8 @@ function sitemapXml() {
     { path: pagePath("contact.html") },
     { path: pagePath("privacy.html") },
     { path: pagePath("terms.html") },
+    { path: GUIDES_HUB.slug },
+    ...GUIDES.map((g) => ({ path: g.slug, image: ["assets/img/frente-" + g.products[0] + "-16x9.jpg"] })),
     ...catalog.CL_PRODUCTS.map((product) => ({
       path: pagePath(product.id + ".html"),
       image: [frontPhoto(product, "standard").path, product.hero],
@@ -1654,7 +1716,27 @@ function sitemapXml() {
   ].join("\n");
 }
 
-writeFileSync(resolve(root, "index.html"), renderHomeGrid(homeTemplate));
+// Las guías van antes que la portada y el índice completo, que las enlazan e incluyen.
+const aboutHtml = readFileSync(resolve(root, "about.html"), "utf8");
+const chrome = [aboutHtml.slice(0, aboutHtml.indexOf("<main>")), aboutHtml.slice(aboutHtml.indexOf("</main>") + "</main>".length).trimStart()];
+const guidePages = createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, pagePath, chrome, shareImage: SHARE_IMAGES.wide.path });
+for (const file of guidePages.files()) {
+  writeFileSync(resolve(root, file.name + ".html"), file.html);
+  writeFileSync(resolve(root, file.name + ".md"), file.markdown);
+}
+
+/* La portada enlaza las guías: sin un enlace desde una página con autoridad, Google tarda
+   mucho en descubrirlas y en darles peso. */
+function renderHomeGuides(html) {
+  const pattern = /(<!-- guias:start -->)[\s\S]*?(\n *<!-- guias:end -->)/;
+  if (!pattern.test(html)) throw new Error("La portada perdió el bloque de guías");
+  const cards = GUIDES.map((g) =>
+    '          <li><a href="' + g.slug + '"><strong>' + esc(g.h1) + "</strong><span>" + esc(g.summary) + "</span></a></li>");
+  return html.replace(pattern, (_, open, close) =>
+    open + '\n        <ul class="guide-cards reveal">\n' + cards.join("\n") + "\n        </ul>" + close);
+}
+
+writeFileSync(resolve(root, "index.html"), renderHomeGuides(renderHomeGrid(homeTemplate)));
 writeFileSync(resolve(root, "tienda.html"), renderStoreGrid(storeTemplate));
 writeFileSync(resolve(root, "index.md"), homeMarkdown());
 writeFileSync(resolve(root, "tienda.md"), storeMarkdown());
@@ -1677,6 +1759,8 @@ writeFileSync(resolve(root, "scripts/lib/search-routes.mjs"),
   "export const PRODUCT_PATHS = Object.freeze(" + JSON.stringify(Object.fromEntries(
     catalog.CL_PRODUCTS.map((product) => [product.id, "/" + pagePath(product.id + ".html")])
   ), null, 2) + ");\n\n" +
+  "export const GUIDE_PATHS = Object.freeze(" +
+  JSON.stringify([GUIDES_HUB.slug, ...GUIDES.map((g) => g.slug)].map((slug) => "/" + slug), null, 2) + ");\n\n" +
   "export const VERIFICATION_FILES = Object.freeze(" + JSON.stringify(Object.fromEntries(
     readdirSync(root).filter((name) => /^google[a-z0-9]+\.html$/.test(name)).sort()
       .map((name) => ["/" + name, readFileSync(resolve(root, name), "utf8")])

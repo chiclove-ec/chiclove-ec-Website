@@ -9,6 +9,17 @@ export const PRODUCT_PATHS = Object.freeze({
   "anti-stress": "/anti-stress"
 });
 
+export const GUIDE_PATHS = Object.freeze([
+  "/guias",
+  "/melatonina-en-gomitas",
+  "/vinagre-de-manzana-en-gomitas",
+  "/gomitas-para-cabello-y-unas",
+  "/colageno-en-gomitas",
+  "/ashwagandha-en-gomitas",
+  "/maca-en-gomitas",
+  "/vitaminas-en-gomitas-ecuador"
+]);
+
 export const VERIFICATION_FILES = Object.freeze({
   "/googlee70d0e2c8fe95f2c.html": "google-site-verification: googlee70d0e2c8fe95f2c.html\n"
 });

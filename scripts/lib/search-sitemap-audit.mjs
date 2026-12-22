@@ -1,10 +1,10 @@
 import { strict as assert } from "node:assert";
-import { PRODUCT_PATHS } from "./search-routes.mjs";
+import { GUIDE_PATHS, PRODUCT_PATHS } from "./search-routes.mjs";
 
 const corePaths = ["/", "/tienda", "/nosotros", "/about", "/contact", "/privacy", "/terms"];
 
 export function auditedSitemapLocations(xml, origin, contentModified) {
-  const expected = new Set([...corePaths, ...Object.values(PRODUCT_PATHS)].map((path) => origin + path));
+  const expected = new Set([...corePaths, ...GUIDE_PATHS, ...Object.values(PRODUCT_PATHS)].map((path) => origin + path));
   const locations = [];
   for (const [, entry] of xml.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
     const urls = [...entry.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)];

@@ -37,13 +37,13 @@ test("la portada identifica claramente la tienda de vitaminas y sus productos", 
 
 test("el catálogo y las fichas usan términos de búsqueda descriptivos", () => {
   const store = read("tienda.html");
-  assert.match(store, /<h1>Gomitas de vitaminas y complementos<\/h1>/);
+  assert.match(store, /<h1>Gomitas de vitaminas y complementos en Ecuador<\/h1>/);
   assert.match(store, /<p>[^<]*Quito, Guayaquil, Cuenca[^<]*Ecuador\.<\/p>/);
 
   const terms = new Map([
     ["hair-nails-forte", "gomitas de biotina"],
     ["radiant-skin", "gomitas de colágeno"],
-    ["vinagre-de-manzana", "gomitas con jengibre"],
+    ["vinagre-de-manzana", "gomitas de vinagre de manzana"],
     ["sleep-vitamins", "gomitas de melatonina"],
     ["sexual-booster-women", "maca y damiana para mujeres"],
     ["sexual-booster-men", "maca y fenogreco para hombres"],
@@ -52,7 +52,7 @@ test("el catálogo y las fichas usan términos de búsqueda descriptivos", () =>
   for (const [page, term] of terms) {
     const html = read(page + ".html");
     const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
-    assert.ok(title?.includes(term), page + " necesita un título descriptivo");
+    assert.ok(title?.toLowerCase().includes(term), page + " necesita un título descriptivo");
     assert.ok(html.includes('<meta property="og:title" id="pd-og-title" content="' + title + '">'));
     assert.match(html, /<h2 class="eyebrow" id="as-title">Ingredientes de las gomitas<\/h2>/);
   }

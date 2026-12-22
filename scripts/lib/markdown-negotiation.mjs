@@ -27,7 +27,15 @@ export const MARKDOWN_TWINS = Object.freeze({
   "/sleep-vitamins.html": "/sleep-vitamins.md",
   "/sexual-booster-women.html": "/sexual-booster-women.md",
   "/sexual-booster-men.html": "/sexual-booster-men.md",
-  "/anti-stress.html": "/anti-stress.md"
+  "/anti-stress.html": "/anti-stress.md",
+  "/guias.html": "/guias.md",
+  "/melatonina-en-gomitas.html": "/melatonina-en-gomitas.md",
+  "/vinagre-de-manzana-en-gomitas.html": "/vinagre-de-manzana-en-gomitas.md",
+  "/gomitas-para-cabello-y-unas.html": "/gomitas-para-cabello-y-unas.md",
+  "/colageno-en-gomitas.html": "/colageno-en-gomitas.md",
+  "/ashwagandha-en-gomitas.html": "/ashwagandha-en-gomitas.md",
+  "/maca-en-gomitas.html": "/maca-en-gomitas.md",
+  "/vitaminas-en-gomitas-ecuador.html": "/vitaminas-en-gomitas-ecuador.md"
 });
 
 /** Normaliza la ruta pedida al archivo HTML publicado que le corresponde. */
