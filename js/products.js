@@ -153,7 +153,7 @@ const CL_PRODUCTS = [
     name: "Hair & Nails Forte",
     short: "Hair & Nails",
     tagline: "Cabello más fuerte. Uñas de acero.",
-    desc: "La fórmula forte con biotina, ashwagandha y extracto de semilla de calabaza que frena la caída y acelera el crecimiento desde la raíz.",
+    desc: "La fórmula forte con biotina, ashwagandha y extracto de semilla de calabaza pensada para el cuidado diario de cabello y uñas.",
     accent: "#8C6FC9",
     accentDark: "#6A4FA8",
     soft: "#F1EBFB",
@@ -171,10 +171,10 @@ const CL_PRODUCTS = [
     goal: "cabello",
     goalLabel: "Cabello y uñas",
     benefits: [
-      "Previene y frena la caída, acelera el crecimiento y engrosa la fibra capilar.",
-      "Activa la microcirculación del cuero cabelludo: más nutrientes a los folículos pilosos.",
-      "Crecimiento y fuerza visibles en cabello y uñas.",
-      "El grupo de vitaminas B aumenta el flujo de sangre al cuero cabelludo para un pelo fuerte y brillante."
+      "La biotina y el zinc contribuyen al mantenimiento del cabello en condiciones normales.",
+      "El zinc contribuye al mantenimiento de las uñas en condiciones normales.",
+      "Acompaña tu rutina de cuidado de cabello y uñas.",
+      "Vitaminas del grupo B, vitamina A y vitamina D en dos gummies al día."
     ],
     actives: ["Biotina", "Vitamina B12", "Ácido fólico", "Vitamina A", "Vitamina D", "Ashwagandha", "Zinc"],
     dose: "2 gummies al día después de la comida."
@@ -185,7 +185,7 @@ const CL_PRODUCTS = [
     name: "Radiant Skin Vitamins",
     short: "Radiant Skin",
     tagline: "Tu piel, en modo glow.",
-    desc: "Colágeno, coenzima Q10 y biotina en una gummy que ilumina, hidrata y devuelve la elasticidad a tu piel desde adentro.",
+    desc: "Colágeno, coenzima Q10 y biotina en una gummy para acompañar tu rutina de cuidado de la piel.",
     accent: "#E88998",
     accentDark: "#B44F64",
     soft: "#FBEBEE",
@@ -203,10 +203,10 @@ const CL_PRODUCTS = [
     goal: "piel",
     goalLabel: "Piel radiante",
     benefits: [
-      "Potencia la luminosidad y vitalidad de la piel.",
-      "El colágeno y la coenzima Q10 mejoran la elasticidad y combaten los signos de la edad.",
-      "La biotina fortalece la barrera cutánea y aporta un glow saludable.",
-      "Piel perfecta: hidratación y firmeza desde el interior."
+      "Acompaña el cuidado de la piel desde la alimentación.",
+      "La vitamina C contribuye a la formación normal de colágeno.",
+      "La biotina contribuye al mantenimiento de la piel en condiciones normales.",
+      "La vitamina E contribuye a la protección de las células frente al daño oxidativo."
     ],
     actives: ["Colágeno", "Coenzima Q10", "Biotina", "Vitamina C", "Vitamina E"],
     dose: "2 gummies al día después de la comida."
@@ -217,7 +217,7 @@ const CL_PRODUCTS = [
     name: "Vinagre de Manzana",
     short: "Vinagre",
     tagline: "Digestión ligera.",
-    desc: "Vinagre de manzana con extracto de jengibre: glucosa estable, digestión y control de peso — sin el sabor ácido del vinagre.",
+    desc: "Vinagre de manzana con extracto de jengibre en gummies, sin el sabor ácido del vinagre líquido.",
     accent: "#35B34A",
     accentDark: "#1D712D",
     soft: "#E9F7EC",
@@ -235,10 +235,10 @@ const CL_PRODUCTS = [
     goal: "digestion",
     goalLabel: "Digestión y balance",
     benefits: [
-      "Ayuda a mantener estables los niveles de glucosa en sangre y facilita la digestión.",
-      "Efecto probiótico que favorece la generación de bacterias saludables en el tracto intestinal.",
-      "Regula la digestión y la microbiota, y reduce la hinchazón.",
-      "Contribuye al control de peso y ayuda a absorber minerales y vitaminas."
+      "Vinagre de manzana y jengibre en un formato fácil de tomar.",
+      "El jengibre se usa tradicionalmente para acompañar la digestión.",
+      "Sin el sabor ácido del vinagre líquido.",
+      "Se toma en ayunas o después de la comida."
     ],
     actives: ["Vinagre de manzana", "Extracto de jengibre"],
     dose: "2 gummies en ayunas, o 1 gummy después de la comida."
@@ -249,7 +249,7 @@ const CL_PRODUCTS = [
     name: "Sleep Vitamins",
     short: "Sleep",
     tagline: "Duerme profundo. Despierta increíble.",
-    desc: "Melatonina + vitamina B6 para conciliar el sueño rápido y disfrutar un descanso reparador que regenera piel y cabello mientras duermes.",
+    desc: "Melatonina + vitamina B6 para acompañar tu rutina de descanso.",
     accent: "#4FA8D8",
     accentDark: "#256A92",
     soft: "#E8F4FB",
@@ -267,10 +267,10 @@ const CL_PRODUCTS = [
     goal: "sueno",
     goalLabel: "Sueño reparador",
     benefits: [
-      "Ayuda a conciliar el sueño de manera rápida.",
-      "Sueño reparador y profundo, noche tras noche.",
-      "Protege la piel y el cabello del envejecimiento celular.",
-      "Melatonina + B6: regenera las defensas de piel y pelo contra el estrés oxidativo."
+      "La melatonina contribuye a disminuir el tiempo necesario para conciliar el sueño.",
+      "Acompaña tu rutina de antes de dormir.",
+      "La vitamina B6 contribuye al funcionamiento normal del sistema nervioso.",
+      "Melatonina y vitamina B6 en una gummy sabor fresa."
     ],
     actives: ["Melatonina", "Vitamina B6"],
     dose: "1–3 gummies al día antes de dormir según tu patrón de sueño."
@@ -283,7 +283,7 @@ const CL_PRODUCTS = [
     name: "Sexual Booster Women",
     short: "Booster Her",
     tagline: "Enciende tu energía.",
-    desc: "Maca y damiana 100% naturales que estabilizan tus canales de energía, estimulan la libido y reducen el estrés.",
+    desc: "Maca y damiana 100% naturales que se usan tradicionalmente para acompañar la energía y el deseo.",
     accent: "#B3538F",
     accentDark: "#8C3A6E",
     soft: "#F7EAF2",
@@ -301,9 +301,9 @@ const CL_PRODUCTS = [
     goal: "energia",
     goalLabel: "Energía íntima",
     benefits: [
-      "Aumenta la libido y potencia el bienestar sexual.",
-      "Mantiene en condiciones óptimas la ovulación.",
-      "Impulso de energía y menos niveles de estrés.",
+      "La maca se usa tradicionalmente como apoyo de la libido.",
+      "La damiana se usa tradicionalmente como tónico.",
+      "Con ashwagandha, planta de uso tradicional en periodos de estrés.",
       "Maca y damiana: ingredientes activos 100% naturales."
     ],
     actives: ["Maca", "Damiana", "Ashwagandha"],
@@ -317,7 +317,7 @@ const CL_PRODUCTS = [
     name: "Sexual Booster Men",
     short: "Booster Him",
     tagline: "Rendimiento al máximo.",
-    desc: "Maca y fenogreco para mejorar el rendimiento, la calidad del esperma y la fertilidad — energía estable todo el día.",
+    desc: "Maca y fenogreco con zinc y L-arginina para acompañar la energía del hombre adulto.",
     accent: "#2E7FC2",
     accentDark: "#1F5C90",
     soft: "#E8F1FA",
@@ -335,9 +335,9 @@ const CL_PRODUCTS = [
     goal: "energia",
     goalLabel: "Energía íntima",
     benefits: [
-      "Aumenta la libido y el rendimiento sexual.",
-      "Mejora la calidad del esperma e incrementa la fertilidad.",
-      "Estabiliza los canales de energía con maca.",
+      "La maca se usa tradicionalmente como apoyo de la libido.",
+      "El zinc contribuye a la fertilidad y la reproducción normales.",
+      "Maca, fenogreco, zinc y L-arginina en una sola fórmula.",
       "Ingredientes activos 100% naturales."
     ],
     actives: ["Maca", "Fenogreco", "Zinc", "L-arginina"],
@@ -349,7 +349,7 @@ const CL_PRODUCTS = [
     name: "Anti-Stress Gummies",
     short: "Anti-Stress",
     tagline: "Serenidad para días intensos.",
-    desc: "Ashwagandha, melisa y ginseng que regulan el cortisol para aliviar el estrés y la ansiedad, y ayudarte a fluir con el cambio.",
+    desc: "Ashwagandha, melisa y ginseng para acompañar las temporadas intensas.",
     accent: "#2B4FC7",
     accentDark: "#1D3894",
     soft: "#E9EDFA",
@@ -367,13 +367,13 @@ const CL_PRODUCTS = [
     goal: "calma",
     goalLabel: "Calma y enfoque",
     benefits: [
-      "Alivia estados de estrés y ansiedad.",
-      "Favorece la relajación y la calma mental.",
-      "Ayuda a adaptarte a situaciones de estrés o de cambio.",
-      "La ashwagandha, planta adaptógena, regula los niveles de cortisol."
+      "La ashwagandha se usa tradicionalmente en periodos de estrés.",
+      "La melisa se usa tradicionalmente para acompañar la relajación.",
+      "El ginseng es una planta de uso tradicional como tónico.",
+      "Ashwagandha, melisa y ginseng en una gummy sabor naranja."
     ],
     actives: ["Ashwagandha", "Melisa", "Ginseng"],
-    dose: "2 gummies al día durante períodos altos de estrés y/o ansiedad."
+    dose: "2 gummies al día durante periodos de mucha exigencia."
   }
 ];
 

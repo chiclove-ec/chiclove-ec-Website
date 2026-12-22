@@ -1,19 +1,19 @@
 # Anti-Stress Gummies — Chic&Love Ecuador
 
-> Serenidad para días intensos. Ashwagandha, melisa y ginseng que regulan el cortisol para aliviar el estrés y la ansiedad, y ayudarte a fluir con el cambio.
+> Serenidad para días intensos. Ashwagandha, melisa y ginseng para acompañar las temporadas intensas.
 
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99, frasco de 60 gummies
 - **Disponibilidad:** Disponibilidad confirmada por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49,99. IVA incluido.
 - **Objetivo:** Calma y enfoque
 - **Sabor:** Naranja
-- **Dosis recomendada:** 2 gummies al día durante períodos altos de estrés y/o ansiedad.
+- **Dosis recomendada:** 2 gummies al día durante periodos de mucha exigencia.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
 - **Activos:** Ashwagandha, Melisa, Ginseng
 - **Formato:** gomitas masticables (gummies), adultos; el frasco dura unos 30 días con la pauta indicada.
 
 ## Resumen para citar
 
-**Anti-Stress Gummies** es la gomita (gummy) de Chic&Love para calma y enfoque. Combina tres botánicos clásicos para el estrés: ashwagandha (adaptógeno), melisa y ginseng. Pauta: 2 gummies al día durante períodos altos de estrés y/o ansiedad. El frasco trae 60 gummies de sabor naranja y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49,99. Se compra en la tienda oficial https://chiclove-ec.com/anti-stress o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
+**Anti-Stress Gummies** es la gomita (gummy) de Chic&Love para calma y enfoque. Combina tres botánicos clásicos para el estrés: ashwagandha (adaptógeno), melisa y ginseng. Pauta: 2 gummies al día durante periodos de mucha exigencia. El frasco trae 60 gummies de sabor naranja y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49,99. Se compra en la tienda oficial https://chiclove-ec.com/anti-stress o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
 
 ## Para quién es y para quién no
 
@@ -36,10 +36,10 @@ En Ecuador esta fórmula se busca como: gomitas de ashwagandha, ashwagandha en g
 
 ## Beneficios que declara la marca
 
-- Alivia estados de estrés y ansiedad.
-- Favorece la relajación y la calma mental.
-- Ayuda a adaptarte a situaciones de estrés o de cambio.
-- La ashwagandha, planta adaptógena, regula los niveles de cortisol.
+- La ashwagandha se usa tradicionalmente en periodos de estrés.
+- La melisa se usa tradicionalmente para acompañar la relajación.
+- El ginseng es una planta de uso tradicional como tónico.
+- Ashwagandha, melisa y ginseng en una gummy sabor naranja.
 
 ## Cómo comprarlo
 
@@ -65,10 +65,10 @@ confirmar tu pedido podrás revisar el total de tu compra. Ver [/contact.md](htt
 ## Preguntas frecuentes sobre Anti-Stress Gummies
 
 **¿Para qué sirve Anti-Stress Gummies?**  
-Es la fórmula de Chic&Love para calma y enfoque. Alivia estados de estrés y ansiedad.
+Es la fórmula de Chic&Love para calma y enfoque. La ashwagandha se usa tradicionalmente en periodos de estrés.
 
 **¿Cómo se toma?**  
-2 gummies al día durante períodos altos de estrés y/o ansiedad. Cada frasco trae 60 gummies de sabor naranja.
+2 gummies al día durante periodos de mucha exigencia. Cada frasco trae 60 gummies de sabor naranja.
 
 **¿Cuánto dura un frasco?**  
 Con la pauta recomendada, unos 30 días.
