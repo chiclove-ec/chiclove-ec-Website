@@ -109,6 +109,14 @@ Puntos esenciales para agentes y colaboradores:
    - `npm run bump-assets` (token `?v=AAAAMMDD-N`) si se tocaron estilos o scripts.
 
 
+## Productos agotados
+
+`npm run stock agotar <producto>` y `npm run stock reponer <producto>` son la única forma de cambiar la
+disponibilidad: regeneran todo y suben el token. Después, `npm run check` y pull request. Los pasos y
+las frases con las que suele avisar la tienda están en [`docs/disponibilidad.md`](docs/disponibilidad.md).
+Las pruebas nuevas deben pasar también con productos agotados: usa `clInStock()` en vez de dar por
+hecho que todo se puede comprar.
+
 ## Promociones
 
 `CL_PROMOS` en `js/products.js` abre y cierra la promoción sola en las fechas

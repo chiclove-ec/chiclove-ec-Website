@@ -16,9 +16,21 @@ npm run check   # build:cloudflare + suite completa — lo que ejecuta CI
 npm test        # solo la suite
 npm run serve   # sirve dist/ en :8765 con el comportamiento de producción
 
+npm run stock                       # qué hay y qué está agotado
+npm run stock agotar anti-stress    # «se acabó Anti-Stress»
+npm run stock reponer anti-stress   # «ya llegó»
+
 npm run build -- --origin=https://otro.dominio   # build de prueba en otro dominio
 npm run set-origin https://otro.dominio          # mudanza permanente (ver README)
 ```
+
+## Si el dueño dice que un producto se acabó o ya llegó
+
+Sigue [`docs/disponibilidad.md`](docs/disponibilidad.md) (skill `disponibilidad`): rama desde `main`
+al día, `npm run stock agotar|reponer <producto>`, `npm run check`, PR, fusionar con los checks en
+verde y comprobarlo en la web. El comando regenera todo y sube el token `?v=`. Su aviso es el permiso
+para publicar ese cambio. Si no queda claro cuál es («Sexual Booster» son dos), pregunta; nunca lo
+deduzcas ni prometas una fecha de llegada.
 
 ## Reglas que no se pueden romper
 
@@ -193,9 +205,11 @@ Nunca le añadas un disparador automático, o cada push publicaría dos veces.
   (`isSimilarTo`) se usa `{"@id": …}` a secas: eso es una referencia, no una
   definición. Cada producto tiene el `@id` `<url>#product` y lo comparte en su ficha,
   en la portada y en la tienda, así que las tres apariciones son **una** entidad.
-- **La disponibilidad no es tiempo real.** El catálogo y el Markdown dicen que se confirma por
-  WhatsApp; el JSON-LD no puede anunciar `InStock` mientras no exista una fuente de inventario
-  sincronizada.
+- **La disponibilidad es un registro manual, no tiempo real.** `CL_OUT_OF_STOCK` (`js/products.js`)
+  anota lo que falta y de ahí sale todo: el botón «Avísame», `InStock`/`OutOfStock` del JSON-LD,
+  `catalog.json` y el markdown. Solo se cambia con `npm run stock` y porque lo dijo el dueño; en el
+  código se consulta con `clInStock()`. Los textos siguen diciendo que se confirma por WhatsApp.
+  Las pruebas tienen que pasar con cualquier producto agotado: corren en el build de Cloudflare.
 - **Ningún artefacto publica un precio calculado.** Solo existen los tres del catálogo
   (frasco, pack x2, pack x3) y el umbral de envío gratis; un precio por unidad derivado
   (`49.99 / 2`) sería una oferta que nadie puede comprar. Dos pruebas lo exigen, una

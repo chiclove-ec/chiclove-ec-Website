@@ -109,7 +109,7 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
     '          <li><a href="' + pagePath(p.id + ".html") + '"><img src="' + esc(p.bottle) +
     '" alt="Frasco de ' + esc(p.name) + '" width="463" height="900" loading="lazy" decoding="async">' +
     "<span><strong>" + esc(p.name) + "</strong><small>" + esc(p.tagline) + "</small>" +
-    '<b>' + esc(clMoney(clSinglePrice(p))) + " el frasco</b></span></a></li>";
+    '<b>' + esc(clMoney(clSinglePrice(p))) + " el frasco" + (catalog.clInStock(p) ? "" : ", agotado por ahora") + "</b></span></a></li>";
 
   const guideCard = (g) =>
     '          <li><a href="' + g.slug + '"><strong>' + esc(g.h1) + "</strong><span>" + esc(g.summary) + "</span></a></li>";
@@ -205,7 +205,7 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
       "## En nuestra tienda",
       "",
       ...guide.products.map(product).map((p) =>
-        "- [" + p.name + "](" + BASE + pagePath(p.id + ".html") + "): " + p.tagline + " " + clMoney(clSinglePrice(p)) + " el frasco, IVA incluido."),
+        "- [" + p.name + "](" + BASE + pagePath(p.id + ".html") + "): " + p.tagline + " " + clMoney(clSinglePrice(p)) + " el frasco, IVA incluido." + (catalog.clInStock(p) ? "" : " Agotado por ahora.")),
       "",
       "Envío a todo el Ecuador, gratis en compras desde " + clFreeShippingLabel() + ". El pedido se cierra por WhatsApp.",
       "",

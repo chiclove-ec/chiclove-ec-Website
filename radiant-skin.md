@@ -3,7 +3,7 @@
 > Tu piel, en modo glow. Colágeno, coenzima Q10 y biotina en una gummy para acompañar tu rutina de cuidado de la piel.
 
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99, frasco de 60 gummies
-- **Disponibilidad:** Disponibilidad confirmada por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49,99. IVA incluido.
+- **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49,99. IVA incluido.
 - **Objetivo:** Piel radiante
 - **Sabor:** Frutos rojos
 - **Dosis recomendada:** 2 gummies al día después de la comida.

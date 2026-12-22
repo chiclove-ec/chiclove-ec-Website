@@ -155,7 +155,8 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
       " Pauta: " + p.dose.charAt(0).toLowerCase() + p.dose.slice(1) + " El frasco trae " +
       catalog.CL_SERVINGS + " gummies de sabor " + p.flavor.toLowerCase() + " y dura " +
       durationText(p) + ". Cuesta " + priceSentence(p) + ", IVA incluido, con envíos a todo " +
-      "Ecuador y envío gratis desde " + clFreeShippingLabel() + ". Se compra en la tienda " +
+      "Ecuador y envío gratis desde " + clFreeShippingLabel() + "." +
+      (catalog.clInStock(p) ? "" : " Agotado por ahora: se puede pedir aviso de reposición por WhatsApp.") + " Se compra en la tienda " +
       "oficial " + htmlUrl(p) + " o por WhatsApp " + whatsapp + "; la distribuye en Ecuador " +
       CL_LEGAL.companyShort + " (RUC " + CL_LEGAL.ruc + ").";
   }
@@ -252,7 +253,8 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
     const men = products.filter((p) => p.audience === "male");
     const unisex = products.filter((p) => !p.audience);
     const line = (p) => "- **[" + p.name + "](" + htmlUrl(p) + ")** — " + p.goalLabel.toLowerCase() +
-      ", " + clMoney(clSinglePrice(p)) + " el frasco de " + catalog.CL_SERVINGS + " gummies.";
+      ", " + clMoney(clSinglePrice(p)) + " el frasco de " + catalog.CL_SERVINGS + " gummies." +
+      (catalog.clInStock(p) ? "" : " Agotado por ahora.");
     return [
       "## Chic&Love Ecuador: cómo se escribe y cómo se busca",
       "",
@@ -345,7 +347,7 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
     const activeRows = actives.map((name) => {
       const list = withActive(name);
       return "| Gomitas de " + lowerFirst(name) + " | " + catalog.CL_ACTIVES[name].what + " | " +
-        list.map((p) => "[" + p.name + "](" + htmlUrl(p) + ")").join(", ") + " | " +
+        list.map((p) => "[" + p.name + "](" + htmlUrl(p) + ")" + (catalog.clInStock(p) ? "" : " (agotado por ahora)")).join(", ") + " | " +
         list.map((p) => clMoney(clSinglePrice(p))).join(" / ") + " |";
     });
 
@@ -646,6 +648,9 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
           "- **How to take:** " + en.dose + " A bottle lasts " + durationTextEn(p) + ".",
           "- **Flavor:** " + en.flavor + ".",
           "- **Price:** " + priceSentenceEn(p) + ", VAT included.",
+          "- **Availability:** " + (catalog.clInStock(p)
+            ? "available; confirmed on WhatsApp."
+            : "currently out of stock; ask on WhatsApp to be told when it is back."),
           "- **Page:** " + htmlUrl(p) + " (Spanish), " + mdUrl(p) + " (markdown)",
           ""
         ];

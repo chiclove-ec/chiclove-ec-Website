@@ -50,3 +50,14 @@ test("las guías citan fuentes, no prometen curas y no escriben precios a mano",
     assert.equal(html.match(/<h1>/g).length, 1, guide.slug + ": un solo H1");
   }
 });
+
+test("guías y preguntas de la ficha avisan de lo que está agotado, y solo de eso", () => {
+  for (const product of catalog.CL_PRODUCTS) {
+    const soldOut = !catalog.clInStock(product);
+    const faq = read(product.id + ".html").match(/<div class="wrap" id="pd-faq">([\s\S]*?)<\/section>/)[1];
+    assert.equal(faq.includes("Agotado por ahora"), soldOut, product.id + ": preguntas de la ficha");
+    const line = read(guideForProduct(product.id).slug + ".md").split("\n").find((text) => text.startsWith("- [" + product.name + "]"));
+    assert.ok(line, product.id + ": sin línea en su guía");
+    assert.equal(line.includes("Agotado por ahora"), soldOut, product.id + ": su guía");
+  }
+});

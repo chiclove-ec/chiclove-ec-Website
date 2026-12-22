@@ -68,6 +68,7 @@ propio y `dist/` (el único artefacto publicable) se arma copiando por lista bla
 |---|---|
 | `scripts/build.mjs` | Build por lista blanca hacia `dist/`, por proveedor |
 | `scripts/gen-products.mjs`, `scripts/gen-jsonld.mjs` | Generadores desde el catálogo y el FAQ visible (`npm run gen`) |
+| `scripts/stock.mjs` | **Marca un producto como agotado o repuesto** (`npm run stock`) |
 | `scripts/serve.mjs`, `scripts/lib/` | Servidor local fiel a producción y lógica compartida (catálogo, negociación) |
 | `scripts/analytics_report.py` | Informe semanal de GA4 por correo (sin dependencias) |
 | `tests/` | Suite de `node:test` (`npm test`) |
@@ -78,7 +79,7 @@ propio y `dist/` (el único artefacto publicable) se arma copiando por lista bla
 | `.editorconfig`, `.gitattributes`, `.nvmrc` | Convenciones de formato, finales de línea y versión de Node |
 | `CONTRIBUTING.md`, `CLAUDE.md` | Flujo de trabajo del repositorio, para personas y para agentes |
 | `SECURITY.md`, `LICENSE` | Política de reporte de vulnerabilidades y licencia propietaria |
-| `docs/` | Documentación de diseño y desarrollo: estándares canónicos de UI/UX y arquitectura (`docs/estandares-de-diseno-y-desarrollo.md`), promociones mensuales y diseño histórico |
+| `docs/` | Documentación de diseño y desarrollo: estándares canónicos de UI/UX y arquitectura (`docs/estandares-de-diseno-y-desarrollo.md`), productos agotados (`docs/disponibilidad.md`), promociones mensuales y diseño histórico |
 
 ## Cómo verlo
 
@@ -418,6 +419,22 @@ carrito, enlaces de contacto y pedido de WhatsApp.
 Los gemelos markdown y los datos estructurados sí llevan los valores escritos, porque los lee
 un agente sin JavaScript: tras editar el catálogo o abrir una promoción ejecuta `npm run gen` y `npm test`
 (hay pruebas que fallan si un precio publicado ya no está en el catálogo).
+
+## Productos agotados
+
+Cuando la tienda avisa de que un producto se acabó o ya llegó:
+
+```bash
+npm run stock                       # qué hay y qué falta
+npm run stock agotar anti-stress    # se acabó
+npm run stock reponer anti-stress   # ya llegó
+```
+
+El comando anota el cambio en `CL_OUT_OF_STOCK` (`js/products.js`), sube el token `?v=` y regenera las
+páginas, los datos para Google y los archivos para agentes. Mientras falta, el botón de compra se
+sustituye por «Avísame», que abre WhatsApp, y Google recibe `OutOfStock`. Se publica como cualquier
+cambio, con un pull request a `main`. El procedimiento completo, con lo que ve el cliente y qué hacer
+si algo falla, está en [`docs/disponibilidad.md`](docs/disponibilidad.md).
 
 ## Promociones temporales
 

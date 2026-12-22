@@ -15,6 +15,7 @@ Cabello más fuerte. Uñas de acero. La fórmula forte con biotina, ashwagandha 
 
 - **Objetivo:** Cabello y uñas
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
+- **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Arándanos
 - **Dosis:** 2 gummies al día después de la comida.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
@@ -28,6 +29,7 @@ Tu piel, en modo glow. Colágeno, coenzima Q10 y biotina en una gummy para acomp
 
 - **Objetivo:** Piel radiante
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
+- **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Frutos rojos
 - **Dosis:** 2 gummies al día después de la comida.
 - **Distintivos:** Sin gluten, Sin lactosa
@@ -41,6 +43,7 @@ Digestión ligera. Vinagre de manzana con extracto de jengibre en gummies, sin e
 
 - **Objetivo:** Digestión y balance
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
+- **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Manzana
 - **Dosis:** 2 gummies en ayunas, o 1 gummy después de la comida.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
@@ -54,6 +57,7 @@ Duerme profundo. Despierta increíble. Melatonina + vitamina B6 para acompañar 
 
 - **Objetivo:** Sueño reparador
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
+- **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Fresa
 - **Dosis:** 1–3 gummies al día antes de dormir según tu patrón de sueño.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
@@ -67,6 +71,7 @@ Enciende tu energía. Maca y damiana 100% naturales que se usan tradicionalmente
 
 - **Objetivo:** Energía íntima
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
+- **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Cereza
 - **Dosis:** 2 gummies al día después del desayuno.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
@@ -80,6 +85,7 @@ Rendimiento al máximo. Maca y fenogreco con zinc y L-arginina para acompañar l
 
 - **Objetivo:** Energía íntima
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
+- **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Cereza
 - **Dosis:** 2 gummies al día después del desayuno.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
@@ -93,6 +99,7 @@ Serenidad para días intensos. Ashwagandha, melisa y ginseng para acompañar las
 
 - **Objetivo:** Calma y enfoque
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
+- **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Naranja
 - **Dosis:** 2 gummies al día durante periodos de mucha exigencia.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano

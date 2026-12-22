@@ -146,6 +146,17 @@ const CL_PROMO_GROUPS = Object.freeze({
   })
 });
 
+/* Registro de productos agotados: ÚNICO sitio donde se anota que falta uno. Lo que no
+   está aquí se da por disponible. No se edita a mano: hazlo con
+
+     npm run stock agotar anti-stress      npm run stock reponer anti-stress
+
+   que además regenera lo publicado y sube el token de caché. Procedimiento completo en
+   docs/disponibilidad.md. La clave es el `id` del producto; `since`, el día (Ecuador)
+   desde el que falta. Aquí nunca va una fecha de llegada: no se promete lo que depende
+   de una importación. */
+const CL_OUT_OF_STOCK = Object.freeze({});
+
 const CL_PRODUCTS = [
   {
     id: "hair-nails-forte",
@@ -627,6 +638,15 @@ function clFindProduct(id) {
   return CL_PRODUCTS.find(function (p) { return p.id === id; }) || null;
 }
 
+function clInStock(product) {
+  return !Object.prototype.hasOwnProperty.call(CL_OUT_OF_STOCK, product.id);
+}
+
+/* Mensaje con el que el cliente pide que le avisen. Sin emojis (regla 9) ni datos personales. */
+function clRestockMessage(product) {
+  return "Hola Chic&Love, ¿me avisan cuando vuelva a haber " + product.name + "?";
+}
+
 function clCatalogMinimum(field) {
   return Math.min.apply(null, CL_PRODUCTS.map(function (product) { return product[field]; }));
 }
@@ -689,8 +709,9 @@ function clHasPacks(product, now) {
   return !promo || !promo.singleOnly;
 }
 
+// Un producto agotado conserva su precio, pero no se anuncia en las bandas de promoción.
 function clPromotedProducts(now) {
-  return CL_PRODUCTS.filter(function (product) { return clActivePromo(product, now); });
+  return CL_PRODUCTS.filter(function (product) { return clInStock(product) && clActivePromo(product, now); });
 }
 
 /* Bandas de promoción vivas, de mayor a menor descuento: una por fórmula sin `group`

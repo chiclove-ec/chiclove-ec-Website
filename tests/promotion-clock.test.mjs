@@ -4,6 +4,7 @@ import { resolve } from "node:path";
 import { test } from "node:test";
 import vm from "node:vm";
 import { projectRoot } from "../scripts/lib/catalog.mjs";
+import { withOutOfStock } from "../scripts/lib/stock.mjs";
 
 function clockAt(iso) {
   let now = Date.parse(iso);
@@ -19,7 +20,8 @@ function clockAt(iso) {
     clearTimeout: () => { timer = undefined; }
   });
   for (const file of ["js/products.js", "js/main.js"]) {
-    vm.runInContext(readFileSync(resolve(projectRoot, file), "utf8"), context);
+    const source = readFileSync(resolve(projectRoot, file), "utf8");
+    vm.runInContext(file === "js/products.js" ? withOutOfStock(source, {}) : source, context);
   }
   context.refreshPromotionState = () => { refreshes++; };
   context.initPromoClock();
@@ -80,7 +82,7 @@ test("el HTML con descuento de la campaña anterior se vuelve a pintar", () => {
   const card = {
     hasAttribute: () => true,
     getAttribute: () => product.id,
-    classList: { contains: () => true },
+    classList: { contains: (name) => name === "is-promo" },
     querySelector: () => ({ textContent: price })
   };
   const grid = { children: [card] };

@@ -4,6 +4,8 @@ import { readFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { withOutOfStock } from "./stock.mjs";
+
 export const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..", "..");
 
 /* Reloj del catálogo. Las promociones dependen de la fecha, así que todo lo generado
@@ -31,11 +33,14 @@ function catalogClock(now) {
   };
 }
 
-export function loadCatalog({ now = process.env.CL_NOW } = {}) {
-  const source = readFileSync(resolve(projectRoot, "js/products.js"), "utf8").replace(
+// `outOfStock` sustituye el registro de agotados: las pruebas lo fijan en `{}` cuando
+// comprueban algo que no debe depender de lo que falte hoy en la tienda.
+export function loadCatalog({ now = process.env.CL_NOW, outOfStock } = {}) {
+  let source = readFileSync(resolve(projectRoot, "js/products.js"), "utf8").replace(
     /^\s*"use strict";/,
     ""
   );
+  if (outOfStock) source = withOutOfStock(source, outOfStock);
   const catalog = {};
   new Function(
     "Date",
@@ -54,7 +59,8 @@ export function loadCatalog({ now = process.env.CL_NOW } = {}) {
       "\nthis.clBottleDuration=clBottleDuration;" +
       "\nthis.CL_PROMOS=CL_PROMOS; this.CL_PROMO_GROUPS=CL_PROMO_GROUPS;" +
       "\nthis.clPromotedProducts=clPromotedProducts; this.clPromoBands=clPromoBands;" +
-      "\nthis.clCatalogOfferText=clCatalogOfferText; this.clNextPromoBoundary=clNextPromoBoundary;"
+      "\nthis.clCatalogOfferText=clCatalogOfferText; this.clNextPromoBoundary=clNextPromoBoundary;" +
+      "\nthis.CL_OUT_OF_STOCK=CL_OUT_OF_STOCK; this.clInStock=clInStock; this.clRestockMessage=clRestockMessage;"
   ).call(catalog, catalogClock(now));
   return catalog;
 }
