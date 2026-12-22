@@ -2208,12 +2208,6 @@ html.story-ready .manifesto-pin { position: sticky; top: 0; height: 100vh; heigh
 .manifesto-text em .w.on { color: transparent; }
 .manifesto-sign { margin-top: 30px; color: var(--muted); font-size: 12px; font-weight: 750; letter-spacing: 0.22em; text-transform: uppercase; opacity: calc(var(--mp, 1) * 2 - 0.9); }
 .manifesto-float { position: absolute; inset: 0; pointer-events: none; }
-.mf { position: absolute; width: clamp(84px, 10vw, 160px); height: auto; filter: drop-shadow(0 26px 30px rgba(17, 17, 18, 0.2)); will-change: transform; }
-.mf-1 { top: 16%; left: 6%; rotate: -14deg; transform: translate3d(0, calc((0.5 - var(--mp, 0.5)) * 300px), 0); }
-.mf-2 { top: 12%; right: 7%; rotate: 12deg; width: clamp(70px, 8vw, 128px); filter: blur(1.5px) drop-shadow(0 20px 26px rgba(17, 17, 18, 0.16)); transform: translate3d(0, calc((0.5 - var(--mp, 0.5)) * 460px), 0); }
-.mf-3 { bottom: 8%; left: 13%; rotate: 9deg; width: clamp(64px, 7vw, 112px); filter: blur(2px) drop-shadow(0 20px 26px rgba(17, 17, 18, 0.14)); transform: translate3d(0, calc((0.5 - var(--mp, 0.5)) * -360px), 0); }
-.mf-4 { right: 11%; bottom: 10%; rotate: -9deg; transform: translate3d(0, calc((0.5 - var(--mp, 0.5)) * -260px), 0); }
-
 /* ---------- Encuentra tu fórmula: escenas fijadas ---------- */
 .formula-story[hidden] { display: none; }
 .formula-story { position: relative; height: calc(var(--fs-count, 7) * 88vh + 100vh); }
@@ -2276,21 +2270,6 @@ html.story-ready .manifesto-pin { position: sticky; top: 0; height: 100vh; heigh
 }
 .fs-scene.is-active { opacity: 1; visibility: visible; transition: opacity 0.6s ease 0.14s, visibility 0s; }
 .fs-visual { position: relative; display: grid; place-items: center; height: 100%; max-height: 640px; }
-.fs-num {
-  position: absolute;
-  top: 0;
-  left: -2%;
-  color: transparent;
-  font-family: var(--font-display);
-  font-size: clamp(150px, 19vw, 300px);
-  font-weight: 800;
-  line-height: 0.8;
-  letter-spacing: -0.06em;
-  -webkit-text-stroke: 1.5px color-mix(in srgb, var(--a) 50%, transparent);
-  transform: translate3d(0, 40px, 0);
-  opacity: 0;
-  transition: transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.6s;
-}
 .fs-orb {
   position: absolute;
   width: min(78%, 480px);
@@ -2329,8 +2308,6 @@ html.story-ready .manifesto-pin { position: sticky; top: 0; height: 100vh; heigh
   transition: opacity 0.5s 0.35s, transform 0.6s 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 .fs-scene.is-past .fs-bottle { transform: translate3d(0, -90px, 0) rotate(-8deg) scale(0.86); }
-.fs-scene.is-past .fs-num { transform: translate3d(0, -40px, 0); }
-.fs-scene.is-active .fs-num { opacity: 1; transform: translate3d(0, calc((var(--lp, 0.5) - 0.5) * -40px), 0); }
 .fs-scene.is-active .fs-orb { transform: scale(calc(0.96 + var(--lp, 0.5) * 0.08)); }
 .fs-scene.is-active .fs-bottle { transform: translate3d(0, calc((var(--lp, 0.5) - 0.5) * -34px), 0) rotate(calc((var(--lp, 0.5) - 0.5) * 9deg)) scale(1); }
 .fs-scene.is-active .fs-flavor { opacity: 1; transform: none; }
@@ -2655,7 +2632,6 @@ html.story-ready .cinema-pin { position: sticky; top: 0; height: 100vh; height: 
   .fs-pin { padding: calc(var(--header-h) + 50px) 16px 26px; }
   .fs-scene { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 0.9fr) auto; align-items: stretch; gap: 10px; }
   .fs-visual { min-height: 0; max-height: none; overflow: visible; }
-  .fs-num { top: 2%; left: 0; font-size: clamp(96px, 30vw, 170px); }
   .fs-orb { width: auto; height: 92%; }
   .fs-bottle { position: absolute; inset: 0; height: 100%; max-height: none; margin: auto; }
   .fs-flavor { right: max(2%, calc(50% - 210px)); bottom: 4%; padding: 6px 10px; font-size: 9.5px; }
@@ -2685,11 +2661,6 @@ html.story-ready .cinema-pin { position: sticky; top: 0; height: 100vh; height: 
   .manifesto-copy { width: calc(100% - 40px); padding-top: calc(var(--site-top-h, 98px) + 4px); }
   .manifesto-text { margin-top: 18px; font-size: clamp(27px, 8.2vw, 36px); line-height: 1.1; }
   .manifesto-sign { margin-top: 22px; font-size: 10.5px; }
-  .mf { width: 74px; }
-  .mf-1 { top: 19%; left: -5%; }
-  .mf-2 { top: 18%; right: -3%; width: 60px; }
-  .mf-3 { bottom: 12%; left: 3%; width: 56px; }
-  .mf-4 { right: 1%; bottom: 13%; width: 70px; }
   .fs-head .eyebrow { font-size: 10px; }
   .fs-counter b { font-size: 22px; }
   .ritual-stack { gap: 8vh; }
@@ -2968,8 +2939,6 @@ h1, h2, .display { font-weight: 700; letter-spacing: -0.038em; }
 /* Hero: sin notas flotantes; el escenario respira solo con los frascos. */
 .stage-note { display: none; }
 
-/* Manifiesto: dos frascos en lugar de cuatro. */
-.mf-2, .mf-3 { display: none; }
 
 /* Beneficios: numerales en texto, sin cajas. */
 .feature-list .f-ico {
@@ -3125,8 +3094,7 @@ html.story-ready .cinema { height: 190vh; }
   .hb-2, .hb-3 { height: 104px; }
 }
 
-/* Manifiesto sereno: más ligero, más contenido y sin frascos flotantes. */
-.manifesto-float { display: none; }
+/* Manifiesto sereno: texto más ligero y contenido, para que los frascos respiren alrededor. */
 .manifesto-text { font-size: clamp(28px, min(3.6vw, 5.6vh), 50px); font-weight: 650; line-height: 1.12; letter-spacing: -0.03em; }
 .manifesto-copy { width: min(860px, calc(100% - 48px)); }
 
@@ -3195,7 +3163,6 @@ html.story-ready .cinema { height: 190vh; }
   html.story-ready .manifesto { margin-top: calc(-1 * clamp(64px, 16vh, 170px)); background: none; pointer-events: none; }
   html.story-ready .manifesto-pin { background: radial-gradient(70% 60% at 50% 50%, rgba(140, 111, 201, 0.1), transparent 72%); }
   html.story-ready .formula-story { margin-top: calc(-1 * clamp(48px, 12vh, 130px)); }
-  .fs-pin::before { content: ""; position: absolute; top: 0; right: 0; left: 0; z-index: 0; height: 24%; background: linear-gradient(var(--paper), rgba(247, 244, 239, 0)); pointer-events: none; }
 }
 
 /* El final de las fórmulas se funde con el lienzo real (no con un tono vecino que dejaba
@@ -3952,3 +3919,209 @@ h1, h2, h3 { font-kerning: normal; font-feature-settings: "kern" 1; }
 .pd-front { margin: 34px 0 0; overflow: hidden; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--card); }
 .pd-front img { display: block; width: 100%; height: auto; }
 @media (max-width: 720px) { .pd-front { margin-top: 26px; } }
+
+/* ============================================================
+   Acabado final: el relato gana escenario (los siete frascos, la palabra de cada fórmula y
+   sus activos) y se corrigen los detalles que quedaban en cajas, rejillas y anchos mínimos.
+   ============================================================ */
+
+/* Avance de lectura: un hilo con los siete colores bajo la cabecera. Sin soporte de
+   animaciones ligadas al scroll no se dibuja nada. */
+@supports (animation-timeline: scroll()) {
+  .site-top::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 2px;
+    background: var(--grad-dopamine);
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: cl-read linear both;
+    animation-timeline: scroll(root);
+    pointer-events: none;
+  }
+}
+@keyframes cl-read { to { transform: scaleX(1); } }
+
+/* Manifiesto: los siete frascos llegan desde fuera y forman una corona alrededor del texto.
+   Cada uno lee su propio tramo (--d) del avance y sigue flotando según baja la página. */
+.manifesto-float { overflow: clip; }
+.mf {
+  --d: 0;
+  --x: 0px;
+  --y: 0px;
+  --r: 0deg;
+  --in: clamp(0, calc((var(--mp, 1) - var(--d)) * 2.8), 1);
+  --out: calc(1 - var(--in));
+  position: absolute;
+  width: auto;
+  height: clamp(130px, 25vh, 250px);
+  opacity: var(--in);
+  filter: drop-shadow(0 26px 30px rgba(17, 17, 18, 0.18));
+  transform:
+    translate3d(calc(var(--out) * var(--x)), calc(var(--out) * var(--y) + (0.6 - var(--mp, 0.6)) * var(--drift, 60px)), 0)
+    rotate(calc(var(--r) + var(--out) * var(--spin, 30deg)))
+    scale(calc(0.6 + var(--in) * 0.4));
+  will-change: transform, opacity;
+}
+.mf-1 { --x: -260px; --y: -60px; --r: -12deg; --spin: -36deg; --drift: 50px; top: calc(var(--site-top-h, 113px) + 5vh); left: 4%; }
+.mf-2 { --d: 0.05; --x: 260px; --y: -60px; --r: 11deg; --drift: 80px; top: calc(var(--site-top-h, 113px) + 4vh); right: 4%; }
+.mf-3 { --d: 0.1; --x: -240px; --y: 180px; --r: 9deg; --spin: -30deg; --drift: -50px; bottom: 11%; left: 3.5%; }
+.mf-4 { --d: 0.14; --x: 240px; --y: 180px; --r: -9deg; --drift: -40px; bottom: 10%; right: 3.5%; }
+.mf-5 { --d: 0.2; --x: -90px; --y: 280px; --r: -7deg; --spin: -20deg; --drift: -20px; bottom: 7.5%; left: 25%; height: clamp(100px, 17vh, 180px); }
+.mf-6 { --d: 0.24; --x: 90px; --y: 280px; --r: 8deg; --spin: 20deg; --drift: -26px; bottom: 8%; right: 25%; height: clamp(100px, 17vh, 180px); }
+.mf-7 { --d: 0.17; --y: 300px; --spin: 14deg; --drift: -12px; bottom: 6.5%; left: calc(50% - 5vh); height: clamp(96px, 15.5vh, 170px); }
+html.story-ready .manifesto-copy { transform: translate3d(0, calc((1 - var(--me, 1)) * 40px), 0); }
+@media (max-width: 900px) {
+  .mf { height: clamp(78px, 14vh, 150px); }
+  .mf-1 { top: calc(var(--site-top-h, 98px) + 1vh); left: 1%; }
+  .mf-2 { top: calc(var(--site-top-h, 98px) + 1vh); right: 1%; }
+  .mf-3 { bottom: 14%; left: -2%; }
+  .mf-4 { bottom: 14%; right: -2%; }
+  .mf-5 { bottom: 7%; left: 18%; height: clamp(70px, 12vh, 130px); }
+  .mf-6 { bottom: 7%; right: 18%; height: clamp(70px, 12vh, 130px); }
+  .mf-7 { bottom: 6%; left: calc(50% - 4vh); height: clamp(74px, 13vh, 140px); }
+}
+/* En pantallas bajas la corona superior chocaría con el texto. */
+@media (max-height: 640px) { .mf-1, .mf-2 { display: none; } .mf-5, .mf-6, .mf-7 { height: 84px; } }
+
+/* Fórmulas: la palabra del objetivo, enorme, cruza por detrás mientras avanza su escena. */
+.fs-word {
+  position: absolute;
+  z-index: -1;
+  bottom: -0.06em;
+  left: 0;
+  color: color-mix(in srgb, var(--a) 17%, transparent);
+  font-family: var(--font-display);
+  font-size: clamp(110px, 19vw, 280px);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.065em;
+  white-space: nowrap;
+  pointer-events: none;
+  transform: translate3d(calc((0.5 - var(--lp, 0.5)) * 140px), 0, 0);
+}
+.fs-scene { isolation: isolate; }
+.formula-story.is-static .fs-word, .formula-story.is-static .fs-orbit { display: none; }
+
+/* Los activos de la fórmula, orbitando el frasco a distintas profundidades. */
+.fs-orbit { position: absolute; inset: 0; margin: 0; padding: 0; list-style: none; pointer-events: none; }
+.fs-orbit li {
+  --depth: 30px;
+  position: absolute;
+  padding: 8px 15px;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 999px;
+  background: rgba(255, 253, 251, 0.86);
+  box-shadow: 0 16px 34px -20px color-mix(in srgb, var(--a-dark) 70%, #111);
+  color: var(--ink-2);
+  font-size: 12.5px;
+  font-weight: 650;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translate3d(0, 24px, 0) scale(0.8);
+  transition: opacity 0.4s ease, transform 0.7s cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+.fs-orbit li::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: var(--a); vertical-align: 1px; }
+.fs-orbit li:nth-child(1) { --depth: -46px; top: 17%; left: 0; }
+.fs-orbit li:nth-child(2) { --depth: -24px; top: 30%; right: 0; }
+.fs-orbit li:nth-child(3) { --depth: -64px; bottom: 28%; left: 1%; }
+.fs-orbit li:nth-child(4) { --depth: -36px; bottom: 13%; right: 3%; }
+.fs-scene.is-active .fs-orbit li { opacity: 1; transform: translate3d(0, calc((var(--lp, 0.5) - 0.5) * var(--depth)), 0); transition: opacity 0.5s ease 0.45s, transform 0.25s linear; }
+.fs-scene.is-active .fs-orbit li:nth-child(2) { transition-delay: 0.55s, 0s; }
+.fs-scene.is-active .fs-orbit li:nth-child(3) { transition-delay: 0.65s, 0s; }
+.fs-scene.is-active .fs-orbit li:nth-child(4) { transition-delay: 0.75s, 0s; }
+@media (max-width: 1024px) {
+  .fs-word { top: 0; bottom: auto; font-size: 27vw; }
+  .fs-orbit li { padding: 6px 11px; font-size: 11px; }
+  .fs-orbit li:nth-child(n+3) { display: none; }
+  .fs-orbit li:nth-child(1) { top: 14%; }
+  .fs-orbit li:nth-child(2) { top: auto; bottom: 10%; }
+}
+@media (max-width: 380px), (max-height: 640px) { .fs-orbit { display: none; } }
+
+/* «Desliza» bajo la columna del texto: centrada, pisaba la lámina de los frascos en
+   pantallas de 800 px de alto. */
+.hero > .scroll-cue { left: max(24px, calc((100vw - 1180px) / 2)); translate: 0 0; flex-direction: row; }
+
+/* Preguntas de fichas y guías, como en la portada: filetes, sin tarjetas con sombra. */
+:is(.pd-faq, .doc) .faq { border-top: 1px solid var(--line); }
+:is(.pd-faq, .doc) .faq details { margin: 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: transparent; box-shadow: none; }
+:is(.pd-faq, .doc) .faq details:is(:hover, [open]) { border-color: var(--line); box-shadow: none; }
+:is(.pd-faq, .doc) .faq summary { padding: 22px 4px 22px 0; font-family: var(--font-display); font-size: 17.5px; font-weight: 650; letter-spacing: -0.015em; }
+:is(.pd-faq, .doc) .faq details:not([open]) summary:hover { background: transparent; color: var(--a-dark); }
+:is(.pd-faq, .doc) .faq summary::before { left: -18px; }
+:is(.pd-faq, .doc) .faq .faq-body { padding: 0 40px 24px 0; font-size: 15px; line-height: 1.7; }
+@media (max-width: 720px) {
+  :is(.pd-faq, .doc) .faq summary { padding: 18px 2px 18px 0; font-size: 15.5px; }
+  :is(.pd-faq, .doc) .faq summary::before { display: none; }
+  :is(.pd-faq, .doc) .faq .faq-body { padding: 0 8px 20px 0; font-size: 14px; }
+}
+
+/* Siete guías: la primera ocupa dos huecos y las filas quedan completas. */
+@media (min-width: 640px) {
+  .guide-cards:has(> li:nth-child(7):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .guide-cards > li:first-child:nth-last-child(7) { grid-column: span 2; }
+  .guide-cards > li:first-child:nth-last-child(7) a { justify-content: center; background: linear-gradient(120deg, var(--card) 35%, #f1ebfb); }
+  .guide-cards > li:first-child:nth-last-child(7) strong { font-size: 22px; }
+}
+@media (min-width: 1040px) {
+  #guias .guide-cards:has(> li:nth-child(7):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* Tienda, «Cómo elegir»: cada objetivo es una ficha con el color de su fórmula. */
+.page-store [aria-labelledby="store-guide-title"] .doc ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 12px; margin-block: 24px; padding: 0; }
+.page-store [aria-labelledby="store-guide-title"] .doc li { --c: #8c6fc9; margin: 0; padding: 18px 20px 18px 22px; border: 1px solid var(--line); border-radius: var(--r-md); background: linear-gradient(120deg, var(--card) 40%, color-mix(in srgb, var(--c) 11%, var(--card))); }
+.page-store [aria-labelledby="store-guide-title"] .doc li::before { top: 26px; left: 10px; width: 4px; height: 4px; background: var(--c); }
+.page-store [aria-labelledby="store-guide-title"] .doc li:nth-child(2) { --c: #f2a2ae; }
+.page-store [aria-labelledby="store-guide-title"] .doc li:nth-child(3) { --c: #35b34a; }
+.page-store [aria-labelledby="store-guide-title"] .doc li:nth-child(4) { --c: #4fa8d8; }
+.page-store [aria-labelledby="store-guide-title"] .doc li:nth-child(5) { --c: #b3538f; }
+.page-store [aria-labelledby="store-guide-title"] .doc li:nth-child(6) { --c: #2b4fc7; }
+.page-store [aria-labelledby="store-guide-title"] .doc li strong { display: block; font-family: var(--font-display); font-size: 16px; }
+
+/* La ayuda de las preguntas no puede salirse de su caja a 320 px. */
+.faq-help .btn { max-width: 100%; }
+@media (max-width: 380px) {
+  .faq-help { padding: 18px 16px; }
+  .faq-help .btn { justify-self: stretch; padding-inline: 12px; font-size: 13px; }
+  .home-dock { padding-left: 14px; gap: 8px; }
+  .home-dock-copy small { font-size: 9.5px; white-space: nowrap; }
+  .home-dock .btn { padding-inline: 13px; font-size: 12.5px; white-space: nowrap; }
+}
+
+/* Página 404: los destinos como lista de filetes, alineada con el resto. */
+.not-found-links { width: min(100%, 460px); gap: 0; border-top: 1px solid var(--line); }
+.not-found-links li { padding: 11px 0; border-bottom: 1px solid var(--line); text-wrap: balance; }
+
+@media (prefers-reduced-motion: reduce) {
+  .mf { opacity: 1; transform: rotate(var(--r)); }
+  html.story-ready .manifesto-copy, .fs-word { transform: none; }
+  .site-top::after { display: none; }
+}
+
+/* La escena de fórmulas entra montada sobre el manifiesto: su color aparece en degradado desde
+   arriba, sin un borde que corte los frascos que aún están en pantalla. */
+@media (prefers-reduced-motion: no-preference) {
+  html.story-ready .fs-pin { isolation: isolate; background: none; }
+  html.story-ready .fs-pin::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+      radial-gradient(42% 58% at 36% 56%, color-mix(in srgb, var(--fs-tint) 26%, var(--fs-bg)) 0%, transparent 100%),
+      radial-gradient(90% 90% at 70% 40%, var(--fs-bg) 0%, color-mix(in srgb, var(--fs-bg) 40%, var(--paper)) 55%, var(--paper) 100%);
+    -webkit-mask-image: linear-gradient(transparent, #000 30%);
+    mask-image: linear-gradient(transparent, #000 30%);
+    pointer-events: none;
+  }
+}
+
+/* En móvil la palabra cabe entera y centrada. */
+@media (max-width: 1024px) {
+  .fs-word { right: 0; font-size: min(19vw, 170px); text-align: center; transform: translate3d(calc((0.5 - var(--lp, 0.5)) * 36px), 0, 0); }
+}
+@media (prefers-reduced-motion: reduce) { .fs-word { transform: none; } }

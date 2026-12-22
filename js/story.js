@@ -167,14 +167,19 @@
     var text = section.querySelector("[data-words]");
     var words = text ? splitWords(text) : [];
     var floating = section.querySelector(".manifesto-float");
+    var copy = section.querySelector(".manifesto-copy");
     var sign = section.querySelector(".manifesto-sign");
     var lit = -1;
     addScrubber(section, function (rect) {
       var p = pinnedProgress(rect);
-      if (floating) setVar(floating, "--mp", p);
+      // Los frascos empiezan a llegar mientras la lámina aún está entrando.
+      var entry = clamp((viewportH - rect.top) / viewportH, 0, 1);
+      if (floating) setVar(floating, "--mp", clamp(entry * 0.4 + p * 0.75, 0, 1));
+      if (copy) setVar(copy, "--me", entry);
       if (sign) setVar(sign, "--mp", p);
-      // Las palabras terminan de encenderse al 82 %: el resto del tramo es para leer.
-      var target = Math.round(clamp(p / 0.82, 0, 1) * words.length) - 1;
+      // Las primeras palabras se encienden al entrar y terminan al 74 %: el resto es para leer.
+      var lightness = clamp((entry - 0.55) / 0.45, 0, 1) * 0.16 + clamp(p / 0.74, 0, 1) * 0.84;
+      var target = Math.round(lightness * words.length) - 1;
       if (target === lit) return;
       for (var i = Math.min(lit, target) + 1; i <= Math.max(lit, target); i++) {
         words[i].classList.toggle("on", i <= target);
@@ -224,8 +229,10 @@
     scene.setAttribute("aria-label", (index + 1) + " de " + total + ": " + product.name);
     var url = encodeURIComponent(product.id);
 
+    var word = makeEl("span", "fs-word", product.goalLabel.split(" ")[0]);
+    word.setAttribute("aria-hidden", "true");
+
     var visual = makeEl("div", "fs-visual");
-    visual.appendChild(makeEl("span", "fs-num", String(index + 1).padStart(2, "0")));
     visual.appendChild(makeEl("span", "fs-orb"));
     var image = makeEl("img", "fs-bottle");
     image.src = product.splashSmall;
@@ -237,6 +244,12 @@
     image.loading = "lazy";
     image.decoding = "async";
     visual.appendChild(image);
+    var actives = makeEl("ul", "fs-orbit");
+    actives.setAttribute("aria-label", "Activos de " + product.name);
+    (product.actives || []).slice(0, 4).forEach(function (name) {
+      actives.appendChild(makeEl("li", "", name));
+    });
+    visual.appendChild(actives);
 
     var copy = makeEl("div", "fs-copy");
     copy.appendChild(makeEl("span", "fs-goal", product.goalLabel));
@@ -280,7 +293,7 @@
     buy.appendChild(actions);
     copy.appendChild(buy);
 
-    scene.append(visual, copy);
+    scene.append(word, visual, copy);
     return scene;
   }
 
@@ -862,12 +875,13 @@
     section.classList.add("is-story");
     addScrubber(section, function (rect, tops) {
       var p = tops ? 0 : pinnedProgress(rect);
+      var entry = clamp((viewportH - rect.top) / viewportH, 0, 1);
       items.forEach(function (item, i) {
         var s;
         if (!tops) {
-          // El primer sello cae al fijarse; el último, poco antes de soltar la sección.
-          var start = 0.04 + i * 0.12;
-          s = clamp((p - start) / 0.16, 0, 1);
+          // El primer sello cae antes de fijarse la sección; el último, a mitad del tramo.
+          var start = 0.2 + i * 0.1;
+          s = clamp((entry * 0.5 + p - start) / 0.16, 0, 1);
         } else {
           s = clamp((viewportH * 0.95 - tops[i]) / (viewportH * 0.4), 0, 1);
         }
@@ -916,6 +930,7 @@
     var footer = document.querySelector(".footer");
     var finalCta = document.querySelector(".cta-editorial");
     var cinema = document.querySelector("[data-cinema] .cinema-copy");
+    var manifesto = document.querySelector("[data-manifesto] .manifesto-copy");
     var dock = makeEl("div", "home-dock");
     var label = makeEl("span", "home-dock-copy");
     label.appendChild(makeEl("small", "", "60 gummies, " + CL_VAT_NOTE));
@@ -936,7 +951,7 @@
     return {
       measure: function () {
         var pastHero = narrow.matches && (hero ? hero.getBoundingClientRect().bottom < 0 : window.scrollY > viewportH);
-        visible = pastHero && !((story && !story.hidden && inView(story)) || inView(cinema) || inView(footer) || inView(finalCta));
+        visible = pastHero && !((story && !story.hidden && inView(story)) || inView(manifesto) || inView(cinema) || inView(footer) || inView(finalCta));
       },
       update: function () { dock.classList.toggle("show", visible); }
     };
