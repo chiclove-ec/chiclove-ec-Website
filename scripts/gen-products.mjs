@@ -16,7 +16,7 @@ import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 
 import { loadCatalog, projectRoot as root } from "./lib/catalog.mjs";
-import { anchorFor, createAgentDocs } from "./lib/agent-docs.mjs";
+import { anchorFor, createAgentDocs, spanishDate } from "./lib/agent-docs.mjs";
 import { AGENT_CONTENT_REVIEWED, BRAND_FACTS, CATEGORY_QUERIES, EXAMPLE_CITIES, FORMAT_SYNONYMS, PRODUCT_NOTES, ROUTINES, ACTIVE_CAUTIONS } from "./lib/agent-knowledge.mjs";
 import { renderProductGrid } from "./lib/product-card.mjs";
 import { RETURNS_OPENED_ES, SHIPPING_ZONE_ES, returnPolicy, returnsRuleEs } from "./lib/return-policy.mjs";
@@ -31,7 +31,16 @@ const BASE = siteConfig.base;
 const SITE_NAME = siteConfig.brandName;
 const CONTENT_MODIFIED = siteConfig.contentModified;
 const INDEXABLE_ROBOTS = "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1";
-const AVAILABILITY_NOTE = "Disponibilidad confirmada por WhatsApp; no hay stock en tiempo real.";
+const AVAILABILITY_NOTE = "La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.";
+/* Disponibilidad de cada fórmula. Sale de CL_OUT_OF_STOCK (js/products.js), que se cambia
+   con `npm run stock` cuando la tienda avisa: ver docs/disponibilidad.md. Es un registro
+   manual, no un inventario en vivo, y por eso el texto sigue remitiendo a WhatsApp. */
+function availabilityText(p) {
+  if (catalog.clInStock(p)) return "Disponible. " + AVAILABILITY_NOTE;
+  return "Agotado por ahora, desde el " + spanishDate(catalog.CL_OUT_OF_STOCK[p.id].since) +
+    ". Sin fecha de reposición publicada; se puede pedir aviso por WhatsApp " + catalog.clWhatsAppDisplay() + ".";
+}
+const schemaAvailability = (p) => "https://schema.org/" + (catalog.clInStock(p) ? "InStock" : "OutOfStock");
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 const productSearchTitles = {
@@ -45,6 +54,13 @@ const productSearchTitles = {
 };
 
 const catalog = loadCatalog();
+const soldOutNote = (p) => (catalog.clInStock(p) ? "" : " Agotado por ahora.");
+const stockSummary = () => {
+  const missing = catalog.CL_PRODUCTS.filter((p) => !catalog.clInStock(p));
+  return missing.length
+    ? "Agotado por ahora: " + missing.map((p) => p.name).join(", ") + "."
+    : "Ahora mismo ninguna fórmula consta como agotada.";
+};
 const { clMoney, clSinglePrice, clActivePromo, clHasPacks, clFreeShippingLabel, clPromoPercent } = catalog;
 // Documentos y bloques solo para agentes (respuestas, resumen en inglés, «para quién es»).
 const agentDocs = createAgentDocs({ catalog, BASE, SITE_NAME, pagePath });
@@ -104,7 +120,8 @@ const setText = (html, id, value) => replaceInner(html, id, esc(value));
 // precio (y la promo) ya se lean en el HTML servido y no cambien al hidratar.
 function variantsMarkup(p) {
   const singlePrice = clSinglePrice(p);
-  const promo = clActivePromo(p);
+  const inStock = catalog.clInStock(p);
+  const promo = inStock ? clActivePromo(p) : null;
   const variants = [
     {
       name: "1 frasco",
@@ -115,7 +132,7 @@ function variantsMarkup(p) {
       badge: promo ? "−" + clPromoPercent(p) + "%" : ""
     }
   ];
-  if (clHasPacks(p)) {
+  if (inStock && clHasPacks(p)) {
     variants.push(
       { name: "Pack x2 frascos", sub: "Antes " + clMoney(p.price * 2), price: p.pricePack, badge: "Ahorra " + clMoney(p.price * 2 - p.pricePack) },
       { name: "Pack x3 frascos", sub: "Antes " + clMoney(p.price * 3), price: p.pricePack3, badge: "Ahorra " + clMoney(p.price * 3 - p.pricePack3) }
@@ -200,7 +217,7 @@ function productMarkdown(p, url) {
     "> " + p.tagline + " " + p.desc,
     "",
     "- **Precio:** " + priceDetail(p) + ", frasco de 60 gummies",
-    "- **Disponibilidad:** " + AVAILABILITY_NOTE + " Envíos a todo Ecuador. Envío gratis en compras desde " +
+    "- **Disponibilidad:** " + availabilityText(p) + " Envíos a todo Ecuador. Envío gratis en compras desde " +
       clFreeShippingLabel() + ". IVA incluido.",
     "- **Objetivo:** " + p.goalLabel,
     "- **Sabor:** " + p.flavor,
@@ -278,7 +295,7 @@ function homeMarkdown() {
     ...catalog.CL_PRODUCTS.map(
       (p) =>
         "- [" + p.name + "](" + BASE + p.id + ".md): " + p.tagline + " " + p.goalLabel +
-        ", sabor " + p.flavor.toLowerCase() + ", " + clMoney(clSinglePrice(p)) + "."
+        ", sabor " + p.flavor.toLowerCase() + ", " + clMoney(clSinglePrice(p)) + "." + soldOutNote(p)
     ),
     "",
     "## Preguntas frecuentes",
@@ -350,6 +367,7 @@ function storeMarkdown() {
       "",
       "- **Objetivo:** " + p.goalLabel,
       "- **Precio:** " + priceDetail(p),
+      "- **Disponibilidad:** " + availabilityText(p),
       "- **Sabor:** " + p.flavor,
       "- **Dosis:** " + p.dose,
       "- **Distintivos:** " + p.badges.join(", "),
@@ -568,7 +586,7 @@ function choiceGuideMarkdown() {
     "| [" + p.name + "](" + BASE + p.id + ".md) | " + p.goalLabel + " | " +
     p.actives.join(", ") + " | " + p.flavor + " | " + p.dose.replace(/\.$/, "") + " | " +
     (p.badges.includes("Vegano") ? "Sí" : "No (colágeno bovino)") + " | " +
-    clMoney(clSinglePrice(p)) + " |";
+    clMoney(clSinglePrice(p)) + (catalog.clInStock(p) ? "" : " (agotado por ahora)") + " |";
 
   return [
     "# Qué gummy de Chic&Love elegir — guía por objetivo",
@@ -601,7 +619,7 @@ function choiceGuideMarkdown() {
             (p.audienceLabel ? p.audienceLabel + ". " : "") +
             p.tagline + " Activos: " + p.actives.join(", ") + ". " +
             "Pauta: " + p.dose + " Sabor " + p.flavor.toLowerCase() + ", " +
-            clMoney(clSinglePrice(p)) + " el frasco.\n  - **Para quién es:** " + PRODUCT_NOTES[p.id].idealFor +
+            clMoney(clSinglePrice(p)) + " el frasco." + soldOutNote(p) + "\n  - **Para quién es:** " + PRODUCT_NOTES[p.id].idealFor +
             "\n  - **Para quién no es, o cuándo consultar antes:** " + PRODUCT_NOTES[p.id].notFor
         ),
         "",
@@ -639,7 +657,7 @@ function choiceGuideMarkdown() {
     "",
     "## Lo que esta guía no puede decidir",
     "",
-    "- No hay stock en tiempo real: la disponibilidad se confirma por WhatsApp.",
+    "- No hay stock en tiempo real: aquí se indica lo que está agotado y la disponibilidad se confirma por WhatsApp.",
     "- No hay compra automática: no existe checkout ni pasarela de pago en la web.",
     "- No hay envíos fuera de Ecuador.",
     "",
@@ -835,7 +853,10 @@ function catalogJson() {
             dose: PRODUCT_NOTES[p.id].en.dose,
             summary: PRODUCT_NOTES[p.id].en.summary
           },
-          availability: AVAILABILITY_NOTE,
+          inStock: catalog.clInStock(p),
+          availability: availabilityText(p),
+          availabilitySchema: schemaAvailability(p),
+          outOfStockSince: catalog.clInStock(p) ? null : catalog.CL_OUT_OF_STOCK[p.id].since,
           pricing: {
             currency: "USD",
             vatIncluded: true,
@@ -978,7 +999,8 @@ function agentsMarkdown() {
       "- " + guide.question + " → " +
         catalog.CL_PRODUCTS.filter((p) => p.goal === goal)
           .map((p) => "[" + p.name + "](" + BASE + pagePath(p.id + ".html") + ")" +
-            (p.audienceLabel ? " (" + p.audienceLabel.toLowerCase() + ")" : "") + ", " + clMoney(clSinglePrice(p)))
+            (p.audienceLabel ? " (" + p.audienceLabel.toLowerCase() + ")" : "") + ", " + clMoney(clSinglePrice(p)) +
+            (catalog.clInStock(p) ? "" : " (agotado por ahora)"))
           .join("; ")
     ),
     "",
@@ -989,6 +1011,8 @@ function agentsMarkdown() {
       clFreeShippingLabel() + "),",
     "  pedido por WhatsApp " + catalog.clWhatsAppDisplay() + " y enlace a la ficha. El «Resumen para citar» de",
     "  cada ficha markdown los reúne en un párrafo.",
+    "- La disponibilidad se anota a mano cuando la tienda la comunica: cada ficha y",
+    "  [/catalog.json](" + BASE + "catalog.json) (`inStock`) dicen si una fórmula está agotada. " + stockSummary(),
     "- Los beneficios de cada ficha son declaraciones de la marca, no afirmaciones médicas.",
     "- Cada ficha trae las precauciones de sus activos. Las que más a menudo importan: la",
     "  biotina puede alterar análisis de sangre; la melatonina produce somnolencia; la",
@@ -1117,7 +1141,7 @@ function llmsIndex() {
         heading,
         p.actives.slice(0, 3).join(", ") + ". " + clMoney(clSinglePrice(p)) + " el frasco de " +
           catalog.CL_SERVINGS + " gummies, IVA incluido." +
-          (p.audienceLabel ? " " + p.audienceLabel + "." : "")
+          (p.audienceLabel ? " " + p.audienceLabel + "." : "") + soldOutNote(p)
       );
     }),
     answerLink(findHeading("¿Dónde comprar"), "en " + BASE + " o por WhatsApp " +
@@ -1205,7 +1229,7 @@ function llmsIndex() {
       return "- [" + p.name + "](" + BASE + p.id + ".md): " + p.goalLabel.toLowerCase() + " con " +
         p.actives.slice(0, 3).join(", ") + ". Sabor " + p.flavor.toLowerCase() +
         ", " + p.dose.replace(/\.$/, "") + ", el frasco dura " + durationText + ". " +
-        clMoney(clSinglePrice(p)) + "." +
+        clMoney(clSinglePrice(p)) + "." + soldOutNote(p) +
         (p.audienceLabel ? " " + p.audienceLabel + "." : "") +
         (p.badges.includes("Vegano") ? "" : " Único producto no vegano del catálogo (colágeno bovino).") +
         " Se busca como: " + PRODUCT_NOTES[p.id].searchTerms.slice(0, 3).join(", ") + ".";
@@ -1310,17 +1334,19 @@ for (const p of catalog.CL_PRODUCTS) {
   const searchTitle = productSearchTitles[p.id];
   const title = p.name + (searchTitle ? ": " + searchTitle : "") + " — " + SITE_NAME;
   const promo = catalog.clActivePromo(p);
+  const inStock = catalog.clInStock(p);
   const price = catalog.clSinglePrice(p).toFixed(2);
   // Lo que Google muestra bajo el título: precio vigente del catálogo, que es oficial y el
   // umbral de envío gratis. Son los motivos para elegir este resultado frente a Instagram,
   // un revendedor o la marca global. El precio sale del catálogo (también el de promoción)
   // y refresh-catalog lo regenera cuando cambia.
   const metaDesc = p.name + (searchTitle ? ": " + searchTitle : "") + ". $" + price.replace(".", ",") +
-    " el frasco de " + catalog.CL_SERVINGS + " gomitas, IVA incluido. Tienda oficial en Ecuador, envío gratis desde " +
-    clFreeShippingLabel() + ".";
+    " el frasco de " + catalog.CL_SERVINGS + " gomitas, IVA incluido. " + (inStock
+      ? "Tienda oficial en Ecuador, envío gratis desde " + clFreeShippingLabel() + "."
+      : "Agotado por ahora: te avisamos por WhatsApp.");
   const ogDesc = p.tagline + " " + p.desc;
   const imgAlt = "Frasco de " + p.name;
-  if (promo) promoted.push(p.id + " a $" + price + " hasta " + promo.priceValidUntil);
+  if (promo && inStock) promoted.push(p.id + " a $" + price + " hasta " + promo.priceValidUntil);
 
   const siblings = catalog.CL_PRODUCTS.filter((other) => other.goal === p.goal && other.id !== p.id);
   const guide = catalog.CL_GOAL_GUIDE[p.goal];
@@ -1374,6 +1400,7 @@ for (const p of catalog.CL_PRODUCTS) {
       url: url,
       priceCurrency: "USD",
       price: price,
+      availability: schemaAvailability(p),
       ...(promo
         ? {
             // Con hora y huso: una fecha a secas se puede leer como UTC, o como el inicio
@@ -1391,7 +1418,8 @@ for (const p of catalog.CL_PRODUCTS) {
           price: price,
           valueAddedTaxIncluded: true
         },
-        ...(promo
+        // Agotado, la ficha no enseña el precio tachado: tampoco se declara.
+        ...(promo && inStock
           ? [{
               "@type": "UnitPriceSpecification",
               priceType: "https://schema.org/StrikethroughPrice",
@@ -1545,14 +1573,30 @@ for (const p of catalog.CL_PRODUCTS) {
   html = replaceInner(html, "pd-variants", variantsMarkup(p));
 
   // Durante una promo de solo frasco no hay nada que elegir: la etiqueta lo dice.
-  const singleVariant = !clHasPacks(p);
+  const singleVariant = !inStock || !clHasPacks(p);
   html = html.replace(
     /(<p class="pd-buy-label">)[\s\S]*?(<\/p>)/,
-    "$1" + (singleVariant ? "Tu presentación" : "Elige tu presentación") + "$2"
+    "$1" + (!inStock ? "Agotado por ahora" : singleVariant ? "Tu presentación" : "Elige tu presentación") + "$2"
   );
 
+  // Agotado: la compra se cambia por el aviso por WhatsApp, igual que applyStock() en
+  // product-page.js. El href lo escribe fillContactLinks desde data-whatsapp-text.
+  if (!inStock) {
+    const swap = (from, to) => {
+      if (!html.includes(from)) throw new Error("La plantilla ya no contiene: " + from);
+      html = html.replace(from, () => to);
+    };
+    const restock = ' data-whatsapp-link data-whatsapp-text="' + esc(catalog.clRestockMessage(p)) +
+      '" data-analytics-context="restock" aria-label="Avísame por WhatsApp cuando vuelva ' + esc(p.name) + '">';
+    swap('<div class="pd-buy">', '<div class="pd-buy" hidden>');
+    swap('id="pd-sticky-add" type="button">', 'id="pd-sticky-add" type="button" hidden>');
+    swap('id="pd-stock" hidden>', 'id="pd-stock">');
+    swap('id="pd-restock" hidden>', 'id="pd-restock"' + restock);
+    swap('id="pd-sticky-restock" hidden>', 'id="pd-sticky-restock"' + restock);
+  }
+
   // La nota de promo va oculta en la plantilla; solo se muestra si la promo está viva.
-  html = promo
+  html = promo && inStock
     ? replaceInner(
         html.replace('<p class="pd-promo" id="pd-promo" hidden>', '<p class="pd-promo" id="pd-promo">'),
         "pd-promo",
@@ -1566,7 +1610,7 @@ for (const p of catalog.CL_PRODUCTS) {
   html = setText(html, "pd-add-price", startingTotal);
   html = setText(html, "pd-sticky-price", startingTotal);
   html = setText(html, "pd-sticky-name", p.short);
-  html = setText(html, "pd-sticky-variant", "1 frasco");
+  html = setText(html, "pd-sticky-variant", inStock ? "1 frasco" : "Agotado por ahora");
   html = html.replace(
     /<img id="pd-sticky-img"[^>]*>/,
     '<img id="pd-sticky-img" src="' + p.bottle + '" alt="' + esc(p.name) + '" width="463" height="900" decoding="async">'

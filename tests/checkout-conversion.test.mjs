@@ -10,10 +10,12 @@ import vm from "node:vm";
 
 import { BRAND_FACTS } from "../scripts/lib/agent-knowledge.mjs";
 import { loadCatalog, projectRoot } from "../scripts/lib/catalog.mjs";
+import { withOutOfStock } from "../scripts/lib/stock.mjs";
 import { loadPublicFiles } from "./public-files.mjs";
 
 const read = (path) => readFileSync(resolve(projectRoot, path), "utf8");
-const productsSource = read("js/products.js");
+// Con todo disponible: el carrito de prueba no puede depender de lo que falte hoy.
+const productsSource = withOutOfStock(read("js/products.js"), {});
 const mainSource = read("js/main.js");
 const css = read("css/styles.css");
 const catalog = loadCatalog();
