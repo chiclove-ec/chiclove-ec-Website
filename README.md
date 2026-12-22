@@ -203,7 +203,10 @@ npm run gen && npm run check   # regenera, construye dist/ y ejecuta la suite
   `targetPopulation` y `audience` en propiedades propias— con `Offer`, `shippingDetails` y
   `hasMerchantReturnPolicy`. La oferta es **una sola** (el frasco suelto) para que ningún buscador
   anuncie el precio de un pack como si fuera el del producto: la escalera de precios va en
-  `additionalProperty` y en `catalog.json`. Y `AboutPage`/`ContactPage` en las páginas de
+  `additionalProperty` y en `catalog.json`. La oferta señala el envío y las devoluciones de la
+  tienda por `@id`, sin copiar la tarifa, y en promoción añade el precio del catálogo como
+  `StrikethroughPrice`. Las fotos frontales en 1:1, 4:3 y 16:9 (`assets/img/frente-*`) salen de
+  `scripts/lib/product-photos.mjs`; la de 4:3 también se ve en la ficha. Y `AboutPage`/`ContactPage` en las páginas de
   confianza. Van estáticos en el HTML (la CSP impide inyectarlos por JS) y `npm test` falla si
   dejan de coincidir con el catálogo o con el texto visible de la página.
 - **Política de devoluciones** — devolución o cambio dentro de los 15 días posteriores a recibir

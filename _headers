@@ -44,3 +44,10 @@
 
 /assets/*
   Cache-Control: public, max-age=604800, must-revalidate
+
+# Las fotos sí se pueden mostrar desde otros dominios: con same-origin, la vista grande de
+# Google Imágenes y cualquier web que hable de la tienda recibían una imagen rota. El «!»
+# retira el valor global; sin él, Cloudflare enviaría los dos.
+/assets/img/*
+  ! Cross-Origin-Resource-Policy
+  Cross-Origin-Resource-Policy: cross-origin

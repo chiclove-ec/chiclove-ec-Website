@@ -22,6 +22,7 @@ import { renderProductGrid } from "./lib/product-card.mjs";
 import { RETURNS_OPENED_ES, SHIPPING_ZONE_ES, returnPolicy, returnsRuleEs } from "./lib/return-policy.mjs";
 import { REGIONAL_ALIASES, loadSiteConfig, pagePath } from "./lib/site-config.mjs";
 import { SHARE_IMAGES } from "./lib/share-image.mjs";
+import { frontPhoto, frontPhotoAlt, frontPhotoObject, frontPhotoSmall, productImages } from "./lib/product-photos.mjs";
 import { shippingPolicy } from "./lib/shipping-policy.mjs";
 
 // El dominio sale de site.config.json; el build lo reescribe si se publica en otro.
@@ -849,7 +850,7 @@ function catalogJson() {
                 }
               : null
           },
-          images: [BASE + p.hero, BASE + p.store, BASE + p.splash]
+          images: productImages(BASE, p)
         };
       }),
       agentResources: {
@@ -1299,6 +1300,9 @@ function fullTextBundle() {
   return header + "\n" + body;
 }
 
+/* Ecuador continental no tiene horario de verano: siempre UTC-5. */
+const ecuadorTime = (ms) => new Date(ms - 5 * 3600e3).toISOString().slice(0, 19) + "-05:00";
+
 let count = 0;
 const promoted = [];
 for (const p of catalog.CL_PRODUCTS) {
@@ -1332,7 +1336,7 @@ for (const p of catalog.CL_PRODUCTS) {
     alternateName: p.short,
     description: ogDesc,
     sku: p.id,
-    image: [BASE + p.hero, BASE + p.store, BASE + p.splash],
+    image: productImages(BASE, p),
     brand: { "@type": "Brand", name: "Chic&Love" },
     category: p.goalLabel,
     url: url,
@@ -1372,19 +1376,38 @@ for (const p of catalog.CL_PRODUCTS) {
       price: price,
       ...(promo
         ? {
-            validFrom: new Date(promo.start).toISOString().slice(0, 10),
-            priceValidUntil: promo.priceValidUntil
+            // Con hora y huso: una fecha a secas se puede leer como UTC, o como el inicio
+            // del último día, y la rebaja se apagaría antes de tiempo.
+            validFrom: ecuadorTime(promo.start),
+            priceValidUntil: ecuadorTime(promo.end - 1000)
           }
         : {}),
-      priceSpecification: {
-        "@type": "UnitPriceSpecification",
-        priceCurrency: "USD",
-        price: price,
-        valueAddedTaxIncluded: true
-      },
+      // En promoción, el precio habitual va marcado como tachado: es el mismo que se ve
+      // tachado en la ficha, y es lo que permite a Google mostrar la rebaja.
+      priceSpecification: [
+        {
+          "@type": "UnitPriceSpecification",
+          priceCurrency: "USD",
+          price: price,
+          valueAddedTaxIncluded: true
+        },
+        ...(promo
+          ? [{
+              "@type": "UnitPriceSpecification",
+              priceType: "https://schema.org/StrikethroughPrice",
+              priceCurrency: "USD",
+              price: p.price.toFixed(2),
+              valueAddedTaxIncluded: true
+            }]
+          : [])
+      ],
       itemCondition: "https://schema.org/NewCondition",
       areaServed: { "@type": "Country", name: "Ecuador" },
-      // El envío y las devoluciones son políticas de la tienda.
+      // El envío y las devoluciones son políticas de la tienda: la oferta solo las señala
+      // por su @id, que es la forma que Google documenta. Copiar aquí la tarifa 0 anunciaría
+      // envío gratis también por debajo del mínimo.
+      shippingDetails: { "@type": "OfferShippingDetails", hasShippingService: { "@id": BASE + "#shipping" } },
+      hasMerchantReturnPolicy: { "@id": BASE + "#returns" },
       // La Organization se identifica igual aquí y en la portada para que la
       // ficha sea autocontenida sin contradecir la entidad de la tienda.
       seller: {
@@ -1411,6 +1434,8 @@ for (const p of catalog.CL_PRODUCTS) {
     about: { "@id": BASE + "#organization" },
     publisher: { "@id": BASE + "#organization" },
     mainEntity: { "@id": productId(p) },
+    primaryImageOfPage: frontPhotoObject(BASE, p, url + "#imagen-principal"),
+    thumbnailUrl: BASE + frontPhoto(p, "square").path,
     breadcrumb: { "@id": url + "#breadcrumb" }
   };
 
@@ -1461,9 +1486,24 @@ for (const p of catalog.CL_PRODUCTS) {
   html = setMeta(html, "pd-og-title", title);
   html = setMeta(html, "pd-og-description", ogDesc);
   html = setMeta(html, "pd-og-url", url);
-  html = setMeta(html, "pd-og-image", BASE + p.hero);
-  html = setMeta(html, "pd-og-image-alt", imgAlt);
-  html = setMeta(html, "pd-tw-image", BASE + p.hero);
+  const card = frontPhoto(p, "wide");
+  html = setMeta(html, "pd-og-image", BASE + card.path);
+  html = setMeta(html, "pd-og-image-alt", frontPhotoAlt(p));
+  html = setMeta(html, "pd-tw-image", BASE + card.path);
+  html = html.replace(
+    /(\n\s*)(<meta property="og:image:alt" id="pd-og-image-alt"[^>]*>)/,
+    '$1<meta property="og:image:type" content="image/jpeg">' +
+      '$1<meta property="og:image:width" content="' + card.width + '">' +
+      '$1<meta property="og:image:height" content="' + card.height + '">$1$2' +
+      '$1<meta name="thumbnail" content="' + BASE + frontPhoto(p, "square").path + '">'
+  );
+  const front = frontPhoto(p, "standard");
+  html = html.replace(
+    /(\n\s*)(<div class="pd-actives" id="pd-actives">)/,
+    '$1<figure class="pd-front"><img src="' + front.path + '" srcset="' + frontPhotoSmall(p) + " 640w, " + front.path +
+      ' 1200w" sizes="(max-width: 1024px) calc(100vw - 40px), 560px" alt="' + esc(frontPhotoAlt(p)) +
+      '" width="' + front.width + '" height="' + front.height + '" loading="lazy" decoding="async"></figure>$1$2'
+  );
   html = html.replace(
     /<img id="pd-img"[^>]*>/,
     '<img id="pd-img" src="' + p.heroSmall + '" srcset="' + p.heroSmall + " 640w, " + p.hero +
@@ -1549,7 +1589,7 @@ function sitemapXml() {
     { path: pagePath("terms.html") },
     ...catalog.CL_PRODUCTS.map((product) => ({
       path: pagePath(product.id + ".html"),
-      image: product.hero,
+      image: [frontPhoto(product, "standard").path, product.hero],
       title: product.name
     }))
   ];

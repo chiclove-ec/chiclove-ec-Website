@@ -3897,3 +3897,8 @@ h1, h2, h3 { font-kerning: normal; font-feature-settings: "kern" 1; }
 @media (max-width: 720px) {
   .store-family { border-radius: var(--r-md); }
 }
+
+/* Ficha: el frasco de frente, para leer la etiqueta. Es la foto que la ficha propone a Google. */
+.pd-front { margin: 34px 0 0; overflow: hidden; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--card); }
+.pd-front img { display: block; width: 100%; height: auto; }
+@media (max-width: 720px) { .pd-front { margin-top: 26px; } }

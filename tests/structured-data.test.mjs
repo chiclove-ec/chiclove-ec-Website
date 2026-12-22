@@ -146,22 +146,27 @@ test("cada página de producto publica oferta, envío y vendedor", () => {
     assert.equal("availability" in node.offers, false, `${product.id}: no se debe inventar stock en tiempo real`);
     const activePromo = catalog.clActivePromo(product);
     if (activePromo) {
-      assert.equal(node.offers.priceValidUntil, activePromo.priceValidUntil, `${product.id}: fin de la promoción`);
-      assert.match(
-        node.offers.validFrom ?? "",
-        /^\d{4}-\d{2}-\d{2}$/,
-        `${product.id}: la promoción debe declarar desde cuándo es válido el precio`
-      );
+      // Con hora y huso, y dentro del último día que se anuncia en la web.
+      const iso = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}-05:00$/;
+      assert.match(node.offers.validFrom ?? "", iso, `${product.id}: inicio de la promoción`);
+      assert.match(node.offers.priceValidUntil ?? "", iso, `${product.id}: fin de la promoción`);
+      assert.equal(Date.parse(node.offers.validFrom), activePromo.start, `${product.id}: inicio de la promoción`);
+      assert.equal(Date.parse(node.offers.priceValidUntil), activePromo.end - 1000, `${product.id}: fin de la promoción`);
+      assert.equal(node.offers.priceValidUntil.slice(0, 10), activePromo.priceValidUntil, `${product.id}: último día`);
     } else {
       assert.equal("priceValidUntil" in node.offers, false, `${product.id}: no debe inventar caducidad del precio base`);
       assert.equal("validFrom" in node.offers, false, `${product.id}: no debe inventar inicio del precio base`);
     }
     assert.equal(node.offers.seller["@id"], BASE + "#organization", `${product.id}: vendedor`);
 
-    // La tarifa depende del total del pedido, no del precio de este frasco.
-    // Una anulación OfferShippingDetails con tarifa 0 anunciaría envío gratuito
-    // incluso para compras que no alcanzan el umbral publicado.
-    assert.equal("shippingDetails" in node.offers, false, `${product.id}: no anular la política condicionada`);
+    // La tarifa depende del total del pedido, no del precio de este frasco. La oferta
+    // solo señala la política de la tienda por @id: una tarifa 0 escrita aquí anunciaría
+    // envío gratuito incluso para compras que no alcanzan el umbral publicado.
+    assert.deepEqual(
+      node.offers.shippingDetails,
+      { "@type": "OfferShippingDetails", hasShippingService: { "@id": BASE + "#shipping" } },
+      `${product.id}: no anular la política condicionada`
+    );
     const shipping = node.offers.seller.hasShippingService;
     assert.ok(shipping, `${product.id}: falta la política de la tienda`);
     assert.equal(shipping["@type"], "ShippingService");
@@ -177,7 +182,7 @@ test("cada página de producto publica oferta, envío y vendedor", () => {
     assert.equal("transitTime" in conditions, false, `${product.id}: no inventar plazos`);
     assert.equal("handlingTime" in shipping, false, `${product.id}: no inventar preparación`);
 
-    assert.equal("hasMerchantReturnPolicy" in node.offers, false, `${product.id}: aplica la política de la tienda`);
+    assert.deepEqual(node.offers.hasMerchantReturnPolicy, { "@id": BASE + "#returns" }, `${product.id}: aplica la política de la tienda`);
   }
 });
 
@@ -253,9 +258,21 @@ test("cada Product publica identidad, imagen, precio, envío y devoluciones", ()
     assert.ok([].concat(node.image).length > 0, `${product.id}: imagen`);
 
     const offer = node.offers;
-    assert.equal(offer.priceSpecification["@type"], "UnitPriceSpecification", `${product.id}: priceSpecification`);
-    assert.equal(offer.priceSpecification.priceCurrency, "USD", `${product.id}: moneda del precio`);
-    assert.equal(offer.priceSpecification.valueAddedTaxIncluded, true, `${product.id}: IVA`);
+    const [active, regular, ...others] = offer.priceSpecification;
+    assert.equal(others.length, 0, `${product.id}: precios de más`);
+    for (const spec of offer.priceSpecification) {
+      assert.equal(spec["@type"], "UnitPriceSpecification", `${product.id}: priceSpecification`);
+      assert.equal(spec.priceCurrency, "USD", `${product.id}: moneda del precio`);
+      assert.equal(spec.valueAddedTaxIncluded, true, `${product.id}: IVA`);
+    }
+    assert.equal(active.price, offer.price, `${product.id}: precio vigente`);
+    assert.equal("priceType" in active, false, `${product.id}: Google pide no etiquetar el precio vigente`);
+    if (catalog.clActivePromo(product)) {
+      assert.equal(regular.priceType, "https://schema.org/StrikethroughPrice", `${product.id}: precio tachado`);
+      assert.equal(regular.price, product.price.toFixed(2), `${product.id}: el tachado es el precio del catálogo`);
+    } else {
+      assert.equal(regular, undefined, `${product.id}: sin promoción no hay precio tachado`);
+    }
     assert.equal(offer.seller["@type"], "Organization", `${product.id}: vendedor con política estándar`);
     assert.ok(offer.seller.hasMerchantReturnPolicy, `${product.id}: política de devoluciones`);
   }
