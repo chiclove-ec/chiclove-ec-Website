@@ -146,6 +146,16 @@ test("las cabeceras HTTP de seguridad están en todos los hosts que las admiten"
   }
 });
 
+test("solo las fotos se pueden mostrar desde otros dominios", () => {
+  const rule = read("_headers").match(/^\/assets\/img\/\*\n((?:  .*\n?)+)/m)?.[1] ?? "";
+  assert.match(rule, /! Cross-Origin-Resource-Policy\n\s+Cross-Origin-Resource-Policy: cross-origin/,
+    "hay que retirar el valor global antes de poner el de las fotos, o Cloudflare envía los dos");
+  assert.equal(read("_headers").match(/Cross-Origin-Resource-Policy: cross-origin/g).length, 1);
+  const vercel = JSON.parse(read("vercel.json")).headers.filter((entry) =>
+    entry.headers.some((h) => h.key === "Cross-Origin-Resource-Policy" && h.value === "cross-origin"));
+  assert.deepEqual(vercel.map((entry) => entry.source), ["/assets/img/(.*)"]);
+});
+
 test("HSTS y Permissions-Policy cumplen directivas completas de protección", () => {
   const headersFile = read("_headers");
   const vercel = JSON.parse(read("vercel.json"));

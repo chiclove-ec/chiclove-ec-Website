@@ -430,7 +430,7 @@ function buildCartChrome() {
   overlay.id = "cart-overlay";
   overlay.addEventListener("click", closeCart);
 
-  var drawer = document.createElement("aside");
+  var drawer = document.createElement("div");
   drawer.className = "cart-drawer";
   drawer.id = "cart-drawer";
   drawer.setAttribute("role", "dialog");

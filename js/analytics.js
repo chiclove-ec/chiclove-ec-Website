@@ -468,7 +468,7 @@
 
   function showBanner() {
     if (!hasConfiguredTool() || document.getElementById("cl-consent-banner")) return;
-    var banner = document.createElement("aside");
+    var banner = document.createElement("div");
     banner.id = "cl-consent-banner";
     banner.className = "cl-consent-banner";
     banner.setAttribute("role", "dialog");
