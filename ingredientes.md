@@ -272,7 +272,7 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 - **[Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins.md)** (Sueño reparador): Melatonina, Vitamina B6. 1–3 gummies al día antes de dormir según tu patrón de sueño.
 - **[Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women.md)** (Energía íntima): Maca, Damiana, Ashwagandha. 2 gummies al día después del desayuno.
 - **[Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md)** (Energía íntima): Maca, Fenogreco, Zinc, L-arginina. 2 gummies al día después del desayuno.
-- **[Anti-Stress Gummies](https://chiclove-ec.com/anti-stress.md)** (Calma y enfoque): Ashwagandha, Melisa, Ginseng. 2 gummies al día durante períodos altos de estrés y/o ansiedad.
+- **[Anti-Stress Gummies](https://chiclove-ec.com/anti-stress.md)** (Calma y enfoque): Ashwagandha, Melisa, Ginseng. 2 gummies al día durante periodos de mucha exigencia.
 
 ## Activos que se repiten entre fórmulas
 

@@ -1,6 +1,6 @@
 # Hair & Nails Forte — Chic&Love Ecuador
 
-> Cabello más fuerte. Uñas de acero. La fórmula forte con biotina, ashwagandha y extracto de semilla de calabaza que frena la caída y acelera el crecimiento desde la raíz.
+> Cabello más fuerte. Uñas de acero. La fórmula forte con biotina, ashwagandha y extracto de semilla de calabaza pensada para el cuidado diario de cabello y uñas.
 
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99, frasco de 60 gummies
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49,99. IVA incluido.
@@ -40,10 +40,10 @@ En Ecuador esta fórmula se busca como: gomitas para el cabello, gomitas de biot
 
 ## Beneficios que declara la marca
 
-- Previene y frena la caída, acelera el crecimiento y engrosa la fibra capilar.
-- Activa la microcirculación del cuero cabelludo: más nutrientes a los folículos pilosos.
-- Crecimiento y fuerza visibles en cabello y uñas.
-- El grupo de vitaminas B aumenta el flujo de sangre al cuero cabelludo para un pelo fuerte y brillante.
+- La biotina y el zinc contribuyen al mantenimiento del cabello en condiciones normales.
+- El zinc contribuye al mantenimiento de las uñas en condiciones normales.
+- Acompaña tu rutina de cuidado de cabello y uñas.
+- Vitaminas del grupo B, vitamina A y vitamina D en dos gummies al día.
 
 ## Cómo comprarlo
 
@@ -69,7 +69,7 @@ confirmar tu pedido podrás revisar el total de tu compra. Ver [/contact.md](htt
 ## Preguntas frecuentes sobre Hair & Nails Forte
 
 **¿Para qué sirve Hair & Nails Forte?**  
-Es la fórmula de Chic&Love para cabello y uñas. Previene y frena la caída, acelera el crecimiento y engrosa la fibra capilar.
+Es la fórmula de Chic&Love para cabello y uñas. La biotina y el zinc contribuyen al mantenimiento del cabello en condiciones normales.
 
 **¿Cómo se toma?**  
 2 gummies al día después de la comida. Cada frasco trae 60 gummies de sabor arándanos.

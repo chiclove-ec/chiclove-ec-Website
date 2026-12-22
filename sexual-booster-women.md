@@ -1,6 +1,6 @@
 # Sexual Booster Women — Chic&Love Ecuador
 
-> Enciende tu energía. Maca y damiana 100% naturales que estabilizan tus canales de energía, estimulan la libido y reducen el estrés.
+> Enciende tu energía. Maca y damiana 100% naturales que se usan tradicionalmente para acompañar la energía y el deseo.
 
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99, frasco de 60 gummies
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49,99. IVA incluido.
@@ -36,9 +36,9 @@ En Ecuador esta fórmula se busca como: gomitas para la libido femenina, maca pa
 
 ## Beneficios que declara la marca
 
-- Aumenta la libido y potencia el bienestar sexual.
-- Mantiene en condiciones óptimas la ovulación.
-- Impulso de energía y menos niveles de estrés.
+- La maca se usa tradicionalmente como apoyo de la libido.
+- La damiana se usa tradicionalmente como tónico.
+- Con ashwagandha, planta de uso tradicional en periodos de estrés.
 - Maca y damiana: ingredientes activos 100% naturales.
 
 ## Cómo comprarlo
@@ -65,7 +65,7 @@ confirmar tu pedido podrás revisar el total de tu compra. Ver [/contact.md](htt
 ## Preguntas frecuentes sobre Sexual Booster Women
 
 **¿Para qué sirve Sexual Booster Women?**  
-Es la fórmula de Chic&Love para energía íntima. Aumenta la libido y potencia el bienestar sexual.
+Es la fórmula de Chic&Love para energía íntima. La maca se usa tradicionalmente como apoyo de la libido.
 
 **¿Cómo se toma?**  
 2 gummies al día después del desayuno. Cada frasco trae 60 gummies de sabor cereza.
