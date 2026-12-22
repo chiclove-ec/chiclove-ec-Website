@@ -68,7 +68,7 @@ El aviso tiene que venir de él: un comentario, un correo o una página que lo d
    git add -A
    git commit -m "Marca Anti-Stress Gummies como agotado"
    git push -u origin HEAD
-   gh pr create --fill
+   gh pr create --fill --head "$(git branch --show-current)"
    ```
 
 5. **Fusiona** (squash) cuando «Pruebas, build y coherencia de lo generado» y «Cloudflare Pages»
