@@ -118,7 +118,10 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
     const title = guide.title + " — " + SITE_NAME;
     const products = guide.products.map(product);
     const image = absolute("assets/img/frente-" + products[0].id + "-16x9.jpg");
-    const related = GUIDES.filter((g) => g.slug !== guide.slug).slice(0, 4);
+    // Las cuatro siguientes en la lista, dando la vuelta: así todas reciben
+    // los mismos enlaces internos y ninguna se queda al final sin ellos.
+    const at = GUIDES.indexOf(guide);
+    const related = [1, 2, 3, 4].map((n) => GUIDES[(at + n) % GUIDES.length]);
     const main = [
       hero("Guía", guide.h1, guide.intro),
       '    <section class="section pt-0">',
