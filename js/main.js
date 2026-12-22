@@ -122,6 +122,8 @@ var CART_HELP_MESSAGE = "Hola Chic&Love, tengo una duda antes de hacer mi pedido
 var WHATSAPP_ICON_PATH = "M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1a13 13 0 0 1-5.7-5 6.6 6.6 0 0 1-1.3-3.4c0-1.6.9-2.4 1.2-2.7.3-.3.7-.4.9-.4h.6c.2 0 .5-.1.7.5l1 2.3c0 .2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.1.3.7 1.1 1.5 1.9 1 .9 1.9 1.2 2.2 1.4.3.1.5.1.7-.1l.8-1c.2-.3.4-.2.7-.1l2.2 1c.3.2.5.3.6.4 0 .2 0 .7-.2 1.2Z";
 var MAX_CART_STORAGE_LENGTH = 8192;
 var MAX_CART_LINES = CL_PRODUCTS.length * 3;
+// Nombres de los productos que se quitaron del carrito guardado porque se agotaron.
+var cartSoldOut = [];
 
 function cartLoad() {
   try {
@@ -143,6 +145,11 @@ function cartLoad() {
       if (!product ||
           (it.variant !== "uno" && it.variant !== "pack" && it.variant !== "pack3") ||
           !Number.isInteger(it.qty) || it.qty < 1 || it.qty > 99) return;
+      // Se agotó después de guardarlo: no puede ir en el pedido, y renderCart lo explica.
+      if (!clInStock(product)) {
+        if (cartSoldOut.indexOf(product.name) === -1) cartSoldOut.push(product.name);
+        return;
+      }
       var variant = it.variant;
       var qty = it.qty;
       // Packs guardados antes de que una promo los retirara: se convierten a frascos
@@ -208,6 +215,7 @@ function analyticsCartItems(items) {
 function cartAdd(id, variant, qty) {
   var p = clFindProduct(id);
   if (!p) return;
+  if (!clInStock(p)) { toast(p.name + " está agotado por ahora"); return; }
   if (variant !== "pack" && variant !== "pack3") variant = "uno";
   qty = Math.min(Math.max(parseInt(qty, 10) || 1, 1), 99);
   var items = cartLoad();
@@ -613,6 +621,11 @@ function renderCart() {
   }
   if (!box) return;
   box.textContent = "";
+  if (cartSoldOut.length) {
+    box.appendChild(makeEl("p", "cart-soldout", cartSoldOut.length === 1
+      ? "Quitamos " + cartSoldOut[0] + " de tu carrito porque está agotado por ahora."
+      : "Quitamos de tu carrito lo que está agotado por ahora: " + cartSoldOut.join(", ") + "."));
+  }
   if (!items.length) {
     var empty = makeEl("div", "cart-empty");
     empty.appendChild(makeEl("div", "empty-mark", "0"));
@@ -694,14 +707,32 @@ function renderCart() {
   }
 }
 
+/* ---------- productos agotados ---------- */
+// Sustituye al botón de compra mientras no hay existencias (CL_OUT_OF_STOCK).
+function restockLink(product, className, label) {
+  var link = makeEl("a", className, label);
+  link.setAttribute("data-whatsapp-link", "");
+  link.setAttribute("data-whatsapp-text", clRestockMessage(product));
+  link.setAttribute("data-analytics-context", "restock");
+  link.setAttribute("aria-label", "Avísame por WhatsApp cuando vuelva " + product.name);
+  link.href = clWhatsAppUrl(clRestockMessage(product));
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  return link;
+}
+
 /* ---------- tarjetas de producto ---------- */
 function productCard(p, revealDelay) {
   var card = makeEl("article", "pcard reveal" + (revealDelay ? " reveal-d" + revealDelay : ""));
   card.setAttribute("data-product-id", p.id);
   var productUrl = encodeURIComponent(p.id);
-  var promo = clActivePromo(p);
+  var inStock = clInStock(p);
+  // Agotado manda sobre la promoción: no se anuncia una rebaja que no se puede comprar.
+  var promo = inStock ? clActivePromo(p) : null;
   if (promo) card.classList.add("is-promo");
+  if (!inStock) card.classList.add("is-soldout");
   card.appendChild(makeEl("span", "pcard-tag", p.goalLabel));
+  if (!inStock) card.appendChild(makeEl("span", "pcard-stock-tag", "Agotado"));
   if (promo) card.appendChild(makeEl("span", "pcard-promo-tag", "−" + clPromoPercent(p) + "%"));
   var imageLink = makeEl("a", "pcard-img");
   imageLink.href = productUrl;
@@ -749,7 +780,15 @@ function productCard(p, revealDelay) {
   // La tarjeta en promo reutiliza las mismas dos ranuras que las demás (línea
   // secundaria y píldora de ahorro), para que la rejilla no pierda simetría.
   var secondLine = makeEl("div", "pcard-pack-prices");
-  if (promo) {
+  if (!inStock) {
+    // Las mismas ranuras que las demás tarjetas, para que la rejilla siga alineada.
+    if (clHasPacks(p)) {
+      secondLine.appendChild(makeEl("small", "", "Pack x2 " + clMoney(p.pricePack)));
+      secondLine.appendChild(makeEl("small", "", "Pack x3 " + clMoney(p.pricePack3)));
+      price.appendChild(secondLine);
+    }
+    price.appendChild(makeEl("span", "pcard-saving is-soldout-note", "Agotado por ahora"));
+  } else if (promo) {
     secondLine.appendChild(makeEl("small", "", "−" + clPromoPercent(p) + "% en " + (promo.campaignLabel || promo.monthLabel)));
     price.appendChild(secondLine);
     price.appendChild(makeEl("span", "pcard-saving", "Ahorras " + clMoney(p.price - singlePrice)));
@@ -759,10 +798,15 @@ function productCard(p, revealDelay) {
     price.appendChild(secondLine);
     price.appendChild(makeEl("span", "pcard-saving", "Ahorra hasta " + clMoney(p.price * 3 - p.pricePack3)));
   }
-  var add = makeEl("button", "add-btn", "Añadir");
-  add.type = "button";
-  add.setAttribute("aria-label", "Añadir " + p.name + " al carrito");
-  add.addEventListener("click", function () { cartAdd(p.id, "uno", 1); });
+  var add;
+  if (inStock) {
+    add = makeEl("button", "add-btn", "Añadir");
+    add.type = "button";
+    add.setAttribute("aria-label", "Añadir " + p.name + " al carrito");
+    add.addEventListener("click", function () { cartAdd(p.id, "uno", 1); });
+  } else {
+    add = restockLink(p, "add-btn", "Avísame");
+  }
   cardFoot.append(price, add);
   body.appendChild(cardFoot);
   card.appendChild(body);
@@ -787,7 +831,8 @@ function canHydrateGrid(grid, list) {
   return list.every(function (product, index) {
     var card = cards[index];
     return card.getAttribute("data-product-id") === product.id &&
-      card.classList.contains("is-promo") === !!clActivePromo(product) &&
+      card.classList.contains("is-soldout") === !clInStock(product) &&
+      card.classList.contains("is-promo") === (clInStock(product) && !!clActivePromo(product)) &&
       card.querySelector(".pcard-now-price").textContent === clMoney(clSinglePrice(product));
   });
 }
@@ -807,6 +852,8 @@ function hydrateProductCard(card, product, revealDelay) {
     link.setAttribute("data-analytics-item-category", product.goalLabel);
   });
 
+  // Agotado: el enlace «Avísame» del HTML servido ya es el definitivo.
+  if (!clInStock(product)) return;
   var action = card.querySelector(".add-btn");
   if (!action || action.dataset.hydratedAction === "true") return;
   var button = document.createElement("button");

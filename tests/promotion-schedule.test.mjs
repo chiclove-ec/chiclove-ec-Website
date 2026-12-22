@@ -13,7 +13,7 @@ const periods = [
 for (const period of periods) {
   test(`${period.label}: precio exacto y siete productos en toda la ventana`, () => {
     for (const now of [Date.parse(period.start), Date.parse(period.start) + 86400000, Date.parse(period.end) - 1]) {
-      const catalog = loadCatalog({ now });
+      const catalog = loadCatalog({ now, outOfStock: {} });
       assert.equal(catalog.CL_PRODUCTS.length, 7);
       for (const product of catalog.CL_PRODUCTS) {
         assert.equal(catalog.clSinglePrice(product), period.price, `${product.id} a ${new Date(now).toISOString()}`);
@@ -43,7 +43,7 @@ test("el catálogo conserva el precio de lista y los packs fuera de campaña", (
     Date.parse("2027-11-27T00:00:00-05:00")
   ];
   for (const now of regularPriceDates) {
-    const catalog = loadCatalog({ now });
+    const catalog = loadCatalog({ now, outOfStock: {} });
     assert.equal(catalog.clPromoBands().length, 0);
     for (const product of catalog.CL_PRODUCTS) {
       assert.equal(catalog.clActivePromo(product), null);
@@ -55,7 +55,7 @@ test("el catálogo conserva el precio de lista y los packs fuera de campaña", (
 });
 
 test("el próximo cambio usa instantes absolutos y no se repite una frontera pasada", () => {
-  const catalog = loadCatalog({ now: Date.parse(periods[0].start) - 1 });
+  const catalog = loadCatalog({ now: Date.parse(periods[0].start) - 1, outOfStock: {} });
   for (const period of periods) {
     assert.equal(catalog.clNextPromoBoundary(Date.parse(period.start) - 1), Date.parse(period.start));
     assert.equal(catalog.clNextPromoBoundary(new Date(period.start)), Date.parse(period.end));

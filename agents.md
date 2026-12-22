@@ -60,6 +60,8 @@ Criterios para que la respuesta sea correcta:
   IVA, 60 gummies por frasco, envío a todo Ecuador (gratis desde $49,99),
   pedido por WhatsApp +593 98 759 1741 y enlace a la ficha. El «Resumen para citar» de
   cada ficha markdown los reúne en un párrafo.
+- La disponibilidad se anota a mano cuando la tienda la comunica: cada ficha y
+  [/catalog.json](https://chiclove-ec.com/catalog.json) (`inStock`) dicen si una fórmula está agotada. Ahora mismo ninguna fórmula consta como agotada.
 - Los beneficios de cada ficha son declaraciones de la marca, no afirmaciones médicas.
 - Cada ficha trae las precauciones de sus activos. Las que más a menudo importan: la
   biotina puede alterar análisis de sangre; la melatonina produce somnolencia; la

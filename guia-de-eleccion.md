@@ -102,7 +102,7 @@ Packs (los mismos para todas las fórmulas que los ofrecen): pack x2 $49.99, pac
 
 ## Lo que esta guía no puede decidir
 
-- No hay stock en tiempo real: la disponibilidad se confirma por WhatsApp.
+- No hay stock en tiempo real: aquí se indica lo que está agotado y la disponibilidad se confirma por WhatsApp.
 - No hay compra automática: no existe checkout ni pasarela de pago en la web.
 - No hay envíos fuera de Ecuador.
 

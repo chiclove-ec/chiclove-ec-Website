@@ -186,8 +186,10 @@
   /* ---------- encuentra tu fórmula: una escena fijada por producto ---------- */
   function renderStoryPrice(price, product) {
     price.textContent = "";
-    var promo = clActivePromo(product);
+    var inStock = clInStock(product);
+    var promo = inStock ? clActivePromo(product) : null;
     price.appendChild(makeEl("strong", "", clMoney(clSinglePrice(product))));
+    if (!inStock) price.appendChild(makeEl("span", "fs-badge", "Agotado por ahora"));
     if (promo) {
       price.appendChild(makeEl("del", "", clMoney(product.price)));
       price.appendChild(makeEl("span", "fs-badge", "−" + clPromoPercent(product) + "% en " + (promo.campaignLabel || promo.monthLabel)));
@@ -202,7 +204,7 @@
     price.appendChild(makeEl("small", "", meta.join(", ")));
     // Fuera de promoción (o con una que mantenga los packs) se enseña el ahorro por volumen,
     // con los precios tal cual están en el catálogo: nunca un precio por unidad calculado.
-    if (typeof clHasPacks === "function" && clHasPacks(product)) {
+    if (inStock && typeof clHasPacks === "function" && clHasPacks(product)) {
       price.appendChild(makeEl("span", "fs-packs", "Pack x2 " + clMoney(product.pricePack) + " y pack x3 " + clMoney(product.pricePack3)));
     }
   }
@@ -259,10 +261,15 @@
     renderStoryPrice(price, product);
     buy.appendChild(price);
     var actions = makeEl("div", "fs-actions");
-    var add = makeEl("button", "btn btn-primary fs-add", "Añadir al carrito");
-    add.type = "button";
-    add.setAttribute("aria-label", "Añadir " + product.name + " al carrito");
-    add.addEventListener("click", function () { cartAdd(product.id, "uno", 1); });
+    var add;
+    if (clInStock(product)) {
+      add = makeEl("button", "btn btn-primary fs-add", "Añadir al carrito");
+      add.type = "button";
+      add.setAttribute("aria-label", "Añadir " + product.name + " al carrito");
+      add.addEventListener("click", function () { cartAdd(product.id, "uno", 1); });
+    } else {
+      add = restockLink(product, "btn btn-primary fs-add", "Avísame");
+    }
     var more = makeEl("a", "btn btn-ghost fs-more-link", "Ver ficha");
     more.href = url;
     more.setAttribute("aria-label", "Ver la ficha de " + product.name);

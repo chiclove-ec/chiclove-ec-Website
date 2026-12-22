@@ -430,7 +430,9 @@ test("los gemelos markdown de producto reflejan el catálogo", () => {
     );
     assert.ok(markdown.includes(product.dose), `${product.id}.md no publica la dosis`);
     assert.ok(
-      markdown.includes("Disponibilidad confirmada por WhatsApp; no hay stock en tiempo real."),
+      markdown.includes(catalog.clInStock(product)
+        ? "Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real."
+        : "Agotado por ahora, desde el "),
       `${product.id}.md no explica cómo confirmar disponibilidad`
     );
     for (const active of product.actives) {

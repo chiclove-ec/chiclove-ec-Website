@@ -18,6 +18,7 @@
   }
 
   var state = { variant: "uno", qty: 1 };
+  var inStock = clInStock(product);
 
   // Tema de acento por producto
   document.documentElement.style.setProperty("--a", product.accent);
@@ -99,7 +100,7 @@
 
   function refreshVariants() {
     var singlePrice = clSinglePrice(product);
-    var promo = clActivePromo(product);
+    var promo = inStock ? clActivePromo(product) : null;
     var saveSingle = product.price - singlePrice;
     var originalPack2 = product.price * 2;
     var originalPack3 = product.price * 3;
@@ -110,7 +111,7 @@
     ];
     // Durante una promo de solo frasco los packs no se ofrecen: costarían más que
     // comprar la misma cantidad de frascos sueltos al precio promocional.
-    if (clHasPacks(product)) {
+    if (inStock && clHasPacks(product)) {
       variants.push(
         { key: "pack", name: "Pack x2 frascos", sub: "Antes " + clMoney(originalPack2), price: product.pricePack, badge: "Ahorra " + clMoney(savePack2) },
         { key: "pack3", name: "Pack x3 frascos", sub: "Antes " + clMoney(originalPack3), price: product.pricePack3, badge: "Ahorra " + clMoney(savePack3) }
@@ -124,7 +125,7 @@
     }
     // En los dos sentidos: el HTML puede venir de antes de que una promo abriera o cerrara.
     var buyLabel = document.querySelector(".pd-buy-label");
-    if (buyLabel) buyLabel.textContent = variants.length === 1 ? "Tu presentación" : "Elige tu presentación";
+    if (buyLabel) buyLabel.textContent = !inStock ? "Agotado por ahora" : (variants.length === 1 ? "Tu presentación" : "Elige tu presentación");
     if (!variants.some(function (variant) { return variant.key === state.variant; })) {
       state.qty = Math.min(state.qty * (state.variant === "pack3" ? 3 : 2), 99);
       state.variant = "uno";
@@ -216,6 +217,10 @@
     document.getElementById("pd-qty").textContent = String(state.qty);
     document.getElementById("pd-add-price").textContent = clMoney(currentTotal());
     document.getElementById("pd-sticky-price").textContent = clMoney(currentTotal());
+    if (!inStock) {
+      document.getElementById("pd-sticky-variant").textContent = "Agotado por ahora";
+      return;
+    }
     document.getElementById("pd-sticky-variant").textContent = state.variant === "uno" ? chosen : chosen + (state.qty > 1 ? " por " + state.qty : "");
   }
 
@@ -244,13 +249,30 @@
     cartAdd(product.id, state.variant, state.qty);
   });
 
+  // Agotado: fuera la compra, dentro el aviso por WhatsApp. En los dos sentidos, porque
+  // el HTML servido puede ser anterior al último cambio de CL_OUT_OF_STOCK.
+  function applyStock() {
+    document.querySelector(".pd-buy").hidden = !inStock;
+    document.getElementById("pd-sticky-add").hidden = !inStock;
+    document.getElementById("pd-stock").hidden = inStock;
+    ["pd-restock", "pd-sticky-restock"].forEach(function (id) {
+      var current = document.getElementById(id);
+      if (inStock) { current.hidden = true; return; }
+      var link = restockLink(product, current.className, current.textContent);
+      link.id = id;
+      current.replaceWith(link);
+    });
+  }
+
+  applyStock();
   refreshVariants();
   document.addEventListener("cl:promotionchange", refreshVariants);
   // analytics.js mide también las aceptaciones del consentimiento posteriores.
   document.dispatchEvent(new CustomEvent("cl:catalogrender"));
 
   var sticky = document.getElementById("pd-sticky");
-  var buyBox = document.querySelector(".pd-buy");
+  // Agotado, .pd-buy está oculto y no tiene posición: manda el botón de aviso.
+  var buyBox = inStock ? document.querySelector(".pd-buy") : document.getElementById("pd-restock");
   if (sticky && buyBox) {
     var relatedSection = document.querySelector(".related");
     function updateSticky() {
