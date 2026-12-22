@@ -4097,7 +4097,7 @@ html.story-ready .manifesto-copy { transform: translate3d(0, calc((1 - var(--me,
 
 /* Página 404: los destinos como lista de filetes, alineada con el resto. */
 .not-found-links { width: min(100%, 460px); gap: 0; border-top: 1px solid var(--line); }
-.not-found-links li { padding: 11px 0; border-bottom: 1px solid var(--line); text-wrap: balance; }
+.not-found-links li { padding: 11px 0; border-bottom: 1px solid var(--line); text-wrap: pretty; }
 
 @media (prefers-reduced-motion: reduce) {
   .mf { opacity: 1; transform: rotate(var(--r)); }
@@ -4191,4 +4191,27 @@ html.story-ready .manifesto-copy { transform: translate3d(0, calc((1 - var(--me,
    lado quedaba una tira vertical con las caras partidas. */
 @media (max-width: 720px) {
   .cinema-frame { clip-path: inset(calc((1 - var(--cin, 1)) * 12%) calc((1 - var(--cin, 1)) * 7%) round max(calc((1 - var(--cin, 1)) * 32px), var(--cin-r, 0px))); }
+}
+
+/* Etiquetas largas de botón: se parten dentro de la píldora en vez de salirse (privacidad, 320px). */
+[data-privacy-settings] { max-width: 100%; white-space: normal; text-align: center; }
+/* En el teléfono las migas de las guías van centradas, como la cabecera que tienen encima. */
+@media (max-width: 720px) { .guide-crumbs { text-align: center; } }
+
+/* En vertical, el frasco baja lo justo para que la palabra del objetivo se lea entera. */
+@media (max-width: 900px) and (min-height: 700px) {
+  .formula-story:not(.is-static) .fs-bottle { top: 14%; height: 86%; }
+  .formula-story:not(.is-static) .fs-orb { translate: 0 9%; }
+}
+
+/* Guías: las migas quedan cerca de su cabecera, sin una franja vacía entre ambas. */
+.about-hero:has(+ .section .guide-crumbs) { padding-bottom: 36px; }
+
+/* Tableta en vertical: el frasco y su órbita crecen para llenar la escena de ingredientes. */
+@media (min-width: 601px) and (max-width: 900px) and (min-height: 900px) {
+  .actives-story:not(.is-static) .as-pin { grid-template-rows: auto minmax(0, 1.5fr) minmax(0, 1fr) auto; }
+  .as-stage { --as-r: min(34vw, 19vh); }
+  .as-bottle { max-height: 33vh; }
+  .as-what { font-size: 17px; }
+  .as-note { justify-self: center; }
 }
