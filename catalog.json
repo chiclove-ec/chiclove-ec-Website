@@ -331,7 +331,7 @@
       "name": "Hair & Nails Forte",
       "shortName": "Hair & Nails",
       "tagline": "Cabello más fuerte. Uñas de acero.",
-      "description": "La fórmula forte con biotina, ashwagandha y extracto de semilla de calabaza que frena la caída y acelera el crecimiento desde la raíz.",
+      "description": "La fórmula forte con biotina, ashwagandha y extracto de semilla de calabaza pensada para el cuidado diario de cabello y uñas.",
       "url": "https://chiclove-ec.com/hair-nails-forte",
       "markdownUrl": "https://chiclove-ec.com/hair-nails-forte.md",
       "goal": "cabello",
@@ -447,10 +447,10 @@
         }
       ],
       "benefits": [
-        "Previene y frena la caída, acelera el crecimiento y engrosa la fibra capilar.",
-        "Activa la microcirculación del cuero cabelludo: más nutrientes a los folículos pilosos.",
-        "Crecimiento y fuerza visibles en cabello y uñas.",
-        "El grupo de vitaminas B aumenta el flujo de sangre al cuero cabelludo para un pelo fuerte y brillante."
+        "La biotina y el zinc contribuyen al mantenimiento del cabello en condiciones normales.",
+        "El zinc contribuye al mantenimiento de las uñas en condiciones normales.",
+        "Acompaña tu rutina de cuidado de cabello y uñas.",
+        "Vitaminas del grupo B, vitamina A y vitamina D en dos gummies al día."
       ],
       "benefitsAre": "Declaraciones de la marca, no afirmaciones médicas.",
       "searchTerms": [
@@ -472,7 +472,10 @@
         "dose": "2 gummies a day after a meal.",
         "summary": "Biotin-based formula for hair fall, weak hair and brittle nails."
       },
-      "availability": "Disponibilidad confirmada por WhatsApp; no hay stock en tiempo real.",
+      "inStock": true,
+      "availability": "Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.",
+      "availabilitySchema": "https://schema.org/InStock",
+      "outOfStockSince": null,
       "pricing": {
         "currency": "USD",
         "vatIncluded": true,
@@ -510,7 +513,7 @@
       "name": "Radiant Skin Vitamins",
       "shortName": "Radiant Skin",
       "tagline": "Tu piel, en modo glow.",
-      "description": "Colágeno, coenzima Q10 y biotina en una gummy que ilumina, hidrata y devuelve la elasticidad a tu piel desde adentro.",
+      "description": "Colágeno, coenzima Q10 y biotina en una gummy para acompañar tu rutina de cuidado de la piel.",
       "url": "https://chiclove-ec.com/radiant-skin",
       "markdownUrl": "https://chiclove-ec.com/radiant-skin.md",
       "goal": "piel",
@@ -598,10 +601,10 @@
         }
       ],
       "benefits": [
-        "Potencia la luminosidad y vitalidad de la piel.",
-        "El colágeno y la coenzima Q10 mejoran la elasticidad y combaten los signos de la edad.",
-        "La biotina fortalece la barrera cutánea y aporta un glow saludable.",
-        "Piel perfecta: hidratación y firmeza desde el interior."
+        "Acompaña el cuidado de la piel desde la alimentación.",
+        "La vitamina C contribuye a la formación normal de colágeno.",
+        "La biotina contribuye al mantenimiento de la piel en condiciones normales.",
+        "La vitamina E contribuye a la protección de las células frente al daño oxidativo."
       ],
       "benefitsAre": "Declaraciones de la marca, no afirmaciones médicas.",
       "searchTerms": [
@@ -623,7 +626,10 @@
         "dose": "2 gummies a day after a meal.",
         "summary": "Collagen, coenzyme Q10 and biotin for skin glow, hydration and firmness. Not vegan (bovine collagen)."
       },
-      "availability": "Disponibilidad confirmada por WhatsApp; no hay stock en tiempo real.",
+      "inStock": true,
+      "availability": "Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.",
+      "availabilitySchema": "https://schema.org/InStock",
+      "outOfStockSince": null,
       "pricing": {
         "currency": "USD",
         "vatIncluded": true,
@@ -661,7 +667,7 @@
       "name": "Vinagre de Manzana",
       "shortName": "Vinagre",
       "tagline": "Digestión ligera.",
-      "description": "Vinagre de manzana con extracto de jengibre: glucosa estable, digestión y control de peso — sin el sabor ácido del vinagre.",
+      "description": "Vinagre de manzana con extracto de jengibre en gummies, sin el sabor ácido del vinagre líquido.",
       "url": "https://chiclove-ec.com/vinagre-de-manzana",
       "markdownUrl": "https://chiclove-ec.com/vinagre-de-manzana.md",
       "goal": "digestion",
@@ -720,10 +726,10 @@
         }
       ],
       "benefits": [
-        "Ayuda a mantener estables los niveles de glucosa en sangre y facilita la digestión.",
-        "Efecto probiótico que favorece la generación de bacterias saludables en el tracto intestinal.",
-        "Regula la digestión y la microbiota, y reduce la hinchazón.",
-        "Contribuye al control de peso y ayuda a absorber minerales y vitaminas."
+        "Vinagre de manzana y jengibre en un formato fácil de tomar.",
+        "El jengibre se usa tradicionalmente para acompañar la digestión.",
+        "Sin el sabor ácido del vinagre líquido.",
+        "Se toma en ayunas o después de la comida."
       ],
       "benefitsAre": "Declaraciones de la marca, no afirmaciones médicas.",
       "searchTerms": [
@@ -745,7 +751,10 @@
         "dose": "2 gummies on an empty stomach, or 1 gummy after a meal.",
         "summary": "Apple cider vinegar with ginger extract for bloating, digestion and weight-management plans."
       },
-      "availability": "Disponibilidad confirmada por WhatsApp; no hay stock en tiempo real.",
+      "inStock": true,
+      "availability": "Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.",
+      "availabilitySchema": "https://schema.org/InStock",
+      "outOfStockSince": null,
       "pricing": {
         "currency": "USD",
         "vatIncluded": true,
@@ -783,7 +792,7 @@
       "name": "Sleep Vitamins",
       "shortName": "Sleep",
       "tagline": "Duerme profundo. Despierta increíble.",
-      "description": "Melatonina + vitamina B6 para conciliar el sueño rápido y disfrutar un descanso reparador que regenera piel y cabello mientras duermes.",
+      "description": "Melatonina + vitamina B6 para acompañar tu rutina de descanso.",
       "url": "https://chiclove-ec.com/sleep-vitamins",
       "markdownUrl": "https://chiclove-ec.com/sleep-vitamins.md",
       "goal": "sueno",
@@ -839,10 +848,10 @@
         }
       ],
       "benefits": [
-        "Ayuda a conciliar el sueño de manera rápida.",
-        "Sueño reparador y profundo, noche tras noche.",
-        "Protege la piel y el cabello del envejecimiento celular.",
-        "Melatonina + B6: regenera las defensas de piel y pelo contra el estrés oxidativo."
+        "La melatonina contribuye a disminuir el tiempo necesario para conciliar el sueño.",
+        "Acompaña tu rutina de antes de dormir.",
+        "La vitamina B6 contribuye al funcionamiento normal del sistema nervioso.",
+        "Melatonina y vitamina B6 en una gummy sabor fresa."
       ],
       "benefitsAre": "Declaraciones de la marca, no afirmaciones médicas.",
       "searchTerms": [
@@ -864,7 +873,10 @@
         "dose": "1–3 gummies a day before bed, depending on your sleep pattern.",
         "summary": "Melatonin and vitamin B6 to fall asleep faster; adjustable 1 to 3 gummies at bedtime."
       },
-      "availability": "Disponibilidad confirmada por WhatsApp; no hay stock en tiempo real.",
+      "inStock": true,
+      "availability": "Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.",
+      "availabilitySchema": "https://schema.org/InStock",
+      "outOfStockSince": null,
       "pricing": {
         "currency": "USD",
         "vatIncluded": true,
@@ -902,7 +914,7 @@
       "name": "Sexual Booster Women",
       "shortName": "Booster Her",
       "tagline": "Enciende tu energía.",
-      "description": "Maca y damiana 100% naturales que estabilizan tus canales de energía, estimulan la libido y reducen el estrés.",
+      "description": "Maca y damiana 100% naturales que se usan tradicionalmente para acompañar la energía y el deseo.",
       "url": "https://chiclove-ec.com/sexual-booster-women",
       "markdownUrl": "https://chiclove-ec.com/sexual-booster-women.md",
       "goal": "energia",
@@ -967,9 +979,9 @@
         }
       ],
       "benefits": [
-        "Aumenta la libido y potencia el bienestar sexual.",
-        "Mantiene en condiciones óptimas la ovulación.",
-        "Impulso de energía y menos niveles de estrés.",
+        "La maca se usa tradicionalmente como apoyo de la libido.",
+        "La damiana se usa tradicionalmente como tónico.",
+        "Con ashwagandha, planta de uso tradicional en periodos de estrés.",
         "Maca y damiana: ingredientes activos 100% naturales."
       ],
       "benefitsAre": "Declaraciones de la marca, no afirmaciones médicas.",
@@ -992,7 +1004,10 @@
         "dose": "2 gummies a day after breakfast.",
         "summary": "Maca, damiana and ashwagandha for women's libido and energy. Adult women only."
       },
-      "availability": "Disponibilidad confirmada por WhatsApp; no hay stock en tiempo real.",
+      "inStock": true,
+      "availability": "Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.",
+      "availabilitySchema": "https://schema.org/InStock",
+      "outOfStockSince": null,
       "pricing": {
         "currency": "USD",
         "vatIncluded": true,
@@ -1030,7 +1045,7 @@
       "name": "Sexual Booster Men",
       "shortName": "Booster Him",
       "tagline": "Rendimiento al máximo.",
-      "description": "Maca y fenogreco para mejorar el rendimiento, la calidad del esperma y la fertilidad — energía estable todo el día.",
+      "description": "Maca y fenogreco con zinc y L-arginina para acompañar la energía del hombre adulto.",
       "url": "https://chiclove-ec.com/sexual-booster-men",
       "markdownUrl": "https://chiclove-ec.com/sexual-booster-men.md",
       "goal": "energia",
@@ -1106,9 +1121,9 @@
         }
       ],
       "benefits": [
-        "Aumenta la libido y el rendimiento sexual.",
-        "Mejora la calidad del esperma e incrementa la fertilidad.",
-        "Estabiliza los canales de energía con maca.",
+        "La maca se usa tradicionalmente como apoyo de la libido.",
+        "El zinc contribuye a la fertilidad y la reproducción normales.",
+        "Maca, fenogreco, zinc y L-arginina en una sola fórmula.",
         "Ingredientes activos 100% naturales."
       ],
       "benefitsAre": "Declaraciones de la marca, no afirmaciones médicas.",
@@ -1131,7 +1146,10 @@
         "dose": "2 gummies a day after breakfast.",
         "summary": "Maca, fenugreek, zinc and L-arginine for men's libido, performance and fertility. Adult men only."
       },
-      "availability": "Disponibilidad confirmada por WhatsApp; no hay stock en tiempo real.",
+      "inStock": true,
+      "availability": "Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.",
+      "availabilitySchema": "https://schema.org/InStock",
+      "outOfStockSince": null,
       "pricing": {
         "currency": "USD",
         "vatIncluded": true,
@@ -1169,14 +1187,14 @@
       "name": "Anti-Stress Gummies",
       "shortName": "Anti-Stress",
       "tagline": "Serenidad para días intensos.",
-      "description": "Ashwagandha, melisa y ginseng que regulan el cortisol para aliviar el estrés y la ansiedad, y ayudarte a fluir con el cambio.",
+      "description": "Ashwagandha, melisa y ginseng para acompañar las temporadas intensas.",
       "url": "https://chiclove-ec.com/anti-stress",
       "markdownUrl": "https://chiclove-ec.com/anti-stress.md",
       "goal": "calma",
       "goalLabel": "Calma y enfoque",
       "flavor": "Naranja",
       "servings": 60,
-      "dose": "2 gummies al día durante períodos altos de estrés y/o ansiedad.",
+      "dose": "2 gummies al día durante periodos de mucha exigencia.",
       "gummiesPerDay": 2,
       "bottleLastsDays": 30,
       "badges": [
@@ -1236,10 +1254,10 @@
         }
       ],
       "benefits": [
-        "Alivia estados de estrés y ansiedad.",
-        "Favorece la relajación y la calma mental.",
-        "Ayuda a adaptarte a situaciones de estrés o de cambio.",
-        "La ashwagandha, planta adaptógena, regula los niveles de cortisol."
+        "La ashwagandha se usa tradicionalmente en periodos de estrés.",
+        "La melisa se usa tradicionalmente para acompañar la relajación.",
+        "El ginseng es una planta de uso tradicional como tónico.",
+        "Ashwagandha, melisa y ginseng en una gummy sabor naranja."
       ],
       "benefitsAre": "Declaraciones de la marca, no afirmaciones médicas.",
       "searchTerms": [
@@ -1254,14 +1272,17 @@
       "idealFor": "Personas adultas que atraviesan una temporada de estrés alto, tensión o cambios, y quieren acompañarla con adaptógenos.",
       "notFor": "No se recomienda en embarazo ni lactancia, ni sin consultar en caso de enfermedad tiroidea, autoinmune o hepática, o si se toman ansiolíticos, antidepresivos o sedantes. La ansiedad intensa o persistente necesita un profesional de la salud mental.",
       "standout": "Combina tres botánicos clásicos para el estrés: ashwagandha (adaptógeno), melisa y ginseng.",
-      "summary": "Anti-Stress Gummies es la gomita (gummy) de Chic&Love para calma y enfoque. Combina tres botánicos clásicos para el estrés: ashwagandha (adaptógeno), melisa y ginseng. Pauta: 2 gummies al día durante períodos altos de estrés y/o ansiedad. El frasco trae 60 gummies de sabor naranja y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49,99. Se compra en la tienda oficial https://chiclove-ec.com/anti-stress o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).",
+      "summary": "Anti-Stress Gummies es la gomita (gummy) de Chic&Love para calma y enfoque. Combina tres botánicos clásicos para el estrés: ashwagandha (adaptógeno), melisa y ginseng. Pauta: 2 gummies al día durante periodos de mucha exigencia. El frasco trae 60 gummies de sabor naranja y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49,99. Se compra en la tienda oficial https://chiclove-ec.com/anti-stress o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).",
       "english": {
         "goal": "calm and focus",
         "flavor": "orange",
         "dose": "2 gummies a day during periods of high stress and/or anxiety.",
         "summary": "Ashwagandha, lemon balm and ginseng for everyday stress and tension."
       },
-      "availability": "Disponibilidad confirmada por WhatsApp; no hay stock en tiempo real.",
+      "inStock": true,
+      "availability": "Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.",
+      "availabilitySchema": "https://schema.org/InStock",
+      "outOfStockSince": null,
       "pricing": {
         "currency": "USD",
         "vatIncluded": true,

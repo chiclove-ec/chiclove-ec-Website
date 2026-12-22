@@ -22,6 +22,7 @@
     "gen:products": "node scripts/gen-products.mjs",
     "gen:jsonld": "node scripts/gen-jsonld.mjs",
     "refresh": "node scripts/refresh-catalog.mjs",
+    "stock": "node scripts/stock.mjs",
     "set-origin": "node scripts/set-origin.mjs",
     "bump-assets": "node scripts/bump-assets.mjs",
     "serve": "node scripts/serve.mjs",

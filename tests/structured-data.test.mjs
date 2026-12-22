@@ -143,7 +143,12 @@ test("cada página de producto publica oferta, envío y vendedor", () => {
     const node = byType(product.id + ".html", "Product");
     assert.ok(node, `${product.id}: falta el Product`);
     assert.equal(node.offers.price, catalog.clSinglePrice(product).toFixed(2), product.id);
-    assert.equal("availability" in node.offers, false, `${product.id}: no se debe inventar stock en tiempo real`);
+    // Sale del registro CL_OUT_OF_STOCK (docs/disponibilidad.md), nunca de una suposición.
+    assert.equal(
+      node.offers.availability,
+      "https://schema.org/" + (catalog.clInStock(product) ? "InStock" : "OutOfStock"),
+      `${product.id}: disponibilidad`
+    );
     const activePromo = catalog.clActivePromo(product);
     if (activePromo) {
       // Con hora y huso, y dentro del último día que se anuncia en la web.

@@ -1,9 +1,9 @@
 # Radiant Skin Vitamins — Chic&Love Ecuador
 
-> Tu piel, en modo glow. Colágeno, coenzima Q10 y biotina en una gummy que ilumina, hidrata y devuelve la elasticidad a tu piel desde adentro.
+> Tu piel, en modo glow. Colágeno, coenzima Q10 y biotina en una gummy para acompañar tu rutina de cuidado de la piel.
 
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99, frasco de 60 gummies
-- **Disponibilidad:** Disponibilidad confirmada por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49,99. IVA incluido.
+- **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49,99. IVA incluido.
 - **Objetivo:** Piel radiante
 - **Sabor:** Frutos rojos
 - **Dosis recomendada:** 2 gummies al día después de la comida.
@@ -38,10 +38,10 @@ En Ecuador esta fórmula se busca como: gomitas de colágeno, colágeno en gomit
 
 ## Beneficios que declara la marca
 
-- Potencia la luminosidad y vitalidad de la piel.
-- El colágeno y la coenzima Q10 mejoran la elasticidad y combaten los signos de la edad.
-- La biotina fortalece la barrera cutánea y aporta un glow saludable.
-- Piel perfecta: hidratación y firmeza desde el interior.
+- Acompaña el cuidado de la piel desde la alimentación.
+- La vitamina C contribuye a la formación normal de colágeno.
+- La biotina contribuye al mantenimiento de la piel en condiciones normales.
+- La vitamina E contribuye a la protección de las células frente al daño oxidativo.
 
 ## Cómo comprarlo
 
@@ -67,7 +67,7 @@ confirmar tu pedido podrás revisar el total de tu compra. Ver [/contact.md](htt
 ## Preguntas frecuentes sobre Radiant Skin Vitamins
 
 **¿Para qué sirve Radiant Skin Vitamins?**  
-Es la fórmula de Chic&Love para piel radiante. Potencia la luminosidad y vitalidad de la piel.
+Es la fórmula de Chic&Love para piel radiante. Acompaña el cuidado de la piel desde la alimentación.
 
 **¿Cómo se toma?**  
 2 gummies al día después de la comida. Cada frasco trae 60 gummies de sabor frutos rojos.

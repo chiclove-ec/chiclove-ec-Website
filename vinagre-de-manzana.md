@@ -1,9 +1,9 @@
 # Vinagre de Manzana — Chic&Love Ecuador
 
-> Digestión ligera. Vinagre de manzana con extracto de jengibre: glucosa estable, digestión y control de peso — sin el sabor ácido del vinagre.
+> Digestión ligera. Vinagre de manzana con extracto de jengibre en gummies, sin el sabor ácido del vinagre líquido.
 
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99, frasco de 60 gummies
-- **Disponibilidad:** Disponibilidad confirmada por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49,99. IVA incluido.
+- **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49,99. IVA incluido.
 - **Objetivo:** Digestión y balance
 - **Sabor:** Manzana
 - **Dosis recomendada:** 2 gummies en ayunas, o 1 gummy después de la comida.
@@ -35,10 +35,10 @@ En Ecuador esta fórmula se busca como: gomitas de vinagre de manzana, vinagre d
 
 ## Beneficios que declara la marca
 
-- Ayuda a mantener estables los niveles de glucosa en sangre y facilita la digestión.
-- Efecto probiótico que favorece la generación de bacterias saludables en el tracto intestinal.
-- Regula la digestión y la microbiota, y reduce la hinchazón.
-- Contribuye al control de peso y ayuda a absorber minerales y vitaminas.
+- Vinagre de manzana y jengibre en un formato fácil de tomar.
+- El jengibre se usa tradicionalmente para acompañar la digestión.
+- Sin el sabor ácido del vinagre líquido.
+- Se toma en ayunas o después de la comida.
 
 ## Cómo comprarlo
 
@@ -64,7 +64,7 @@ confirmar tu pedido podrás revisar el total de tu compra. Ver [/contact.md](htt
 ## Preguntas frecuentes sobre Vinagre de Manzana
 
 **¿Para qué sirve Vinagre de Manzana?**  
-Es la fórmula de Chic&Love para digestión y balance. Ayuda a mantener estables los niveles de glucosa en sangre y facilita la digestión.
+Es la fórmula de Chic&Love para digestión y balance. Vinagre de manzana y jengibre en un formato fácil de tomar.
 
 **¿Cómo se toma?**  
 2 gummies en ayunas, o 1 gummy después de la comida. Cada frasco trae 60 gummies de sabor manzana.

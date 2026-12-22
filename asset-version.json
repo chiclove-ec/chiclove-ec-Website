@@ -1,13 +1,13 @@
 {
   "$comment": "Token ?v= vigente y SHA-256 del CSS y el JS que identifica. /css/* y /js/* se sirven con caché inmutable de un año: no edites esto a mano; tras tocar CSS o JS, ejecuta npm run bump-assets. Lo vigila tests/asset-cache.test.mjs.",
-  "token": "20261222-3",
+  "token": "20261222-4",
   "sha256": {
-    "css/styles.css": "f14c497c638ac1ca4cfe48c210cb75a91ec75d3c8041f3b94b151350520d29a4",
+    "css/styles.css": "260c7897b5461ce99a5621408c6f720c6f231fc86adcfc6a84d81d55f776ac7c",
     "js/analytics.js": "cb887d9af92c99e0d68e07fbcfdb998c800c9b5309a1e6d3de59914e671ca641",
     "js/frame-guard.js": "cc55f1f35cd189fdda8578242a3b6ef3a75da573a19f3788b1447ac1bd5ce035",
-    "js/main.js": "699605d6d7458ea33e6e62d462aaf7e110c1f5d74afd423d97ab3851d4785756",
-    "js/product-page.js": "17feec2ac8df9c1c139fab0fa26f9c59b39b797ae81eb857534f53e7217505ec",
-    "js/products.js": "629a7b8f4a6df7b5c47335532e9dfa69d09577856f465758f541ec707192c9d8",
-    "js/story.js": "3b1dba8fc0824f6c15a67cd6ec38c3047a6750707f35c5091d7f1c684c3bf8a0"
+    "js/main.js": "ae7fc68075d4abf36c70195800ff0bbbec91380c544a24ad2a7685eef5a7c018",
+    "js/product-page.js": "e9158eb910ca8e5082965e8b0ca88eeca76bbeaaa9f1640907a193bea9c4a329",
+    "js/products.js": "2ec0bdf56d65b5c1dbfb3bd322fa6db5cc3b99216f420280711c3cbeb3f84349",
+    "js/story.js": "2ece08948317160f042110d55237586ba768c64361e5456830d02da3c4bd9f6c"
   }
 }

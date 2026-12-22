@@ -11,10 +11,11 @@ Puedes solicitar una devolución o cambio dentro de los 15 días hábiles poster
 
 ## Hair & Nails Forte
 
-Cabello más fuerte. Uñas de acero. La fórmula forte con biotina, ashwagandha y extracto de semilla de calabaza que frena la caída y acelera el crecimiento desde la raíz.
+Cabello más fuerte. Uñas de acero. La fórmula forte con biotina, ashwagandha y extracto de semilla de calabaza pensada para el cuidado diario de cabello y uñas.
 
 - **Objetivo:** Cabello y uñas
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
+- **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Arándanos
 - **Dosis:** 2 gummies al día después de la comida.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
@@ -24,10 +25,11 @@ Cabello más fuerte. Uñas de acero. La fórmula forte con biotina, ashwagandha 
 
 ## Radiant Skin Vitamins
 
-Tu piel, en modo glow. Colágeno, coenzima Q10 y biotina en una gummy que ilumina, hidrata y devuelve la elasticidad a tu piel desde adentro.
+Tu piel, en modo glow. Colágeno, coenzima Q10 y biotina en una gummy para acompañar tu rutina de cuidado de la piel.
 
 - **Objetivo:** Piel radiante
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
+- **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Frutos rojos
 - **Dosis:** 2 gummies al día después de la comida.
 - **Distintivos:** Sin gluten, Sin lactosa
@@ -37,10 +39,11 @@ Tu piel, en modo glow. Colágeno, coenzima Q10 y biotina en una gummy que ilumin
 
 ## Vinagre de Manzana
 
-Digestión ligera. Vinagre de manzana con extracto de jengibre: glucosa estable, digestión y control de peso — sin el sabor ácido del vinagre.
+Digestión ligera. Vinagre de manzana con extracto de jengibre en gummies, sin el sabor ácido del vinagre líquido.
 
 - **Objetivo:** Digestión y balance
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
+- **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Manzana
 - **Dosis:** 2 gummies en ayunas, o 1 gummy después de la comida.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
@@ -50,10 +53,11 @@ Digestión ligera. Vinagre de manzana con extracto de jengibre: glucosa estable,
 
 ## Sleep Vitamins
 
-Duerme profundo. Despierta increíble. Melatonina + vitamina B6 para conciliar el sueño rápido y disfrutar un descanso reparador que regenera piel y cabello mientras duermes.
+Duerme profundo. Despierta increíble. Melatonina + vitamina B6 para acompañar tu rutina de descanso.
 
 - **Objetivo:** Sueño reparador
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
+- **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Fresa
 - **Dosis:** 1–3 gummies al día antes de dormir según tu patrón de sueño.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
@@ -63,10 +67,11 @@ Duerme profundo. Despierta increíble. Melatonina + vitamina B6 para conciliar e
 
 ## Sexual Booster Women
 
-Enciende tu energía. Maca y damiana 100% naturales que estabilizan tus canales de energía, estimulan la libido y reducen el estrés.
+Enciende tu energía. Maca y damiana 100% naturales que se usan tradicionalmente para acompañar la energía y el deseo.
 
 - **Objetivo:** Energía íntima
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
+- **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Cereza
 - **Dosis:** 2 gummies al día después del desayuno.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
@@ -76,10 +81,11 @@ Enciende tu energía. Maca y damiana 100% naturales que estabilizan tus canales 
 
 ## Sexual Booster Men
 
-Rendimiento al máximo. Maca y fenogreco para mejorar el rendimiento, la calidad del esperma y la fertilidad — energía estable todo el día.
+Rendimiento al máximo. Maca y fenogreco con zinc y L-arginina para acompañar la energía del hombre adulto.
 
 - **Objetivo:** Energía íntima
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
+- **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Cereza
 - **Dosis:** 2 gummies al día después del desayuno.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
@@ -89,12 +95,13 @@ Rendimiento al máximo. Maca y fenogreco para mejorar el rendimiento, la calidad
 
 ## Anti-Stress Gummies
 
-Serenidad para días intensos. Ashwagandha, melisa y ginseng que regulan el cortisol para aliviar el estrés y la ansiedad, y ayudarte a fluir con el cambio.
+Serenidad para días intensos. Ashwagandha, melisa y ginseng para acompañar las temporadas intensas.
 
 - **Objetivo:** Calma y enfoque
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
+- **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Naranja
-- **Dosis:** 2 gummies al día durante períodos altos de estrés y/o ansiedad.
+- **Dosis:** 2 gummies al día durante periodos de mucha exigencia.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
 - **Activos:** Ashwagandha, Melisa, Ginseng
 - **Se busca como:** gomitas de ashwagandha, ashwagandha en gomitas, ashwagandha Ecuador, gomitas para el estrés

@@ -553,6 +553,26 @@ p, li { text-wrap: pretty; }
   padding: 5px 11px;
   border-radius: 999px;
 }
+/* Agotado (CL_OUT_OF_STOCK): chapa clara, frasco atenuado y «Avísame» en vez de «Añadir». */
+.pcard-stock-tag {
+  position: absolute;
+  top: 18px; right: 18px;
+  z-index: 2;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--ink-2);
+  background: var(--card);
+  border: 1px solid var(--line);
+  padding: 4px 11px;
+  border-radius: 999px;
+}
+.pcard.is-soldout .pcard-img img { opacity: 0.55; }
+.pcard a.add-btn { display: flex; align-items: center; justify-content: center; }
+.pcard.is-soldout .add-btn { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--line); }
+.pcard.is-soldout .add-btn:hover { background: transparent; box-shadow: inset 0 0 0 1.5px var(--ink); }
+.pcard-saving.is-soldout-note { background: var(--paper); color: var(--ink-2); }
+.cart-soldout { margin-bottom: 14px; padding: 12px 16px; border: 1px solid var(--line); border-radius: var(--r-sm); color: var(--ink-2); font-size: 13.5px; }
 .pcard-img {
   position: relative;
   z-index: 1;
@@ -1349,7 +1369,10 @@ p, li { text-wrap: pretty; }
   background: var(--a);
 }
 /* `display` de autor gana al [hidden] del navegador: hay que reponerlo. */
-.pd-promo[hidden] { display: none; }
+.pd-promo[hidden], .pd-buy[hidden], .pd-stock[hidden], .btn[hidden] { display: none; }
+/* Agotado: el aviso por WhatsApp ocupa el lugar de la compra. */
+.pd-stock { margin-top: 14px; color: var(--ink-2); font-size: 14.5px; }
+.pd-restock { width: 100%; margin-top: 14px; }
 .pd-buy-label { margin-top: 28px; font-size: 13px; font-weight: 750; letter-spacing: 0.08em; text-transform: uppercase; }
 .pd-variants { margin-top: 10px; display: flex; flex-direction: column; gap: 10px; }
 .variant-opt {
@@ -3103,7 +3126,10 @@ html.story-ready .cinema { height: 190vh; }
 /* Nosotros y páginas de texto: el resplandor del hero se funde con el lienzo. */
 .about-hero::after { content: ""; position: absolute; right: 0; bottom: 0; left: 0; height: 140px; background: linear-gradient(rgba(247, 244, 239, 0), var(--paper)); pointer-events: none; }
 /* Móvil: en tarjetas en promoción la etiqueta de objetivo chocaba con la chapa; manda la chapa. */
-@media (max-width: 720px) { .pcard.is-promo .pcard-tag { display: none; } }
+@media (max-width: 720px) {
+  .pcard.is-promo .pcard-tag, .pcard.is-soldout .pcard-tag { display: none; }
+  .pcard-stock-tag { top: 12px; right: 12px; }
+}
 
 /* Precio de la tarjeta en tres renglones fijos: precio, una línea discreta y la píldora
    de ahorro siempre debajo (el ::after fuerza el salto), sin huecos dispares. */

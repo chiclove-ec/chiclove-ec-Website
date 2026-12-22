@@ -66,7 +66,7 @@ Se busca también como: libido, energía íntima, deseo, maca, vitalidad, gomita
 
 **Elige esta familia si:** Atraviesas una temporada de estrés alto o de tensión sostenida y quieres acompañarla.
 
-- **[Anti-Stress Gummies](https://chiclove-ec.com/anti-stress.md)** — Serenidad para días intensos. Activos: Ashwagandha, Melisa, Ginseng. Pauta: 2 gummies al día durante períodos altos de estrés y/o ansiedad. Sabor naranja, $29.99 el frasco.
+- **[Anti-Stress Gummies](https://chiclove-ec.com/anti-stress.md)** — Serenidad para días intensos. Activos: Ashwagandha, Melisa, Ginseng. Pauta: 2 gummies al día durante periodos de mucha exigencia. Sabor naranja, $29.99 el frasco.
   - **Para quién es:** Personas adultas que atraviesan una temporada de estrés alto, tensión o cambios, y quieren acompañarla con adaptógenos.
   - **Para quién no es, o cuándo consultar antes:** No se recomienda en embarazo ni lactancia, ni sin consultar en caso de enfermedad tiroidea, autoinmune o hepática, o si se toman ansiolíticos, antidepresivos o sedantes. La ansiedad intensa o persistente necesita un profesional de la salud mental.
 
@@ -82,7 +82,7 @@ Se busca también como: estrés, ansiedad leve, cortisol, ashwagandha, concentra
 | [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins.md) | Sueño reparador | Melatonina, Vitamina B6 | Fresa | 1–3 gummies al día antes de dormir según tu patrón de sueño | Sí | $29.99 |
 | [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women.md) | Energía íntima | Maca, Damiana, Ashwagandha | Cereza | 2 gummies al día después del desayuno | Sí | $29.99 |
 | [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md) | Energía íntima | Maca, Fenogreco, Zinc, L-arginina | Cereza | 2 gummies al día después del desayuno | Sí | $29.99 |
-| [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress.md) | Calma y enfoque | Ashwagandha, Melisa, Ginseng | Naranja | 2 gummies al día durante períodos altos de estrés y/o ansiedad | Sí | $29.99 |
+| [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress.md) | Calma y enfoque | Ashwagandha, Melisa, Ginseng | Naranja | 2 gummies al día durante periodos de mucha exigencia | Sí | $29.99 |
 
 Packs (los mismos para todas las fórmulas que los ofrecen): pack x2 $49.99, pack x3 $74.99. Envío gratis en compras desde $49,99.
 
@@ -102,7 +102,7 @@ Packs (los mismos para todas las fórmulas que los ofrecen): pack x2 $49.99, pac
 
 ## Lo que esta guía no puede decidir
 
-- No hay stock en tiempo real: la disponibilidad se confirma por WhatsApp.
+- No hay stock en tiempo real: aquí se indica lo que está agotado y la disponibilidad se confirma por WhatsApp.
 - No hay compra automática: no existe checkout ni pasarela de pago en la web.
 - No hay envíos fuera de Ecuador.
 

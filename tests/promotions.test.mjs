@@ -80,6 +80,8 @@ test("las imágenes de cada grupo existen y se publican", () => {
 });
 
 test("las bandas agrupan, ordenan por descuento y desaparecen al cerrar la promo", () => {
+  // El calendario se comprueba con todo disponible: lo agotado no sale en las bandas.
+  const catalog = loadCatalog({ outOfStock: {} });
   for (const [id, promo] of promos) {
     const bands = catalog.clPromoBands(promo.start);
     const percents = bands.map((band) => band.percent);
@@ -126,7 +128,7 @@ test("sin promociones vivas, la franja superior vuelve a anunciar los packs", ()
   assert.equal(later.clPromoBands().length, 0);
   assert.match(later.clCatalogOfferText(), /^Packs x2 por \$\d+\.\d{2} y x3 por \$\d+\.\d{2}\.$/);
   for (const [, promo] of promos) {
-    assert.match(loadCatalog({ now: promo.start }).clCatalogOfferText(), new RegExp(" en " + (promo.campaignLabel || promo.monthLabel) + "$"));
+    assert.match(loadCatalog({ now: promo.start, outOfStock: {} }).clCatalogOfferText(), new RegExp(" en " + (promo.campaignLabel || promo.monthLabel) + "$"));
   }
 });
 

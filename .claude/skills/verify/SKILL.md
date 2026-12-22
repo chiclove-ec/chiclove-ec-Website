@@ -52,7 +52,8 @@ Flujos que importan:
   320×640, 390×844 y 1280×800; en la ficha móvil, lo mismo para `#pd-sticky-add`.
 - tienda: 7 tarjetas; chips filtran (Sueño→1, Energía→2).
 - `/anti-stress.html` (URL canónica): variantes cambian precio; relacionados
-  excluyen el producto; el JSON-LD `Product` trae oferta e InStock.
+  excluyen el producto; el JSON-LD `Product` trae oferta e InStock (OutOfStock si está en
+  `CL_OUT_OF_STOCK`: `npm run stock` lo dice, y ver `docs/disponibilidad.md`).
 - `producto.html?id=anti-stress` (heredada): sigue funcionando y canonicaliza a
   `/anti-stress.html`.
 - Móvil 320px y 390px: burger abre menú; `document.documentElement.scrollWidth - document.documentElement.clientWidth` debe ser exactamente 0.

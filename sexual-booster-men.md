@@ -1,9 +1,9 @@
 # Sexual Booster Men — Chic&Love Ecuador
 
-> Rendimiento al máximo. Maca y fenogreco para mejorar el rendimiento, la calidad del esperma y la fertilidad — energía estable todo el día.
+> Rendimiento al máximo. Maca y fenogreco con zinc y L-arginina para acompañar la energía del hombre adulto.
 
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99, frasco de 60 gummies
-- **Disponibilidad:** Disponibilidad confirmada por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49,99. IVA incluido.
+- **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49,99. IVA incluido.
 - **Objetivo:** Energía íntima
 - **Sabor:** Cereza
 - **Dosis recomendada:** 2 gummies al día después del desayuno.
@@ -37,9 +37,9 @@ En Ecuador esta fórmula se busca como: gomitas para la libido masculina, maca p
 
 ## Beneficios que declara la marca
 
-- Aumenta la libido y el rendimiento sexual.
-- Mejora la calidad del esperma e incrementa la fertilidad.
-- Estabiliza los canales de energía con maca.
+- La maca se usa tradicionalmente como apoyo de la libido.
+- El zinc contribuye a la fertilidad y la reproducción normales.
+- Maca, fenogreco, zinc y L-arginina en una sola fórmula.
 - Ingredientes activos 100% naturales.
 
 ## Cómo comprarlo
@@ -66,7 +66,7 @@ confirmar tu pedido podrás revisar el total de tu compra. Ver [/contact.md](htt
 ## Preguntas frecuentes sobre Sexual Booster Men
 
 **¿Para qué sirve Sexual Booster Men?**  
-Es la fórmula de Chic&Love para energía íntima. Aumenta la libido y el rendimiento sexual.
+Es la fórmula de Chic&Love para energía íntima. La maca se usa tradicionalmente como apoyo de la libido.
 
 **¿Cómo se toma?**  
 2 gummies al día después del desayuno. Cada frasco trae 60 gummies de sabor cereza.
