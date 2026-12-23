@@ -1,6 +1,6 @@
 # Cómo dormir mejor: hábitos que puedes probar esta noche
 
-> Antes de comprar algo para dormir, prueba lo que no cuesta nada. Estos hábitos salen de MedlinePlus y son el primer paso, con o sin gomitas.
+> Dormir bien se construye con pequeños gestos que se repiten. Aquí tienes una rutina sencilla, basada en los consejos de MedlinePlus, y cómo sumar tus gomitas.
 
 ## Tu rutina de noche, paso a paso
 
@@ -10,25 +10,28 @@
 - Haz algo tranquilo: un baño caliente, leer o una bebida tibia sin cafeína.
 - Deja la habitación fresca, oscura y silenciosa.
 
+## Dónde entran las gomitas
+
+La melatonina acompaña justo ese momento: puede ayudarte a dormirte antes, sobre todo si cambiaste de horario. Tómala antes de acostarte, con la luz ya baja, y deja que sea parte del ritual. Mira [cómo se toman las gomitas de melatonina](https://chiclove-ec.com/melatonina-en-gomitas) y [en qué se diferencia del magnesio](https://chiclove-ec.com/magnesio-o-melatonina-para-dormir).
+
 ## Lo que haces de día también cuenta
 
 - Evita el café, el té y las colas con cafeína en la tarde y en la noche.
 - Haz ejercicio con regularidad, pero no en las 3 horas antes de dormir.
 - Reduce las siestas si te cuesta dormir de noche.
-- Limita el alcohol: puede darte sueño al principio, pero impide el sueño profundo más tarde.
-- La nicotina también puede afectar el sueño.
+- Limita el alcohol y la nicotina: pueden afectar tu descanso.
 
 ## Si te despiertas a media noche
 
 No te quedes peleando con la almohada. Si llevas unos 15 minutos despierto, [MedlinePlus](https://medlineplus.gov/spanish/ency/patientinstructions/000853.htm) aconseja salir de la cama, hacer algo tranquilo y volver cuando tengas sueño. Gira el reloj para no contar las horas.
 
-## ¿Y las gomitas para dormir?
-
-Pueden acompañar una rutina, no reemplazarla. La melatonina podría ayudar a dormirse antes, sobre todo con cambios de horario, pero no está demostrado que mejore la calidad del sueño. Mira [cómo se toman](https://chiclove-ec.com/melatonina-en-gomitas) y en qué se diferencia del [magnesio](https://chiclove-ec.com/magnesio-o-melatonina-para-dormir).
-
 ## Cuándo ir al médico
 
-Si dormir mal afecta tus actividades del día. Para el insomnio que no se va, el tratamiento más recomendado es la terapia cognitivo-conductual para el insomnio, según el [NCCIH](https://www.nccih.nih.gov/health/sleep-disorders-in-depth).
+Si dormir mal afecta tus días o dura un mes o más, pide una cita. La [terapia cognitivo-conductual para el insomnio](https://www.nccih.nih.gov/health/sleep-disorders-in-depth) es el tratamiento más recomendado.
+
+## Cierra el día con algo rico
+
+[Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins), con melatonina, vitamina B6 y sabor a fresa, es una forma fácil de marcar el final del día. No es para embarazo ni lactancia; si tomas medicación, consulta antes.
 
 ## En nuestra tienda
 
@@ -44,8 +47,8 @@ Sal de la cama si llevas unos 15 minutos despierto, haz algo tranquilo con poca 
 **¿Hasta qué hora puedo tomar café?**  
 Evítalo en la tarde y en la noche si te cuesta dormir.
 
-**¿Las gomitas para dormir sirven todas las noches?**  
-No se conoce bien la seguridad de la melatonina a largo plazo. Si sientes que la necesitas cada noche, consulta a un médico.
+**¿Qué puedo tomar para dormir mejor?**  
+La melatonina puede ayudar a dormirse antes. Acompáñala con una rutina de noche. No se recomienda en el embarazo ni la lactancia.
 
 ## Fuentes
 
