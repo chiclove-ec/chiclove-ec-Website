@@ -10,7 +10,7 @@ Los estudios se hicieron sobre todo con vinagre líquido y no se pueden traslada
 
 ## ¿Sirven para bajar de peso?
 
-No por sí solas. Una gomita no reemplaza una alimentación equilibrada ni la actividad física, y no hay buena evidencia de que el vinagre de manzana adelgace.
+No por sí solas. Una gomita no reemplaza una alimentación equilibrada ni la actividad física, y no hay buena evidencia de que el vinagre de manzana adelgace. El estudio más citado fue retirado: lo contamos en [vinagre de manzana para bajar de peso](https://chiclove-ec.com/vinagre-de-manzana-para-bajar-de-peso).
 
 ## Efectos secundarios y precauciones
 

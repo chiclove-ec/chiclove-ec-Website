@@ -36,7 +36,7 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 
 ## Cómo se busca
 
-En Ecuador esta fórmula se busca como: gomitas para el cabello, gomitas de biotina, gomitas para la caída del cabello, vitaminas para el pelo, gomitas para las uñas, vitaminas para uñas quebradizas, hair gummies. Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.
+En Ecuador esta fórmula se busca como: gomitas para el cabello, gomitas de biotina, gomitas para la caída del cabello, vitaminas para el pelo, gomitas para las uñas, vitaminas para uñas quebradizas, hair gummies, vitaminas para la caída del cabello, caída del cabello por estrés, vitaminas para cabello, piel y uñas. Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.
 
 ## Beneficios que declara la marca
 

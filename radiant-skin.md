@@ -34,7 +34,7 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 
 ## Cómo se busca
 
-En Ecuador esta fórmula se busca como: gomitas de colágeno, colágeno en gomitas, gomitas para la piel, vitaminas para la piel, colágeno con biotina, gomitas antiedad, skin gummies. Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.
+En Ecuador esta fórmula se busca como: gomitas de colágeno, colágeno en gomitas, gomitas para la piel, vitaminas para la piel, colágeno con biotina, gomitas antiedad, skin gummies, colágeno con vitamina C, colágeno hidrolizado en gomitas, gomitas con coenzima Q10, collagen gummies. Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.
 
 ## Beneficios que declara la marca
 

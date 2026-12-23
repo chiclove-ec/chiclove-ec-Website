@@ -2,7 +2,7 @@
 // /<slug> (HTML + gemelo markdown). Solo se usa al generar (`npm run gen`), nunca en el
 // navegador. La cabecera, el menú y el pie salen de about.html, para que las guías no se
 // separen del resto del sitio; la CSP se copia de ahí tal cual.
-import { GUIDES, GUIDES_HUB, GUIDES_PUBLISHED } from "./guides.mjs";
+import { GUIDES, GUIDES_HUB } from "./guides.mjs";
 import { webpSize } from "./image-size.mjs";
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -39,7 +39,7 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
   const footer = afterMain.replace(/ aria-current="page"/g, "");
   const token = beforeMain.match(/css\/styles\.css\?v=([0-9-]+)/)[1];
 
-  function document({ slug, title, description, ld, image, imageAlt, main }) {
+  function document({ slug, title, description, ld, image, imageAlt, main, article }) {
     const url = absolute(slug);
     return [
       "<!DOCTYPE html>",
@@ -60,7 +60,12 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
       '  <link rel="alternate" hreflang="x-default" href="' + url + '">',
       '  <meta name="geo.region" content="EC-P">',
       '  <meta name="geo.placename" content="Quito">',
-      '  <meta property="og:type" content="article">',
+      '  <meta property="og:type" content="' + (article ? "article" : "website") + '">',
+      ...(article ? [
+        '  <meta property="article:published_time" content="' + article.published + 'T00:00:00-05:00">',
+        '  <meta property="article:modified_time" content="' + article.reviewed + 'T00:00:00-05:00">',
+        '  <meta property="article:section" content="Guías">'
+      ] : []),
       '  <meta property="og:site_name" content="' + esc(SITE_NAME) + '">',
       '  <meta property="og:locale" content="es_EC">',
       '  <meta property="og:title" content="' + esc(title) + '">',
@@ -168,6 +173,14 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
       "    </section>",
       "  </main>"
     ].join("\n");
+    const url = absolute(guide.slug);
+    const words = guideMarkdown(guide).replace(/\]\([^)]*\)/g, "").split(/\s+/).filter((w) => /\p{L}/u.test(w)).length;
+    // Las tres proporciones que Google pide para un Article (1:1, 4:3 y 16:9).
+    const images = ["1x1", "4x3", "16x9"].map((ratio) => absolute("assets/img/frente-" + products[0].id + "-" + ratio + ".jpg"));
+    const editor = {
+      "@type": "Organization", "@id": BASE + "#organization", name: SITE_NAME, url: BASE,
+      logo: { "@type": "ImageObject", url: BASE + "assets/img/logo-square.png", width: 512, height: 512 }
+    };
     const ld = [
       {
         "@context": "https://schema.org",
@@ -176,19 +189,61 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
         headline: guide.h1,
         description: guide.description,
         inLanguage: "es-EC",
-        image,
-        datePublished: GUIDES_PUBLISHED,
-        dateModified: guide.reviewed,
-        mainEntityOfPage: { "@type": "WebPage", "@id": absolute(guide.slug), url: absolute(guide.slug) },
+        image: images,
+        // Con hora y huso, como recomienda Google: una fecha a secas se lee en el huso del robot.
+        datePublished: guide.published + "T00:00:00-05:00",
+        dateModified: guide.reviewed + "T00:00:00-05:00",
+        articleSection: "Guías",
+        keywords: guide.keywords,
+        wordCount: words,
+        isAccessibleForFree: true,
+        mainEntityOfPage: { "@id": url },
         isPartOf: { "@id": BASE + "#website" },
-        author: { "@type": "Organization", "@id": BASE + "#organization", name: SITE_NAME, url: BASE },
-        publisher: { "@type": "Organization", "@id": BASE + "#organization", name: SITE_NAME, url: BASE },
+        author: { ...editor, url: absolute("nosotros") },
+        publisher: editor,
         about: products.map((p) => ({ "@id": absolute(pagePath(p.id + ".html")) + "#product" })),
+        // Los activos, enlazados a su entidad externa (Wikidata y Wikipedia).
+        ...(guide.actives.length ? {
+          mentions: guide.actives.map((name) => {
+            const info = catalog.clActiveInfo(name);
+            return { "@type": "DefinedTerm", name, inDefinedTermSet: { "@id": BASE + "ingredientes.md" }, sameAs: [info.wikidata, info.wikipedia] };
+          })
+        } : {}),
         citation: guide.sources.map(([name, url]) => ({ "@type": "CreativeWork", name, url }))
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": url,
+        url,
+        name: title,
+        description: guide.description,
+        inLanguage: "es-EC",
+        dateModified: guide.reviewed + "T00:00:00-05:00",
+        lastReviewed: guide.reviewed,
+        reviewedBy: { "@id": BASE + "#organization" },
+        isPartOf: { "@id": BASE + "#website" },
+        publisher: { "@id": BASE + "#organization" },
+        primaryImageOfPage: { "@type": "ImageObject", url: image },
+        mainEntity: { "@id": url + "#articulo" },
+        relatedLink: related.map((g) => absolute(g.slug)),
+        breadcrumb: { "@id": url + "#breadcrumb" }
+      },
+      // Mismo texto que se ve en la página. Google ya no enseña resultados enriquecidos de
+      // preguntas (retirados en 2026); se publica para otros buscadores y asistentes.
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": url + "#preguntas",
+        inLanguage: "es-EC",
+        isPartOf: { "@id": url },
+        mainEntity: guide.faq.map(([q, a]) => ({
+          "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: plain(a) }
+        }))
       },
       breadcrumb(guide.slug, guide.crumb, true)
     ];
-    return document({ slug: guide.slug, title, description: guide.description, ld, image, imageAlt: "Frasco de " + products[0].name, main });
+    return document({ slug: guide.slug, title, description: guide.description, ld, image, imageAlt: "Frasco de " + products[0].name, main, article: guide });
   }
 
   function guideMarkdown(guide) {
@@ -253,8 +308,12 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
         inLanguage: "es-EC",
         dateModified: CONTENT_MODIFIED,
         isPartOf: { "@id": BASE + "#website" },
+        about: { "@id": BASE + "#organization" },
+        publisher: { "@id": BASE + "#organization" },
+        primaryImageOfPage: { "@type": "ImageObject", url: image },
         mainEntity: {
           "@type": "ItemList",
+          numberOfItems: GUIDES.length,
           itemListElement: GUIDES.map((g, index) => ({ "@type": "ListItem", position: index + 1, url: absolute(g.slug), name: g.h1 }))
         },
         breadcrumb: { "@id": absolute(hub.slug) + "#breadcrumb" }

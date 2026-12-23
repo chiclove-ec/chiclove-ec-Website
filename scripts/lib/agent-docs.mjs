@@ -238,11 +238,11 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
     if (/vegan|sin gluten/.test(q)) return Q_VEGAN;
     if (/mujeres|hombres|maca/.test(q)) return Q_GENDER;
     const byActive = [
-      [/colágeno|piel/, "radiant-skin"],
-      [/melatonina|dormir/, "sleep-vitamins"],
-      [/ashwagandha|estrés/, "anti-stress"],
-      [/vinagre de manzana|digestión/, "vinagre-de-manzana"],
-      [/biotina|cabello|uñas/, "hair-nails-forte"]
+      [/colágeno|piel|q10/, "radiant-skin"],
+      [/melatonina|dormir|sueño/, "sleep-vitamins"],
+      [/ashwagandha|estrés|cortisol|adaptógeno/, "anti-stress"],
+      [/vinagre de manzana|digestión|hinchazón|peso/, "vinagre-de-manzana"],
+      [/biotina|cabello|pelo|uñas/, "hair-nails-forte"]
     ].find(([pattern]) => pattern.test(q));
     return byActive ? productHeading(byId(byActive[1])) : Q_WHERE;
   }

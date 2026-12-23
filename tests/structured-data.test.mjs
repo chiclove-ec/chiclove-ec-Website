@@ -257,7 +257,8 @@ test("la portada referencia el catálogo sin redeclarar productos parciales", ()
 test("cada Product publica identidad, imagen, precio, envío y devoluciones", () => {
   for (const product of catalog.CL_PRODUCTS) {
     const node = byType(product.id + ".html", "Product");
-    assert.equal(node.category, product.goalLabel, `${product.id}: categoría`);
+    assert.equal(node.category[0], product.goalLabel, `${product.id}: categoría`);
+    assert.match(node.category[1].codeValue, /> Vitamins & Supplements$/, `${product.id}: categoría de Google`);
     assert.equal(node.brand.name, "Chic&Love", `${product.id}: marca`);
     assert.equal(node.sku, product.id, `${product.id}: SKU`);
     assert.ok([].concat(node.image).length > 0, `${product.id}: imagen`);

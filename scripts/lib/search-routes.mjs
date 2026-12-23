@@ -17,7 +17,12 @@ export const GUIDE_PATHS = Object.freeze([
   "/colageno-en-gomitas",
   "/ashwagandha-en-gomitas",
   "/maca-en-gomitas",
-  "/vitaminas-en-gomitas-ecuador"
+  "/vitaminas-en-gomitas-ecuador",
+  "/cortisol-y-estres",
+  "/magnesio-o-melatonina-para-dormir",
+  "/como-dormir-mejor",
+  "/vitaminas-para-la-caida-del-cabello",
+  "/vinagre-de-manzana-para-bajar-de-peso"
 ]);
 
 export const VERIFICATION_FILES = Object.freeze({

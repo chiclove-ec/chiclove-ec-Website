@@ -15,6 +15,7 @@ import { REGIONAL_ALIASES, loadSiteConfig, pagePath } from "./lib/site-config.mj
 import { collectionPageImages, SHARE_IMAGES } from "./lib/share-image.mjs";
 import { fillContactLinks } from "./lib/contact-links.mjs";
 import { shippingPolicy } from "./lib/shipping-policy.mjs";
+import { plainText } from "./lib/plain-text.mjs";
 
 // El dominio sale de site.config.json; el build lo reescribe si se publica en otro.
 const siteConfig = loadSiteConfig();
@@ -27,33 +28,6 @@ const { clSinglePrice, clFreeShippingLabel } = catalog;
 // Los perfiles oficiales que enlazan de vuelta a este sitio: así Google une la web, el
 // Instagram y el Facebook en una sola entidad de marca.
 const BRAND_PROFILES = ["https://www.instagram.com/" + catalog.CL_INSTAGRAM, catalog.CL_FACEBOOK];
-
-const HTML_ENTITIES = Object.freeze({ amp: "&", quot: '"', lt: "<", gt: ">" });
-function plainText(html) {
-  let text = "";
-  let inTag = false;
-  for (let index = 0; index < html.length; index += 1) {
-    const character = html[index];
-    if (character === "<") {
-      inTag = true;
-      continue;
-    }
-    if (inTag) {
-      if (character === ">") inTag = false;
-      continue;
-    }
-    if (character === "&") {
-      const entity = html.slice(index).match(/^&(amp|quot|lt|gt);/);
-      if (entity) {
-        text += HTML_ENTITIES[entity[1]];
-        index += entity[0].length - 1;
-        continue;
-      }
-    }
-    text += character;
-  }
-  return text.replace(/\s+/g, " ").trim();
-}
 
 // El número de WhatsApp y el usuario de Instagram que main.js escribe en los elementos
 // marcados se dejan también escritos en el HTML: quien lee sin JavaScript (rastreadores,
@@ -159,6 +133,7 @@ const graph = JSON.parse(graphMatch[1]);
 const itemList = graph["@graph"].find((node) => node["@type"] === "ItemList");
 if (!itemList) throw new Error("No se encontró el ItemList de la portada");
 itemList.itemListElement = listItems();
+itemList.numberOfItems = catalog.CL_PRODUCTS.length;
 itemList["@id"] = BASE + "#products";
 itemList.mainEntityOfPage = { "@id": BASE };
 // ItemList es Intangible: las fechas y la relación con el sitio pertenecen a WebPage.
@@ -342,6 +317,11 @@ function normalizeOrganizations(value) {
     delete value.currenciesAccepted;
     delete value.priceRange;
     delete value.dateModified;
+    // Un solo logotipo en todo el sitio, cuadrado y con sus medidas: /about y /contact
+    // declaraban otro y Google tenía que elegir entre dos para la misma entidad.
+    if (value.logo) {
+      value.logo = { "@type": "ImageObject", url: BASE + "assets/img/logo-square.png", width: 512, height: 512 };
+    }
     // También la Organization anidada (about.html la publica como mainEntity).
     if (value.alternateName) value.alternateName = [...REGIONAL_ALIASES];
     if (value.sameAs) value.sameAs = BRAND_PROFILES;
@@ -352,11 +332,20 @@ function normalizeOrganizations(value) {
 for (const file of allIndexablePages) {
   const path = resolve(root, file);
   const html = readFileSync(path, "utf8");
+  const metaDescription = html.match(/<meta name="description"[^>]*content="([^"]*)"/)?.[1];
   const hasBreadcrumb = html.includes('"@type":"BreadcrumbList"');
   const rewritten = html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g, (block, json) => {
     const data = JSON.parse(json);
     normalizeOrganizations(data);
     const nodes = data["@graph"] ?? [data];
+    // «Guías» está en el pie de todas las páginas; la navegación estructurada también la lista.
+    const navigation = nodes.filter((node) => node["@type"] === "SiteNavigationElement");
+    if (navigation.length && !navigation.some((node) => node.url === BASE + "guias")) {
+      nodes.splice(nodes.indexOf(navigation.at(-1)) + 1, 0, {
+        "@type": "SiteNavigationElement", name: "Guías de gomitas",
+        description: "Qué hace cada activo, con fuentes médicas", url: BASE + "guias"
+      });
+    }
     for (const node of nodes) {
       const types = [].concat(node["@type"]);
       if (types.includes("Organization")) node.name = SITE_NAME;
@@ -370,6 +359,10 @@ for (const file of allIndexablePages) {
         delete node.about;
         delete node.publisher;
         delete node.dateModified;
+      }
+      // La descripción de la página es la misma que lee Google en el <meta>.
+      if (types.some((type) => ["WebPage", "AboutPage", "ContactPage", "CollectionPage"].includes(type)) && metaDescription) {
+        node.description = plainText(metaDescription);
       }
       if (types.some((type) => connectedTypes.has(type))) {
         node.dateModified = CONTENT_MODIFIED;
