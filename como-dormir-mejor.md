@@ -34,7 +34,7 @@ Si dormir mal afecta tus actividades del día. Para el insomnio que no se va, el
 
 - [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Duerme profundo. Despierta increíble. $29.99 el frasco, IVA incluido.
 
-Envío a todo el Ecuador, gratis en compras desde $49,99. El pedido se cierra por WhatsApp.
+Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
 ## Preguntas frecuentes
 

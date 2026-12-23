@@ -1421,7 +1421,7 @@ for (const p of catalog.CL_PRODUCTS) {
   // umbral de envío gratis. Son los motivos para elegir este resultado frente a Instagram,
   // un revendedor o la marca global. El precio sale del catálogo (también el de promoción)
   // y refresh-catalog lo regenera cuando cambia.
-  const metaDesc = search.lead + ". $" + price.replace(".", ",") +
+  const metaDesc = search.lead + ". $" + price +
     " el frasco de " + catalog.CL_SERVINGS + " gomitas, IVA incluido. " + (inStock
       ? "Tienda oficial en Ecuador, envío gratis desde " + clFreeShippingLabel() + "."
       : "Agotado por ahora: te avisamos por WhatsApp.");

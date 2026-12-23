@@ -30,7 +30,7 @@ Sleep Vitamins lleva melatonina y vitamina B6. No contiene magnesio, y hoy no ve
 
 - [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Duerme profundo. Despierta increíble. $29.99 el frasco, IVA incluido.
 
-Envío a todo el Ecuador, gratis en compras desde $49,99. El pedido se cierra por WhatsApp.
+Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
 ## Preguntas frecuentes
 

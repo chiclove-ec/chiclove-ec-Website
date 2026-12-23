@@ -57,7 +57,7 @@ momento ni por ningún canal.
 
 ## Envíos
 
-Enviamos a todo Ecuador. Envío gratis en compras desde $49,99. IVA incluido. Por debajo de ese
+Enviamos a todo Ecuador. Envío gratis en compras desde $49.99. IVA incluido. Por debajo de ese
 importe, el costo de envío depende de la zona de entrega.
 
 El costo y el plazo de entrega dependen de la zona o sector de Ecuador donde se entrega. Los

@@ -24,7 +24,7 @@ Una caída intensa, repentina o en placas puede deberse a la tiroides, la anemia
 
 - [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Cabello más fuerte. Uñas de acero. $29.99 el frasco, IVA incluido.
 
-Envío a todo el Ecuador, gratis en compras desde $49,99. El pedido se cierra por WhatsApp.
+Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
 ## Preguntas frecuentes
 

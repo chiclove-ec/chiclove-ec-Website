@@ -1255,7 +1255,7 @@ function initBusinessData() {
   // La franja superior mantiene el formato compacto de la marca y toma el umbral
   // desde CL_FREE_SHIPPING para que el valor nunca se desincronice del carrito.
   document.querySelectorAll("[data-free-shipping-banner]").forEach(function (el) {
-    el.textContent = "Envío gratis desde " + clFreeShippingLabel().replace(",", ".");
+    el.textContent = "Envío gratis desde " + clFreeShippingLabel();
   });
   document.querySelectorAll("[data-vat-note]").forEach(function (el) {
     el.textContent = el.closest(".topbar") ? "IVA incluido" : CL_VAT_NOTE;

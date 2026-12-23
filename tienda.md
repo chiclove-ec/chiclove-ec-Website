@@ -1,7 +1,7 @@
 # Tienda Chic&Love Ecuador — catálogo completo
 
 > Las siete fórmulas de Chic&Love disponibles en Ecuador, en gomitas (gummies), con precio,
-> objetivo, sabor, dosis y activos. Precio de catálogo por frasco de 60 gummies: $29.99, pack x2 $49.99, pack x3 $74.99. Envío gratis en compras desde $49,99. IVA incluido.
+> objetivo, sabor, dosis y activos. Precio de catálogo por frasco de 60 gummies: $29.99, pack x2 $49.99, pack x3 $74.99. Envío gratis en compras desde $49.99. IVA incluido.
 
 Los pedidos se cierran por WhatsApp (+593 98 759 1741) con pago por
 transferencia bancaria. Los precios publicados incluyen IVA y son los vigentes en la tienda.

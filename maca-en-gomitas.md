@@ -26,7 +26,7 @@ La [L-arginina](https://medlineplus.gov/spanish/druginfo/natural/875.html) parec
 - [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women): Enciende tu energía. $29.99 el frasco, IVA incluido.
 - [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men): Rendimiento al máximo. $29.99 el frasco, IVA incluido.
 
-Envío a todo el Ecuador, gratis en compras desde $49,99. El pedido se cierra por WhatsApp.
+Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
 ## Preguntas frecuentes
 
