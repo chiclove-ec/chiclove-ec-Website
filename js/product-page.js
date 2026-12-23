@@ -21,6 +21,8 @@
   var inStock = clInStock(product);
 
   // Tema de acento por producto
+  // La dirección heredada (?id=) no trae la fórmula en el HTML: de ella salen sus colores.
+  document.body.setAttribute("data-product-id", product.id);
   document.documentElement.style.setProperty("--a", product.accent);
   document.documentElement.style.setProperty("--a-dark", product.accentDark);
   document.documentElement.style.setProperty("--a-soft", product.soft);

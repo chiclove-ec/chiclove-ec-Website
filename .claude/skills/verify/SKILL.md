@@ -57,7 +57,8 @@ Flujos que importan:
 - `producto.html?id=anti-stress` (heredada): sigue funcionando y canonicaliza a
   `/anti-stress.html`.
 - Móvil 320px y 390px: burger abre menú; `document.documentElement.scrollWidth - document.documentElement.clientWidth` debe ser exactamente 0.
-- Uniformidad visual: verificar que se respetan los tokens y principios de [`docs/estandares-de-diseno-y-desarrollo.md`](../../../docs/estandares-de-diseno-y-desarrollo.md) (paleta `--paper`/`--card`/`--ink`, botones en píldora, micro-interacciones hover).
+- Uniformidad visual: verificar que se respetan los tokens y principios de [`docs/estandares-de-diseno-y-desarrollo.md`](../../../docs/estandares-de-diseno-y-desarrollo.md) (identidad «La gomita»: `--piso`/`--tinta` por fórmula, botones en píldora).
+- Gomita: la portada debe funcionar igual con WebGL, sin él (`--disable-3d-apis`) y con `reducedMotion: "reduce"`.
 
 ## Gotchas
 

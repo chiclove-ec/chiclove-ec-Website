@@ -175,6 +175,9 @@ test("el aviso de privacidad se aparta mientras el carrito o el menú están abi
 test("en las fichas móviles el aviso sube por encima de la barra fija de compra", () => {
   assert.match(css, /body\.pd-sticky-on \.cl-consent-banner\s*\{[^}]*bottom:/);
   assert.match(read("js/product-page.js"), /classList\.toggle\("pd-sticky-on", shouldShow\)/);
+  // En la portada móvil se aparta de los botones de la primera pantalla y de cada fórmula.
+  assert.match(css, /body\.is-buying \.cl-consent-banner:not\(:focus-within\)\s*\{[^}]*visibility:\s*hidden/);
+  assert.match(read("js/story.js"), /classList\.toggle\("is-buying"/);
 });
 
 test("mientras el aviso está abierto, el final de la página sigue siendo legible", () => {

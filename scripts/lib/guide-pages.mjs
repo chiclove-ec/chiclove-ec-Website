@@ -47,7 +47,7 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
       "<head>",
       '  <meta charset="UTF-8">',
       '  <meta name="viewport" content="width=device-width, initial-scale=1.0">',
-      '  <meta name="theme-color" content="#faf8f5">',
+      '  <meta name="theme-color" content="#d3122f">',
       "  " + csp,
       '  <meta name="referrer" content="no-referrer">',
       "  <title>" + esc(title) + "</title>",

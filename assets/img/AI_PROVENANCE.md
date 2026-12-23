@@ -30,3 +30,11 @@ el frasco, y se reconstruyeron las tapas que ese recorte había borrado. En los 
 Booster la mitad perdida de la tapa se rehízo reflejando la mitad intacta; en Sleep
 Vitamins, con la textura de la misma tapa (es el mismo envase) tomada del recorte de
 Sexual Booster. El líquido original se conserva por encima.
+
+## Gomitas dibujadas por código
+
+`gomita-*.webp` (una por fórmula, a 720 y 240 px, más `gomita-sol.webp`) no usan generación de
+imágenes: son capturas de `js/gomita.js`, el sombreador propio del sitio. La forma sigue las fotos
+del producto (corazón, luna, disco, mora y osito). El osito de Hair & Nails sale de la foto
+editorial y la mora de Sexual Booster Men se tomó por igual a la de Women: ambas están pendientes
+de que el propietario las confirme. `mascara-corazon.svg` es un trazado propio.

@@ -124,7 +124,11 @@ test("el comando marca y repone de principio a fin, y reponer lo deja como estab
     // Se parte de todo disponible, falte lo que falte hoy en la tienda.
     stock("reponer", "todos");
     assertPublished(root, []);
-    const before = read("anti-stress.html", root).replace(/\?v=[\d-]+/g, "");
+    // Ni el token ni la fecha de edición cuentan: `stock` los adelanta al día de hoy, y comparar la fecha
+    // hacía fallar la suite (y el build de Cloudflare) cualquier día posterior a la última edición.
+    const comparable = () =>
+      read("anti-stress.html", root).replace(/\?v=[\d-]+/g, "").replace(/"dateModified":"[^"]+"/g, "");
+    const before = comparable();
     const token = JSON.parse(read("asset-version.json", root)).token;
 
     assert.match(stock("agotar", "Anti-Stress", "vinagre"), /AÚN NO PUBLICADO/);
@@ -142,7 +146,7 @@ test("el comando marca y repone de principio a fin, y reponer lo deja como estab
 
     stock("reponer", "anti-stress", "vinagre-de-manzana");
     assertPublished(root, []);
-    assert.equal(read("anti-stress.html", root).replace(/\?v=[\d-]+/g, ""), before);
+    assert.equal(comparable(), before);
   } finally {
     rmSync(root, { recursive: true, force: true });
   }

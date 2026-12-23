@@ -1,6 +1,6 @@
 /* Chic&Love Ecuador — capa de scrollytelling.
    Convierte el scroll en narrativa: cada sección marcada declara qué quiere hacer
-   con su progreso (0 → 1) y aquí se traduce a propiedades CSS (--hp, --mp, …) que la
+   con su progreso (0 → 1) y aquí se traduce a propiedades CSS (--leave, --spill, …) que la
    hoja de estilos usa en transform/opacity. Nada se mueve por JavaScript a mano.
 
    Depende de products.js (catálogo) y de main.js (carrito, makeEl, programador de
@@ -108,35 +108,177 @@
     });
   }
 
-  /* ---------- hero: los frascos se separan y la portada se aleja (sin reacción al cursor) ---------- */
-  function initHero() {
-    var hero = document.querySelector("[data-hero-scrub]");
-    if (!hero) return;
-    // La píldora fija de «Desliza» no debe recibir clics cuando ya es invisible.
-    var cue = hero.querySelector(".scroll-cue");
-    addScrubber(hero, function (rect) {
-      var progress = -rect.top / rect.height;
-      setVar(hero, "--hp", clamp(progress, 0, 1));
-      if (cue) {
-        var visibility = progress > 0.14 ? "hidden" : "";
-        if (cue.style.visibility !== visibility) cue.style.visibility = visibility;
-      }
-    });
-    // Lejos del hero el bucle de scroll no lo recalcula: al entrar por un ancla (/#faq), al
-    // restaurar la posición o al saltar al pie, la píldora fija quedaba visible sobre el
-    // contenido. Si el hero ya quedó por encima de la pantalla, se da por recorrido.
-    if (cue && "IntersectionObserver" in window) {
-      new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting || entry.boundingClientRect.top >= 0) return;
-          setVar(hero, "--hp", 1);
-          cue.style.visibility = "hidden";
-        });
-      }).observe(hero);
+  /* Persigue un número con la misma amortiguación que setVar, pero entrega el valor a una
+     función: sirve cuando un solo progreso gobierna colores, formas y textos a la vez y
+     todos deben cambiar en el mismo fotograma. Un salto grande (un ancla) no se anima. */
+  function chase(render, jump) {
+    var cur = null;
+    var target = 0;
+    var last = 0;
+    var running = false;
+    function step(now) {
+      var dt = last ? Math.min(64, now - last) : 16;
+      last = now;
+      cur += (target - cur) * (1 - Math.exp(-dt / SMOOTH_TAU));
+      if (Math.abs(target - cur) < 0.0006) { cur = target; running = false; last = 0; }
+      render(cur);
+      if (running) request();
     }
+    function request() {
+      if (scheduler) scheduler.requestAnimation(step);
+      else window.requestAnimationFrame(step);
+    }
+    return function (value) {
+      target = value;
+      if (cur === null || Math.abs(target - cur) > jump) { cur = target; render(cur); return; }
+      if (running || cur === target) return;
+      running = true;
+      request();
+    };
+  }
+  function span(value, from, to) { return clamp((value - from) / (to - from), 0, 1); }
+
+  /* ---------- la gomita: un solo lienzo WebGL que viaja de una escena a otra ---------- */
+  // Solo dibuja con su escena en pantalla. Si el equipo va justo, baja la resolución y,
+  // en último caso, deja el vaivén y se mueve únicamente con el scroll.
+  var goma = null;
+  function initGoma() {
+    if (!window.CLGomita || goma) return;
+    var canvas = document.createElement("canvas");
+    var engine = window.CLGomita.create(canvas);
+    if (!engine) return;
+    canvas.className = "goma-canvas";
+    var slot = null;
+    var scene = { from: "corazon", to: "corazon", mix: 0, tint: [0.88, 0.08, 0.18], bite: [0, 0, 0], rx: 0, ry: 0, rz: 0 };
+    var wanted = [0, 0, 0];
+    var pointer = { x: 0, y: 0, cx: 0, cy: 0 };
+    var running = false;
+    var visible = false;
+    var calm = false;
+    var quality = 1;
+    var last = 0;
+    var slow = 0;
+    var frames = 0;
+
+    function fit() {
+      if (!slot) return;
+      var density = Math.min(window.devicePixelRatio || 1, 1.5);
+      engine.resize(clamp(slot.clientWidth * density, 200, 760) * quality);
+    }
+    function paint(now) {
+      var sway = calm ? 0 : now / 1000;
+      pointer.cx += (pointer.x - pointer.cx) * 0.07;
+      pointer.cy += (pointer.y - pointer.cy) * 0.07;
+      var moving = false;
+      for (var i = 0; i < 3; i++) {
+        var diff = wanted[i] - scene.bite[i];
+        if (Math.abs(diff) > 0.004) { scene.bite[i] += diff * 0.24; moving = true; }
+        else scene.bite[i] = wanted[i];
+      }
+      engine.draw({
+        from: scene.from, to: scene.to, mix: scene.mix, tint: scene.tint, bite: scene.bite,
+        rx: scene.rx + Math.sin(sway * 0.7) * 5 + pointer.cy * 10,
+        ry: scene.ry + Math.sin(sway * 0.9) * 13 + pointer.cx * 22,
+        rz: scene.rz + Math.sin(sway * 0.55) * 3
+      });
+      return moving;
+    }
+    function loop(now) {
+      if (!visible) { running = false; last = 0; return; }
+      if (last) {
+        var dt = now - last;
+        frames++;
+        if (dt > 30) slow++;
+        if (frames >= 40) {
+          if (slow > 22) {
+            if (quality > 0.5) { quality *= 0.78; fit(); }
+            else calm = true;
+          }
+          frames = slow = 0;
+        }
+      }
+      last = now;
+      if (paint(now) || !calm) window.requestAnimationFrame(loop);
+      else { running = false; last = 0; }
+    }
+    function wake() {
+      if (running || !visible) return;
+      running = true;
+      window.requestAnimationFrame(loop);
+    }
+    if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+      document.addEventListener("pointermove", function (event) {
+        pointer.x = event.clientX / window.innerWidth - 0.5;
+        pointer.y = event.clientY / viewportH - 0.5;
+      }, { passive: true });
+    }
+    window.addEventListener("resize", fit, { passive: true });
+    document.addEventListener("visibilitychange", function () { last = 0; });
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        visible = entries[entries.length - 1].isIntersecting;
+        wake();
+      }, { rootMargin: "10%" }).observe(canvas);
+    } else visible = true;
+    goma = {
+      show: function (host, next) {
+        if (slot !== host) {
+          slot = host;
+          host.appendChild(canvas);
+          host.classList.add("is-live");
+          fit();
+        }
+        ["from", "to", "mix", "tint", "rx", "ry", "rz"].forEach(function (key) {
+          if (next[key] !== undefined) scene[key] = next[key];
+        });
+        wanted = next.bite || [0, 0, 0];
+        wake();
+      }
+    };
+  }
+  function mixTint(a, b, t) {
+    return a.map(function (channel, i) { return channel + (b[i] - channel) * t; });
   }
 
-  /* ---------- manifiesto: las palabras se encienden una a una ---------- */
+  /* ---------- portada: la gomita recibe tres mordiscos y su color inunda la pantalla ---------- */
+  function initBocado() {
+    var section = document.querySelector(".bocado");
+    if (!section) return;
+    var slot = section.querySelector("[data-goma-slot]");
+    var lines = Array.from(section.querySelectorAll(".bo-line"));
+    var base = section.querySelector(".bo-base");
+    var text = section.querySelector("[data-words]");
+    var words = text ? splitWords(text) : [];
+    var lit = -1;
+    var tint = window.CLGomita ? window.CLGomita.hexToRgb("#e0142f") : null;
+    section.classList.add("is-live");
+    var render = chase(function (p) {
+      var leave = ease(span(p, 0, 0.13));
+      var zoom = span(p, 0.53, 0.68);
+      section.style.setProperty("--leave", leave.toFixed(4));
+      section.style.setProperty("--zoom", (zoom * zoom).toFixed(4));
+      base.inert = leave > 0.6;
+      var step = p < 0.15 || p > 0.55 ? -1 : Math.min(2, Math.floor((p - 0.15) / 0.125));
+      lines.forEach(function (line, i) {
+        line.classList.toggle("is-on", i === step);
+        line.classList.toggle("is-past", p > 0.15 + (i + 1) * 0.125);
+      });
+      if (goma) {
+        goma.show(slot, {
+          from: "corazon", to: "corazon", mix: 0, tint: tint,
+          rx: -8 + p * 10, ry: -20 + leave * 24 - span(p, 0.15, 0.55) * 26, rz: 8 - leave * 12,
+          bite: [p > 0.17 ? 1 : 0, p > 0.295 ? 1 : 0, p > 0.42 ? 1 : 0]
+        });
+      }
+      var target = Math.round(span(p, 0.64, 0.9) * words.length) - 1;
+      if (target === lit) return;
+      words.forEach(function (word, i) { word.classList.toggle("on", i <= target); });
+      lit = target;
+    }, 0.5);
+    addScrubber(section, function (rect) { render(pinnedProgress(rect)); });
+  }
+
+  /* ---------- palabras sueltas, para encenderlas una a una ---------- */
   function splitWords(container) {
     var words = [];
     function walk(node) {
@@ -159,33 +301,6 @@
     }
     walk(container);
     return words;
-  }
-
-  function initManifesto() {
-    var section = document.querySelector("[data-manifesto]");
-    if (!section) return;
-    var text = section.querySelector("[data-words]");
-    var words = text ? splitWords(text) : [];
-    var floating = section.querySelector(".manifesto-float");
-    var copy = section.querySelector(".manifesto-copy");
-    var sign = section.querySelector(".manifesto-sign");
-    var lit = -1;
-    addScrubber(section, function (rect) {
-      var p = pinnedProgress(rect);
-      // Los frascos empiezan a llegar mientras la lámina aún está entrando.
-      var entry = clamp((viewportH - rect.top) / viewportH, 0, 1);
-      if (floating) setVar(floating, "--mp", clamp(entry * 0.4 + p * 0.75, 0, 1));
-      if (copy) setVar(copy, "--me", entry);
-      if (sign) setVar(sign, "--mp", p);
-      // Las primeras palabras se encienden al entrar y terminan al 74 %: el resto es para leer.
-      var lightness = clamp((entry - 0.55) / 0.45, 0, 1) * 0.16 + clamp(p / 0.74, 0, 1) * 0.84;
-      var target = Math.round(lightness * words.length) - 1;
-      if (target === lit) return;
-      for (var i = Math.min(lit, target) + 1; i <= Math.max(lit, target); i++) {
-        words[i].classList.toggle("on", i <= target);
-      }
-      lit = target;
-    });
   }
 
   /* ---------- encuentra tu fórmula: una escena fijada por producto ---------- */
@@ -229,36 +344,28 @@
     scene.setAttribute("aria-label", (index + 1) + " de " + total + ": " + product.name);
     var url = encodeURIComponent(product.id);
 
-    var word = makeEl("span", "fs-word", product.goalLabel.split(" ")[0]);
-    word.setAttribute("aria-hidden", "true");
-
-    var visual = makeEl("div", "fs-visual");
-    visual.appendChild(makeEl("span", "fs-orb"));
+    var visual = makeEl("a", "fs-visual");
+    visual.href = url;
+    visual.tabIndex = -1;
+    visual.setAttribute("aria-hidden", "true");
     var image = makeEl("img", "fs-bottle");
     image.src = product.splashSmall;
     image.srcset = product.splashSmall + " 640w, " + product.splash + " " + product.splashWidth + "w";
-    image.sizes = "(max-width: 720px) 46vw, 420px";
+    image.sizes = "(max-width: 900px) 60vw, 600px";
     image.width = product.splashWidth;
     image.height = 1600;
-    image.alt = "Frasco de " + product.name;
+    image.alt = "";
     image.loading = "lazy";
     image.decoding = "async";
     visual.appendChild(image);
-    var actives = makeEl("ul", "fs-orbit");
-    actives.setAttribute("aria-label", "Activos de " + product.name);
-    (product.actives || []).slice(0, 4).forEach(function (name) {
-      actives.appendChild(makeEl("li", "", name));
-    });
-    visual.appendChild(actives);
 
     var copy = makeEl("div", "fs-copy");
-    copy.appendChild(makeEl("span", "fs-goal", product.goalLabel));
+    copy.appendChild(makeEl("p", "fs-goal", product.goalLabel));
     var title = makeEl("h3", "fs-name");
     var titleLink = makeEl("a", "", product.name);
     titleLink.href = url;
     title.appendChild(titleLink);
     copy.appendChild(title);
-    copy.appendChild(makeEl("p", "fs-tagline", product.tagline));
 
     var guide = typeof CL_GOAL_GUIDE !== "undefined" ? CL_GOAL_GUIDE[product.goal] : null;
     if (guide) {
@@ -267,7 +374,12 @@
       forWho.appendChild(document.createTextNode(guide.chooseIf));
       copy.appendChild(forWho);
     }
-
+    // «Lleva biotina, vitamina B12, ácido fólico y vitamina A.» (L-arginina conserva su L).
+    var actives = (product.actives || []).slice(0, 4).map(function (name) {
+      return /^.[a-záéíóú]/.test(name) ? name.charAt(0).toLowerCase() + name.slice(1) : name;
+    });
+    var lastActive = actives.pop();
+    copy.appendChild(makeEl("p", "fs-actives", "Lleva " + (actives.length ? actives.join(", ") + " y " : "") + lastActive + "."));
 
     var buy = makeEl("div", "fs-buy");
     var price = makeEl("p", "fs-price");
@@ -293,15 +405,8 @@
     buy.appendChild(actions);
     copy.appendChild(buy);
 
-    scene.append(word, visual, copy);
+    scene.append(visual, copy);
     return scene;
-  }
-
-  // Dos fórmulas comparten objetivo: el carril las distingue por el público del nombre.
-  function railLabel(product) {
-    if (/\bWomen\b/.test(product.name)) return product.goalLabel + " para mujer";
-    if (/\bMen\b/.test(product.name)) return product.goalLabel + " para hombre";
-    return product.goalLabel;
   }
 
   function initFormulaStory() {
@@ -311,11 +416,9 @@
     var total = products.length;
     var host = section.querySelector("[data-fs-scenes]");
     var rail = section.querySelector("[data-fs-rail]");
-    var counter = section.querySelector("[data-fs-index]");
-    var totalLabel = section.querySelector("[data-fs-total]");
-    var bar = section.querySelector("[data-fs-bar]");
-    var pin = section.querySelector(".fs-pin");
-    if (totalLabel) totalLabel.textContent = "/ " + String(total).padStart(2, "0");
+    var pin = section.querySelector("[data-sa-pin]");
+    var flood = section.querySelector("[data-sa-flood]");
+    var slot = section.querySelector("[data-goma-slot]");
 
     var scenes = products.map(function (product, index) {
       var scene = sceneFor(product, index, total);
@@ -327,8 +430,13 @@
       var button = makeEl("button", "fs-dot");
       button.type = "button";
       button.setAttribute("data-product-id", product.id);
-      button.appendChild(makeEl("span", "fs-dot-mark"));
-      button.appendChild(makeEl("span", "fs-dot-label", railLabel(product)));
+      var icon = makeEl("img");
+      icon.src = product.gummy.imageSmall;
+      icon.width = icon.height = 240;
+      icon.alt = "";
+      icon.decoding = "async";
+      icon.loading = "lazy";
+      button.appendChild(icon);
       button.setAttribute("aria-label", "Ver " + product.name);
       button.addEventListener("click", function () { goTo(index); });
       item.appendChild(button);
@@ -355,19 +463,16 @@
     function activate(index) {
       if (index === current) return;
       current = index;
-      var product = products[index];
-      pin.style.setProperty("--fs-bg", product.soft);
-      pin.style.setProperty("--fs-tint", product.accent);
       scenes.forEach(function (scene, i) {
         scene.classList.toggle("is-active", i === index);
         scene.classList.toggle("is-past", i < index);
         if (!reduceMotion) scene.inert = i !== index;
       });
+      pin.setAttribute("data-ink", products[index].id);
       dots.forEach(function (dot, i) {
         if (i === index) dot.setAttribute("aria-current", "step");
         else dot.removeAttribute("aria-current");
       });
-      if (counter) counter.textContent = String(index + 1).padStart(2, "0");
     }
 
     function goTo(index) {
@@ -383,7 +488,15 @@
 
     if (reduceMotion) {
       section.classList.add("is-static");
-      scenes.forEach(function (scene) { scene.classList.add("is-active"); });
+      scenes.forEach(function (scene, i) {
+        scene.classList.add("is-active");
+        var still = makeEl("img", "fs-still");
+        still.src = products[i].gummy.image;
+        still.width = still.height = 720;
+        still.alt = "";
+        still.loading = "lazy";
+        scene.appendChild(still);
+      });
       return;
     }
 
@@ -426,25 +539,96 @@
         window.scrollTo(0, top + travel * ((initial + 0.5) / total));
       }, { once: true });
     }
+    // Sin WebGL, la gomita de cada fórmula es su retrato fijo.
+    var still = null;
+    if (!goma) {
+      still = makeEl("img");
+      still.width = still.height = 720;
+      still.alt = "";
+      slot.appendChild(still);
+    }
+    var tints = products.map(function (product) {
+      return window.CLGomita ? window.CLGomita.hexToRgb(product.gummy.tint) : null;
+    });
+    // Cada fórmula ocupa un tramo. En el último 30 % su gomita se transforma en la siguiente
+    // y el color nuevo se derrama desde ella hasta cubrir la pantalla.
+    var render = chase(function (exact) {
+      var base = clamp(Math.floor(exact), 0, total - 1);
+      var next = Math.min(base + 1, total - 1);
+      var t = next === base ? 0 : span(exact - base, 0.7, 1);
+      var spill = ease(t);
+      if (pin.getAttribute("data-product-id") !== products[base].id) {
+        pin.setAttribute("data-product-id", products[base].id);
+        flood.setAttribute("data-product-id", products[next].id);
+      }
+      pin.style.setProperty("--spill", spill.toFixed(4));
+      activate(t >= 0.5 ? next : base);
+      scenes[current].style.setProperty("--lp", clamp(exact - current + 0.15, 0, 1).toFixed(4));
+      if (goma) {
+        var turn = exact * 38;
+        goma.show(slot, {
+          from: products[base].gummy.shape, to: products[next].gummy.shape, mix: spill,
+          tint: mixTint(tints[base], tints[next], spill),
+          rx: -14 + Math.sin(spill * Math.PI) * 26, ry: (base % 2 ? 20 : -20) * (1 - spill) + (next % 2 ? 20 : -20) * spill, rz: Math.sin(turn / 57) * 9
+        });
+      } else if (still.getAttribute("src") !== products[current].gummy.image) {
+        still.src = products[current].gummy.image;
+      }
+    }, 1.6);
     var lastMeasuredScene = -1;
     addScrubber(section, function (rect) {
       var p = pinnedProgress(rect);
-      var exact = p * total;
-      var index = clamp(Math.floor(exact), 0, total - 1);
       pinned = rect.top <= 1 && rect.bottom >= viewportH - 1;
-      activate(index);
+      // Mientras la portada sigue en pantalla, la gomita es suya.
+      if (rect.top < viewportH * 0.98) render(p * total);
+      var index = clamp(Math.floor(p * total + 0.15), 0, total - 1);
       if (pinned && index !== lastMeasuredScene) {
+        activate(index);
         document.dispatchEvent(new CustomEvent("cl:storyview"));
         lastMeasuredScene = index;
       } else if (!pinned) lastMeasuredScene = -1;
       syncHash(index);
-      var active = scenes[index];
-      setVar(active, "--lp", clamp(exact - index, 0, 1));
-      if (bar) {
-        var transform = "scaleX(" + p.toFixed(4) + ")";
-        if (bar.style.transform !== transform) bar.style.transform = transform;
-      }
     });
+  }
+
+  /* ---------- belleza: el corazón se abre sobre la foto ---------- */
+  function initAdentro() {
+    var section = document.querySelector("[data-adentro]");
+    if (!section) return;
+    section.classList.add("is-story");
+    addScrubber(section, function (rect) {
+      setVar(section, "--ad", ease(span(viewportH - rect.top, viewportH * 0.1, viewportH * 0.95)));
+      setVar(section, "--pp", passProgress(rect) * 2 - 1);
+    });
+  }
+
+  /* ---------- un día en gomitas: el sol cruza el cielo, se pone y sale la luna ---------- */
+  function initDia() {
+    var section = document.querySelector("[data-dia]");
+    if (!section) return;
+    var moments = Array.from(section.querySelectorAll(".dia-momento"));
+    var current = -1;
+    section.classList.add("is-live");
+    section.style.setProperty("--momentos", moments.length);
+    var render = chase(function (p) {
+      var sun = span(p, 0, 0.78);
+      section.style.setProperty("--noon", span(p, 0.12, 0.42).toFixed(4));
+      section.style.setProperty("--dusk", span(p, 0.5, 0.66).toFixed(4));
+      section.style.setProperty("--night", span(p, 0.74, 0.86).toFixed(4));
+      section.style.setProperty("--sun-x", (sun * 2 - 1).toFixed(4));
+      section.style.setProperty("--sun-y", (1 - Math.sin(Math.PI * (0.12 + sun * 0.88))).toFixed(4));
+      section.style.setProperty("--moon", ease(span(p, 0.77, 0.92)).toFixed(4));
+      section.classList.toggle("is-noche", p > 0.8);
+      var index = Math.min(moments.length - 1, Math.floor(p * moments.length));
+      if (index === current) return;
+      current = index;
+      moments.forEach(function (moment, i) {
+        moment.classList.toggle("is-on", i === index);
+        moment.classList.toggle("is-past", i < index);
+        moment.inert = i !== index;
+      });
+    }, 0.5);
+    addScrubber(section, function (rect) { render(pinnedProgress(rect)); });
   }
 
   /* ---------- ficha: dentro de cada gummy, un activo por escena ---------- */
@@ -894,21 +1078,6 @@
     });
   }
 
-  /* ---------- tu momento: cada tarjeta se retira cuando la siguiente la cubre ---------- */
-  function initStack() {
-    var cards = Array.from(document.querySelectorAll("[data-stack-card]"));
-    cards.forEach(function (card, index) {
-      var next = cards[index + 1];
-      if (!next) return;
-      addScrubber(card, function (rect, nextTop) {
-        var covered = clamp(1 - (nextTop - rect.top) / Math.max(rect.height, 1), 0, 1);
-        setVar(card, "--sp", covered);
-      }, function () {
-        return next.getBoundingClientRect().top;
-      });
-    });
-  }
-
   /* ---------- cine: la foto de comunidad se abre a pantalla completa ---------- */
   function initCinema() {
     var section = document.querySelector("[data-cinema]");
@@ -923,14 +1092,29 @@
   }
 
   /* ---------- barra de compra móvil (portada) ---------- */
+  /* El aviso de privacidad nunca tapa una compra: en la portada móvil se aparta mientras se ven los botones
+     de la primera pantalla o de una fórmula, y vuelve en cuanto se sigue bajando. */
+  function initConsentRoom() {
+    if (!("IntersectionObserver" in window)) return;
+    var seen = new Set();
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) seen.add(entry.target);
+        else seen.delete(entry.target);
+      });
+      document.body.classList.toggle("is-buying", seen.size > 0);
+    }, { rootMargin: "-55% 0px -5% 0px" });
+    document.querySelectorAll(".bo-buy, .sabores").forEach(function (el) { observer.observe(el); });
+  }
+
   function initDock() {
     if (!document.body.classList.contains("page-home")) return;
-    var hero = document.querySelector(".hero");
+    var hero = document.querySelector(".bocado");
+    var day = document.querySelector("[data-dia]");
     var story = document.querySelector("[data-formula-story]");
     var footer = document.querySelector(".footer");
     var finalCta = document.querySelector(".cta-editorial");
     var cinema = document.querySelector("[data-cinema] .cinema-copy");
-    var manifesto = document.querySelector("[data-manifesto] .manifesto-copy");
     var dock = makeEl("div", "home-dock");
     var label = makeEl("span", "home-dock-copy");
     label.appendChild(makeEl("small", "", "60 gummies, " + CL_VAT_NOTE));
@@ -951,7 +1135,7 @@
     return {
       measure: function () {
         var pastHero = narrow.matches && (hero ? hero.getBoundingClientRect().bottom < 0 : window.scrollY > viewportH);
-        visible = pastHero && !((story && !story.hidden && inView(story)) || inView(manifesto) || inView(cinema) || inView(footer) || inView(finalCta));
+        visible = pastHero && !((story && !story.hidden && inView(story)) || inView(day) || inView(cinema) || inView(footer) || inView(finalCta));
       },
       update: function () { dock.classList.toggle("show", visible); }
     };
@@ -961,7 +1145,9 @@
   document.addEventListener("DOMContentLoaded", function () {
     document.documentElement.classList.add("story-ready");
     measureSiteTop();
+    if (!reduceMotion && document.querySelector("[data-goma-slot]")) initGoma();
     initFormulaStory();
+    initConsentRoom();
     initActivesStory();
     initStickyFilters();
     initShelfProgress();
@@ -974,10 +1160,10 @@
       marquee = initMarqueeVelocity();
       initCardTilt();
       headlines = initHeadlineReveal();
-      initHero();
-      initManifesto();
+      initBocado();
+      initAdentro();
+      initDia();
       initParallax();
-      initStack();
       initBenefits();
       initGallery();
       initSplitStory();
