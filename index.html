@@ -46,8 +46,8 @@
   <link rel="icon" href="favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <script src="js/frame-guard.js?v=20261223-20"></script>
-  <link rel="stylesheet" href="css/styles.css?v=20261223-20">
+  <script src="js/frame-guard.js?v=20261223-25"></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261223-25">
 </head>
 <body class="page-home">
   <noscript><p class="no-script-notice">Activa JavaScript para usar la tienda Chic&amp;Love Ecuador.</p></noscript>
@@ -65,6 +65,7 @@
         <a href="/" aria-current="page">Inicio</a>
         <a href="tienda">Tienda</a>
         <a href="/#certificaciones">Certificaciones</a>
+        <a href="guias">Guías</a>
         <a href="nosotros">Nosotros</a>
         <a href="/#faq">Ayuda</a>
       </nav>
@@ -98,6 +99,7 @@
       <a href="/" aria-current="page">Inicio</a>
       <a href="tienda">Tienda</a>
       <a href="/#certificaciones">Certificaciones</a>
+      <a href="guias">Guías</a>
       <a href="nosotros">Nosotros</a>
       <a href="/#faq">Ayuda</a>
     </nav>
@@ -133,14 +135,14 @@
     </section>
 
     <!-- ============ CONFIANZA ============ -->
-    <section class="trust">
-      <h2 class="sr-only">Por qué elegir Chic&amp;Love</h2>
-      <div class="wrap trust-grid">
-        <div class="trust-item reveal"><div class="t-ico" aria-hidden="true">01</div><div><h3>Activos naturales</h3><p>Maca, ashwagandha, biotina, colágeno y más.</p></div></div>
-        <div class="trust-item reveal reveal-d1"><div class="t-ico" aria-hidden="true">02</div><div><h3>Envío a todo el Ecuador</h3><p data-free-shipping-short>Envío gratis en compras desde $49,99. IVA incluido.</p></div></div>
-        <div class="trust-item reveal reveal-d2"><div class="t-ico" aria-hidden="true">03</div><div><h3>Paga con transferencia</h3><p>Completa tu pedido mediante transferencia bancaria.</p></div></div>
-        <div class="trust-item reveal reveal-d3"><div class="t-ico" aria-hidden="true">04</div><div><h3>Fácil de tomar</h3><p>Nada de pastillas: gummies con sabor real.</p></div></div>
-      </div>
+    <section class="promesas" aria-labelledby="promesas-title">
+      <h2 class="sr-only" id="promesas-title">Por qué elegir Chic&amp;Love</h2>
+      <ul class="promesas-panel">
+        <li class="promesa"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 26C6 13 13 6 27 5c0 14-7 20-17 19"/><path d="M6 27c2-7 7-12 13-15"/></svg><h3>Activos naturales</h3><p>Maca, ashwagandha, biotina, colágeno y más.</p></li>
+        <li class="promesa"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h16v14H3zM19 13h5l5 5v4H19z"/><circle cx="9" cy="23.5" r="2.6"/><circle cx="23.5" cy="23.5" r="2.6"/></svg><h3>Envío a todo el Ecuador</h3><p data-free-shipping-short>Envío gratis en compras desde $49,99. IVA incluido.</p></li>
+        <li class="promesa"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h21l-5-5M28 21H7l5 5"/></svg><h3>Paga con transferencia</h3><p>Completa tu pedido mediante transferencia bancaria.</p></li>
+        <li class="promesa"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 27C8 21 4 17 4 12a6 6 0 0 1 12-1.5 6 6 0 0 1 12 1.5c0 5-4 9-12 15z"/><path d="M9 12.5a2.5 2.5 0 0 1 2-2.5"/></svg><h3>Fácil de tomar</h3><p>Mastica, saborea y listo: gummies con sabor real.</p></li>
+      </ul>
     </section>
 
     <!-- ============ PROMOCIÓN VIGENTE (la renderiza main.js; se oculta sola al terminar) ============ -->
@@ -418,7 +420,7 @@
     </section>
 
     <!-- ============ GUÍAS (las genera scripts/gen-products.mjs) ============ -->
-    <section class="section pt-0" aria-labelledby="guides-title">
+    <section class="section pt-0 guias-home" aria-labelledby="guides-title">
       <div class="wrap">
         <div class="section-head reveal">
           <span class="eyebrow">Antes de elegir</span>
@@ -430,6 +432,10 @@
           <li><a href="melatonina-en-gomitas" data-product-id="sleep-vitamins"><strong>Gomitas de melatonina: para qué sirven y cómo tomarlas</strong><span>Cuándo ayudan a conciliar el sueño, qué no está demostrado y quién debe evitarlas.</span></a></li>
           <li><a href="vinagre-de-manzana-en-gomitas" data-product-id="vinagre-de-manzana"><strong>Vinagre de manzana en gomitas: para qué sirve y qué no hace</strong><span>Qué está estudiado, por qué no adelgaza por sí solo y quién debe consultar.</span></a></li>
           <li><a href="gomitas-para-cabello-y-unas" data-product-id="hair-nails-forte"><strong>Gomitas para el cabello y las uñas: ¿sirve la biotina?</strong><span>Biotina, zinc y ácido fólico: qué hacen y por qué no resuelven toda caída.</span></a></li>
+        </ul>
+        <details class="guide-more">
+          <summary class="btn btn-ghost"><span class="guide-more-open">Ver las otras 9 guías</span><span class="guide-more-close">Ver menos</span></summary>
+        <ul class="guide-cards">
           <li><a href="colageno-en-gomitas" data-product-id="radiant-skin"><strong>Colágeno en gomitas: ¿funciona para la piel?</strong><span>Una evidencia debatida sobre hidratación y arrugas, explicada sin exagerar.</span></a></li>
           <li><a href="ashwagandha-en-gomitas" data-product-id="anti-stress"><strong>Gomitas de ashwagandha: para qué sirven y qué riesgos tienen</strong><span>Estrés y sueño, casos raros de daño al hígado y a quién no le conviene.</span></a></li>
           <li><a href="maca-en-gomitas" data-product-id="sexual-booster-women"><strong>Gomitas de maca: qué dice la ciencia sobre la libido</strong><span>Maca, fenogreco, damiana y L-arginina sin promesas de rendimiento.</span></a></li>
@@ -440,6 +446,7 @@
           <li><a href="vitaminas-para-la-caida-del-cabello" data-product-id="hair-nails-forte"><strong>Vitaminas para la caída del cabello: cuándo sirven y cuándo no</strong><span>Causas frecuentes, posparto y estrés, y por qué primero conviene saber si te falta algo.</span></a></li>
           <li><a href="vinagre-de-manzana-para-bajar-de-peso" data-product-id="vinagre-de-manzana"><strong>Vinagre de manzana para bajar de peso: ¿funciona de verdad?</strong><span>El estudio viral que fue retirado y qué queda en pie después.</span></a></li>
         </ul>
+        </details>
         <!-- guias:end -->
       </div>
     </section>
@@ -525,10 +532,10 @@
     </div>
   </footer>
 
-  <script src="js/products.js?v=20261223-20"></script>
-  <script src="js/analytics.js?v=20261223-20"></script>
-  <script src="js/main.js?v=20261223-20"></script>
-  <script src="js/gomita.js?v=20261223-20"></script>
-  <script src="js/story.js?v=20261223-20"></script>
+  <script src="js/products.js?v=20261223-25"></script>
+  <script src="js/analytics.js?v=20261223-25"></script>
+  <script src="js/main.js?v=20261223-25"></script>
+  <script src="js/gomita.js?v=20261223-25"></script>
+  <script src="js/story.js?v=20261223-25"></script>
 </body>
 </html>

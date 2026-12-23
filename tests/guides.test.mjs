@@ -98,3 +98,20 @@ test("el FAQPage de cada ficha coincide con las preguntas visibles", () => {
     assert.ok(faq[0].mainEntity.every((q) => q.name && q.acceptedAnswer.text && !/<|&amp;/.test(q.acceptedAnswer.text)), product.id);
   }
 });
+
+test("la portada enseña tres guías y pliega el resto en un desplegable nativo", () => {
+  const block = read("index.html").match(/<!-- guias:start -->([\s\S]*?)<!-- guias:end -->/)[1];
+  const [visible, folded] = block.split('<details class="guide-more">');
+  assert.equal((visible.match(/<li>/g) || []).length, 3);
+  assert.equal((folded.match(/<li>/g) || []).length, GUIDES.length - 3);
+  assert.match(folded, new RegExp("<summary[^>]*>.*Ver las otras " + (GUIDES.length - 3) + " guías"));
+});
+
+test("el menú de todas las páginas lleva a las guías y las guías lo marcan como actual", () => {
+  for (const page of ["index.html", "tienda.html", "producto.html", "contact.html"]) {
+    assert.equal((read(page).match(/<a href="guias">Guías<\/a>/g) || []).length, 2, page);
+  }
+  for (const slug of slugs) {
+    assert.equal((read(slug + ".html").match(/<a href="guias" aria-current="page">Guías<\/a>/g) || []).length, 2, slug);
+  }
+});

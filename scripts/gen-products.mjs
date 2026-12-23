@@ -1763,6 +1763,9 @@ for (const file of guidePages.files()) {
   writeFileSync(resolve(root, file.name + ".md"), file.markdown);
 }
 
+/* La portada enseña solo un adelanto; el resto se despliega. Los enlaces siguen en el HTML. */
+const HOME_GUIDES = 3;
+
 /* La portada enlaza las guías: sin un enlace desde una página con autoridad, Google tarda
    mucho en descubrirlas y en darles peso. */
 function renderHomeGuides(html) {
@@ -1771,7 +1774,11 @@ function renderHomeGuides(html) {
   const cards = GUIDES.map((g) =>
     '          <li><a href="' + g.slug + '" data-product-id="' + g.products[0] + '"><strong>' + esc(g.h1) + "</strong><span>" + esc(g.summary) + "</span></a></li>");
   return html.replace(pattern, (_, open, close) =>
-    open + '\n        <ul class="guide-cards reveal">\n' + cards.join("\n") + "\n        </ul>" + close);
+    open + '\n        <ul class="guide-cards reveal">\n' + cards.slice(0, HOME_GUIDES).join("\n") + "\n        </ul>" +
+    '\n        <details class="guide-more">\n          <summary class="btn btn-ghost">' +
+    '<span class="guide-more-open">Ver las otras ' + (cards.length - HOME_GUIDES) + ' guías</span>' +
+    '<span class="guide-more-close">Ver menos</span></summary>' +
+    '\n        <ul class="guide-cards">\n' + cards.slice(HOME_GUIDES).join("\n") + "\n        </ul>\n        </details>" + close);
 }
 
 writeFileSync(resolve(root, "index.html"), renderHomeGuides(renderHomeGrid(homeTemplate)));
