@@ -80,11 +80,17 @@ test("los resultados de Google dan precio y envío para elegir este enlace", asy
   for (const p of catalog.CL_PRODUCTS) {
     const html = read(p.id + ".html");
     const desc = unescape(html.match(/<meta name="description" id="pd-description" content="([^"]+)">/)[1]);
-    const price = "$" + catalog.clSinglePrice(p).toFixed(2).replace(".", ",");
+    const price = "$" + catalog.clSinglePrice(p).toFixed(2);
     assert.ok(desc.includes(price + " el frasco de " + catalog.CL_SERVINGS + " gomitas, IVA incluido."), p.id + ": sin precio vigente");
     assert.ok(desc.includes(catalog.clInStock(p)
       ? "Tienda oficial en Ecuador, envío gratis desde " + shipping + "."
       : "Agotado por ahora: te avisamos por WhatsApp."), p.id + ": sin envío o sin avisar de que está agotado");
     assert.ok(desc.length <= 165, p.id + ": descripción demasiado larga para el resultado (" + desc.length + ")");
+  }
+});
+
+test("los precios se escriben siempre con punto, igual que en el carrito", () => {
+  for (const file of ["index.html", "tienda.html", "producto.html", "terms.html", "anti-stress.html", "melatonina-en-gomitas.html", "llms.txt", "llms-full.txt"]) {
+    assert.doesNotMatch(readFileSync(resolve(projectRoot, file), "utf8"), /\$\d+,\d{2}/, file);
   }
 });

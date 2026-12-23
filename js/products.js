@@ -805,5 +805,5 @@ function clMoney(n) {
 }
 
 function clFreeShippingLabel() {
-  return "$" + CL_FREE_SHIPPING.toFixed(2).replace(".", ",");
+  return clMoney(CL_FREE_SHIPPING);
 }

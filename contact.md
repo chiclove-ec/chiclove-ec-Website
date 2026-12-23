@@ -45,7 +45,7 @@ de entrega y datos para la **transferencia bancaria**. La web no procesa pagos c
 despacho se hace una vez confirmado el pago.
 
 - $29.99 por frasco de 60 gummies; packs de dos ($49.99) y tres frascos ($74.99).
-- Envíos a todo Ecuador. Envío gratis en compras desde $49,99. IVA incluido. El costo y el plazo
+- Envíos a todo Ecuador. Envío gratis en compras desde $49.99. IVA incluido. El costo y el plazo
   de entrega dependen de la zona y se confirman antes del pago.
 - Los precios publicados incluyen IVA y son los vigentes en la tienda. Antes de confirmar el
   pedido se puede revisar el total de la compra.

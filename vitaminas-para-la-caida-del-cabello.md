@@ -39,7 +39,7 @@ Biotina, vitamina B12, ácido fólico, vitaminas A y D, zinc y ashwagandha. No c
 
 - [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Cabello más fuerte. Uñas de acero. $29.99 el frasco, IVA incluido.
 
-Envío a todo el Ecuador, gratis en compras desde $49,99. El pedido se cierra por WhatsApp.
+Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
 ## Preguntas frecuentes
 

@@ -23,7 +23,7 @@ No por sí solas. Una gomita no reemplaza una alimentación equilibrada ni la ac
 
 - [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Digestión ligera. $29.99 el frasco, IVA incluido.
 
-Envío a todo el Ecuador, gratis en compras desde $49,99. El pedido se cierra por WhatsApp.
+Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
 ## Preguntas frecuentes
 

@@ -84,7 +84,7 @@ Se busca también como: estrés, ansiedad leve, cortisol, ashwagandha, concentra
 | [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md) | Energía íntima | Maca, Fenogreco, Zinc, L-arginina | Cereza | 2 gummies al día después del desayuno | Sí | $29.99 |
 | [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress.md) | Calma y enfoque | Ashwagandha, Melisa, Ginseng | Naranja | 2 gummies al día durante periodos de mucha exigencia | Sí | $29.99 |
 
-Packs (los mismos para todas las fórmulas que los ofrecen): pack x2 $49.99, pack x3 $74.99. Envío gratis en compras desde $49,99.
+Packs (los mismos para todas las fórmulas que los ofrecen): pack x2 $49.99, pack x3 $74.99. Envío gratis en compras desde $49.99.
 
 ## Cómo se combinan
 

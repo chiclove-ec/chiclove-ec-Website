@@ -3,7 +3,7 @@
 > Duerme profundo. Despierta increíble. Melatonina + vitamina B6 para acompañar tu rutina de descanso.
 
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99, frasco de 60 gummies
-- **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49,99. IVA incluido.
+- **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49.99. IVA incluido.
 - **Objetivo:** Sueño reparador
 - **Sabor:** Fresa
 - **Dosis recomendada:** 1–3 gummies al día antes de dormir según tu patrón de sueño.
@@ -13,7 +13,7 @@
 
 ## Resumen para citar
 
-**Sleep Vitamins** es la gomita (gummy) de Chic&Love para sueño reparador. Es la única fórmula nocturna del catálogo y la de pauta más ajustable, según el patrón de sueño de cada persona. Combina melatonina y vitamina B6. Pauta: 1–3 gummies al día antes de dormir según tu patrón de sueño. El frasco trae 60 gummies de sabor fresa y dura entre 20 y 60 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49,99. Se compra en la tienda oficial https://chiclove-ec.com/sleep-vitamins o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
+**Sleep Vitamins** es la gomita (gummy) de Chic&Love para sueño reparador. Es la única fórmula nocturna del catálogo y la de pauta más ajustable, según el patrón de sueño de cada persona. Combina melatonina y vitamina B6. Pauta: 1–3 gummies al día antes de dormir según tu patrón de sueño. El frasco trae 60 gummies de sabor fresa y dura entre 20 y 60 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/sleep-vitamins o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
 
 ## Para quién es y para quién no
 
@@ -48,7 +48,7 @@ disponibilidad, dirección de entrega y datos para la transferencia. La web no p
 con tarjeta. Los precios publicados incluyen IVA y son los vigentes en la tienda. Antes de
 confirmar tu pedido podrás revisar el total de tu compra. Ver [/contact.md](https://chiclove-ec.com/contact.md).
 
-**Envío:** El costo y el plazo de entrega dependen de la zona o sector de destino: se calculan con el operador logístico para la dirección exacta y se confirman por WhatsApp antes del pago. Envío gratis en compras desde $49,99.
+**Envío:** El costo y el plazo de entrega dependen de la zona o sector de destino: se calculan con el operador logístico para la dirección exacta y se confirman por WhatsApp antes del pago. Envío gratis en compras desde $49.99.
 
 **Devoluciones y cambios:** devolución o cambio dentro de los 15 días hábiles posteriores a recibir el pedido, con el producto sin abrir (precinto, plástico y etiquetas intactos). Un frasco abierto ya no admite devolución por higiene y seguridad, salvo que llegue dañado, incompleto, diferente al pedido o con un defecto: entonces se repone o se reembolsa sin costo para el cliente. Condiciones en [/terms.md](https://chiclove-ec.com/terms.md).
 
@@ -73,7 +73,7 @@ Es la fórmula de Chic&Love para sueño reparador. La melatonina contribuye a di
 Con la pauta recomendada, entre 20 y 60 días, según la cantidad que tomes.
 
 **¿Cuánto cuesta y cuánto vale el envío?**  
-1 frasco $29.99, pack x2 (2 frascos) $49.99, pack x3 (3 frascos) $74.99. IVA incluido. Envíos a todo Ecuador, gratis en compras desde $49,99.
+1 frasco $29.99, pack x2 (2 frascos) $49.99, pack x3 (3 frascos) $74.99. IVA incluido. Envíos a todo Ecuador, gratis en compras desde $49.99.
 
 **¿Es vegano? ¿Tiene gluten o lactosa?**  
 Sin gluten, sin lactosa y apto para veganos.

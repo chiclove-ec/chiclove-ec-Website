@@ -27,7 +27,7 @@ consentimiento.
 
 - **¿Cómo hago un pedido?** Se arma el carrito en la tienda y se finaliza por WhatsApp, donde
   se confirman productos, dirección y pago por transferencia.
-- **¿Hacen envíos a todo Ecuador?** Sí, a todo el país. Envío gratis en compras desde $49,99. IVA incluido. El costo y el plazo de entrega dependen de la zona o sector de destino: se calculan con el operador logístico para la dirección exacta y se confirman por WhatsApp antes del pago.
+- **¿Hacen envíos a todo Ecuador?** Sí, a todo el país. Envío gratis en compras desde $49.99. IVA incluido. El costo y el plazo de entrega dependen de la zona o sector de destino: se calculan con el operador logístico para la dirección exacta y se confirman por WhatsApp antes del pago.
 - **¿Cuánto dura un frasco?** Cada frasco trae 60 gummies; con 2 al día dura alrededor de un mes.
 - **¿Hay opciones veganas y sin gluten?** Todas son sin gluten y sin lactosa, y todas son
   veganas excepto Radiant Skin, cuyo colágeno es de origen bovino.
