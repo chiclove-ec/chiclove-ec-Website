@@ -3,6 +3,7 @@
 // navegador. La cabecera, el menú y el pie salen de about.html, para que las guías no se
 // separen del resto del sitio; la CSP se copia de ahí tal cual.
 import { GUIDES, GUIDES_HUB, GUIDES_PUBLISHED } from "./guides.mjs";
+import { webpSize } from "./image-size.mjs";
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const jsonLd = (data) => '  <script type="application/ld+json">' + JSON.stringify(data).replace(/</g, "\\u003c") + "</script>";
@@ -107,7 +108,7 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
 
   const productCard = (p) =>
     '          <li><a href="' + pagePath(p.id + ".html") + '"><img src="' + esc(p.bottle) +
-    '" alt="Frasco de ' + esc(p.name) + '" width="463" height="900" loading="lazy" decoding="async">' +
+    '" alt="Frasco de ' + esc(p.name) + '" width="' + webpSize(p.bottle).width + '" height="' + webpSize(p.bottle).height + '" loading="lazy" decoding="async">' +
     "<span><strong>" + esc(p.name) + "</strong><small>" + esc(p.tagline) + "</small>" +
     '<b>' + esc(clMoney(clSinglePrice(p))) + " el frasco" + (catalog.clInStock(p) ? "" : ", agotado por ahora") + "</b></span></a></li>";
 

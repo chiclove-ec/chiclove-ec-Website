@@ -64,7 +64,7 @@ test("la portada prioriza solo la imagen hero del primer render", () => {
   assert.equal(preloads.length, 1, "la portada no debe precargar imágenes de tarjetas o secciones inferiores");
   assert.match(
     preloads[0],
-    /href="assets\/img\/splash-hair-nails-640\.webp"[^>]*imagesrcset="assets\/img\/splash-hair-nails-640\.webp 640w, assets\/img\/splash-hair-nails\.webp 1107w"[^>]*imagesizes="\(max-width: 720px\) 58vw, \(max-width: 1024px\) 330px, 455px"[^>]*fetchpriority="high"/
+    /href="assets\/img\/splash-hair-nails-640\.webp"[^>]*imagesrcset="assets\/img\/splash-hair-nails-640\.webp 640w, assets\/img\/splash-hair-nails\.webp 1160w"[^>]*imagesizes="\(max-width: 720px\) 58vw, \(max-width: 1024px\) 330px, 455px"[^>]*fetchpriority="high"/
   );
 });
 
