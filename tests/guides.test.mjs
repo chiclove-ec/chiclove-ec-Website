@@ -106,3 +106,12 @@ test("la portada enseña tres guías y pliega el resto en un desplegable nativo"
   assert.equal((folded.match(/<li>/g) || []).length, GUIDES.length - 3);
   assert.match(folded, new RegExp("<summary[^>]*>.*Ver las otras " + (GUIDES.length - 3) + " guías"));
 });
+
+test("el menú de todas las páginas lleva a las guías y las guías lo marcan como actual", () => {
+  for (const page of ["index.html", "tienda.html", "producto.html", "contact.html"]) {
+    assert.equal((read(page).match(/<a href="guias">Guías<\/a>/g) || []).length, 2, page);
+  }
+  for (const slug of slugs) {
+    assert.equal((read(slug + ".html").match(/<a href="guias" aria-current="page">Guías<\/a>/g) || []).length, 2, slug);
+  }
+});

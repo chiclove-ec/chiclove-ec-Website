@@ -274,9 +274,11 @@
       var sun = span(p, 0, 0.78);
       section.style.setProperty("--noon", span(p, 0.12, 0.42).toFixed(4));
       section.style.setProperty("--dusk", span(p, 0.5, 0.66).toFixed(4));
-      section.style.setProperty("--night", span(p, 0.74, 0.86).toFixed(4));
+      section.style.setProperty("--night", span(p, 0.77, 0.83).toFixed(4));
       section.style.setProperty("--sun-x", (sun * 2 - 1).toFixed(4));
-      section.style.setProperty("--sun-y", (1 - Math.sin(Math.PI * (0.12 + sun * 0.88))).toFixed(4));
+      // Sale por la izquierda, cruza por encima del titular y se pone por la derecha: nunca tapa el texto.
+      section.style.setProperty("--sun-y", (Math.pow(1 - span(p, 0, 0.2), 2) * 0.6 + Math.pow(span(p, 0.66, 0.82), 2)).toFixed(4));
+      section.style.setProperty("--sun-o", (0.92 * (1 - span(p, 0.65, 0.75))).toFixed(3));
       section.style.setProperty("--moon", ease(span(p, 0.77, 0.92)).toFixed(4));
       section.classList.toggle("is-noche", p > 0.8);
       var index = Math.min(moments.length - 1, Math.floor(p * moments.length));
@@ -945,16 +947,37 @@
     var visible = 6;
     if (items.length <= visible) return;
     items.slice(visible).forEach(function (item) { item.classList.add("is-extra"); });
-    var more = makeEl("button", "faq-more", "Ver las " + items.length + " preguntas");
+    var closed = "Ver las " + items.length + " preguntas";
+    var more = makeEl("button", "btn btn-ghost faq-more", closed);
     more.type = "button";
     more.setAttribute("aria-expanded", "false");
     more.addEventListener("click", function () {
       var open = faq.classList.toggle("is-open");
       more.setAttribute("aria-expanded", open ? "true" : "false");
-      more.textContent = open ? "Ver menos" : "Ver las " + items.length + " preguntas";
+      more.textContent = open ? "Ver menos" : closed;
       if (open) items[visible].querySelector("summary").focus();
     });
     faq.appendChild(more);
+  }
+
+  /* ---------- portada: el menú señala la parte que se está viendo ---------- */
+  function initNavSpy() {
+    if (!document.body.classList.contains("page-home") || !("IntersectionObserver" in window)) return;
+    var nav = document.querySelector(".nav-links");
+    if (!nav) return;
+    var links = { certificaciones: "/#certificaciones", faq: "/#faq", "guias-home": "guias" };
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        nav.querySelector('a[href="' + links[entry.target.dataset.spy] + '"]').classList.toggle("is-here", entry.isIntersecting);
+      });
+      nav.classList.toggle("has-here", !!nav.querySelector(".is-here"));
+    }, { rootMargin: "-50% 0px -50% 0px" });
+    Object.keys(links).forEach(function (name) {
+      var section = document.getElementById(name) || document.querySelector("." + name);
+      if (!section || !nav.querySelector('a[href="' + links[name] + '"]')) return;
+      section.dataset.spy = name;
+      observer.observe(section);
+    });
   }
 
   /* ---------- parallax de fotografías ---------- */
@@ -1183,6 +1206,7 @@
     initStickyFilters();
     initShelfProgress();
     initFaqMore();
+    initNavSpy();
     var dock = initDock();
     var marquee;
     var headlines;

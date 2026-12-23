@@ -178,10 +178,13 @@ progreso de scroll de cada sección en propiedades CSS y la hoja de estilos las 
 | `data-manifesto` + `data-words` | `--mp` | Las palabras del manifiesto se encienden una a una |
 | `data-formula-story` | `--lp` | Una escena fijada por fórmula, pintada desde `CL_PRODUCTS` (precio, pauta, activos y «Añadir»). Cada escena tiene enlace propio (`/#elige-<id>`, actualizado con `replaceState`) y se recorre con las flechas mientras está fijada |
 | `data-actives-story` | `--ap` | En la ficha, un activo por escena desde `CL_ACTIVES`, con órbita alrededor del frasco |
+| `.promesas` | — | Panel de confianza montado sobre el final de la portada. Ningún dato de confianza va suelto entre dos escenas |
 | `data-dia` | `--sun-*`, `--night` | De la mañana a la noche: el sol y la luna son gomitas y cada momento dice qué se toma. Las dosis repiten el catálogo (`tests/identidad.test.mjs`) |
 | `data-stack-card` | `--sp` | Las tarjetas del ritual se apilan y la de abajo se retira |
 | `data-cinema` | `--cin`, `--ctext` | La foto de comunidad se abre a pantalla completa |
 | `data-parallax` | `--pp` | Parallax suave de fotografías |
+| `initNavSpy()` | `.is-here` | El menú de escritorio subraya la parte de la portada que se está viendo (Certificaciones, Ayuda, Guías) |
+| `.benefits`, `.ritual`, `.certs-section`, `.faq-section`, `.guias-home` | `--g1`, `--g2` | Resplandor de la paleta que nace y muere dentro de cada sección |
 | `data-chapter="…"` | — | Nombra el capítulo de la sección (solo marca semántica; el sitio ya no muestra índice lateral ni barra de progreso) |
 
 Reglas: las escenas que pinta JavaScript van con `hidden` en el HTML (sin JS no ocupan espacio y la

@@ -35,7 +35,8 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
   const csp = beforeMain.match(/<meta http-equiv="Content-Security-Policy"[^>]*>/)[0];
   const bodyStart = beforeMain.slice(beforeMain.indexOf("<body"), beforeMain.indexOf("<main>"))
     .replace(/<body class="[^"]*">/, '<body class="page-about page-guide">')
-    .replace(/ aria-current="page"/g, "");
+    .replace(/ aria-current="page"/g, "")
+    .replace(/<a href="guias">Guías<\/a>/g, '<a href="guias" aria-current="page">Guías</a>');
   const footer = afterMain.replace(/ aria-current="page"/g, "");
   const token = beforeMain.match(/css\/styles\.css\?v=([0-9-]+)/)[1];
 
