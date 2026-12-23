@@ -61,3 +61,40 @@ test("guías y preguntas de la ficha avisan de lo que está agotado, y solo de e
     assert.equal(line.includes("Agotado por ahora"), soldOut, product.id + ": su guía");
   }
 });
+
+test("cada guía publica un Article completo y unas preguntas iguales a las visibles", () => {
+  const decode = (text) => text.replace(/<[^>]+>/g, "").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
+  for (const guide of GUIDES) {
+    const html = read(guide.slug + ".html");
+    const nodes = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(([, json]) => JSON.parse(json));
+    const article = nodes.find((node) => node["@type"] === "Article");
+    assert.equal(article.image.length, 3, guide.slug + ": Google pide 1:1, 4:3 y 16:9");
+    for (const url of article.image) readFileSync(resolve(projectRoot, new URL(url).pathname.slice(1)));
+    assert.match(article.datePublished, /T00:00:00-05:00$/, guide.slug);
+    assert.ok(guide.keywords.length >= 4 && new Set(guide.keywords).size === guide.keywords.length, guide.slug + ": palabras clave");
+    assert.ok(article.publisher.logo.url.endsWith("logo-square.png"), guide.slug);
+    assert.deepEqual((article.mentions || []).map((term) => term.name), [...guide.actives], guide.slug);
+    const visible = [...html.matchAll(/<summary>([\s\S]*?)<\/summary>\s*<div class="faq-body">([\s\S]*?)<\/div>/g)]
+      .map(([, question, answer]) => [decode(question), decode(answer)]);
+    const marked = nodes.find((node) => node["@type"] === "FAQPage").mainEntity.map((q) => [q.name, q.acceptedAnswer.text]);
+    assert.deepEqual(marked, visible, guide.slug + ": el marcado no coincide con lo visible");
+  }
+});
+
+test("ninguna guía insinúa que vendemos lo que no vendemos", () => {
+  const sold = catalog.CL_PRODUCTS.flatMap((product) => product.actives).join(" ").toLowerCase();
+  assert.ok(!sold.includes("magnesio"), "si se añade magnesio, actualiza la guía de magnesio o melatonina");
+  assert.match(read("magnesio-o-melatonina-para-dormir.html"), /No contiene magnesio, y hoy no vendemos ninguna fórmula con magnesio/);
+});
+
+test("el FAQPage de cada ficha coincide con las preguntas visibles", () => {
+  for (const product of catalog.CL_PRODUCTS) {
+    const html = read(product.id + ".html");
+    const faq = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+      .map(([, json]) => JSON.parse(json)).filter((node) => node["@type"] === "FAQPage");
+    assert.equal(faq.length, 1, product.id);
+    const visible = html.match(/<div class="wrap" id="pd-faq">([\s\S]*?)<\/section>/)[1].match(/<summary>/g).length;
+    assert.equal(faq[0].mainEntity.length, visible, product.id);
+    assert.ok(faq[0].mainEntity.every((q) => q.name && q.acceptedAnswer.text && !/<|&amp;/.test(q.acceptedAnswer.text)), product.id);
+  }
+});

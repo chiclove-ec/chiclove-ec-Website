@@ -101,6 +101,12 @@ demostrado y nunca se promete alivio ni curación (art. 46 de la normativa ARCSA
 suplementos). Los precios salen del catálogo. Una guía nueva se añade también en
 `MARKDOWN_TWINS` y en `publicFiles`; `tests/guides.test.mjs` lo vigila.
 
+Las guías de tendencia (cortisol, magnesio o melatonina, caída del cabello, vinagre y peso) siguen
+la misma regla: si el tema habla de algo que no vendemos, la guía lo dice. Cada una lleva `keywords`
+y `actives`, que van al JSON-LD (`Article`, `WebPage` y `FAQPage`). El `FAQPage` repite lo visible y
+Google ya no lo enseña como resultado enriquecido (lo retiró en 2026): sirve a otros buscadores.
+Primero `npm run gen` y después `npm run bump-assets`, que necesita el HTML nuevo en disco.
+
 ## Estándares de diseño y estética para agentes
 
 Antes de proponer o tocar cualquier archivo de la interfaz, el agente debe verificar que cumple la

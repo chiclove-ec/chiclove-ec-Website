@@ -18,7 +18,7 @@ La biotina puede alterar resultados de laboratorio. La [FDA](https://www.fda.gov
 
 ## Cuándo ir al dermatólogo
 
-Una caída intensa, repentina o en placas puede deberse a la tiroides, la anemia o la alopecia areata. Eso necesita diagnóstico, no un suplemento.
+Una caída intensa, repentina o en placas puede deberse a la tiroides, la anemia o la alopecia areata. Eso necesita diagnóstico, no un suplemento. Mira las causas más frecuentes en [vitaminas para la caída del cabello](https://chiclove-ec.com/vitaminas-para-la-caida-del-cabello).
 
 ## En nuestra tienda
 

@@ -35,7 +35,12 @@ export const MARKDOWN_TWINS = Object.freeze({
   "/colageno-en-gomitas.html": "/colageno-en-gomitas.md",
   "/ashwagandha-en-gomitas.html": "/ashwagandha-en-gomitas.md",
   "/maca-en-gomitas.html": "/maca-en-gomitas.md",
-  "/vitaminas-en-gomitas-ecuador.html": "/vitaminas-en-gomitas-ecuador.md"
+  "/vitaminas-en-gomitas-ecuador.html": "/vitaminas-en-gomitas-ecuador.md",
+  "/cortisol-y-estres.html": "/cortisol-y-estres.md",
+  "/magnesio-o-melatonina-para-dormir.html": "/magnesio-o-melatonina-para-dormir.md",
+  "/como-dormir-mejor.html": "/como-dormir-mejor.md",
+  "/vitaminas-para-la-caida-del-cabello.html": "/vitaminas-para-la-caida-del-cabello.md",
+  "/vinagre-de-manzana-para-bajar-de-peso.html": "/vinagre-de-manzana-para-bajar-de-peso.md"
 });
 
 /** Normaliza la ruta pedida al archivo HTML publicado que le corresponde. */

@@ -115,7 +115,19 @@
       "gomitas Santo Domingo",
       "gomitas Ambato",
       "gomitas Manta",
-      "gomitas Loja"
+      "gomitas Loja",
+      "gomitas para el cortisol Ecuador",
+      "adaptógenos Ecuador",
+      "vitaminas para la caída del cabello Ecuador",
+      "vitaminas para el pelo Ecuador",
+      "colágeno para la piel Ecuador",
+      "colágeno hidrolizado Ecuador",
+      "vinagre de manzana para bajar de peso Ecuador",
+      "gomitas para la hinchazón Ecuador",
+      "melatonina para dormir Ecuador",
+      "algo natural para dormir Ecuador",
+      "maca Ecuador",
+      "coenzima Q10 Ecuador"
     ],
     "slogan": "Tu dosis diaria de amor propio",
     "parentBrand": "Chic&Love Wellness",
@@ -236,7 +248,10 @@
         "cabello quebradizo",
         "uñas frágiles",
         "crecimiento del cabello",
-        "biotina"
+        "biotina",
+        "vitaminas para el pelo",
+        "caída del cabello por estrés",
+        "uñas quebradizas"
       ],
       "products": [
         "hair-nails-forte"
@@ -250,9 +265,12 @@
       "keywords": [
         "piel apagada",
         "elasticidad",
-        "colágeno bebible",
+        "colágeno para la piel",
         "glow",
-        "antiedad"
+        "antiedad",
+        "colágeno con vitamina C",
+        "coenzima Q10",
+        "piel luminosa"
       ],
       "products": [
         "radiant-skin"
@@ -268,7 +286,10 @@
         "digestión pesada",
         "control de peso",
         "vinagre de manzana",
-        "apetito"
+        "apetito",
+        "gomitas ACV",
+        "jengibre",
+        "vientre inflamado"
       ],
       "products": [
         "vinagre-de-manzana"
@@ -284,7 +305,10 @@
         "conciliar el sueño",
         "descanso",
         "melatonina",
-        "jet lag"
+        "jet lag",
+        "gomitas para dormir",
+        "higiene del sueño",
+        "rutina de noche"
       ],
       "products": [
         "sleep-vitamins"
@@ -300,7 +324,9 @@
         "energía íntima",
         "deseo",
         "maca",
-        "vitalidad"
+        "vitalidad",
+        "bienestar íntimo",
+        "adaptógenos"
       ],
       "products": [
         "sexual-booster-women",
@@ -317,7 +343,11 @@
         "ansiedad leve",
         "cortisol",
         "ashwagandha",
-        "concentración"
+        "concentración",
+        "cortisol y estrés",
+        "adaptógenos",
+        "melisa",
+        "agotamiento por estrés"
       ],
       "products": [
         "anti-stress"
@@ -460,7 +490,10 @@
         "vitaminas para el pelo",
         "gomitas para las uñas",
         "vitaminas para uñas quebradizas",
-        "hair gummies"
+        "hair gummies",
+        "vitaminas para la caída del cabello",
+        "caída del cabello por estrés",
+        "vitaminas para cabello, piel y uñas"
       ],
       "idealFor": "Personas adultas que notan más caída de lo normal, cabello débil o uñas que se quiebran, y prefieren una gomita diaria con sabor a tragar cápsulas.",
       "notFor": "La caída intensa, repentina o en placas necesita valoración de un dermatólogo: puede deberse a tiroides, anemia o alopecia areata, que un complemento no resuelve. Por la biotina, hay que avisar al médico antes de un análisis de sangre.",
@@ -614,7 +647,11 @@
         "vitaminas para la piel",
         "colágeno con biotina",
         "gomitas antiedad",
-        "skin gummies"
+        "skin gummies",
+        "colágeno con vitamina C",
+        "colágeno hidrolizado en gomitas",
+        "gomitas con coenzima Q10",
+        "collagen gummies"
       ],
       "idealFor": "Personas adultas que notan la piel apagada, deshidratada o con menos firmeza y quieren complementar su rutina cosmética desde dentro.",
       "notFor": "No es apta para veganos ni vegetarianos ni para alergias a la proteína bovina, porque su colágeno es bovino. El acné intenso, la dermatitis o las manchas que cambian deben verse con un dermatólogo.",
@@ -739,7 +776,10 @@
         "gomitas ACV",
         "gomitas para la hinchazón",
         "gomitas para la digestión",
-        "gomitas para bajar de peso"
+        "gomitas para bajar de peso",
+        "vinagre de manzana para bajar de peso",
+        "vinagre de manzana en ayunas",
+        "gomitas de vinagre de manzana con jengibre"
       ],
       "idealFor": "Personas adultas que se sienten hinchadas o pesadas después de comer, o que quieren acompañar un plan de alimentación, sin el sabor ácido del vinagre líquido.",
       "notFor": "No adelgaza por sí sola: acompaña una alimentación equilibrada y actividad física. Quien toma medicación para la diabetes, diuréticos o tiene reflujo o gastritis activa debe consultar antes.",
@@ -861,7 +901,10 @@
         "vitaminas para dormir",
         "algo natural para dormir",
         "melatonina Ecuador",
-        "sleep gummies"
+        "sleep gummies",
+        "magnesio o melatonina para dormir",
+        "gomitas para el insomnio",
+        "melatonina para el jet lag"
       ],
       "idealFor": "Personas adultas que tardan en conciliar el sueño de forma ocasional, cambian de horario o viajan, y quieren una ayuda suave antes de dormir.",
       "notFor": "No es para menores de edad, embarazo ni lactancia. Tras tomarla no se debe conducir. Quien toma sedantes, anticoagulantes o inmunosupresores debe consultar antes, y el insomnio persistente o con ronquidos y pausas al respirar necesita valoración médica.",
@@ -992,7 +1035,8 @@
         "gomitas de maca",
         "damiana",
         "energía íntima mujer",
-        "gomitas para la mujer"
+        "gomitas para la mujer",
+        "adaptógenos para mujeres"
       ],
       "idealFor": "Mujeres adultas que notan menos deseo o energía, a menudo ligado al estrés o al cansancio, y buscan un apoyo con extractos botánicos.",
       "notFor": "No se recomienda en embarazo ni lactancia, ni sin consultar en caso de enfermedad tiroidea o condiciones sensibles a las hormonas. Un cambio brusco o persistente del deseo o del ciclo merece consulta ginecológica.",
@@ -1134,7 +1178,8 @@
         "gomitas de maca para hombre",
         "L-arginina",
         "rendimiento sexual natural",
-        "gomitas para el hombre"
+        "gomitas para el hombre",
+        "fenogreco para hombres"
       ],
       "idealFor": "Hombres adultos que buscan apoyo para la libido, la energía y la fertilidad, con maca, fenogreco, zinc y L-arginina.",
       "notFor": "Quien toma medicamentos para la presión arterial, nitratos, medicamentos para la disfunción eréctil o antidiabéticos debe consultar antes. La disfunción eréctil persistente merece valoración médica, porque puede señalar un problema cardiovascular.",
@@ -1267,7 +1312,11 @@
         "gomitas para el estrés",
         "gomitas para la ansiedad",
         "vitaminas para el estrés",
-        "algo natural para los nervios"
+        "algo natural para los nervios",
+        "cortisol alto",
+        "gomitas para el cortisol",
+        "ashwagandha y cortisol",
+        "adaptógenos en gomitas"
       ],
       "idealFor": "Personas adultas que atraviesan una temporada de estrés alto, tensión o cambios, y quieren acompañarla con adaptógenos.",
       "notFor": "No se recomienda en embarazo ni lactancia, ni sin consultar en caso de enfermedad tiroidea, autoinmune o hepática, o si se toman ansiolíticos, antidepresivos o sedantes. La ansiedad intensa o persistente necesita un profesional de la salud mental.",

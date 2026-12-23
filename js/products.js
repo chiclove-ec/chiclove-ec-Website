@@ -585,32 +585,32 @@ const CL_GOAL_GUIDE = Object.freeze({
   cabello: Object.freeze({
     question: "¿Qué tomo para la caída del cabello o las uñas quebradizas?",
     chooseIf: "Notas más pelo del normal en el cepillo, el cabello quebradizo, o uñas que se parten y crecen despacio.",
-    keywords: ["caída del cabello", "cabello quebradizo", "uñas frágiles", "crecimiento del cabello", "biotina"]
+    keywords: ["caída del cabello", "cabello quebradizo", "uñas frágiles", "crecimiento del cabello", "biotina", "vitaminas para el pelo", "caída del cabello por estrés", "uñas quebradizas"]
   }),
   piel: Object.freeze({
     question: "¿Qué tomo para la piel apagada o con pérdida de firmeza?",
     chooseIf: "Buscas luminosidad, hidratación y elasticidad trabajadas desde dentro, no solo con cosmética.",
-    keywords: ["piel apagada", "elasticidad", "colágeno bebible", "glow", "antiedad"]
+    keywords: ["piel apagada", "elasticidad", "colágeno para la piel", "glow", "antiedad", "colágeno con vitamina C", "coenzima Q10", "piel luminosa"]
   }),
   digestion: Object.freeze({
     question: "¿Qué tomo para la hinchazón o la digestión pesada?",
     chooseIf: "Te sientes hinchada o hinchado después de comer, o quieres acompañar un plan de control de peso.",
-    keywords: ["hinchazón", "digestión pesada", "control de peso", "vinagre de manzana", "apetito"]
+    keywords: ["hinchazón", "digestión pesada", "control de peso", "vinagre de manzana", "apetito", "gomitas ACV", "jengibre", "vientre inflamado"]
   }),
   sueno: Object.freeze({
     question: "¿Qué tomo para dormir mejor?",
     chooseIf: "Tardas en conciliar el sueño o te despiertas sin sensación de descanso.",
-    keywords: ["insomnio ocasional", "conciliar el sueño", "descanso", "melatonina", "jet lag"]
+    keywords: ["insomnio ocasional", "conciliar el sueño", "descanso", "melatonina", "jet lag", "gomitas para dormir", "higiene del sueño", "rutina de noche"]
   }),
   energia: Object.freeze({
     question: "¿Qué tomo para la libido y la energía íntima?",
     chooseIf: "Buscas apoyo de la libido y de la energía. Hay una fórmula para mujeres y otra para hombres: no son intercambiables.",
-    keywords: ["libido", "energía íntima", "deseo", "maca", "vitalidad"]
+    keywords: ["libido", "energía íntima", "deseo", "maca", "vitalidad", "bienestar íntimo", "adaptógenos"]
   }),
   calma: Object.freeze({
     question: "¿Qué tomo para el estrés o la ansiedad del día a día?",
     chooseIf: "Atraviesas una temporada de estrés alto o de tensión sostenida y quieres acompañarla.",
-    keywords: ["estrés", "ansiedad leve", "cortisol", "ashwagandha", "concentración"]
+    keywords: ["estrés", "ansiedad leve", "cortisol", "ashwagandha", "concentración", "cortisol y estrés", "adaptógenos", "melisa", "agotamiento por estrés"]
   })
 });
 

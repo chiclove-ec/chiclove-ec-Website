@@ -6,6 +6,8 @@
 
 El [NCCIH](https://www.nccih.nih.gov/health/ashwagandha) indica que algunas preparaciones podrían ayudar con el insomnio y el estrés, y que su efecto sobre la ansiedad no está claro. [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/953.html) la considera posiblemente eficaz también para la ansiedad.
 
+¿La buscas por el cortisol? En [cortisol y estrés](https://chiclove-ec.com/cortisol-y-estres) explicamos qué midieron los ensayos y qué no demuestran.
+
 ## Efectos secundarios y cuánto tiempo tomarla
 
 Puede ser segura hasta por 3 meses; no se sabe qué ocurre con un uso más largo. Puede dar somnolencia, malestar de estómago, diarrea o vómito, y se han descrito casos raros de daño al hígado.

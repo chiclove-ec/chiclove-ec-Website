@@ -19,7 +19,7 @@ import { loadCatalog, projectRoot as root } from "./lib/catalog.mjs";
 import { anchorFor, createAgentDocs, spanishDate } from "./lib/agent-docs.mjs";
 import { AGENT_CONTENT_REVIEWED, BRAND_FACTS, CATEGORY_QUERIES, EXAMPLE_CITIES, FORMAT_SYNONYMS, PRODUCT_NOTES, ROUTINES, ACTIVE_CAUTIONS } from "./lib/agent-knowledge.mjs";
 import { createGuidePages } from "./lib/guide-pages.mjs";
-import { GUIDES, GUIDES_HUB, guideForProduct } from "./lib/guides.mjs";
+import { GUIDES, GUIDES_HUB, guideForProduct, guidesForProduct } from "./lib/guides.mjs";
 import { renderProductGrid } from "./lib/product-card.mjs";
 import { RETURNS_OPENED_ES, SHIPPING_ZONE_ES, returnPolicy, returnsRuleEs } from "./lib/return-policy.mjs";
 import { REGIONAL_ALIASES, loadSiteConfig, pagePath } from "./lib/site-config.mjs";
@@ -493,7 +493,6 @@ function productFaq(p) {
    del catálogo: sin precios escritos a mano y sin afirmaciones que la marca no publique. */
 function productFaqMarkup(p) {
   const notes = PRODUCT_NOTES[p.id];
-  const guide = guideForProduct(p.id);
   const vegan = p.badges.includes("Vegano");
   const lead = productSearch[p.id].lead.replace(/^Gomitas/, "las gomitas");
   const items = [
@@ -530,9 +529,32 @@ function productFaqMarkup(p) {
       "          <details>\n            <summary>" + esc(question) + '</summary>\n            <div class="faq-body">' +
       paragraphs.map((text) => "<p>" + text + "</p>").join("") + "</div>\n          </details>"),
     "        </div>",
-    '        <p class="pd-faq-more reveal"><a href="' + guide.slug + '">' + esc(guide.linkText) + "</a></p>",
+    ...guidesForProduct(p.id).map((guide) =>
+      '        <p class="pd-faq-more reveal"><a href="' + guide.slug + '">' + esc(guide.linkText) + "</a></p>"),
     "      "
   ].join("\n");
+}
+
+/* FAQPage de la ficha, leído del mismo HTML que se publica: no puede decir otra cosa que
+   lo visible. Google retiró el resultado enriquecido de preguntas en 2026; esto lo siguen
+   leyendo otros buscadores y asistentes. */
+function productFaqLd(p, url) {
+  const text = (html) => html.replace(/<\/p><p>/g, " ").replace(/<[^>]+>/g, "")
+    .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&amp;/g, "&").trim();
+  const items = [...productFaqMarkup(p).matchAll(/<summary>([\s\S]*?)<\/summary>\s*<div class="faq-body">([\s\S]*?)<\/div>/g)];
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": url + "#preguntas",
+    inLanguage: "es-EC",
+    dateModified: CONTENT_MODIFIED,
+    isPartOf: { "@id": BASE + "#website" },
+    about: { "@id": BASE + "#organization" },
+    publisher: { "@id": BASE + "#organization" },
+    mainEntity: items.map(([, question, answer]) => ({
+      "@type": "Question", name: text(question), acceptedAnswer: { "@type": "Answer", text: text(answer) }
+    }))
+  };
 }
 
 /* ---------- Glosario de activos (/ingredientes.md) ---------- */
@@ -1423,7 +1445,17 @@ for (const p of catalog.CL_PRODUCTS) {
     sku: p.id,
     image: productImages(BASE, p),
     brand: { "@type": "Brand", name: "Chic&Love" },
-    category: p.goalLabel,
+    // Categoría propia y la de la taxonomía de Google, que es la que usa para agrupar
+    // resultados de compra (documentada para `Product.category`).
+    category: [
+      p.goalLabel,
+      {
+        "@type": "CategoryCode",
+        inCodeSet: "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        codeValue: "Health & Beauty > Health Care > Fitness & Nutrition > Vitamins & Supplements"
+      }
+    ],
+    size: catalog.CL_SERVINGS + " gomitas",
     url: url,
     mainEntityOfPage: { "@id": url },
     nonProprietaryName: "Complemento alimenticio en gummies — " + p.goalLabel,
@@ -1442,7 +1474,9 @@ for (const p of catalog.CL_PRODUCTS) {
       geographicArea: { "@type": "Country", name: "Ecuador" },
       ...(p.audience ? { suggestedGender: p.audience } : {})
     },
-    keywords: [p.goalLabel, ...(guide ? guide.keywords : []), ...p.actives].join(", "),
+    // Sin repetidos: «melatonina» es a la vez palabra clave y activo.
+    keywords: [...new Map([p.goalLabel, search.lead, ...(guide ? guide.keywords : []), ...p.actives]
+      .map((word) => [word.toLowerCase(), word])).values()].join(", "),
     additionalProperty: [
       { "@type": "PropertyValue", name: "Sabor", value: p.flavor },
       { "@type": "PropertyValue", name: "Unidades por envase", value: catalog.CL_SERVINGS, unitText: "gummies" },
@@ -1515,12 +1549,14 @@ for (const p of catalog.CL_PRODUCTS) {
     "@id": url,
     url,
     name: title,
+    description: metaDesc,
     inLanguage: "es-EC",
     dateModified: CONTENT_MODIFIED,
     isPartOf: { "@id": BASE + "#website" },
     about: { "@id": BASE + "#organization" },
     publisher: { "@id": BASE + "#organization" },
     mainEntity: { "@id": productId(p) },
+    relatedLink: guidesForProduct(p.id).map((g) => BASE + g.slug),
     primaryImageOfPage: frontPhotoObject(BASE, p, url + "#imagen-principal"),
     thumbnailUrl: BASE + frontPhoto(p, "square").path,
     breadcrumb: { "@id": url + "#breadcrumb" }
@@ -1613,6 +1649,7 @@ for (const p of catalog.CL_PRODUCTS) {
     '  <script type="application/ld+json">' + JSON.stringify(productLd) + "</script>\n" +
       '  <script type="application/ld+json">' + JSON.stringify(pageLd) + "</script>\n" +
       '  <script type="application/ld+json">' + JSON.stringify(activesLd) + "</script>\n" +
+      '  <script type="application/ld+json">' + JSON.stringify(productFaqLd(p, url)).replace(/</g, "\\u003c") + "</script>\n" +
       '  <script type="application/ld+json">' + JSON.stringify(breadcrumbLd) + "</script>\n" +
       favAnchor
   );

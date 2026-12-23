@@ -17,7 +17,7 @@ profesional de la salud, y los productos no tratan ni previenen enfermedades.
   - **Para quién es:** Personas adultas que notan más caída de lo normal, cabello débil o uñas que se quiebran, y prefieren una gomita diaria con sabor a tragar cápsulas.
   - **Para quién no es, o cuándo consultar antes:** La caída intensa, repentina o en placas necesita valoración de un dermatólogo: puede deberse a tiroides, anemia o alopecia areata, que un complemento no resuelve. Por la biotina, hay que avisar al médico antes de un análisis de sangre.
 
-Se busca también como: caída del cabello, cabello quebradizo, uñas frágiles, crecimiento del cabello, biotina, gomitas para el cabello, gomitas de biotina, gomitas para la caída del cabello, vitaminas para el pelo, gomitas para las uñas, vitaminas para uñas quebradizas, hair gummies.
+Se busca también como: caída del cabello, cabello quebradizo, uñas frágiles, crecimiento del cabello, biotina, vitaminas para el pelo, caída del cabello por estrés, uñas quebradizas, gomitas para el cabello, gomitas de biotina, gomitas para la caída del cabello, gomitas para las uñas, vitaminas para uñas quebradizas, hair gummies, vitaminas para la caída del cabello, vitaminas para cabello, piel y uñas.
 
 ### ¿Qué tomo para la piel apagada o con pérdida de firmeza?
 
@@ -27,7 +27,7 @@ Se busca también como: caída del cabello, cabello quebradizo, uñas frágiles,
   - **Para quién es:** Personas adultas que notan la piel apagada, deshidratada o con menos firmeza y quieren complementar su rutina cosmética desde dentro.
   - **Para quién no es, o cuándo consultar antes:** No es apta para veganos ni vegetarianos ni para alergias a la proteína bovina, porque su colágeno es bovino. El acné intenso, la dermatitis o las manchas que cambian deben verse con un dermatólogo.
 
-Se busca también como: piel apagada, elasticidad, colágeno bebible, glow, antiedad, gomitas de colágeno, colágeno en gomitas, gomitas para la piel, vitaminas para la piel, colágeno con biotina, gomitas antiedad, skin gummies.
+Se busca también como: piel apagada, elasticidad, colágeno para la piel, glow, antiedad, colágeno con vitamina C, coenzima Q10, piel luminosa, gomitas de colágeno, colágeno en gomitas, gomitas para la piel, vitaminas para la piel, colágeno con biotina, gomitas antiedad, skin gummies, colágeno hidrolizado en gomitas, gomitas con coenzima Q10, collagen gummies.
 
 ### ¿Qué tomo para la hinchazón o la digestión pesada?
 
@@ -37,7 +37,7 @@ Se busca también como: piel apagada, elasticidad, colágeno bebible, glow, anti
   - **Para quién es:** Personas adultas que se sienten hinchadas o pesadas después de comer, o que quieren acompañar un plan de alimentación, sin el sabor ácido del vinagre líquido.
   - **Para quién no es, o cuándo consultar antes:** No adelgaza por sí sola: acompaña una alimentación equilibrada y actividad física. Quien toma medicación para la diabetes, diuréticos o tiene reflujo o gastritis activa debe consultar antes.
 
-Se busca también como: hinchazón, digestión pesada, control de peso, vinagre de manzana, apetito, gomitas de vinagre de manzana, vinagre de manzana en gomitas, apple cider vinegar gummies, gomitas ACV, gomitas para la hinchazón, gomitas para la digestión, gomitas para bajar de peso.
+Se busca también como: hinchazón, digestión pesada, control de peso, vinagre de manzana, apetito, gomitas ACV, jengibre, vientre inflamado, gomitas de vinagre de manzana, vinagre de manzana en gomitas, apple cider vinegar gummies, gomitas para la hinchazón, gomitas para la digestión, gomitas para bajar de peso, vinagre de manzana para bajar de peso, vinagre de manzana en ayunas, gomitas de vinagre de manzana con jengibre.
 
 ### ¿Qué tomo para dormir mejor?
 
@@ -47,7 +47,7 @@ Se busca también como: hinchazón, digestión pesada, control de peso, vinagre 
   - **Para quién es:** Personas adultas que tardan en conciliar el sueño de forma ocasional, cambian de horario o viajan, y quieren una ayuda suave antes de dormir.
   - **Para quién no es, o cuándo consultar antes:** No es para menores de edad, embarazo ni lactancia. Tras tomarla no se debe conducir. Quien toma sedantes, anticoagulantes o inmunosupresores debe consultar antes, y el insomnio persistente o con ronquidos y pausas al respirar necesita valoración médica.
 
-Se busca también como: insomnio ocasional, conciliar el sueño, descanso, melatonina, jet lag, gomitas de melatonina, melatonina en gomitas, gomitas para dormir, vitaminas para dormir, algo natural para dormir, melatonina Ecuador, sleep gummies.
+Se busca también como: insomnio ocasional, conciliar el sueño, descanso, melatonina, jet lag, gomitas para dormir, higiene del sueño, rutina de noche, gomitas de melatonina, melatonina en gomitas, vitaminas para dormir, algo natural para dormir, melatonina Ecuador, sleep gummies, magnesio o melatonina para dormir, gomitas para el insomnio, melatonina para el jet lag.
 
 ### ¿Qué tomo para la libido y la energía íntima?
 
@@ -60,7 +60,7 @@ Se busca también como: insomnio ocasional, conciliar el sueño, descanso, melat
   - **Para quién es:** Hombres adultos que buscan apoyo para la libido, la energía y la fertilidad, con maca, fenogreco, zinc y L-arginina.
   - **Para quién no es, o cuándo consultar antes:** Quien toma medicamentos para la presión arterial, nitratos, medicamentos para la disfunción eréctil o antidiabéticos debe consultar antes. La disfunción eréctil persistente merece valoración médica, porque puede señalar un problema cardiovascular.
 
-Se busca también como: libido, energía íntima, deseo, maca, vitalidad, gomitas para la libido femenina, maca para mujeres, vitaminas para el deseo sexual femenino, gomitas de maca, damiana, energía íntima mujer, gomitas para la mujer, gomitas para la libido masculina, maca para hombres, vitaminas para la fertilidad masculina, gomitas de maca para hombre, L-arginina, rendimiento sexual natural, gomitas para el hombre.
+Se busca también como: libido, energía íntima, deseo, maca, vitalidad, bienestar íntimo, adaptógenos, gomitas para la libido femenina, maca para mujeres, vitaminas para el deseo sexual femenino, gomitas de maca, damiana, energía íntima mujer, gomitas para la mujer, adaptógenos para mujeres, gomitas para la libido masculina, maca para hombres, vitaminas para la fertilidad masculina, gomitas de maca para hombre, L-arginina, rendimiento sexual natural, gomitas para el hombre, fenogreco para hombres.
 
 ### ¿Qué tomo para el estrés o la ansiedad del día a día?
 
@@ -70,7 +70,7 @@ Se busca también como: libido, energía íntima, deseo, maca, vitalidad, gomita
   - **Para quién es:** Personas adultas que atraviesan una temporada de estrés alto, tensión o cambios, y quieren acompañarla con adaptógenos.
   - **Para quién no es, o cuándo consultar antes:** No se recomienda en embarazo ni lactancia, ni sin consultar en caso de enfermedad tiroidea, autoinmune o hepática, o si se toman ansiolíticos, antidepresivos o sedantes. La ansiedad intensa o persistente necesita un profesional de la salud mental.
 
-Se busca también como: estrés, ansiedad leve, cortisol, ashwagandha, concentración, gomitas de ashwagandha, ashwagandha en gomitas, ashwagandha Ecuador, gomitas para el estrés, gomitas para la ansiedad, vitaminas para el estrés, algo natural para los nervios.
+Se busca también como: estrés, ansiedad leve, cortisol, ashwagandha, concentración, cortisol y estrés, adaptógenos, melisa, agotamiento por estrés, gomitas de ashwagandha, ashwagandha en gomitas, ashwagandha Ecuador, gomitas para el estrés, gomitas para la ansiedad, vitaminas para el estrés, algo natural para los nervios, cortisol alto, gomitas para el cortisol, ashwagandha y cortisol, adaptógenos en gomitas.
 
 ## Tabla comparativa
 
