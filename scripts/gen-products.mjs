@@ -530,8 +530,8 @@ function productFaqMarkup(p) {
       "          <details>\n            <summary>" + esc(question) + '</summary>\n            <div class="faq-body">' +
       paragraphs.map((text) => "<p>" + text + "</p>").join("") + "</div>\n          </details>"),
     "        </div>",
-    ...guidesForProduct(p.id).map((guide) =>
-      '        <p class="pd-faq-more reveal"><a href="' + guide.slug + '">' + esc(guide.linkText) + "</a></p>"),
+    '        <p class="pd-faq-more reveal">' + guidesForProduct(p.id).map((guide) =>
+      '<a class="btn btn-ghost" href="' + guide.slug + '">' + esc(guide.linkText) + "</a>").join(" ") + "</p>",
     "      "
   ].join("\n");
 }
@@ -1769,7 +1769,7 @@ function renderHomeGuides(html) {
   const pattern = /(<!-- guias:start -->)[\s\S]*?(\n *<!-- guias:end -->)/;
   if (!pattern.test(html)) throw new Error("La portada perdió el bloque de guías");
   const cards = GUIDES.map((g) =>
-    '          <li><a href="' + g.slug + '"><strong>' + esc(g.h1) + "</strong><span>" + esc(g.summary) + "</span></a></li>");
+    '          <li><a href="' + g.slug + '" data-product-id="' + g.products[0] + '"><strong>' + esc(g.h1) + "</strong><span>" + esc(g.summary) + "</span></a></li>");
   return html.replace(pattern, (_, open, close) =>
     open + '\n        <ul class="guide-cards reveal">\n' + cards.join("\n") + "\n        </ul>" + close);
 }

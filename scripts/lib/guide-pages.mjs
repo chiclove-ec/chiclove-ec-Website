@@ -118,7 +118,7 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
     '<b>' + esc(clMoney(clSinglePrice(p))) + " el frasco" + (catalog.clInStock(p) ? "" : ", agotado por ahora") + "</b></span></a></li>";
 
   const guideCard = (g) =>
-    '          <li><a href="' + g.slug + '"><strong>' + esc(g.h1) + "</strong><span>" + esc(g.summary) + "</span></a></li>";
+    '          <li><a href="' + g.slug + '" data-product-id="' + g.products[0] + '"><strong>' + esc(g.h1) + "</strong><span>" + esc(g.summary) + "</span></a></li>";
 
   function guideHtml(guide) {
     const title = guide.title + " — " + SITE_NAME;

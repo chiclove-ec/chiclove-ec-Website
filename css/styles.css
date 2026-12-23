@@ -1328,8 +1328,8 @@ p, li { text-wrap: pretty; }
 .pd-faq { padding-top: 0; }
 .pd-faq .section-head { margin-inline: auto; text-align: center; }
 .pd-faq .faq-body p + p { margin-top: 10px; }
-.pd-faq-more { margin-top: 24px; text-align: center; font-weight: 700; }
-.pd-faq-more a { color: var(--a-dark); text-decoration: underline; text-underline-offset: 3px; }
+.pd-faq-more { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 32px; }
+.pd-faq-more .btn { font-size: 14px; white-space: normal; }
 .pd-info .tagline { font-size: 18px; color: var(--a-dark); font-weight: 600; margin-top: 8px; }
 .page-product .pd-info .eyebrow,
 .page-product .pd-info .tagline,
@@ -1880,6 +1880,7 @@ body:has(> .cl-consent-banner) .footer { padding-bottom: 230px; }
     padding: 2px 16px 14px;
     overflow-x: auto;
     overscroll-behavior-inline: contain;
+    scroll-padding-inline: 16px;
     scroll-snap-type: inline mandatory;
     scrollbar-width: none;
   }
@@ -4259,21 +4260,22 @@ html.story-ready .manifesto-copy { transform: translate3d(0, calc((1 - var(--me,
 .bo-base .hero-offer { justify-content: flex-end; margin: 0 0 14px; }
 .bo-base .hero-offer strong { flex-basis: auto; font-size: 26px; }
 .bo-base .hero-ctas { margin: 0; }
-.bo-lines { padding: 40px 24px; text-align: center; }
-.bo-line { font-family: var(--font-display); font-weight: 700; font-size: clamp(44px, 6.2vw, 96px); line-height: 0.98; letter-spacing: -0.045em; }
+.bo-lines { padding: 40px 24px; text-align: center; font-family: var(--font-display); font-weight: 700; font-size: clamp(44px, 7vw, 120px); line-height: 1; letter-spacing: -0.05em; }
+.bo-line { display: block; white-space: nowrap; }
+.bo-line em {
+  display: inline-block; padding: 0 0.08em 0.14em 0.02em; font-style: normal;
+  background: linear-gradient(100deg, #8c6fc9, #d9687c 45%, #b3538f);
+  background-clip: text; -webkit-background-clip: text; color: transparent;
+}
 
-.bocado.is-live { height: 380vh; }
+.bocado.is-live { height: 340vh; }
 .bocado.is-live .bo-pin { position: sticky; top: var(--site-top-h, 113px); height: calc(100vh - var(--site-top-h, 113px)); height: calc(100svh - var(--site-top-h, 113px)); }
 .bocado.is-live .bo-title { position: absolute; inset: 0 0 auto; transform: translate3d(0, calc(var(--leave, 0) * -75svh), 0); }
-.bocado.is-live .bo-goma { position: absolute; left: 50%; top: 59%; margin: 0; transform: translate(-50%, calc(-50% - var(--leave, 0) * 8svh)) scale(calc(1 + var(--leave, 0) * 0.24)); }
+.bocado.is-live .bo-goma { position: absolute; left: 50%; top: 59%; margin: 0; transform: translate(calc(-50% + var(--leave, 0) * 21vw), calc(-50% - var(--leave, 0) * 9svh)) scale(calc(1 + var(--leave, 0) * 0.3)); }
 .bocado.is-live .bo-base { position: absolute; left: 50%; bottom: 0; transform: translate(-50%, calc(var(--leave, 0) * 40svh)); opacity: calc(1 - var(--leave, 0) * 1.4); }
-.bocado.is-live .bo-lines { position: absolute; inset: 0; padding: 0; pointer-events: none; }
-.bocado.is-live .bo-line { position: absolute; width: min-content; opacity: 0; transform: translate3d(0, 46px, 0) scale(0.9); transition: opacity 0.25s, transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1); }
-.bocado.is-live .bo-line.is-past { transform: translate3d(0, -46px, 0) scale(0.9); }
+.bocado.is-live .bo-lines { position: absolute; left: max(24px, calc((100vw - 1180px) / 2)); top: 50%; padding: 0; text-align: left; transform: translate3d(0, -52%, 0); pointer-events: none; }
+.bocado.is-live .bo-line { opacity: 0; transform: translate3d(0, 0.45em, 0); transition: opacity 0.5s ease, transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1); }
 .bocado.is-live .bo-line.is-on { opacity: 1; transform: none; }
-.bocado.is-live .bo-line-1 { left: 6vw; top: 26%; text-align: left; }
-.bocado.is-live .bo-line-2 { right: 6vw; top: 40%; text-align: right; }
-.bocado.is-live .bo-line-3 { left: 8vw; bottom: 16%; text-align: left; }
 
 /* ---------- La gomita de cada fórmula, junto a su frasco ---------- */
 .fs-gummy { position: absolute; z-index: 3; right: 2%; bottom: 2%; width: 36%; aspect-ratio: 1; pointer-events: none; }
@@ -4290,6 +4292,28 @@ html.story-ready .manifesto-copy { transform: translate3d(0, calc((1 - var(--me,
 }
 .page-store .pcard .pcard-img::after, .page-product .pcard .pcard-img::after { right: 10px; bottom: 10px; }
 .pcard:hover .pcard-img::after { transform: rotate(-18deg) scale(1.14); }
+
+/* La gomita también firma la escena de ingredientes, las guías, «Cómo elegir» y el 404. */
+.as-stage::after { content: ""; position: absolute; z-index: 2; right: 14%; bottom: 2%; width: clamp(64px, 9vw, 132px); aspect-ratio: 1; background: var(--gomita) center / contain no-repeat; pointer-events: none; }
+.guide-cards a[data-product-id]::before { content: ""; flex: none; width: 46px; height: 46px; background: var(--gomita) center / contain no-repeat; transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.guide-cards a[data-product-id]:hover::before { transform: rotate(-14deg) scale(1.12); }
+.page-store [aria-labelledby="store-guide-title"] .doc li[data-product-id] { min-height: 92px; padding-left: 88px; }
+.page-store [aria-labelledby="store-guide-title"] .doc li[data-product-id]::before { top: 18px; left: 20px; width: 52px; height: 52px; border-radius: 0; background: var(--gomita) center / contain no-repeat; }
+.not-found { gap: 14px; }
+.not-found .brand { margin-bottom: 0; }
+.not-found-gummy { width: min(240px, 34svh); height: auto; }
+.not-found .eyebrow { margin: 0; }
+.not-found-ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 12px; }
+.not-found .not-found-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 20px; width: auto; max-width: 480px; margin-top: 14px; border: 0; font-size: 13.5px; }
+.not-found .not-found-links li { padding: 0; border: 0; }
+.not-found .not-found-links a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Aire entre cada titular y lo que le sigue: los dos se leían pegados. */
+main :is(.section-head, .split, .faq-aside, .cta-copy, .cta-banner, .about-hero .wrap) :is(h1, h2) + p { margin-top: 22px; }
+.doc h2 + :is(ul, dl, .faq) { margin-top: 26px; }
+.pd-info .eyebrow { display: flex; margin-bottom: 14px; }
+.doc-facts > div { padding: 20px 18px; }
+.doc-facts dd { font-size: 15px; overflow-wrap: anywhere; }
 
 /* ---------- Un día en gomitas ---------- */
 .dia { position: relative; color: var(--ink); }
@@ -4311,7 +4335,7 @@ html.story-ready .manifesto-copy { transform: translate3d(0, calc((1 - var(--me,
 .dia-momento a:hover img { transform: rotate(-12deg) scale(1.1); }
 .dia-momento strong { margin: 8px 0 5px; font-family: var(--font-display); font-size: 20px; letter-spacing: -0.02em; line-height: 1.1; }
 .dia.is-live { height: calc(var(--momentos, 5) * 62vh + 100vh); }
-.dia.is-live .dia-pin { position: sticky; top: 0; height: 100vh; height: 100svh; padding: 0; transition: color 0.4s; }
+.dia.is-live .dia-pin { border-radius: 0 0 var(--r-lg) var(--r-lg); position: sticky; top: 0; height: 100vh; height: 100svh; padding: 0; transition: color 0.4s; }
 .dia.is-noche .dia-pin { color: #fff; }
 .dia.is-live .dia-title { position: absolute; inset: calc(var(--site-top-h, 113px) + 22px) 0 auto; }
 .dia.is-live .dia-astro { display: block; }
@@ -4336,12 +4360,16 @@ html.story-ready .manifesto-copy { transform: translate3d(0, calc((1 - var(--me,
   .bo-base .hero-ctas { flex-wrap: nowrap; justify-content: center; }
   .bo-base .hero-ctas .btn { display: inline-flex; flex: 1 1 0; width: auto; min-width: 0; padding-inline: 8px; font-size: 14px; }
   .bocado:not(.is-live) .bo-goma { margin-top: 0; }
-  .bocado.is-live { height: 330vh; }
+  .bocado.is-live { height: 300vh; }
   /* La gomita ocupa el hueco entre el título y la compra, sea cual sea el alto de la pantalla. */
   .bo-pin { --bo-top: calc(54px + 23vw); --bo-free: calc(100svh - var(--site-top-h, 98px) - var(--bo-top) - 236px); }
   .bocado.is-live .bo-goma { width: clamp(150px, calc(var(--bo-free) * 1.12), 96vw); top: calc(var(--bo-top) + var(--bo-free) / 2); }
-  .bocado.is-live .bo-goma { transform: translate(-50%, calc(-50% + var(--leave, 0) * 3svh)); }
-  .bocado.is-live .bo-line, .bocado.is-live .bo-line-3 { left: 20px; right: 20px; top: 5%; bottom: auto; width: auto; text-align: center; font-size: min(13vw, 84px); }
+  .bocado.is-live .bo-goma { transform: translate(-50%, calc(-50% + var(--leave, 0) * 5svh)) scale(calc(1 - var(--leave, 0) * 0.08)); }
+  .bocado.is-live .bo-lines { left: 16px; right: 16px; top: 4.5%; text-align: center; font-size: min(12.6vw, 84px); transform: none; }
+  .guide-cards a[data-product-id] { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 6px 14px; align-content: start; }
+  .guide-cards a[data-product-id]::before { grid-row: span 2; }
+  .as-stage::after { right: 18%; bottom: 0; width: 60px; }
+  main :is(.section-head, .split, .faq-aside, .cta-copy, .cta-banner, .about-hero .wrap) :is(h1, h2) + p { margin-top: 16px; }
   .fs-gummy { right: 8%; bottom: 0; width: min(34%, 20svh); }
   .fs-orbit li:nth-child(2) { top: 30%; bottom: auto; }
   .pcard .pcard-img::after, .page-store .pcard .pcard-img::after, .page-product .pcard .pcard-img::after { right: 2px; bottom: 0; width: 56px; height: 56px; }
@@ -4361,5 +4389,10 @@ body.is-buying .cl-consent-banner:not(:focus-within) { visibility: hidden; opaci
   .bo-base .hero-ctas .btn { padding-inline: 4px; font-size: 12px; }
   .bo-base .hero-sub { font-size: 14.5px; }
   .bo-base .hero-offer { flex-wrap: nowrap; }
+  .bo-base .hero-offer strong { font-size: 21px; }
 }
 .footer-legal { color: rgba(255, 255, 255, 0.6); }
+.doc-facts + p { margin-top: 24px; }
+.pd-faq-more .btn { text-align: center; }
+@media (max-width: 720px) { .guide-cards.reveal { opacity: 1; transform: none; } }
+.bocado:not(.is-live) .bo-lines { padding-bottom: 120px; }
