@@ -199,7 +199,7 @@ const CL_PRODUCTS = [
     tagline: "Tu piel, en modo glow.",
     desc: "Colágeno, coenzima Q10 y biotina en una gummy para acompañar tu rutina de cuidado de la piel.",
     accent: "#E88998",
-    accentDark: "#A8455A",
+    accentDark: "#B44F64",
     soft: "#FBEBEE",
     ...CL_PRODUCT_PRICING,
     flavor: "Frutos rojos",

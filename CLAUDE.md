@@ -82,15 +82,18 @@ deduzcas ni prometas una fecha de llegada.
 11. La analítica sólo puede registrar contexto agregado. `begin_checkout` y `generate_lead`
    significan que la ventana de WhatsApp se abrió; nunca los conviertas en `purchase` sin una
    confirmación real del pedido y nunca envíes el mensaje, teléfono o dirección.
-12. **La identidad es «La gomita» y no se diluye.** El dueño pidió en diciembre de 2026 una identidad
-   propia, distinta de sus otras webs (Miniápolis, Racing Hobbies, Sim Racing Ecuador): color a sangre,
-   letra gorda y blanda, y una gomita con la forma de cada fórmula. Usa solo los tokens de
-   `css/styles.css` y las parejas `--piso`/`--tinta` de cada producto. Prohibido: negro, gris o crema,
-   titulares condensados, etiquetas en mayúsculas espaciadas, numeración de secciones, marquesinas,
-   neón, fuentes externas (las dos propias están en `assets/fonts`) y separadores «·» en el texto
-   (`tests/sin-puntos-medios.test.mjs`). En móvil (320px y 390px), jamás desbordamiento horizontal
-   (`scrollWidth - clientWidth === 0`). La guía completa está en
+12. **Uniformidad estética y sistema de diseño inquebrantable.** Todo cambio debe respetar
+   escrupulosamente la estética actual (editorial, cálida, minimalista y dopaminérgica).
+   Prohibido introducir estilos o colores fuera de los tokens oficiales de `css/styles.css`
+   (`--paper`, `--card`, `--ink`, `--muted`, `--line` y las paletas por fórmula), sombras duras,
+   fuentes externas (la CSP bloquea orígenes externos), separadores «·» en el texto (frases normales o
+  un filete de CSS; lo vigila `tests/sin-puntos-medios.test.mjs`) o alterar los radios estándar (`--r-lg`,
+   `--r-md`, `--r-sm`, píldora 999px). En móvil (320px y 390px), jamás permitir desbordamiento
+   horizontal (`scrollWidth - clientWidth === 0`). La guía canónica exhaustiva está en
    [`docs/estandares-de-diseno-y-desarrollo.md`](docs/estandares-de-diseno-y-desarrollo.md).
+   El dueño rechazó en diciembre de 2026 un rediseño a color pleno: quiere **estos colores y todas sus
+   secciones**, más las gomitas y la portada que se muerde. No quites secciones ni cambies la paleta sin
+   que lo pida.
 
 ## Guías para buscadores
 
@@ -112,15 +115,25 @@ Primero `npm run gen` y después `npm run bump-assets`, que necesita el HTML nue
 Antes de proponer o tocar cualquier archivo de la interfaz, el agente debe verificar que cumple la
 especificación de [`docs/estandares-de-diseno-y-desarrollo.md`](docs/estandares-de-diseno-y-desarrollo.md):
 
-- **Color:** `--paper: #ffeef0`, `--card: #fffafa`, `--ink: #4d0820` (la tinta es cereza, no negra),
-  `--ink-2`, `--muted`, `--line`, `--rojo: #d3122f` y `--rosa: #ffb3c1`. Cada fórmula tiene un `--piso`
-  (el color que llena su escena, su tarjeta y su ficha) y una `--tinta` del mismo tono para escribir encima.
-- **Tipografía:** Bagel Fat One en titulares y precios (solo peso 400; nunca `bold`) y Figtree en todo lo
-  demás. Servidas desde `assets/fonts`, con su licencia `OFL.txt`.
+- **Tokens y Paleta:**
+  - Fondo global: `--paper: #f7f4ef` (tono hueso/lino cálido editorial).
+  - Contenedores y tarjetas: `--card: #fffdfb` (blanco roto suave).
+  - Textos: `--ink: #111112` (títulos principales), `--ink-2: #35312e` (párrafos), `--muted: #716a63` (metadatos).
+  - Bordes: `--line: rgba(19, 19, 19, 0.09)`.
+  - Acentos de las 7 fórmulas: Lavanda (`#8c6fc9`), Rosa (`#f2a2ae`), Verde (`#35b34a`), Celeste (`#4fa8d8`),
+    Magenta (`#b3538f`), Teal (`#2e7fc2`), Azul rey (`#2b4fc7`).
+- **Tipografía del sistema:**
+  - Display: `ui-rounded, "Avenir Next", "Segoe UI", system-ui, sans-serif`.
+  - Cuerpo: `system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`.
+  - Nada de fuentes remotas (Google Fonts). Tamaños con escalado fluido `clamp()`.
+- **Componentes UI y Micro-interacciones:**
+  - Botones en píldora (`border-radius: 999px`), altura táctil >= 44px, elevación sutil en hover (`translateY(-2px)` / `-3px`) y active (`scale(0.97)`).
+  - Tarjetas `.pcard`: radio `--r-md` (20px), fondo `--card`, lift de botella WebP transparente en hover.
+  - Secciones y ancho: contenedor universal `.wrap` (`min(1180px, calc(100% - 48px))`), espaciado vertical consistente con `.section`.
+  - Animaciones: clase `.reveal` con `IntersectionObserver`, respetando `prefers-reduced-motion`.
 - **La gomita:** cada producto lleva `gummy` en `js/products.js` (forma, color e imágenes). `js/gomita.js`
   la dibuja en WebGL y las imágenes `gomita-*.webp` la sustituyen sin WebGL o con «reducir movimiento».
-- **Componentes:** botones en píldora de 44px o más; `.pcard` a color, sin borde ni sombra, con su gomita;
-  radios `--r-lg` 44px, `--r-md` 32px, `--r-sm` 18px; contenedor `.wrap`.
+  Acompaña al frasco sobre el fondo crema; no lo sustituye.
 - **Mobile-First obligatorio:**
   - Comprobar en 320px, 390px y 768px.
   - Cero desbordamiento horizontal: `scrollWidth - clientWidth === 0`.

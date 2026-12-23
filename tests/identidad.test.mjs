@@ -5,7 +5,7 @@ import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadCatalog } from "../scripts/lib/catalog.mjs";
 
-/* La identidad «La gomita»: cada fórmula se reconoce por la forma y el color de su gomita. */
+/* Los colores de siempre más las gomitas: lo que el dueño pidió conservar en diciembre de 2026. */
 
 const root = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const read = (path) => readFileSync(resolve(root, path), "utf8");
@@ -34,11 +34,14 @@ test("el recorrido del día repite la dosis del catálogo, palabra por palabra",
   }
 });
 
-test("las tipografías son propias: se sirven desde el sitio y llevan su licencia", () => {
+test("la paleta y las secciones de siempre siguen en su sitio", () => {
   const css = read("css/styles.css");
-  const fonts = [...css.matchAll(/url\("?\.\.\/(assets\/fonts\/[^")?]+)/g)].map((m) => m[1]);
-  assert.ok(fonts.length >= 2);
-  for (const font of fonts) assert.ok(existsSync(resolve(root, font)), font + " no existe");
-  assert.ok(existsSync(resolve(root, "assets/fonts/OFL.txt")), "la licencia OFL viaja con las fuentes");
-  assert.ok(read("scripts/build.mjs").includes("assets/fonts/OFL.txt"));
+  for (const token of ["--paper: #f7f4ef", "--card: #fffdfb", "--ink: #111112"]) assert.ok(css.includes(token), "falta " + token);
+  for (const p of CL_PRODUCTS) {
+    assert.ok(css.includes(`[data-product-id="${p.id}"] { --gomita:`), p.id + " no tiene su gomita en las tarjetas");
+  }
+  const home = read("index.html");
+  for (const hook of ["data-manifesto", "data-formula-story", "data-benefits", 'id="ritual"', "data-stack-card", "data-dia", "data-cinema", 'id="certificaciones"', 'id="faq"']) {
+    assert.ok(home.includes(hook), "la portada perdió " + hook);
+  }
 });

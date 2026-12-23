@@ -37,4 +37,4 @@ Sexual Booster. El líquido original se conserva por encima.
 imágenes: son capturas de `js/gomita.js`, el sombreador propio del sitio. La forma sigue las fotos
 del producto (corazón, luna, disco, mora y osito). El osito de Hair & Nails sale de la foto
 editorial y la mora de Sexual Booster Men se tomó por igual a la de Women: ambas están pendientes
-de que el propietario las confirme. `mascara-corazon.svg` es un trazado propio.
+de que el propietario las confirme.
