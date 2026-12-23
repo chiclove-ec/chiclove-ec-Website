@@ -1,18 +1,18 @@
 # Guías de gomitas de vitaminas
 
-> Antes de comprar, conviene saber qué hace cada activo, qué no está demostrado y cuándo consultar a un médico. Estas guías lo explican con sus fuentes.
+> Qué aporta cada ingrediente, cómo tomarlo y qué fórmula va contigo. Explicado con palabras sencillas y con sus fuentes a la vista.
 
-- [Gomitas de melatonina: para qué sirven y cómo tomarlas](https://chiclove-ec.com/melatonina-en-gomitas): Cuándo ayudan a conciliar el sueño, qué no está demostrado y quién debe evitarlas.
-- [Vinagre de manzana en gomitas: para qué sirve y qué no hace](https://chiclove-ec.com/vinagre-de-manzana-en-gomitas): Qué está estudiado, por qué no adelgaza por sí solo y quién debe consultar.
-- [Gomitas para el cabello y las uñas: ¿sirve la biotina?](https://chiclove-ec.com/gomitas-para-cabello-y-unas): Biotina, zinc y ácido fólico: qué hacen y por qué no resuelven toda caída.
-- [Colágeno en gomitas: ¿funciona para la piel?](https://chiclove-ec.com/colageno-en-gomitas): Una evidencia debatida sobre hidratación y arrugas, explicada sin exagerar.
-- [Gomitas de ashwagandha: para qué sirven y qué riesgos tienen](https://chiclove-ec.com/ashwagandha-en-gomitas): Estrés y sueño, casos raros de daño al hígado y a quién no le conviene.
-- [Gomitas de maca: qué dice la ciencia sobre la libido](https://chiclove-ec.com/maca-en-gomitas): Maca, fenogreco, damiana y L-arginina sin promesas de rendimiento.
-- [Vitaminas en gomitas en Ecuador: cómo elegirlas bien](https://chiclove-ec.com/vitaminas-en-gomitas-ecuador): Etiqueta, dosis, medicamentos, vendedor y lo que exige ARCSA.
-- [Cortisol alto y estrés: qué es, cómo se mide y qué puedes hacer](https://chiclove-ec.com/cortisol-y-estres): Qué es el cortisol, la verdad sobre la «cara de cortisol» y qué se sabe de la ashwagandha.
-- [Magnesio o melatonina: ¿cuál sirve para dormir?](https://chiclove-ec.com/magnesio-o-melatonina-para-dormir): Qué hace cada uno, qué tan buena es la evidencia y qué riesgos tiene.
-- [Cómo dormir mejor: hábitos que puedes probar esta noche](https://chiclove-ec.com/como-dormir-mejor): Horario, luz, café, siestas y qué hacer si te desvelas a media noche.
-- [Vitaminas para la caída del cabello: cuándo sirven y cuándo no](https://chiclove-ec.com/vitaminas-para-la-caida-del-cabello): Causas frecuentes, posparto y estrés, y por qué primero conviene saber si te falta algo.
-- [Vinagre de manzana para bajar de peso: ¿funciona de verdad?](https://chiclove-ec.com/vinagre-de-manzana-para-bajar-de-peso): El estudio viral que fue retirado y qué queda en pie después.
+- [Gomitas de melatonina: para qué sirven y cómo tomarlas](https://chiclove-ec.com/melatonina-en-gomitas): Cómo te ayudan a dormirte antes, cuándo tomarlas y cómo sumarlas a tu noche.
+- [Vinagre de manzana en gomitas: para qué sirve y cómo tomarlo](https://chiclove-ec.com/vinagre-de-manzana-en-gomitas): Vinagre de manzana y jengibre: qué aportan y cómo sumarlos a tu día.
+- [Gomitas para el cabello y las uñas: qué hacen la biotina y el zinc](https://chiclove-ec.com/gomitas-para-cabello-y-unas): Los nutrientes que tu cabello y tus uñas necesitan, y cómo tomarlos bien.
+- [Colágeno en gomitas: qué aporta a tu piel](https://chiclove-ec.com/colageno-en-gomitas): Hidratación, elasticidad y por qué va tan bien con la vitamina C.
+- [Gomitas de ashwagandha: para qué sirven y cómo tomarlas](https://chiclove-ec.com/ashwagandha-en-gomitas): Una planta para los días intensos: estrés, descanso y cómo tomarla.
+- [Gomitas de maca: para qué sirven en hombres y mujeres](https://chiclove-ec.com/maca-en-gomitas): La raíz andina de la energía y el deseo, y las plantas que la acompañan.
+- [Vitaminas en gomitas en Ecuador: cómo elegir la tuya](https://chiclove-ec.com/vitaminas-en-gomitas-ecuador): Qué fórmula va con tu objetivo y qué mirar antes de comprar.
+- [Cortisol alto y estrés: qué es, cómo se mide y qué puedes hacer](https://chiclove-ec.com/cortisol-y-estres): Qué es el cortisol, qué hábitos ayudan y qué se ha visto con la ashwagandha.
+- [Magnesio o melatonina: ¿cuál elegir para dormir?](https://chiclove-ec.com/magnesio-o-melatonina-para-dormir): Qué hace cada uno y por qué la melatonina tiene más estudios para dormirse antes.
+- [Cómo dormir mejor: hábitos que puedes probar esta noche](https://chiclove-ec.com/como-dormir-mejor): Una rutina de noche sencilla, y cómo sumar tus gomitas para dormir.
+- [Vitaminas para la caída del cabello: cuáles importan y por qué](https://chiclove-ec.com/vitaminas-para-la-caida-del-cabello): Los nutrientes que más importan, las causas frecuentes y qué puedes hacer.
+- [Vinagre de manzana para bajar de peso: qué esperar y cómo usarlo](https://chiclove-ec.com/vinagre-de-manzana-para-bajar-de-peso): Cómo encaja en un plan realista, con hábitos que sí hacen la diferencia.
 
 Catálogo completo: https://chiclove-ec.com/tienda.md

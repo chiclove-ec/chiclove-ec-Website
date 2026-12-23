@@ -1,27 +1,34 @@
-# Gomitas de ashwagandha: para qué sirven y qué riesgos tienen
+# Gomitas de ashwagandha: para qué sirven y cómo tomarlas
 
-> La ashwagandha (Withania somnifera) es una planta usada en la medicina ayurvédica. Se toma para el estrés y el sueño, pero no es para cualquiera.
+> La ashwagandha (Withania somnifera) se usa desde hace siglos en la medicina ayurvédica. Hoy cuenta con varios ensayos clínicos sobre el estrés y el descanso.
 
-## Qué dice la evidencia
+## Estrés: lo que han visto los estudios
 
-El [NCCIH](https://www.nccih.nih.gov/health/ashwagandha) indica que algunas preparaciones podrían ayudar con el insomnio y el estrés, y que su efecto sobre la ansiedad no está claro. [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/953.html) la considera posiblemente eficaz también para la ansiedad.
+Una [revisión de 9 ensayos con 558 personas](https://pubmed.ncbi.nlm.nih.gov/39348746/) encontró mejores puntajes de estrés y ansiedad con ashwagandha que con placebo. El [NCCIH](https://www.nccih.nih.gov/health/ashwagandha) indica que algunas preparaciones pueden ayudar con el estrés y el insomnio, y [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/953.html) la considera posiblemente eficaz para ambos.
 
-¿La buscas por el cortisol? En [cortisol y estrés](https://chiclove-ec.com/cortisol-y-estres) explicamos qué midieron los ensayos y qué no demuestran.
+Los ensayos usaron extractos concretos, así que la respuesta puede variar de una persona a otra. Si te interesa el cortisol, lo contamos en [cortisol y estrés](https://chiclove-ec.com/cortisol-y-estres).
 
-## Efectos secundarios y cuánto tiempo tomarla
+## También se estudia para el descanso
 
-Puede ser segura hasta por 3 meses; no se sabe qué ocurre con un uso más largo. Puede dar somnolencia, malestar de estómago, diarrea o vómito, y se han descrito casos raros de daño al hígado.
+Otra [revisión de 5 ensayos con 400 personas](https://pubmed.ncbi.nlm.nih.gov/34559859/) vio un efecto pequeño pero significativo sobre el sueño, más claro en quienes tenían insomnio y con 8 semanas o más de uso.
 
-## Quién no debe tomarla
+## Melisa y ginseng, sus compañeros
 
-- Embarazo y lactancia.
-- Enfermedad de la tiroides o autoinmune, o antes de una cirugía.
-- Cáncer de próstata sensible a hormonas.
-- Consulta si tomas hormona tiroidea, sedantes, anticonvulsivos, inmunosupresores o medicación para la diabetes o la presión.
+La melisa, o toronjil, es una planta tradicional para la calma. Una [revisión de ensayos clínicos](https://pubmed.ncbi.nlm.nih.gov/34449930/) encontró mejores puntajes de ansiedad que con placebo, con pocos estudios y distintos entre sí. El ginseng se usa tradicionalmente como tónico.
 
-## Cuándo pedir ayuda
+## Cómo tomarla
 
-La ansiedad intensa o que dura semanas necesita un profesional de la salud mental. Un suplemento no la reemplaza.
+Sigue la dosis de la etiqueta y úsala en las temporadas de más exigencia: se ha estudiado hasta por 3 meses. Si notas sueño, no conduzcas.
+
+## Antes de tomarla
+
+- No es para el embarazo ni la lactancia, ni si tienes una enfermedad del hígado, autoinmune o de la tiroides, o cáncer de próstata sensible a hormonas, salvo que tu médico lo indique.
+- Consulta antes si te van a operar o si tomas hormona tiroidea, sedantes, anticonvulsivos, inmunosupresores o medicación para la diabetes o la presión.
+- Puede causar malestar de estómago o diarrea. En casos raros se ha descrito daño al hígado: si notas la piel amarilla u orina oscura, suspéndela y ve al médico.
+
+## Serenidad para días intensos
+
+[Anti-Stress Gummies](https://chiclove-ec.com/anti-stress) reúne ashwagandha, melisa y ginseng en una gomita vegana con sabor a naranja. Si la ansiedad es fuerte o dura semanas, busca además a un profesional de la salud mental.
 
 ## En nuestra tienda
 
@@ -31,21 +38,26 @@ Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra po
 
 ## Preguntas frecuentes
 
+**¿Para qué sirve la ashwagandha?**  
+Se usa sobre todo en periodos de estrés y para acompañar el descanso, que son los dos usos con más estudios.
+
 **¿La ashwagandha quita la ansiedad?**  
-No está claro. No la uses en lugar de un tratamiento.
+No es un tratamiento. Algunos estudios vieron mejores puntajes de ansiedad que con placebo, pero no reemplaza la ayuda profesional.
 
 **¿Puedo tomarla de noche?**  
-Puede dar somnolencia. Sigue la etiqueta y no conduzcas si notas sueño.
+Sí, siguiendo la etiqueta. A algunas personas les da sueño, así que no conduzcas después.
 
 **¿Sirve si tengo problemas de tiroides?**  
-No se recomienda sin indicación médica.
+No sin indicación de tu médico: puede influir en las hormonas tiroideas.
 
 ## Fuentes
 
+- [Arumugam y colaboradores, Explore 2024](https://pubmed.ncbi.nlm.nih.gov/39348746/)
+- [Cheah y colaboradores, PLoS One 2021](https://pubmed.ncbi.nlm.nih.gov/34559859/)
+- [Ghazizadeh y colaboradores, Phytother Res 2021: melisa](https://pubmed.ncbi.nlm.nih.gov/34449930/)
 - [NCCIH: ashwagandha](https://www.nccih.nih.gov/health/ashwagandha)
 - [MedlinePlus: ashwagandha](https://medlineplus.gov/spanish/druginfo/natural/953.html)
-- [NCCIH: uso adecuado de los suplementos dietéticos](https://www.nccih.nih.gov/health/espanol/uso-adecuado-de-los-suplementos-dieteticos)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 22 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 23 de diciembre de 2026.

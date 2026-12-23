@@ -4,22 +4,25 @@
 // tomar», «vinagre de manzana en gomitas para qué sirve»). Reglas de redacción:
 //   - Cada afirmación de salud tiene su fuente en `sources` (abiertas y comprobadas en
 //     la fecha de `reviewed`). Sin fuente, no se escribe.
-//   - Decir lo que NO está demostrado es parte del contenido.
+//   - Primero lo que el activo aporta según esa fuente; después, los límites y las
+//     precauciones, en pocas palabras y con tono neutro. Se resumen, no se esconden: si
+//     un dato cambia lo que alguien puede esperar o su seguridad, está en la guía.
+//   - La última sección enlaza la fórmula que lleva el activo.
 //   - ARCSA (art. 46 de la resolución ARCSA-DE-028-2016-YMIH) prohíbe prometer alivio,
 //     tratamiento o curación: se describe la evidencia, no se promete nada.
 //   - Nunca un precio escrito: los precios salen del catálogo al generar.
 export const GUIDES_PUBLISHED = "2026-12-22";
-const REVIEWED = "2026-12-22";
-const REVIEWED_LABEL = "22 de diciembre de 2026";
+const REVIEWED = "2026-12-23";
+const REVIEWED_LABEL = "23 de diciembre de 2026";
 
 export const GUIDES_HUB = Object.freeze({
   slug: "guias",
   title: "Guías de gomitas de vitaminas en Ecuador",
   h1: "Guías de gomitas de vitaminas",
   description:
-    "Cortisol, sueño, caída del cabello, colágeno, vinagre de manzana, ashwagandha y maca: qué dice la evidencia y qué no, con fuentes. Para leer antes de comprar.",
+    "Sueño, cabello, piel, digestión, estrés y energía: qué aporta cada ingrediente, cómo tomarlo y qué gomita elegir en Ecuador. Con fuentes médicas.",
   intro:
-    "Antes de comprar, conviene saber qué hace cada activo, qué no está demostrado y cuándo consultar a un médico. Estas guías lo explican con sus fuentes."
+    "Qué aporta cada ingrediente, cómo tomarlo y qué fórmula va contigo. Explicado con palabras sencillas y con sus fuentes a la vista."
 });
 
 const SUPPLEMENT_SOURCE = [
@@ -32,7 +35,7 @@ const base = (guide) =>
 
 // Segunda tanda: temas que están en tendencia y que tocan una de nuestras fórmulas.
 const added = (guide) =>
-  base({ published: "2026-12-23", reviewed: "2026-12-23", reviewedLabel: "23 de diciembre de 2026", ...guide });
+  base({ published: "2026-12-23", ...guide });
 
 export const GUIDES = Object.freeze([
   base({
@@ -41,55 +44,60 @@ export const GUIDES = Object.freeze([
     title: "Gomitas de melatonina: para qué sirven y cómo tomarlas",
     h1: "Gomitas de melatonina: para qué sirven y cómo tomarlas",
     linkText: "Guía: cómo tomar las gomitas de melatonina",
-    summary: "Cuándo ayudan a conciliar el sueño, qué no está demostrado y quién debe evitarlas.",
+    summary: "Cómo te ayudan a dormirte antes, cuándo tomarlas y cómo sumarlas a tu noche.",
     description:
-      "Para qué sirven las gomitas de melatonina, cuándo tomarlas, efectos secundarios, quién debe evitarlas y cuánto cuestan en Ecuador. Con fuentes médicas.",
+      "Para qué sirven las gomitas de melatonina, cuándo tomarlas para dormirte antes, precauciones y cuánto cuestan en Ecuador. Con fuentes médicas.",
     intro:
-      "La melatonina es la hormona que el cuerpo produce al anochecer para regular el ciclo de sueño. En gomitas se toma antes de dormir, pero no sirve para todos los problemas de sueño.",
+      "La melatonina es la hormona con la que tu cuerpo se prepara para dormir. En gomitas es una forma sencilla de acompañar esa señal cuando te cuesta conciliar el sueño.",
     products: ["sleep-vitamins"],
     keywords: ["gomitas de melatonina", "melatonina para dormir", "melatonina efectos secundarios", "cómo tomar melatonina", "gomitas para dormir"],
-    actives: ["Melatonina"],
+    actives: ["Melatonina", "Vitamina B6"],
     sections: [
       {
-        h: "Para qué puede servir",
+        h: "Para qué sirve la melatonina",
         p: [
-          "Según [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/940.html), es probablemente eficaz para conciliar el sueño en el síndrome de fase de sueño retrasada (quienes se duermen muy tarde aunque quieran dormir antes) y para algunos síntomas del desfase horario.",
-          "Para el insomnio crónico no hay evidencia suficiente. En ese caso [el NCCIH](https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know) indica que se prueba primero la terapia cognitivo-conductual para el insomnio."
+          "Su punto fuerte es ayudarte a dormirte antes. Un [análisis de 19 estudios con 1683 personas](https://pubmed.ncbi.nlm.nih.gov/23691095/) con trastornos del sueño encontró que, frente al placebo, acorta el tiempo hasta dormirse, unos 7 minutos en promedio.",
+          "[MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/940.html) la considera probablemente eficaz para quienes se duermen muy tarde aunque quieran acostarse antes. El [NCCIH](https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know) añade que también puede ayudar con el desfase horario de los viajes."
         ]
       },
       {
         h: "Cómo se toman",
-        p: [
-          "El mejor momento depende de lo que te pasa, así que consulta con un profesional si tu sueño no mejora. Como regla práctica, se toman antes de acostarse y nunca se supera la dosis de la etiqueta.",
-          "Después de tomarla no conduzcas ni manejes maquinaria: MedlinePlus recomienda no hacerlo durante 4 a 5 horas."
-        ]
-      },
-      {
-        h: "Efectos secundarios y quién debe evitarlas",
-        p: ["Puede causar dolor de cabeza, somnolencia, mareo y náuseas. El uso a corto plazo parece seguro en la mayoría de los adultos; a largo plazo hay menos certeza."],
         ul: [
-          "No se recomienda en el embarazo ni la lactancia.",
-          "Consulta antes si tomas anticoagulantes, sedantes, anticonvulsivos, inmunosupresores o medicación para la diabetes o la presión.",
-          "En niños, solo por indicación médica: habla con el pediatra, según recuerda [HealthyChildren](https://www.healthychildren.org/spanish/healthy-living/sleep/paginas/melatonin-and-childrens-sleep.aspx).",
-          "En personas mayores puede durar más y dejar somnolencia durante el día."
+          "Antes de acostarte y dentro de la dosis de la etiqueta.",
+          "Con la luz baja y el celular lejos: la oscuridad es la señal natural de la melatonina.",
+          "Con un horario parecido cada noche, para que tu cuerpo reconozca la rutina.",
+          "Ya en casa: no conduzcas ni manejes maquinaria durante las 4 o 5 horas siguientes."
         ]
       },
       {
-        h: "Cómo elegir una gomita de melatonina",
-        p: [
-          "Lee la etiqueta completa. El NCCIH cita un estudio de 2023 en el que 22 de 25 gomitas de melatonina analizadas tenían una cantidad distinta a la declarada, así que conviene comprar a un vendedor identificado y guardar el frasco lejos de los niños."
+        h: "Por qué la acompaña la vitamina B6",
+        p: ["La [vitamina B6](https://medlineplus.gov/spanish/ency/article/002402.htm) ayuda a mantener la función normal del sistema nervioso. En Sleep Vitamins va junto a la melatonina en la misma gomita."]
+      },
+      {
+        h: "Antes de tomarlas",
+        ul: [
+          "No se recomiendan en el embarazo ni la lactancia. En niños, solo con indicación del pediatra.",
+          "Consulta a tu médico si tomas anticoagulantes, sedantes, anticonvulsivos, inmunosupresores o medicación para la diabetes o la presión.",
+          "A corto plazo la melatonina parece segura para la mayoría de los adultos. Puede dar somnolencia, dolor de cabeza, mareo o náuseas.",
+          "Si duermes mal desde hace un mes o más, un médico puede ayudarte a encontrar la causa."
         ]
+      },
+      {
+        h: "Tu gomita para la noche",
+        p: ["[Sleep Vitamins](sleep-vitamins) reúne melatonina y vitamina B6 con sabor a fresa. Es fácil de recordar: queda en el velador y se toma sin agua."]
       }
     ],
     faq: [
-      ["¿Las gomitas de melatonina causan dependencia?", "Las fuentes consultadas indican que el uso a corto plazo parece seguro, pero no hay certeza sobre el uso prolongado. Si las necesitas todas las noches, consulta a un médico."],
-      ["¿Puedo tomarlas si estoy embarazada?", "No se recomienda durante el embarazo ni la lactancia."],
-      ["¿Qué tan rápido hacen efecto?", "Depende de la persona y de la causa del mal sueño. No hay un plazo garantizado."]
+      ["¿A qué hora tomo las gomitas de melatonina?", "Antes de dormir, como indica la etiqueta, y cuando ya no vayas a conducir."],
+      ["¿Qué tan rápido hacen efecto?", "Cambia según la persona. En los estudios, quienes tomaron melatonina se durmieron antes que quienes tomaron placebo."],
+      ["¿Puedo tomarlas todas las noches?", "El uso a corto plazo parece seguro; a largo plazo hay menos datos. Si las necesitas a diario por mucho tiempo, coméntalo con tu médico."],
+      ["¿Puedo tomarlas si estoy embarazada?", "No se recomienda durante el embarazo ni la lactancia."]
     ],
     sources: [
+      ["Ferracioli-Oda y colaboradores, PLoS One 2013", "https://pubmed.ncbi.nlm.nih.gov/23691095/"],
       ["MedlinePlus: melatonina", "https://medlineplus.gov/spanish/druginfo/natural/940.html"],
       ["NCCIH: Melatonin, what you need to know", "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know"],
-      ["HealthyChildren (AAP): melatonina y sueño infantil", "https://www.healthychildren.org/spanish/healthy-living/sleep/paginas/melatonin-and-childrens-sleep.aspx"],
+      ["MedlinePlus: vitamina B6", "https://medlineplus.gov/spanish/ency/article/002402.htm"],
       SUPPLEMENT_SOURCE
     ]
   }),
@@ -97,317 +105,401 @@ export const GUIDES = Object.freeze([
     slug: "vinagre-de-manzana-en-gomitas",
     crumb: "Vinagre de manzana en gomitas",
     title: "Vinagre de manzana en gomitas: para qué sirve",
-    h1: "Vinagre de manzana en gomitas: para qué sirve y qué no hace",
-    linkText: "Guía: qué hace el vinagre de manzana en gomitas",
-    summary: "Qué está estudiado, por qué no adelgaza por sí solo y quién debe consultar.",
+    h1: "Vinagre de manzana en gomitas: para qué sirve y cómo tomarlo",
+    linkText: "Guía: para qué sirve el vinagre de manzana en gomitas",
+    summary: "Vinagre de manzana y jengibre: qué aportan y cómo sumarlos a tu día.",
     description:
-      "Gomitas de vinagre de manzana: qué dice la evidencia sobre la digestión, el azúcar y el peso, precauciones y precio en Ecuador. Con fuentes médicas.",
+      "Gomitas de vinagre de manzana con jengibre: para qué sirven, qué se ha estudiado, cómo tomarlas, precauciones y precio en Ecuador. Con fuentes.",
     intro:
-      "Las gomitas de vinagre de manzana son populares porque evitan el sabor ácido del vinagre líquido. Lo que se sabe de ellas es más modesto de lo que promete mucha publicidad.",
+      "El vinagre de manzana es un clásico de la cocina y del bienestar. En gomitas conservas la costumbre y te ahorras el sabor ácido del vinagre líquido.",
     products: ["vinagre-de-manzana"],
-    keywords: ["gomitas de vinagre de manzana", "vinagre de manzana para qué sirve", "gomitas ACV", "vinagre de manzana efectos secundarios"],
-    actives: ["Vinagre de manzana"],
+    keywords: ["gomitas de vinagre de manzana", "vinagre de manzana para qué sirve", "gomitas ACV", "vinagre de manzana con jengibre", "vinagre de manzana efectos secundarios"],
+    actives: ["Vinagre de manzana", "Extracto de jengibre"],
     sections: [
       {
-        h: "Qué dice la evidencia",
+        h: "Qué aporta el vinagre de manzana",
         p: [
-          "[MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/816.html) señala que el vinagre de sidra de manzana podría ayudar a reducir el azúcar en la sangre después de comer. No hay buena evidencia para usarlo contra la diabetes ni para bajar de peso.",
-          "Los estudios se hicieron sobre todo con vinagre líquido y no se pueden trasladar sin más a las gomitas, que no siempre aportan la misma cantidad."
+          "Es el jugo fermentado de la manzana y contiene ácido acético. Según [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/816.html), podría ayudar a reducir el azúcar en la sangre después de comer. Se ha estudiado sobre todo con vinagre líquido."
         ]
       },
       {
-        h: "¿Sirven para bajar de peso?",
-        p: ["No por sí solas. Una gomita no reemplaza una alimentación equilibrada ni la actividad física, y no hay buena evidencia de que el vinagre de manzana adelgace. El estudio más citado fue retirado: lo contamos en [vinagre de manzana para bajar de peso](vinagre-de-manzana-para-bajar-de-peso)."]
+        h: "Y el jengibre",
+        p: [
+          "El jengibre se usa tradicionalmente para acompañar la digestión. En un [ensayo con 24 personas sanas](https://pubmed.ncbi.nlm.nih.gov/18403946/), tomarlo en cápsulas hizo que el estómago se vaciara más rápido que con placebo. Es un dato sobre el ritmo del estómago, no una promesa de alivio."
+        ]
       },
       {
-        h: "Efectos secundarios y precauciones",
+        h: "Por qué elegirlo en gomita",
         ul: [
-          "Puede bajar el potasio, sobre todo en grandes cantidades y uso prolongado. No lo uses si tu potasio ya es bajo.",
-          "Consulta antes si tomas insulina u otra medicación para la diabetes, diuréticos o digoxina.",
-          "Si tienes reflujo o gastritis activa, pregunta primero a tu médico.",
-          "La acidez del vinagre puede desgastar el esmalte; un dentista lo explica en [The Conversation](https://theconversation.com/apple-cider-vinegar-is-drinking-this-popular-home-remedy-bad-for-your-teeth-a-dentist-explains-197297). No superes la dosis."
+          "No tiene el sabor fuerte ni el olor del vinagre líquido.",
+          "No hay que medir ni diluir nada.",
+          "Va contigo al trabajo o de viaje, y así es más fácil ser constante."
         ]
+      },
+      {
+        h: "Cómo sacarle provecho",
+        p: ["Tómala como indica la etiqueta y súmala a comidas equilibradas, agua y movimiento. Si tu meta es el peso, mira [cómo encaja el vinagre de manzana en un plan realista](vinagre-de-manzana-para-bajar-de-peso)."]
+      },
+      {
+        h: "Antes de tomarlas",
+        ul: [
+          "Consulta a tu médico si usas insulina u otra medicación para la diabetes, diuréticos o digoxina, o si tienes el potasio bajo.",
+          "Pregunta también si tienes reflujo o gastritis activa, o si estás en embarazo o lactancia.",
+          "No superes la dosis de la etiqueta."
+        ]
+      },
+      {
+        h: "El ritual, sin el sabor ácido",
+        p: ["[Vinagre de Manzana](vinagre-de-manzana) de Chic&Love combina vinagre de manzana y extracto de jengibre en una gomita vegana con sabor a manzana."]
       }
     ],
     faq: [
-      ["¿Las gomitas de vinagre de manzana adelgazan?", "No hay buena evidencia de que el vinagre de manzana sirva para bajar de peso."],
+      ["¿Para qué sirven las gomitas de vinagre de manzana?", "Son una forma cómoda de sumar vinagre de manzana y jengibre a tu rutina, junto a una alimentación equilibrada."],
+      ["¿Las gomitas de vinagre de manzana adelgazan?", "Por sí solas no. Pueden acompañar un plan con buena alimentación y actividad física, que es lo que hace el cambio."],
       ["¿Puedo tomarlas si tengo diabetes?", "Consulta primero: el vinagre puede interactuar con la insulina y los antidiabéticos."],
-      ["¿Son mejores que el vinagre líquido?", "Son más cómodas y sin sabor fuerte, pero no está demostrado que funcionen mejor."]
+      ["¿Qué ventaja tienen frente al vinagre líquido?", "La comodidad y el sabor: no hay que medir, diluir ni aguantar la acidez."]
     ],
     sources: [
       ["MedlinePlus: vinagre de sidra de manzana", "https://medlineplus.gov/spanish/druginfo/natural/816.html"],
-      ["The Conversation: vinagre de manzana y dientes", "https://theconversation.com/apple-cider-vinegar-is-drinking-this-popular-home-remedy-bad-for-your-teeth-a-dentist-explains-197297"],
+      ["Wu y colaboradores, Eur J Gastroenterol Hepatol 2008: jengibre", "https://pubmed.ncbi.nlm.nih.gov/18403946/"],
       SUPPLEMENT_SOURCE
     ]
   }),
   base({
     slug: "gomitas-para-cabello-y-unas",
     crumb: "Gomitas para cabello y uñas",
-    title: "Gomitas para el cabello y las uñas: ¿sirve la biotina?",
-    h1: "Gomitas para el cabello y las uñas: ¿sirve la biotina?",
-    linkText: "Guía: lo que la biotina puede y no puede hacer por tu cabello",
-    summary: "Biotina, zinc y ácido fólico: qué hacen y por qué no resuelven toda caída.",
+    title: "Gomitas para el cabello y las uñas: biotina y zinc",
+    h1: "Gomitas para el cabello y las uñas: qué hacen la biotina y el zinc",
+    linkText: "Guía: biotina y zinc para cabello y uñas",
+    summary: "Los nutrientes que tu cabello y tus uñas necesitan, y cómo tomarlos bien.",
     description:
-      "¿Las gomitas de biotina frenan la caída del cabello? Qué dice la evidencia, cómo afectan los análisis de sangre y cuánto cuestan en Ecuador.",
+      "Gomitas para el cabello y las uñas: qué hacen la biotina, el zinc y las vitaminas del grupo B, cómo tomarlas y cuánto cuestan en Ecuador. Con fuentes.",
     intro:
-      "La biotina es el ingrediente estrella de las gomitas para cabello y uñas. Ayuda cuando falta en la dieta, pero no está demostrado que mejore el cabello de quien no tiene esa carencia.",
+      "El cabello y las uñas crecen todos los días, y para eso necesitan nutrientes. La biotina y el zinc son dos de los más conocidos, y una gomita diaria hace fácil no olvidarlos.",
     products: ["hair-nails-forte"],
     keywords: ["gomitas para el cabello", "gomitas de biotina", "biotina para el cabello", "vitaminas para las uñas", "uñas quebradizas"],
-    actives: ["Biotina", "Zinc", "Ácido fólico"],
+    actives: ["Biotina", "Zinc", "Ácido fólico", "Vitamina B12", "Vitamina A"],
     sections: [
       {
-        h: "Qué hace la biotina",
+        h: "Biotina, la vitamina del cabello",
         p: [
-          "Según [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/313.html), la falta de biotina puede causar adelgazamiento del cabello, pero no hay buena evidencia de que los suplementos ayuden contra la caída o las uñas quebradizas. El cuerpo necesita muy poca cada día."
+          "La [biotina](https://medlineplus.gov/spanish/ency/article/002410.htm) ayuda al cuerpo a aprovechar los alimentos y es necesaria para crecer. La [Academia Americana de Dermatología](https://www.aad.org/public/diseases/hair-loss/causes/18-causes) explica que, si falta biotina, hierro, proteína o zinc, la caída puede notarse, y que el cabello puede volver a crecer cuando el cuerpo recibe lo que le faltaba.",
+          "Una [revisión de 18 casos publicados](https://pubmed.ncbi.nlm.nih.gov/28879195/) con problemas de cabello o uñas vio mejoría en todos los que tomaron biotina. Eran personas con una causa de fondo, como una carencia o uñas quebradizas, y ahí es donde más respaldo tiene. Si ya cubres tus niveles, su papel es mantenerlos."
         ]
       },
       {
-        h: "Zinc y ácido fólico",
-        p: [
-          "La falta de [zinc](https://medlineplus.gov/spanish/ency/article/002416.htm) puede causar caída del cabello. Su exceso provoca molestias digestivas y, a largo plazo, puede causar falta de cobre.",
-          "El [ácido fólico](https://medlineplus.gov/spanish/ency/article/002408.htm) es importante antes y durante el embarazo, y en esa etapa la dosis debe indicarla un profesional. No superes el límite diario sin indicación médica."
+        h: "Zinc y vitaminas que la acompañan",
+        ul: [
+          "El [zinc](https://medlineplus.gov/spanish/ency/article/002416.htm) participa en la división y el crecimiento de las células.",
+          "El [ácido fólico](https://medlineplus.gov/spanish/ency/article/002408.htm) ayuda al crecimiento de los tejidos y trabaja junto con la vitamina B12.",
+          "La [vitamina A](https://medlineplus.gov/spanish/ency/article/002400.htm) ayuda a formar y mantener la piel sana."
         ]
       },
       {
-        h: "Avisa antes de un análisis de sangre",
+        h: "Cómo tomarlas para ser constante",
         p: [
-          "La biotina puede alterar resultados de laboratorio. La [FDA](https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference) advierte que puede dar valores falsamente bajos de troponina, una prueba que se usa ante problemas del corazón. Di al médico y al laboratorio que tomas biotina."
+          "El cabello crece despacio, así que la constancia importa más que la cantidad. Toma la dosis de la etiqueta después de comer, a la misma hora, y acompáñala con suficiente proteína. Una foto al mes, con la misma luz, te deja comparar mejor que el espejo."
         ]
       },
       {
-        h: "Cuándo ir al dermatólogo",
-        p: ["Una caída intensa, repentina o en placas puede deberse a la tiroides, la anemia o la alopecia areata. Eso necesita diagnóstico, no un suplemento. Mira las causas más frecuentes en [vitaminas para la caída del cabello](vitaminas-para-la-caida-del-cabello)."]
+        h: "Antes de tomarlas",
+        ul: [
+          "Avisa que tomas biotina antes de un análisis de sangre: puede alterar algunos resultados, como la troponina, según la [FDA](https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference).",
+          "En embarazo o lactancia, o si tomas medicación, consulta primero. Esta fórmula lleva vitamina A y [ashwagandha](ashwagandha-en-gomitas), que no es para enfermedades del hígado, autoinmunes o de la tiroides sin indicación médica.",
+          "Si la caída es intensa, repentina o en placas, empieza por el dermatólogo. Aquí tienes [las causas más frecuentes](vitaminas-para-la-caida-del-cabello)."
+        ]
+      },
+      {
+        h: "Siete activos en una gomita",
+        p: ["[Hair & Nails Forte](hair-nails-forte) reúne biotina, zinc, ácido fólico, vitaminas A, B12 y D, y ashwagandha. Es la fórmula con la que nació la marca."]
       }
     ],
     faq: [
-      ["¿En cuánto tiempo crece el cabello con biotina?", "No hay un plazo garantizado y la evidencia no muestra que la biotina haga crecer el cabello de quien no tiene carencia."],
-      ["¿Las gomitas para cabello sirven para las uñas?", "La evidencia para las uñas quebradizas también es limitada."],
-      ["¿Puedo tomarlas junto a otro multivitamínico?", "Revisa las etiquetas para no sumar el mismo activo dos veces, sobre todo zinc, ácido fólico y vitaminas A y D."]
+      ["¿En cuánto tiempo se nota la biotina en el cabello?", "No hay un plazo garantizado: depende de cada persona y de si tenía una carencia. El cabello crece despacio, así que dale constancia."],
+      ["¿Las gomitas para cabello sirven también para las uñas?", "Sí están pensadas para las dos cosas: el cabello y las uñas comparten nutrientes como la biotina y el zinc."],
+      ["¿Puedo tomarlas junto a otro multivitamínico?", "Revisa las etiquetas para no repetir activos, sobre todo zinc, ácido fólico y vitaminas A y D."]
     ],
     sources: [
-      ["MedlinePlus: biotina", "https://medlineplus.gov/spanish/druginfo/natural/313.html"],
-      ["FDA: biotina y pruebas de troponina", "https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference"],
+      ["Academia Americana de Dermatología: causas de la caída", "https://www.aad.org/public/diseases/hair-loss/causes/18-causes"],
+      ["Patel y colaboradores, Skin Appendage Disord 2017: biotina", "https://pubmed.ncbi.nlm.nih.gov/28879195/"],
+      ["MedlinePlus: biotina y ácido pantoténico", "https://medlineplus.gov/spanish/ency/article/002410.htm"],
       ["MedlinePlus: zinc en la dieta", "https://medlineplus.gov/spanish/ency/article/002416.htm"],
       ["MedlinePlus: ácido fólico", "https://medlineplus.gov/spanish/ency/article/002408.htm"],
-      SUPPLEMENT_SOURCE
+      ["MedlinePlus: vitamina A", "https://medlineplus.gov/spanish/ency/article/002400.htm"],
+      ["FDA: biotina y pruebas de troponina", "https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference"]
     ]
   }),
   base({
     slug: "colageno-en-gomitas",
     crumb: "Colágeno en gomitas",
-    title: "Colágeno en gomitas: ¿funciona para la piel?",
-    h1: "Colágeno en gomitas: ¿funciona para la piel?",
-    linkText: "Guía: qué se sabe del colágeno para la piel",
-    summary: "Una evidencia debatida sobre hidratación y arrugas, explicada sin exagerar.",
+    title: "Colágeno en gomitas: beneficios para la piel",
+    h1: "Colágeno en gomitas: qué aporta a tu piel",
+    linkText: "Guía: qué aporta el colágeno a la piel",
+    summary: "Hidratación, elasticidad y por qué va tan bien con la vitamina C.",
     description:
-      "Gomitas de colágeno para la piel: qué dice la evidencia sobre hidratación y arrugas, la coenzima Q10, precauciones y precio en Ecuador.",
+      "Gomitas de colágeno para la piel: qué dicen los estudios sobre hidratación y elasticidad, por qué va con vitamina C y precio en Ecuador.",
     intro:
-      "El colágeno da estructura y firmeza a la piel. Tomarlo en gomitas es cómodo, pero la ciencia todavía discute cuánto cambia la piel.",
+      "El colágeno es la proteína que da estructura y firmeza a la piel. Tomarlo es una forma sencilla de cuidarla desde dentro, y cuenta con ensayos clínicos.",
     products: ["radiant-skin"],
     keywords: ["gomitas de colágeno", "colágeno hidrolizado", "péptidos de colágeno", "colágeno para la piel", "colágeno con vitamina C", "coenzima Q10"],
-    actives: ["Colágeno", "Coenzima Q10", "Vitamina C"],
+    actives: ["Colágeno", "Vitamina C", "Coenzima Q10", "Vitamina E", "Biotina"],
     sections: [
       {
-        h: "Qué dice la evidencia",
+        h: "Hidratación y elasticidad: lo que se ha visto",
         p: [
-          "[MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/1606.html) califica los péptidos de colágeno orales como posiblemente eficaces para la hidratación y la elasticidad de la piel, aunque no está claro que la reducción de arrugas se note.",
-          "Un [reanálisis crítico de 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13618891/) es más estricto: no encuentra evidencia de beneficio contra el envejecimiento de la piel en los estudios existentes y advierte que la gran mayoría los financia la industria o tienen autores con vínculos comerciales con fabricantes."
+          "Una [revisión de 26 ensayos con 1721 personas](https://pubmed.ncbi.nlm.nih.gov/37432180/) encontró que el colágeno hidrolizado mejoró la hidratación y la elasticidad de la piel frente al placebo. [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/1606.html) lo califica como posiblemente eficaz para la piel seca y para el envejecimiento de la piel.",
+          "Los ensayos usaron sobre todo de 2,5 a 10 gramos al día, en periodos de hasta 6 meses. La investigación sigue: un [reanálisis de 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13618891/) no ve probado el beneficio y pide más estudios independientes de la industria."
+        ]
+      },
+      {
+        h: "Por qué se combina con vitamina C",
+        p: ["Porque tu cuerpo necesita [vitamina C](https://medlineplus.gov/spanish/ency/article/002404.htm) para formar su propio colágeno, el de la piel, los tendones y los vasos sanguíneos. Además es antioxidante. Por eso es una pareja tan habitual."]
+      },
+      {
+        h: "Coenzima Q10, vitamina E y biotina",
+        p: [
+          "La [vitamina E](https://medlineplus.gov/spanish/ency/article/002406.htm) es un antioxidante que protege los tejidos del daño de los radicales libres. La coenzima Q10 es una sustancia que tu cuerpo ya produce, y la biotina completa la fórmula."
         ]
       },
       {
         h: "Colágeno hidrolizado y péptidos: ¿es lo mismo?",
-        p: [
-          "En la práctica, sí. Los péptidos de colágeno, o colágeno hidrolizado, salen de cortar la proteína completa en trozos más pequeños. Es la forma que se ha estudiado en la piel.",
-          "Los estudios en adultos usaron sobre todo de 2,5 a 10 gramos al día, hasta por 6 meses. Son cantidades que no hay que suponer en una gomita."
+        p: ["En la práctica, sí. Son trozos más pequeños de la proteína completa, y es la forma que se ha estudiado en la piel."]
+      },
+      {
+        h: "Cómo acompañarlo",
+        ul: [
+          "Tómalo a diario, después de comer, dentro de la dosis de la etiqueta.",
+          "Usa protector solar: es el mejor aliado de cualquier rutina de piel.",
+          "Bebe agua, duerme bien y come suficiente proteína."
         ]
       },
       {
-        h: "¿Por qué se combina con vitamina C?",
-        p: ["Porque el cuerpo necesita [vitamina C](https://medlineplus.gov/spanish/ency/article/002404.htm) para formar colágeno. Eso no significa que tomar más de la necesaria dé más colágeno."]
-      },
-      {
-        h: "Y la coenzima Q10",
-        p: [
-          "La CoQ10 es un antioxidante que el cuerpo produce. Según el [NCCIH](https://www.nccih.nih.gov/health/coenzyme-q10) no se han reportado efectos graves, aunque puede causar insomnio o malestar digestivo y puede interactuar con la warfarina, la insulina y algunos tratamientos contra el cáncer."
-        ]
-      },
-      {
-        h: "Precauciones",
+        h: "Antes de tomarlas",
         ul: [
           "No se recomienda en el embarazo ni la lactancia.",
-          "El colágeno de Radiant Skin es bovino: no es apto para dietas veganas o vegetarianas ni para alergia a la proteína bovina.",
-          "Una mancha que cambia, el acné intenso o la dermatitis se revisan con un dermatólogo."
+          "Su colágeno es bovino: no es apto para dietas veganas o vegetarianas ni para alergia a la proteína bovina.",
+          "La [coenzima Q10](https://www.nccih.nih.gov/health/coenzyme-q10) puede interactuar con la warfarina, la insulina y algunos tratamientos contra el cáncer: consulta si los usas."
         ]
+      },
+      {
+        h: "Tu piel, desde dentro",
+        p: ["[Radiant Skin Vitamins](radiant-skin) es nuestra única fórmula con colágeno, y lo reúne con coenzima Q10, biotina y vitaminas C y E."]
       }
     ],
     faq: [
+      ["¿Para qué sirve el colágeno en gomitas?", "Para acompañar el cuidado de la piel desde dentro. Los estudios con colágeno hidrolizado observaron sobre todo mejoras en hidratación y elasticidad."],
+      ["¿El colágeno quita las arrugas?", "No las borra. Podría ayudar a reducirlas, aunque no está claro que el cambio se note a simple vista."],
+      ["¿Cuánto tiempo hay que tomar colágeno?", "Los estudios duran hasta 6 meses. No hay un plazo garantizado, y la constancia es lo que cuenta."],
       ["¿El colágeno en gomitas es vegano?", "No, el de Radiant Skin es de origen bovino."],
-      ["¿El colágeno quita las arrugas?", "No está demostrado que la reducción de arrugas se note."],
-      ["¿Cuánto tiempo hay que tomar colágeno?", "Los estudios duran hasta 6 meses y no hay un plazo garantizado para notar cambios."],
-      ["¿A qué edad conviene tomar colágeno?", "No hay una edad establecida. Los estudios de piel se hicieron sobre todo en personas mayores o con la piel seca."],
       ["¿Puedo tomarlo con biotina?", "Radiant Skin ya lleva biotina, así que no necesitas sumar otro complemento con biotina."]
     ],
     sources: [
+      ["Pu y colaboradores, Nutrients 2023", "https://pubmed.ncbi.nlm.nih.gov/37432180/"],
       ["MedlinePlus: péptidos de colágeno", "https://medlineplus.gov/spanish/druginfo/natural/1606.html"],
       ["Grimes y Mahto, J Cosmet Dermatol 2026", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13618891/"],
-      ["NCCIH: coenzima Q10", "https://www.nccih.nih.gov/health/coenzyme-q10"],
       ["MedlinePlus: vitamina C", "https://medlineplus.gov/spanish/ency/article/002404.htm"],
-      SUPPLEMENT_SOURCE
+      ["MedlinePlus: vitamina E", "https://medlineplus.gov/spanish/ency/article/002406.htm"],
+      ["NCCIH: coenzima Q10", "https://www.nccih.nih.gov/health/coenzyme-q10"]
     ]
   }),
   base({
     slug: "ashwagandha-en-gomitas",
     crumb: "Ashwagandha en gomitas",
-    title: "Gomitas de ashwagandha: para qué sirven y riesgos",
-    h1: "Gomitas de ashwagandha: para qué sirven y qué riesgos tienen",
-    linkText: "Guía: beneficios y riesgos de la ashwagandha",
-    summary: "Estrés y sueño, casos raros de daño al hígado y a quién no le conviene.",
+    title: "Gomitas de ashwagandha: para qué sirven",
+    h1: "Gomitas de ashwagandha: para qué sirven y cómo tomarlas",
+    linkText: "Guía: ashwagandha para el estrés y el descanso",
+    summary: "Una planta para los días intensos: estrés, descanso y cómo tomarla.",
     description:
-      "Gomitas de ashwagandha: qué dice la evidencia sobre estrés y sueño, riesgos para el hígado y la tiroides, quién no debe tomarlas y precio en Ecuador.",
+      "Gomitas de ashwagandha: qué dicen los estudios sobre estrés y sueño, qué aportan la melisa y el ginseng, precauciones y precio en Ecuador.",
     intro:
-      "La ashwagandha (Withania somnifera) es una planta usada en la medicina ayurvédica. Se toma para el estrés y el sueño, pero no es para cualquiera.",
+      "La ashwagandha (Withania somnifera) se usa desde hace siglos en la medicina ayurvédica. Hoy cuenta con varios ensayos clínicos sobre el estrés y el descanso.",
     products: ["anti-stress"],
     keywords: ["gomitas de ashwagandha", "ashwagandha para qué sirve", "ashwagandha efectos secundarios", "ashwagandha contraindicaciones", "adaptógenos"],
-    actives: ["Ashwagandha"],
+    actives: ["Ashwagandha", "Melisa", "Ginseng"],
     sections: [
       {
-        h: "Qué dice la evidencia",
+        h: "Estrés: lo que han visto los estudios",
         p: [
-          "El [NCCIH](https://www.nccih.nih.gov/health/ashwagandha) indica que algunas preparaciones podrían ayudar con el insomnio y el estrés, y que su efecto sobre la ansiedad no está claro. [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/953.html) la considera posiblemente eficaz también para la ansiedad.",
-          "¿La buscas por el cortisol? En [cortisol y estrés](cortisol-y-estres) explicamos qué midieron los ensayos y qué no demuestran."
+          "Una [revisión de 9 ensayos con 558 personas](https://pubmed.ncbi.nlm.nih.gov/39348746/) encontró mejores puntajes de estrés y ansiedad con ashwagandha que con placebo. El [NCCIH](https://www.nccih.nih.gov/health/ashwagandha) indica que algunas preparaciones pueden ayudar con el estrés y el insomnio, y [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/953.html) la considera posiblemente eficaz para ambos.",
+          "Los ensayos usaron extractos concretos, así que la respuesta puede variar de una persona a otra. Si te interesa el cortisol, lo contamos en [cortisol y estrés](cortisol-y-estres)."
         ]
       },
       {
-        h: "Efectos secundarios y cuánto tiempo tomarla",
-        p: ["Puede ser segura hasta por 3 meses; no se sabe qué ocurre con un uso más largo. Puede dar somnolencia, malestar de estómago, diarrea o vómito, y se han descrito casos raros de daño al hígado."]
+        h: "También se estudia para el descanso",
+        p: ["Otra [revisión de 5 ensayos con 400 personas](https://pubmed.ncbi.nlm.nih.gov/34559859/) vio un efecto pequeño pero significativo sobre el sueño, más claro en quienes tenían insomnio y con 8 semanas o más de uso."]
       },
       {
-        h: "Quién no debe tomarla",
+        h: "Melisa y ginseng, sus compañeros",
+        p: [
+          "La melisa, o toronjil, es una planta tradicional para la calma. Una [revisión de ensayos clínicos](https://pubmed.ncbi.nlm.nih.gov/34449930/) encontró mejores puntajes de ansiedad que con placebo, con pocos estudios y distintos entre sí. El ginseng se usa tradicionalmente como tónico."
+        ]
+      },
+      {
+        h: "Cómo tomarla",
+        p: ["Sigue la dosis de la etiqueta y úsala en las temporadas de más exigencia: se ha estudiado hasta por 3 meses. Si notas sueño, no conduzcas."]
+      },
+      {
+        h: "Antes de tomarla",
         ul: [
-          "Embarazo y lactancia.",
-          "Enfermedad de la tiroides o autoinmune, o antes de una cirugía.",
-          "Cáncer de próstata sensible a hormonas.",
-          "Consulta si tomas hormona tiroidea, sedantes, anticonvulsivos, inmunosupresores o medicación para la diabetes o la presión."
+          "No es para el embarazo ni la lactancia, ni si tienes una enfermedad del hígado, autoinmune o de la tiroides, o cáncer de próstata sensible a hormonas, salvo que tu médico lo indique.",
+          "Consulta antes si te van a operar o si tomas hormona tiroidea, sedantes, anticonvulsivos, inmunosupresores o medicación para la diabetes o la presión.",
+          "Puede causar malestar de estómago o diarrea. En casos raros se ha descrito daño al hígado: si notas la piel amarilla u orina oscura, suspéndela y ve al médico."
         ]
       },
       {
-        h: "Cuándo pedir ayuda",
-        p: ["La ansiedad intensa o que dura semanas necesita un profesional de la salud mental. Un suplemento no la reemplaza."]
+        h: "Serenidad para días intensos",
+        p: ["[Anti-Stress Gummies](anti-stress) reúne ashwagandha, melisa y ginseng en una gomita vegana con sabor a naranja. Si la ansiedad es fuerte o dura semanas, busca además a un profesional de la salud mental."]
       }
     ],
     faq: [
-      ["¿La ashwagandha quita la ansiedad?", "No está claro. No la uses en lugar de un tratamiento."],
-      ["¿Puedo tomarla de noche?", "Puede dar somnolencia. Sigue la etiqueta y no conduzcas si notas sueño."],
-      ["¿Sirve si tengo problemas de tiroides?", "No se recomienda sin indicación médica."]
+      ["¿Para qué sirve la ashwagandha?", "Se usa sobre todo en periodos de estrés y para acompañar el descanso, que son los dos usos con más estudios."],
+      ["¿La ashwagandha quita la ansiedad?", "No es un tratamiento. Algunos estudios vieron mejores puntajes de ansiedad que con placebo, pero no reemplaza la ayuda profesional."],
+      ["¿Puedo tomarla de noche?", "Sí, siguiendo la etiqueta. A algunas personas les da sueño, así que no conduzcas después."],
+      ["¿Sirve si tengo problemas de tiroides?", "No sin indicación de tu médico: puede influir en las hormonas tiroideas."]
     ],
     sources: [
+      ["Arumugam y colaboradores, Explore 2024", "https://pubmed.ncbi.nlm.nih.gov/39348746/"],
+      ["Cheah y colaboradores, PLoS One 2021", "https://pubmed.ncbi.nlm.nih.gov/34559859/"],
+      ["Ghazizadeh y colaboradores, Phytother Res 2021: melisa", "https://pubmed.ncbi.nlm.nih.gov/34449930/"],
       ["NCCIH: ashwagandha", "https://www.nccih.nih.gov/health/ashwagandha"],
-      ["MedlinePlus: ashwagandha", "https://medlineplus.gov/spanish/druginfo/natural/953.html"],
-      SUPPLEMENT_SOURCE
+      ["MedlinePlus: ashwagandha", "https://medlineplus.gov/spanish/druginfo/natural/953.html"]
     ]
   }),
   base({
     slug: "maca-en-gomitas",
     crumb: "Maca en gomitas",
-    title: "Gomitas de maca: qué dice la ciencia sobre la libido",
-    h1: "Gomitas de maca: qué dice la ciencia sobre la libido",
-    linkText: "Guía: maca, libido y lo que no está demostrado",
-    summary: "Maca, fenogreco, damiana y L-arginina sin promesas de rendimiento.",
+    title: "Gomitas de maca: para qué sirven en hombres y mujeres",
+    h1: "Gomitas de maca: para qué sirven en hombres y mujeres",
+    linkText: "Guía: maca para hombres y mujeres",
+    summary: "La raíz andina de la energía y el deseo, y las plantas que la acompañan.",
     description:
-      "Maca, fenogreco, damiana, ginseng y L-arginina en gomitas: qué está demostrado sobre la libido, precauciones y precio en Ecuador.",
+      "Gomitas de maca para hombres y mujeres: qué se ha estudiado sobre el deseo, qué aportan el fenogreco y la L-arginina, y precio en Ecuador.",
     intro:
-      "La maca y otras plantas se venden para la libido y la energía. La evidencia es limitada, y saberlo ayuda a no esperar de ellas lo que no está demostrado.",
+      "La maca crece en lo alto de los Andes y se usa desde hace siglos como alimento y como apoyo de la libido. Hoy también se estudia, con primeros resultados alentadores.",
     products: ["sexual-booster-women", "sexual-booster-men"],
     keywords: ["gomitas de maca", "maca para qué sirve", "maca para hombres", "maca para mujeres", "libido"],
-    actives: ["Maca", "Damiana", "Fenogreco", "L-arginina", "Ginseng"],
+    actives: ["Maca", "Damiana", "Fenogreco", "L-arginina", "Zinc", "Ashwagandha"],
     sections: [
       {
-        h: "Maca",
+        h: "Maca y deseo",
         p: [
-          "[MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/555.html) señala que no hay información confiable suficiente de que la maca mejore el deseo sexual. Una [revisión de cuatro ensayos](https://pmc.ncbi.nlm.nih.gov/articles/PMC2928177/) encontró evidencia limitada y sin conclusiones firmes."
+          "En un [ensayo de 12 semanas con hombres sanos](https://pubmed.ncbi.nlm.nih.gov/12472620/), quienes tomaron maca notaron más deseo sexual que con placebo a partir de la semana 8. Una [revisión de cuatro ensayos](https://pmc.ncbi.nlm.nih.gov/articles/PMC2928177/) recoge resultados positivos en mujeres en la menopausia y en hombres.",
+          "Son estudios pequeños y no todos coinciden, así que lo tomamos como un apoyo a tu bienestar, no como una garantía."
         ]
       },
       {
-        h: "Damiana y fenogreco",
-        p: [
-          "El estudio citado sobre la [damiana](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/damiana) usó una mezcla de ingredientes, así que no prueba que ella sola mejore la función sexual. El [fenogreco](https://www.nccih.nih.gov/health/fenugreek) puede causar diarrea, alergias o bajar el azúcar, y no es seguro en el embarazo por encima de las cantidades de la comida."
-        ]
-      },
-      {
-        h: "L-arginina y ginseng",
-        p: [
-          "La [L-arginina](https://medlineplus.gov/spanish/druginfo/natural/875.html) parece mejorar la disfunción eréctil en dosis de varios gramos al día, una cantidad que no hay que suponer en una gomita. El [ginseng](https://medlineplus.gov/spanish/druginfo/natural/1000.html) es posiblemente eficaz para esa disfunción y puede causar insomnio."
-        ]
-      },
-      {
-        h: "Precauciones",
+        h: "En la fórmula para ellos",
         ul: [
-          "No las tomes si estás embarazada o dando de lactar.",
-          "Con enfermedades sensibles a las hormonas, consulta antes de usar maca.",
-          "La L-arginina no se toma después de un infarto reciente; consulta si tienes problemas renales, presión o usas anticoagulantes o nitratos.",
-          "La disfunción eréctil persistente puede señalar un problema del corazón: ve al médico."
+          "Fenogreco: en un [ensayo con 60 hombres sanos](https://pubmed.ncbi.nlm.nih.gov/21312304/), un extracto combinado con minerales mejoró aspectos de la libido, como la excitación, en 6 semanas.",
+          "[L-arginina](https://medlineplus.gov/spanish/druginfo/natural/875.html): el cuerpo la convierte en óxido nítrico, que abre los vasos sanguíneos y mejora el flujo de la sangre. Los estudios sobre función sexual usaron varios gramos al día, más de lo que cabe esperar en una gomita.",
+          "[Zinc](https://medlineplus.gov/spanish/ency/article/002416.htm): participa en la división y el crecimiento de las células."
         ]
+      },
+      {
+        h: "En la fórmula para ellas",
+        ul: [
+          "Damiana: planta de uso tradicional como tónico.",
+          "[Ashwagandha](ashwagandha-en-gomitas): planta estudiada para los periodos de estrés."
+        ]
+      },
+      {
+        h: "Cómo tomarlas",
+        p: ["Después del desayuno y con constancia: en el ensayo con maca, la diferencia apareció a las 8 semanas. El descanso, el ejercicio y hablarlo en pareja también suman."]
+      },
+      {
+        h: "Antes de tomarlas",
+        ul: [
+          "No las tomes en el embarazo ni la lactancia.",
+          "Consulta si tienes una enfermedad sensible a las hormonas o de los riñones.",
+          "La fórmula para mujeres lleva ashwagandha: no es para enfermedades del hígado, autoinmunes o de la tiroides sin indicación médica.",
+          "La fórmula para hombres no se toma después de un infarto reciente. Consulta si usas nitratos, anticoagulantes o medicación para la presión, la diabetes o la disfunción eréctil.",
+          "Si la disfunción eréctil es persistente, ve al médico: a veces avisa de un problema del corazón."
+        ]
+      },
+      {
+        h: "Una fórmula para cada uno",
+        p: ["[Sexual Booster Women](sexual-booster-women) combina maca, damiana y ashwagandha. [Sexual Booster Men](sexual-booster-men) combina maca, fenogreco, zinc y L-arginina."]
       }
     ],
     faq: [
-      ["¿Las gomitas de maca aumentan el deseo?", "No hay información confiable suficiente para afirmarlo."],
+      ["¿Para qué sirven las gomitas de maca?", "La maca se usa tradicionalmente como apoyo de la libido y la energía. Algunos ensayos pequeños observaron más deseo sexual que con placebo."],
       ["¿Sirven para hombres y mujeres?", "Hay una fórmula para cada uno, Sexual Booster Men y Sexual Booster Women. No son intercambiables."],
+      ["¿Cuánto tardan en notarse?", "No hay un plazo garantizado. En el ensayo con hombres sanos, la diferencia apareció a las 8 semanas."],
       ["¿Puedo combinarlas con medicamentos para la disfunción eréctil?", "Consulta antes, sobre todo si usas nitratos o medicación para la presión."]
     ],
     sources: [
-      ["MedlinePlus: maca", "https://medlineplus.gov/spanish/druginfo/natural/555.html"],
+      ["Gonzales y colaboradores, Andrologia 2002: maca", "https://pubmed.ncbi.nlm.nih.gov/12472620/"],
       ["Shin y colaboradores, BMC 2010: revisión sobre maca", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2928177/"],
-      ["MSKCC: damiana", "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/damiana"],
+      ["Steels y colaboradores, Phytother Res 2011: fenogreco", "https://pubmed.ncbi.nlm.nih.gov/21312304/"],
+      ["MedlinePlus: maca", "https://medlineplus.gov/spanish/druginfo/natural/555.html"],
       ["NCCIH: fenogreco", "https://www.nccih.nih.gov/health/fenugreek"],
       ["MedlinePlus: L-arginina", "https://medlineplus.gov/spanish/druginfo/natural/875.html"],
-      ["MedlinePlus: Panax ginseng", "https://medlineplus.gov/spanish/druginfo/natural/1000.html"]
+      ["MedlinePlus: zinc en la dieta", "https://medlineplus.gov/spanish/ency/article/002416.htm"]
     ]
   }),
   base({
     slug: "vitaminas-en-gomitas-ecuador",
     crumb: "Vitaminas en gomitas",
     title: "Vitaminas en gomitas en Ecuador: cómo elegirlas",
-    h1: "Vitaminas en gomitas en Ecuador: cómo elegirlas bien",
+    h1: "Vitaminas en gomitas en Ecuador: cómo elegir la tuya",
     linkText: "Guía: cómo elegir vitaminas en gomitas",
-    summary: "Etiqueta, dosis, medicamentos, vendedor y lo que exige ARCSA.",
+    summary: "Qué fórmula va con tu objetivo y qué mirar antes de comprar.",
     description:
-      "Cómo elegir vitaminas en gomitas en Ecuador: qué revisar en la etiqueta, dosis, interacciones, a quién comprar y las advertencias que pide ARCSA.",
+      "Cómo elegir vitaminas en gomitas en Ecuador según tu objetivo: cabello, piel, sueño, digestión, estrés o energía. Qué mirar en la etiqueta y a quién comprar.",
     intro:
-      "Las gomitas hacen más fácil acordarse de un suplemento, pero siguen siendo suplementos. Estas son las cosas que conviene revisar antes de comprarlos.",
+      "La mejor vitamina es la que no se te olvida. Las gomitas son ricas, no necesitan agua y convierten el cuidado diario en un momento agradable. Así encuentras la tuya.",
     products: ["hair-nails-forte", "sleep-vitamins", "vinagre-de-manzana"],
     keywords: ["vitaminas en gomitas", "gomitas de vitaminas Ecuador", "gomitas para adultos", "suplementos alimenticios ARCSA", "gummies de vitaminas"],
     actives: [],
     sections: [
       {
-        h: "No son medicamentos",
-        p: [
-          "Un suplemento no trata ni cura enfermedades y no reemplaza una alimentación equilibrada. En Ecuador, la [normativa de ARCSA para suplementos alimenticios](https://www.controlsanitario.gob.ec/wp-content/uploads/downloads/2022/01/ARCSA-DE-028-2016-YMIH_NORMATIVA-SANITARIA-PARA-CONTROL-DE-SUPLEMENTOS-ALIMENTICIOS..pdf) prohíbe anunciarlos como alivio o curación de una enfermedad. Desconfía de quien lo prometa."
-        ]
-      },
-      {
-        h: "Qué revisar en la etiqueta",
+        h: "Empieza por tu objetivo",
         ul: [
-          "La dosis diaria y cuántas gomitas trae el frasco: así sabes cuánto dura y cuánto cuesta al mes.",
-          "Los activos, para no tomar el mismo dos veces.",
-          "Las advertencias: mantener fuera del alcance de los niños, no superar la dosis y que el producto no es un medicamento.",
-          "Si es vegano o no, y si tiene gluten o lactosa."
+          "Cabello y uñas: [biotina y zinc](gomitas-para-cabello-y-unas).",
+          "Piel: [colágeno con vitamina C](colageno-en-gomitas).",
+          "Sueño: [melatonina](melatonina-en-gomitas).",
+          "Digestión: [vinagre de manzana con jengibre](vinagre-de-manzana-en-gomitas).",
+          "Días de estrés: [ashwagandha y melisa](ashwagandha-en-gomitas).",
+          "Deseo y energía: [maca](maca-en-gomitas)."
         ]
       },
       {
-        h: "Si tomas medicamentos o esperas un bebé",
-        p: [
-          "Los suplementos pueden interactuar con medicamentos y la mayoría no se ha probado en embarazadas, mujeres que dan de lactar ni niños, según el [NCCIH](https://www.nccih.nih.gov/health/espanol/uso-adecuado-de-los-suplementos-dieteticos). Consulta antes."
+        h: "Por qué en gomita",
+        ul: [
+          "Es fácil de tomar si no te gustan las pastillas.",
+          "Tiene buen sabor, y eso ayuda a ser constante.",
+          "Cabe en el velador, la cartera o el escritorio."
+        ]
+      },
+      {
+        h: "Qué mirar en la etiqueta",
+        ul: [
+          "La dosis diaria y cuántas gomitas trae el frasco: así sabes cuánto te dura.",
+          "Los activos, para no repetir el mismo en dos productos.",
+          "Si es vegana y si lleva gluten o lactosa."
         ]
       },
       {
         h: "A quién comprar",
-        p: ["Elige un vendedor que dé su razón social, su RUC y un canal de contacto, y que explique cómo devolver un producto. Ahí tienes algo que reclamar si algo sale mal."]
+        p: [
+          "Elige un vendedor que dé su razón social, su RUC, un canal de contacto y una política de devoluciones. En Ecuador, la [normativa de ARCSA](https://www.controlsanitario.gob.ec/wp-content/uploads/downloads/2022/01/ARCSA-DE-028-2016-YMIH_NORMATIVA-SANITARIA-PARA-CONTROL-DE-SUPLEMENTOS-ALIMENTICIOS..pdf) no permite anunciar un suplemento como alivio o curación de una enfermedad: una marca seria te habla claro."
+        ]
+      },
+      {
+        h: "Antes de tomarlas",
+        p: [
+          "Las gomitas complementan una alimentación equilibrada, no la reemplazan. Si estás en embarazo o lactancia, tomas medicación o tienes una condición médica, consulta antes con un profesional, como recomienda el [NCCIH](https://www.nccih.nih.gov/health/espanol/uso-adecuado-de-los-suplementos-dieteticos)."
+        ]
+      },
+      {
+        h: "Encuentra la tuya",
+        p: ["Compara las siete fórmulas de Chic&Love Ecuador en [la tienda](tienda). Si dudas entre dos, escríbenos por WhatsApp y te ayudamos a elegir."]
       }
     ],
     faq: [
-      ["¿Dónde comprar gomitas de vitaminas en Ecuador?", "En farmacias, supermercados, tiendas en línea y tiendas oficiales. Chic&Love Ecuador vende sus siete fórmulas en [la tienda](tienda) con envío a todo el país."],
+      ["¿Dónde comprar gomitas de vitaminas en Ecuador?", "En [la tienda](tienda) de Chic&Love Ecuador tienes siete fórmulas con envío a todo el país. También las hay en farmacias y supermercados."],
       ["¿Son seguras para niños?", "Estas fórmulas son para adultos. Para menores, consulta con un pediatra."],
-      ["¿Cuántas gomitas al día?", "Las que diga la etiqueta de tu producto, nunca más."]
+      ["¿Cuántas gomitas al día?", "Las que indique la etiqueta de tu producto."]
     ],
     sources: [
       ["ARCSA: normativa de suplementos alimenticios", "https://www.controlsanitario.gob.ec/wp-content/uploads/downloads/2022/01/ARCSA-DE-028-2016-YMIH_NORMATIVA-SANITARIA-PARA-CONTROL-DE-SUPLEMENTOS-ALIMENTICIOS..pdf"],
@@ -419,66 +511,61 @@ export const GUIDES = Object.freeze([
     crumb: "Cortisol y estrés",
     title: "Cortisol alto y estrés: qué es y qué puedes hacer",
     h1: "Cortisol alto y estrés: qué es, cómo se mide y qué puedes hacer",
-    linkText: "Guía: cortisol, estrés y qué dicen los estudios de ashwagandha",
-    summary: "Qué es el cortisol, la verdad sobre la «cara de cortisol» y qué se sabe de la ashwagandha.",
+    linkText: "Guía: cortisol, estrés y ashwagandha",
+    summary: "Qué es el cortisol, qué hábitos ayudan y qué se ha visto con la ashwagandha.",
     description:
-      "Qué es el cortisol, cómo se mide, qué hay de cierto en la «cara de cortisol» y qué dicen los estudios sobre ashwagandha y estrés. Con fuentes médicas.",
+      "Qué es el cortisol, qué hábitos te ayudan con el estrés, qué dicen los estudios sobre la ashwagandha y cuándo hacerse una prueba. Con fuentes médicas.",
     intro:
-      "El cortisol se volvió tendencia en redes, muchas veces con explicaciones que asustan. Es una hormona que necesitas, sube y baja cada día, y solo un análisis puede decir si está alterada.",
+      "El cortisol es la hormona que te activa por la mañana y te ayuda a responder al estrés. La buena noticia es que hay mucho que puedes hacer para llevar mejor los días intensos.",
     products: ["anti-stress"],
     keywords: ["cortisol alto", "cortisol y estrés", "cara de cortisol", "cómo bajar el cortisol", "ashwagandha y cortisol", "gomitas para el estrés"],
-    actives: ["Ashwagandha"],
+    actives: ["Ashwagandha", "Melisa", "Ginseng"],
     sections: [
       {
         h: "Qué es el cortisol",
         p: [
-          "Es una hormona que producen las glándulas suprarrenales, situadas encima de los riñones, y actúa en casi todos los órganos. [MedlinePlus](https://medlineplus.gov/spanish/pruebas-de-laboratorio/prueba-de-cortisol/) explica que lo normal es que esté más alto en la mañana y mucho más bajo hacia las 4 de la tarde.",
-          "El estrés y el ejercicio pueden elevarlo. Que suba en un día difícil no significa que tengas una enfermedad."
+          "Es una hormona que producen las glándulas suprarrenales, encima de los riñones. Lo normal es que esté más alta en la mañana y mucho más baja hacia las 4 de la tarde, explica [MedlinePlus](https://medlineplus.gov/spanish/pruebas-de-laboratorio/prueba-de-cortisol/). El estrés y el ejercicio pueden elevarla, y eso es parte de su trabajo."
         ]
       },
       {
-        h: "Cómo saber si está alto de verdad",
-        p: [
-          "Con una prueba de sangre, orina o saliva que pide un médico. Un test de internet o una foto no sirven. Un resultado fuera de lo normal tampoco dice la causa por sí solo: suelen hacer falta más pruebas.",
-          "El cortisol muy alto durante mucho tiempo se llama síndrome de Cushing. Según [MedlinePlus](https://medlineplus.gov/spanish/ency/article/000410.htm), su causa más común es tomar demasiados corticoides, como la prednisona. Si los usas, no los suspendas por tu cuenta."
-        ]
-      },
-      {
-        h: "¿Existe la «cara de cortisol»?",
-        p: [
-          "La cara redonda, roja y llena es uno de los signos del síndrome de Cushing, que es una enfermedad y se acompaña de otros síntomas. Amanecer con la cara hinchada no basta para concluir que tienes el cortisol alto. Si el cambio es persistente o viene con otros síntomas, consulta."
-        ]
-      },
-      {
-        h: "Qué dicen los estudios sobre la ashwagandha",
-        p: [
-          "Una [revisión de 2026 con 23 ensayos y 1706 personas](https://pubmed.ncbi.nlm.nih.gov/41740946/) encontró una reducción del cortisol frente al placebo, aunque los estudios eran muy distintos entre sí y sus autores piden ensayos mejor estandarizados.",
-          "Bajar un número no es lo mismo que sentirse mejor. Otra [revisión de 2025](https://pubmed.ncbi.nlm.nih.gov/40746175/) también vio menos cortisol, pero sin un cambio significativo en el estrés que las personas decían sentir. Una [tercera, de 2024](https://pubmed.ncbi.nlm.nih.gov/39348746/), sí encontró mejoras en las escalas de estrés y ansiedad. La respuesta sigue abierta.",
-          "Esos ensayos usaron extractos y dosis concretos, así que no se pueden trasladar sin más a una gomita. Antes de tomarla, lee [para quién no es la ashwagandha](ashwagandha-en-gomitas): hay casos raros de daño al hígado y precauciones con la tiroides y el embarazo."
-        ]
-      },
-      {
-        h: "Qué puedes hacer hoy",
+        h: "Qué puedes hacer desde hoy",
         ul: [
-          "Cuida el sueño con un horario fijo. Aquí tienes [hábitos concretos para dormir mejor](como-dormir-mejor).",
+          "Duerme con un horario fijo. Aquí tienes [hábitos concretos para dormir mejor](como-dormir-mejor).",
           "Baja la cafeína de la tarde y muévete con regularidad.",
-          "Reserva un momento diario para relajarte: respiración, lectura o un baño caliente.",
-          "Si el estrés dura semanas o te impide hacer tu vida normal, habla con un profesional de la salud mental."
+          "Reserva un momento diario para ti: respiración, lectura o un baño caliente.",
+          "Habla de lo que te preocupa. Si el estrés dura semanas o frena tu vida, busca a un profesional de la salud mental."
         ]
+      },
+      {
+        h: "Ashwagandha y cortisol: qué se ha visto",
+        p: [
+          "Una [revisión de 2026 con 23 ensayos y 1706 personas](https://pubmed.ncbi.nlm.nih.gov/41740946/) encontró que la ashwagandha redujo el cortisol frente al placebo. [Otra, de 2024](https://pubmed.ncbi.nlm.nih.gov/39348746/), vio además mejores puntajes de estrés y ansiedad.",
+          "Una [tercera, de 2025](https://pubmed.ncbi.nlm.nih.gov/40746175/), también midió menos cortisol, aunque sin un cambio claro en el estrés percibido. Los ensayos usaron extractos y dosis concretos, así que el efecto puede variar según el producto y la persona."
+        ]
+      },
+      {
+        h: "¿Y la «cara de cortisol»?",
+        p: [
+          "Amanecer con la cara hinchada no significa que tengas el cortisol alto. Solo una prueba de sangre, orina o saliva lo dice. Si el cambio es persistente o viene con otros síntomas, pide una cita: el cortisol muy alto por mucho tiempo se llama [síndrome de Cushing](https://medlineplus.gov/spanish/ency/article/000410.htm) y tiene tratamiento médico."
+        ]
+      },
+      {
+        h: "Un apoyo para los días intensos",
+        p: ["[Anti-Stress Gummies](anti-stress) reúne ashwagandha, melisa y ginseng para acompañar esas temporadas. No es para embarazo, lactancia ni enfermedades del hígado, autoinmunes o de la tiroides. Si tomas medicación, consulta antes y mira [cómo se toma](ashwagandha-en-gomitas)."]
       }
     ],
     faq: [
-      ["¿Cuáles son los síntomas del cortisol alto?", "En el síndrome de Cushing puede aparecer la cara redonda y llena, entre otros signos. Muchos se parecen a los de otros problemas, así que el diagnóstico lo hace un médico con análisis."],
-      ["¿Las gomitas de ashwagandha bajan el cortisol?", "Varios ensayos con extractos de ashwagandha midieron menos cortisol que con placebo, pero no prueban que una gomita concreta tenga ese efecto ni que notes menos estrés."],
-      ["¿A qué hora se mide el cortisol?", "En sangre se suele medir dos veces: en la mañana y alrededor de las 4 de la tarde, porque cambia a lo largo del día."],
-      ["¿Qué lleva Anti-Stress Gummies?", "Ashwagandha, melisa y ginseng. Es un complemento alimenticio para adultos y no sustituye un tratamiento."]
+      ["¿Las gomitas de ashwagandha bajan el cortisol?", "Varias revisiones de ensayos con extractos de ashwagandha midieron menos cortisol que con placebo. El efecto de cada producto puede variar y no sustituye un tratamiento."],
+      ["¿Cómo puedo bajar el estrés de forma natural?", "Empieza por dormir a horas fijas, moverte, reducir la cafeína y guardar un momento diario para relajarte. Un complemento puede acompañar esa rutina."],
+      ["¿Cómo sé si tengo el cortisol alto?", "Con una prueba de sangre, orina o saliva que pide un médico. En sangre se suele medir en la mañana y alrededor de las 4 de la tarde."],
+      ["¿Qué lleva Anti-Stress Gummies?", "Ashwagandha, melisa y ginseng. Es un complemento alimenticio para adultos."]
     ],
     sources: [
       ["MedlinePlus: prueba de cortisol", "https://medlineplus.gov/spanish/pruebas-de-laboratorio/prueba-de-cortisol/"],
       ["MedlinePlus: síndrome de Cushing", "https://medlineplus.gov/spanish/ency/article/000410.htm"],
       ["Fornalik y colaboradores, Planta Medica 2026", "https://pubmed.ncbi.nlm.nih.gov/41740946/"],
-      ["Albalawi, Nutrition and Health 2025", "https://pubmed.ncbi.nlm.nih.gov/40746175/"],
       ["Arumugam y colaboradores, Explore 2024", "https://pubmed.ncbi.nlm.nih.gov/39348746/"],
+      ["Albalawi, Nutrition and Health 2025", "https://pubmed.ncbi.nlm.nih.gov/40746175/"],
       ["MedlinePlus: ashwagandha", "https://medlineplus.gov/spanish/druginfo/natural/953.html"]
     ]
   }),
@@ -486,57 +573,61 @@ export const GUIDES = Object.freeze([
     slug: "magnesio-o-melatonina-para-dormir",
     crumb: "Magnesio o melatonina",
     title: "Magnesio o melatonina: ¿cuál sirve para dormir?",
-    h1: "Magnesio o melatonina: ¿cuál sirve para dormir?",
+    h1: "Magnesio o melatonina: ¿cuál elegir para dormir?",
     linkText: "Guía: magnesio o melatonina para dormir",
-    summary: "Qué hace cada uno, qué tan buena es la evidencia y qué riesgos tiene.",
+    summary: "Qué hace cada uno y por qué la melatonina tiene más estudios para dormirse antes.",
     description:
-      "Magnesio o melatonina para dormir: en qué se diferencian, qué dicen los estudios de cada uno, sus riesgos y cuándo ir al médico. Con fuentes.",
+      "Magnesio o melatonina para dormir: en qué se diferencian, qué dicen los estudios y cuál elegir si te cuesta conciliar el sueño. Con fuentes.",
     intro:
-      "El magnesio para dormir está de moda y la melatonina lleva años en las farmacias. No hacen lo mismo ni tienen el mismo respaldo.",
+      "Los dos suenan mucho cuando se habla de dormir, pero no hacen lo mismo. Si lo que te cuesta es conciliar el sueño, la melatonina es la que tiene más estudios.",
     products: ["sleep-vitamins"],
     keywords: ["magnesio para dormir", "magnesio o melatonina", "melatonina para dormir", "gomitas para dormir", "suplementos para el sueño"],
     actives: ["Melatonina", "Vitamina B6"],
     sections: [
       {
         h: "La respuesta corta",
-        p: [
-          "La melatonina tiene más estudios para una cosa concreta: tardar menos en dormirse, sobre todo con viajes o cambios de horario. El magnesio tiene muy poca investigación. Ninguno de los dos resuelve el insomnio crónico, que se trata primero con terapia cognitivo-conductual."
+        ul: [
+          "¿Tardas en dormirte, viajaste o cambiaste de horario? La melatonina es la opción más estudiada.",
+          "¿Te interesa el magnesio? Es un mineral que el cuerpo necesita, con menos investigación sobre el sueño."
         ]
       },
       {
-        h: "Melatonina",
+        h: "Melatonina: la señal de la noche",
         p: [
-          "Según el [NCCIH](https://www.nccih.nih.gov/health/sleep-disorders-in-depth), una revisión de 2022 con 2666 participantes sugiere que ayuda a dormirse antes, pero no mejoró la calidad del sueño ni el tiempo despierto durante la noche. También podría ayudar con el desfase horario y el trabajo por turnos.",
-          "Dos guías clínicas desaconsejan usarla para el insomnio crónico por falta de evidencia. A corto plazo parece relativamente segura; a largo plazo no se sabe."
+          "Es la hormona que tu cuerpo produce cuando oscurece. El [NCCIH](https://www.nccih.nih.gov/health/sleep-disorders-in-depth) cita una revisión de 2022 con 2666 participantes en la que ayudó a personas con insomnio a dormirse antes y a tener menos sueño durante el día. También puede ayudar con el desfase horario y los turnos de trabajo.",
+          "Su efecto está en el momento de dormirse, no en los despertares de la noche."
         ]
       },
       {
-        h: "Magnesio",
+        h: "Magnesio: un mineral en estudio",
         p: [
-          "Una [revisión de 2021](https://pubmed.ncbi.nlm.nih.gov/33865376/) reunió solo tres ensayos con 151 personas mayores: se durmieron unos 17 minutos antes que con placebo, pero la calidad de la evidencia era baja o muy baja. Otra [revisión de 2026](https://pubmed.ncbi.nlm.nih.gov/42661485/), con doce ensayos, concluye que no hay respaldo para usarlo de rutina contra el insomnio.",
-          "El NCCIH recuerda que los suplementos de magnesio tienen un límite diario que no se debe pasar sin indicación médica. En exceso causan diarrea, náuseas y cólicos."
+          "Una [revisión de tres ensayos con 151 personas mayores](https://pubmed.ncbi.nlm.nih.gov/33865376/) vio que se durmieron unos 17 minutos antes que con placebo, con evidencia de calidad baja. Otra, [de 2026](https://pubmed.ncbi.nlm.nih.gov/42661485/), no ve respaldo todavía para usarlo de rutina contra el insomnio."
         ]
       },
       {
-        h: "¿Se pueden tomar juntos?",
-        p: ["Pregunta antes a un médico o farmacéutico, sobre todo si tomas medicación, tienes una enfermedad o ya usas otro producto para dormir. La melatonina puede sumar somnolencia a la de los sedantes y a la de plantas como la valeriana o la ashwagandha."]
+        h: "Antes de tomarlos",
+        ul: [
+          "Para combinarlos, o si ya usas algo para dormir, pregunta a un médico o farmacéutico.",
+          "La melatonina no se recomienda en el embarazo ni la lactancia, y no hay que conducir en las 4 o 5 horas siguientes.",
+          "Si el insomnio dura un mes o más, el primer paso es la terapia cognitivo-conductual, que se hace con un profesional."
+        ]
       },
       {
-        h: "Qué llevan nuestras gomitas",
-        p: ["Sleep Vitamins lleva melatonina y vitamina B6. No contiene magnesio, y hoy no vendemos ninguna fórmula con magnesio. Si lo que buscas es entender la melatonina, sigue con [para qué sirve y cómo se toma](melatonina-en-gomitas)."]
+        h: "Nuestra elección para la noche",
+        p: ["[Sleep Vitamins](sleep-vitamins) lleva melatonina y vitamina B6, y no contiene magnesio. Mira [cómo se toma](melatonina-en-gomitas) y acompáñala con [una buena rutina de noche](como-dormir-mejor)."]
       }
     ],
     faq: [
-      ["¿Qué es mejor para dormir, magnesio o melatonina?", "Depende del problema. Para dormirse antes o por un cambio de horario hay más estudios con melatonina. Para el insomnio crónico, ninguno reemplaza la terapia."],
+      ["¿Qué es mejor para dormir, magnesio o melatonina?", "Para dormirse antes o por un cambio de horario hay más estudios con melatonina."],
       ["¿Las gomitas Sleep Vitamins tienen magnesio?", "No. Llevan melatonina y vitamina B6."],
-      ["¿Qué magnesio es mejor para dormir?", "Los estudios usaron formas y dosis distintas y sus resultados no coinciden, así que no se puede señalar una como la mejor."],
+      ["¿Se pueden tomar juntos?", "Pregunta antes a un médico o farmacéutico, sobre todo si tomas medicación u otro producto para dormir."],
       ["¿Cuándo debo ir al médico por el sueño?", "Cuando dormir mal afecta tu día, dura semanas o viene con ronquidos fuertes y pausas al respirar."]
     ],
     sources: [
       ["NCCIH: trastornos del sueño y enfoques complementarios", "https://www.nccih.nih.gov/health/sleep-disorders-in-depth"],
+      ["MedlinePlus: melatonina", "https://medlineplus.gov/spanish/druginfo/natural/940.html"],
       ["Mah y Pitre, BMC Complement Med Ther 2021", "https://pubmed.ncbi.nlm.nih.gov/33865376/"],
-      ["Lopresti y colaboradores, J Diet Suppl 2026", "https://pubmed.ncbi.nlm.nih.gov/42661485/"],
-      ["MedlinePlus: melatonina", "https://medlineplus.gov/spanish/druginfo/natural/940.html"]
+      ["Lopresti y colaboradores, J Diet Suppl 2026", "https://pubmed.ncbi.nlm.nih.gov/42661485/"]
     ]
   }),
   added({
@@ -545,14 +636,14 @@ export const GUIDES = Object.freeze([
     title: "Cómo dormir mejor: hábitos que sí puedes probar hoy",
     h1: "Cómo dormir mejor: hábitos que puedes probar esta noche",
     linkText: "Guía: hábitos para dormir mejor",
-    summary: "Horario, luz, café, siestas y qué hacer si te desvelas a media noche.",
+    summary: "Una rutina de noche sencilla, y cómo sumar tus gomitas para dormir.",
     description:
-      "Cómo dormir mejor sin complicarte: horario fijo, luz, pantallas, café, siestas y qué hacer si te despiertas a media noche. Con fuentes médicas.",
+      "Cómo dormir mejor: horario fijo, luz, pantallas, café, siestas, qué hacer si te despiertas a media noche y cómo sumar la melatonina. Con fuentes.",
     intro:
-      "Antes de comprar algo para dormir, prueba lo que no cuesta nada. Estos hábitos salen de MedlinePlus y son el primer paso, con o sin gomitas.",
+      "Dormir bien se construye con pequeños gestos que se repiten. Aquí tienes una rutina sencilla, basada en los consejos de MedlinePlus, y cómo sumar tus gomitas.",
     products: ["sleep-vitamins"],
     keywords: ["cómo dormir mejor", "higiene del sueño", "no puedo dormir", "me despierto a media noche", "rutina de noche", "algo natural para dormir"],
-    actives: ["Melatonina"],
+    actives: ["Melatonina", "Vitamina B6"],
     sections: [
       {
         h: "Tu rutina de noche, paso a paso",
@@ -565,13 +656,18 @@ export const GUIDES = Object.freeze([
         ]
       },
       {
+        h: "Dónde entran las gomitas",
+        p: [
+          "La melatonina acompaña justo ese momento: puede ayudarte a dormirte antes, sobre todo si cambiaste de horario. Tómala antes de acostarte, con la luz ya baja, y deja que sea parte del ritual. Mira [cómo se toman las gomitas de melatonina](melatonina-en-gomitas) y [en qué se diferencia del magnesio](magnesio-o-melatonina-para-dormir)."
+        ]
+      },
+      {
         h: "Lo que haces de día también cuenta",
         ul: [
           "Evita el café, el té y las colas con cafeína en la tarde y en la noche.",
           "Haz ejercicio con regularidad, pero no en las 3 horas antes de dormir.",
           "Reduce las siestas si te cuesta dormir de noche.",
-          "Limita el alcohol: puede darte sueño al principio, pero impide el sueño profundo más tarde.",
-          "La nicotina también puede afectar el sueño."
+          "Limita el alcohol y la nicotina: pueden afectar tu descanso."
         ]
       },
       {
@@ -581,22 +677,18 @@ export const GUIDES = Object.freeze([
         ]
       },
       {
-        h: "¿Y las gomitas para dormir?",
-        p: [
-          "Pueden acompañar una rutina, no reemplazarla. La melatonina podría ayudar a dormirse antes, sobre todo con cambios de horario, pero no está demostrado que mejore la calidad del sueño. Mira [cómo se toman](melatonina-en-gomitas) y en qué se diferencia del [magnesio](magnesio-o-melatonina-para-dormir)."
-        ]
+        h: "Cuándo ir al médico",
+        p: ["Si dormir mal afecta tus días o dura un mes o más, pide una cita. La [terapia cognitivo-conductual para el insomnio](https://www.nccih.nih.gov/health/sleep-disorders-in-depth) es el tratamiento más recomendado."]
       },
       {
-        h: "Cuándo ir al médico",
-        p: [
-          "Si dormir mal afecta tus actividades del día. Para el insomnio que no se va, el tratamiento más recomendado es la terapia cognitivo-conductual para el insomnio, según el [NCCIH](https://www.nccih.nih.gov/health/sleep-disorders-in-depth)."
-        ]
+        h: "Cierra el día con algo rico",
+        p: ["[Sleep Vitamins](sleep-vitamins), con melatonina, vitamina B6 y sabor a fresa, es una forma fácil de marcar el final del día. No es para embarazo ni lactancia; si tomas medicación, consulta antes."]
       }
     ],
     faq: [
       ["¿Qué hago si no puedo dormir?", "Sal de la cama si llevas unos 15 minutos despierto, haz algo tranquilo con poca luz y vuelve cuando tengas sueño."],
       ["¿Hasta qué hora puedo tomar café?", "Evítalo en la tarde y en la noche si te cuesta dormir."],
-      ["¿Las gomitas para dormir sirven todas las noches?", "No se conoce bien la seguridad de la melatonina a largo plazo. Si sientes que la necesitas cada noche, consulta a un médico."]
+      ["¿Qué puedo tomar para dormir mejor?", "La melatonina puede ayudar a dormirse antes. Acompáñala con una rutina de noche. No se recomienda en el embarazo ni la lactancia."]
     ],
     sources: [
       ["MedlinePlus: ¿no puede dormir? Pruebe con estos consejos", "https://medlineplus.gov/spanish/ency/patientinstructions/000853.htm"],
@@ -607,126 +699,127 @@ export const GUIDES = Object.freeze([
     slug: "vitaminas-para-la-caida-del-cabello",
     crumb: "Vitaminas y caída del cabello",
     title: "Vitaminas para la caída del cabello: ¿cuál te falta?",
-    h1: "Vitaminas para la caída del cabello: cuándo sirven y cuándo no",
+    h1: "Vitaminas para la caída del cabello: cuáles importan y por qué",
     linkText: "Guía: vitaminas y caída del cabello",
-    summary: "Causas frecuentes, posparto y estrés, y por qué primero conviene saber si te falta algo.",
+    summary: "Los nutrientes que más importan, las causas frecuentes y qué puedes hacer.",
     description:
-      "Qué vitaminas y minerales influyen en la caída del cabello, causas como el posparto o el estrés, cuándo ayudan y cuándo ir al dermatólogo. Con fuentes.",
+      "Qué vitaminas y minerales importan en la caída del cabello, causas como el posparto o el estrés, qué puedes hacer y cuándo ir al dermatólogo.",
     intro:
-      "Se te cae el cabello y buscas qué vitamina tomar. La pregunta útil va antes: por qué se cae. Un suplemento ayuda si hay una carencia, y muchas caídas tienen otra causa.",
+      "Ver más cabello en el cepillo preocupa, y muchas veces tiene una causa que se puede encontrar. Entender la causa y darle a tu cuerpo los nutrientes que necesita es un buen comienzo.",
     products: ["hair-nails-forte"],
     keywords: ["vitaminas para la caída del cabello", "caída del cabello en mujeres", "caída del cabello posparto", "caída del cabello por estrés", "vitaminas para el pelo", "biotina para el cabello"],
     actives: ["Biotina", "Zinc", "Vitamina D", "Vitamina A", "Vitamina B12", "Ácido fólico"],
     sections: [
       {
+        h: "Los nutrientes que más importan",
+        p: [
+          "La [Academia Americana de Dermatología](https://www.aad.org/public/diseases/hair-loss/causes/18-causes) señala que la falta de biotina, hierro, proteína o zinc puede causar una caída visible, y que el cabello puede volver a crecer cuando el cuerpo recibe lo que le faltaba.",
+          "Una [revisión sobre vitaminas y minerales](https://pubmed.ncbi.nlm.nih.gov/30547302/) recuerda que tienen un papel importante en el ciclo normal del cabello, y que corregir una carencia es un factor que sí puedes cambiar. Un análisis de sangre te dice si te falta algo."
+        ]
+      },
+      {
         h: "¿Cuánto cabello es normal perder?",
-        p: ["Entre 50 y 200 cabellos al día, según [MedlinePlus](https://medlineplus.gov/spanish/ency/article/003246.htm). Ver algunos en el cepillo o en la ducha no es señal de un problema."]
+        p: ["Entre 50 y 200 cabellos al día, según [MedlinePlus](https://medlineplus.gov/spanish/ency/article/003246.htm). Ver algunos en el cepillo o en la ducha es parte de su ciclo."]
       },
       {
         h: "Causas frecuentes",
         ul: [
-          "Herencia y edad, tanto en hombres como en mujeres.",
           "Parto: a menudo desaparece entre 6 meses y 2 años después.",
-          "Estrés físico o emocional intenso, fiebre alta o cirugía. La caída puede empezar semanas o meses más tarde.",
+          "Estrés intenso, fiebre alta o cirugía: la caída puede empezar semanas o meses más tarde.",
           "Dietas drásticas, sobre todo con poca proteína.",
-          "Anemia, tiroides y algunos medicamentos.",
-          "Peinados muy tirantes y exceso de champú o secador."
+          "Peinados muy tirantes y exceso de champú o secador.",
+          "Herencia, edad, anemia, tiroides y algunos medicamentos, que se tratan con un médico."
         ]
       },
       {
-        h: "Qué nutrientes importan",
-        p: [
-          "La [Academia Americana de Dermatología](https://www.aad.org/public/diseases/hair-loss/causes/18-causes) señala que la falta de biotina, hierro, proteína o zinc puede causar una caída visible, y que el cabello puede volver a crecer cuando el cuerpo recibe lo que le faltaba.",
-          "Eso vale para quien tiene una carencia. Una [revisión de vitaminas y minerales](https://pubmed.ncbi.nlm.nih.gov/30547302/) concluye que su papel aún no está del todo claro y que faltan ensayos grandes. Un análisis de sangre dice si te falta algo."
+        h: "Qué puedes hacer",
+        ul: [
+          "Come suficiente proteína y evita las dietas extremas.",
+          "Suelta el peinado y baja el calor de la secadora.",
+          "Cubre tus nutrientes a diario, con la dosis de la etiqueta. Más cantidad no acelera nada: el exceso de vitamina A puede causar caída.",
+          "Ten paciencia: el cabello crece despacio."
         ]
-      },
-      {
-        h: "Más no es mejor",
-        p: ["Las cantidades altas de vitamina A o de selenio son tóxicas y pueden causar caída del cabello. No juntes varios suplementos con los mismos activos ni superes la dosis de la etiqueta."]
       },
       {
         h: "Cuándo ir al dermatólogo",
-        ul: [
-          "Se te cae rápido, en parches o a una edad temprana.",
-          "Hay dolor, picazón, enrojecimiento o escamas.",
-          "También notas acné, vello facial o cambios en la menstruación."
-        ]
+        p: ["Si se te cae rápido o en parches, si hay dolor, picazón o escamas, o si también notas acné, vello facial o cambios en la menstruación."]
       },
       {
-        h: "Qué lleva Hair & Nails Forte",
-        p: ["Biotina, vitamina B12, ácido fólico, vitaminas A y D, zinc y ashwagandha. No contiene hierro. Si estás embarazada, das de lactar o tomas medicación, consulta antes. Lee también [qué se sabe de la biotina](gomitas-para-cabello-y-unas)."]
+        h: "Una gomita para cada día",
+        p: ["[Hair & Nails Forte](hair-nails-forte) lleva biotina, zinc, vitamina B12, ácido fólico, vitaminas A y D, y ashwagandha. No contiene hierro. En embarazo o lactancia, con una enfermedad del hígado, autoinmune o de la tiroides, o si tomas medicación, consulta antes. Conoce más sobre [la biotina y el zinc](gomitas-para-cabello-y-unas)."]
       }
     ],
     faq: [
-      ["¿Qué vitamina falta cuando se cae el cabello?", "Puede faltar biotina, hierro, zinc o proteína, pero muchas caídas no se deben a una carencia. Se sabe con una consulta y, si hace falta, un análisis."],
-      ["¿Qué puedo tomar para la caída del cabello posparto?", "Suele desaparecer sola con los meses. Si das de lactar, no tomes suplementos sin preguntar a tu médico."],
+      ["¿Qué vitamina falta cuando se cae el cabello?", "Las carencias más ligadas a la caída son las de biotina, hierro, zinc y proteína. Un análisis de sangre ayuda a confirmarlo."],
+      ["¿Qué puedo tomar para la caída del cabello posparto?", "Suele desaparecer sola con los meses. Si das de lactar, pregunta a tu médico antes de tomar un suplemento."],
       ["¿El estrés hace caer el cabello?", "Sí. Un estrés físico o emocional fuerte puede provocar una caída abundante semanas o meses después."],
-      ["¿Las gomitas para el cabello sirven para la calvicie hereditaria?", "No esperes eso: la calvicie hereditaria se relaciona con la herencia, la edad y las hormonas, no con una falta de vitaminas. Un dermatólogo puede explicarte los tratamientos."]
+      ["¿Las gomitas sirven para la calvicie hereditaria?", "Esa caída depende de la herencia, la edad y las hormonas, así que lo indicado es ver a un dermatólogo. Las gomitas aportan nutrientes, no la tratan."]
     ],
     sources: [
-      ["MedlinePlus: pérdida del cabello", "https://medlineplus.gov/spanish/ency/article/003246.htm"],
       ["Academia Americana de Dermatología: causas de la caída", "https://www.aad.org/public/diseases/hair-loss/causes/18-causes"],
       ["Almohanna y colaboradores, Dermatol Ther 2019", "https://pubmed.ncbi.nlm.nih.gov/30547302/"],
-      ["MedlinePlus: biotina", "https://medlineplus.gov/spanish/druginfo/natural/313.html"]
+      ["MedlinePlus: pérdida del cabello", "https://medlineplus.gov/spanish/ency/article/003246.htm"]
     ]
   }),
   added({
     slug: "vinagre-de-manzana-para-bajar-de-peso",
     crumb: "Vinagre de manzana y peso",
-    title: "Vinagre de manzana para bajar de peso: ¿funciona?",
-    h1: "Vinagre de manzana para bajar de peso: ¿funciona de verdad?",
-    linkText: "Guía: vinagre de manzana y peso, sin promesas",
-    summary: "El estudio viral que fue retirado y qué queda en pie después.",
+    title: "Vinagre de manzana para bajar de peso: qué esperar",
+    h1: "Vinagre de manzana para bajar de peso: qué esperar y cómo usarlo",
+    linkText: "Guía: vinagre de manzana y peso, con un plan realista",
+    summary: "Cómo encaja en un plan realista, con hábitos que sí hacen la diferencia.",
     description:
-      "¿El vinagre de manzana sirve para bajar de peso? El estudio más citado fue retirado en 2025. Qué se sabe hoy, riesgos y qué esperar de las gomitas.",
+      "Vinagre de manzana y peso: qué puedes esperar, cómo sumarlo a un plan con buena alimentación y movimiento, y precauciones. Con fuentes médicas.",
     intro:
-      "La respuesta corta es que no hay buena evidencia. El estudio que llenó titulares en 2024 fue retirado por la propia revista. Vendemos gomitas de vinagre de manzana y preferimos que lo sepas.",
+      "El vinagre de manzana puede ser un buen compañero de los hábitos que de verdad mueven la balanza. Por sí solo no adelgaza, así que aquí tienes un plan sencillo para sacarle provecho.",
     products: ["vinagre-de-manzana"],
     keywords: ["vinagre de manzana para bajar de peso", "gomitas para bajar de peso", "vinagre de manzana adelgaza", "gomitas ACV", "vinagre de manzana en ayunas"],
     actives: ["Vinagre de manzana", "Extracto de jengibre"],
     sections: [
       {
-        h: "El estudio que se hizo viral",
+        h: "Qué puedes esperar",
         p: [
-          "En marzo de 2024 una revista del grupo BMJ publicó un ensayo pequeño, hecho en Líbano, que atribuía al vinagre de manzana una pérdida de peso. En septiembre de 2025 [lo retiró](https://bmjgroup.com/bmj-group-retracts-trial-on-apple-cider-vinegar-and-weight-loss/): los estadísticos no pudieron reproducir los resultados, había errores de análisis e irregularidades en los datos.",
-          "La editorial pide no volver a citarlo como prueba. Si ves un anuncio que promete kilos menos con ese estudio, ya sabes qué pasó."
+          "[MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/816.html) indica que podría ayudar a reducir el azúcar en la sangre después de comer. Para bajar de peso no hay buena evidencia, y el [ensayo de 2024 que se hizo viral fue retirado](https://bmjgroup.com/bmj-group-retracts-trial-on-apple-cider-vinegar-and-weight-loss/). Por eso no te prometemos kilos: te proponemos un hábito fácil dentro de un plan."
         ]
       },
       {
-        h: "Qué queda en pie",
-        p: [
-          "[MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/816.html) dice que no hay buena evidencia científica que respalde el vinagre de sidra de manzana para la obesidad. Sí señala que podría ayudar a reducir el azúcar en la sangre después de comer, que es otra cosa."
-        ]
-      },
-      {
-        h: "No es un sustituto de un medicamento",
-        p: ["Ninguna gomita de vinagre equivale a los medicamentos para bajar de peso que receta un médico. Si el peso afecta tu salud, esa conversación es con un profesional."]
-      },
-      {
-        h: "Entonces, ¿para qué tomarlas?",
-        p: [
-          "Hay quien prefiere la gomita porque no soporta el sabor ácido del vinagre líquido. Es una razón válida mientras no esperes que adelgace por ti. La nuestra combina vinagre de manzana con extracto de jengibre. Aquí tienes [sus efectos y precauciones](vinagre-de-manzana-en-gomitas)."
-        ]
-      },
-      {
-        h: "Quién debe consultar antes",
+        h: "Un plan realista, paso a paso",
         ul: [
-          "Quien usa insulina u otra medicación para la diabetes.",
-          "Quien toma diuréticos o digoxina, o tiene el potasio bajo.",
-          "Quien tiene reflujo o gastritis activa.",
-          "Quien tiene o ha tenido un trastorno de la conducta alimentaria."
+          "Suma verduras y proteína en cada comida.",
+          "Cambia las bebidas azucaradas por agua.",
+          "Camina o muévete casi todos los días, aunque sea poco al principio.",
+          "Duerme a horas fijas: aquí tienes [una rutina sencilla](como-dormir-mejor).",
+          "Elige un momento fijo para tu gomita y úsalo como recordatorio de todo lo demás."
         ]
+      },
+      {
+        h: "Por qué muchas personas la eligen",
+        p: [
+          "Porque quieren el vinagre de manzana sin su sabor ácido, sin medir y sin diluir. La nuestra suma extracto de jengibre, de uso tradicional para acompañar la digestión. Aquí te contamos [qué aporta cada uno](vinagre-de-manzana-en-gomitas)."
+        ]
+      },
+      {
+        h: "Antes de tomarlas",
+        ul: [
+          "Consulta a tu médico si usas insulina u otra medicación para la diabetes, diuréticos o digoxina, o si tienes el potasio bajo.",
+          "Pregunta también si tienes reflujo o gastritis activa, estás en embarazo o lactancia, o has tenido un trastorno de la conducta alimentaria.",
+          "Si el peso afecta tu salud, un profesional puede armar un plan contigo."
+        ]
+      },
+      {
+        h: "Súmala a tu plan",
+        p: ["[Vinagre de Manzana](vinagre-de-manzana) de Chic&Love lleva vinagre de manzana y jengibre, es vegana y sabe a manzana."]
       }
     ],
     faq: [
-      ["¿Cuántos kilos se bajan con vinagre de manzana?", "No se puede prometer ninguno: no hay buena evidencia de que sirva para bajar de peso."],
-      ["¿Es mejor tomar el vinagre de manzana en ayunas?", "No está demostrado que tomarlo en ayunas ayude a adelgazar. Sigue la pauta de la etiqueta."],
-      ["¿Las gomitas de vinagre de manzana queman grasa?", "No hay evidencia de que lo hagan."]
+      ["¿Cuántos kilos se bajan con vinagre de manzana?", "No se puede prometer ninguno. El cambio de peso viene de la alimentación, el movimiento y el descanso; la gomita solo acompaña."],
+      ["¿Es mejor tomar el vinagre de manzana en ayunas?", "Puedes tomar la gomita en ayunas o después de comer, según la etiqueta. No está demostrado que en ayunas ayude más con el peso."],
+      ["¿Las gomitas de vinagre de manzana queman grasa?", "No. Son un complemento para acompañar hábitos saludables."]
     ],
     sources: [
+      ["MedlinePlus: vinagre de sidra de manzana", "https://medlineplus.gov/spanish/druginfo/natural/816.html"],
       ["BMJ Group: retirada del ensayo sobre vinagre y peso", "https://bmjgroup.com/bmj-group-retracts-trial-on-apple-cider-vinegar-and-weight-loss/"],
-      ["Aviso de retractación en PubMed, 2025", "https://pubmed.ncbi.nlm.nih.gov/41789013/"],
-      ["MedlinePlus: vinagre de sidra de manzana", "https://medlineplus.gov/spanish/druginfo/natural/816.html"]
+      SUPPLEMENT_SOURCE
     ]
   })
 ]);

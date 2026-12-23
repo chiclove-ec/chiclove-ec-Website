@@ -84,7 +84,7 @@ test("cada guía publica un Article completo y unas preguntas iguales a las visi
 test("ninguna guía insinúa que vendemos lo que no vendemos", () => {
   const sold = catalog.CL_PRODUCTS.flatMap((product) => product.actives).join(" ").toLowerCase();
   assert.ok(!sold.includes("magnesio"), "si se añade magnesio, actualiza la guía de magnesio o melatonina");
-  assert.match(read("magnesio-o-melatonina-para-dormir.html"), /No contiene magnesio, y hoy no vendemos ninguna fórmula con magnesio/);
+  assert.match(read("magnesio-o-melatonina-para-dormir.html"), /lleva melatonina y vitamina B6, y no contiene magnesio/);
 });
 
 test("el FAQPage de cada ficha coincide con las preguntas visibles", () => {

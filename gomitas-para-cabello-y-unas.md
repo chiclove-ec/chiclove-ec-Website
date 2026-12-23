@@ -1,24 +1,32 @@
-# Gomitas para el cabello y las uñas: ¿sirve la biotina?
+# Gomitas para el cabello y las uñas: qué hacen la biotina y el zinc
 
-> La biotina es el ingrediente estrella de las gomitas para cabello y uñas. Ayuda cuando falta en la dieta, pero no está demostrado que mejore el cabello de quien no tiene esa carencia.
+> El cabello y las uñas crecen todos los días, y para eso necesitan nutrientes. La biotina y el zinc son dos de los más conocidos, y una gomita diaria hace fácil no olvidarlos.
 
-## Qué hace la biotina
+## Biotina, la vitamina del cabello
 
-Según [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/313.html), la falta de biotina puede causar adelgazamiento del cabello, pero no hay buena evidencia de que los suplementos ayuden contra la caída o las uñas quebradizas. El cuerpo necesita muy poca cada día.
+La [biotina](https://medlineplus.gov/spanish/ency/article/002410.htm) ayuda al cuerpo a aprovechar los alimentos y es necesaria para crecer. La [Academia Americana de Dermatología](https://www.aad.org/public/diseases/hair-loss/causes/18-causes) explica que, si falta biotina, hierro, proteína o zinc, la caída puede notarse, y que el cabello puede volver a crecer cuando el cuerpo recibe lo que le faltaba.
 
-## Zinc y ácido fólico
+Una [revisión de 18 casos publicados](https://pubmed.ncbi.nlm.nih.gov/28879195/) con problemas de cabello o uñas vio mejoría en todos los que tomaron biotina. Eran personas con una causa de fondo, como una carencia o uñas quebradizas, y ahí es donde más respaldo tiene. Si ya cubres tus niveles, su papel es mantenerlos.
 
-La falta de [zinc](https://medlineplus.gov/spanish/ency/article/002416.htm) puede causar caída del cabello. Su exceso provoca molestias digestivas y, a largo plazo, puede causar falta de cobre.
+## Zinc y vitaminas que la acompañan
 
-El [ácido fólico](https://medlineplus.gov/spanish/ency/article/002408.htm) es importante antes y durante el embarazo, y en esa etapa la dosis debe indicarla un profesional. No superes el límite diario sin indicación médica.
+- El [zinc](https://medlineplus.gov/spanish/ency/article/002416.htm) participa en la división y el crecimiento de las células.
+- El [ácido fólico](https://medlineplus.gov/spanish/ency/article/002408.htm) ayuda al crecimiento de los tejidos y trabaja junto con la vitamina B12.
+- La [vitamina A](https://medlineplus.gov/spanish/ency/article/002400.htm) ayuda a formar y mantener la piel sana.
 
-## Avisa antes de un análisis de sangre
+## Cómo tomarlas para ser constante
 
-La biotina puede alterar resultados de laboratorio. La [FDA](https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference) advierte que puede dar valores falsamente bajos de troponina, una prueba que se usa ante problemas del corazón. Di al médico y al laboratorio que tomas biotina.
+El cabello crece despacio, así que la constancia importa más que la cantidad. Toma la dosis de la etiqueta después de comer, a la misma hora, y acompáñala con suficiente proteína. Una foto al mes, con la misma luz, te deja comparar mejor que el espejo.
 
-## Cuándo ir al dermatólogo
+## Antes de tomarlas
 
-Una caída intensa, repentina o en placas puede deberse a la tiroides, la anemia o la alopecia areata. Eso necesita diagnóstico, no un suplemento. Mira las causas más frecuentes en [vitaminas para la caída del cabello](https://chiclove-ec.com/vitaminas-para-la-caida-del-cabello).
+- Avisa que tomas biotina antes de un análisis de sangre: puede alterar algunos resultados, como la troponina, según la [FDA](https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference).
+- En embarazo o lactancia, o si tomas medicación, consulta primero. Esta fórmula lleva vitamina A y [ashwagandha](https://chiclove-ec.com/ashwagandha-en-gomitas), que no es para enfermedades del hígado, autoinmunes o de la tiroides sin indicación médica.
+- Si la caída es intensa, repentina o en placas, empieza por el dermatólogo. Aquí tienes [las causas más frecuentes](https://chiclove-ec.com/vitaminas-para-la-caida-del-cabello).
+
+## Siete activos en una gomita
+
+[Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) reúne biotina, zinc, ácido fólico, vitaminas A, B12 y D, y ashwagandha. Es la fórmula con la que nació la marca.
 
 ## En nuestra tienda
 
@@ -28,23 +36,25 @@ Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra po
 
 ## Preguntas frecuentes
 
-**¿En cuánto tiempo crece el cabello con biotina?**  
-No hay un plazo garantizado y la evidencia no muestra que la biotina haga crecer el cabello de quien no tiene carencia.
+**¿En cuánto tiempo se nota la biotina en el cabello?**  
+No hay un plazo garantizado: depende de cada persona y de si tenía una carencia. El cabello crece despacio, así que dale constancia.
 
-**¿Las gomitas para cabello sirven para las uñas?**  
-La evidencia para las uñas quebradizas también es limitada.
+**¿Las gomitas para cabello sirven también para las uñas?**  
+Sí están pensadas para las dos cosas: el cabello y las uñas comparten nutrientes como la biotina y el zinc.
 
 **¿Puedo tomarlas junto a otro multivitamínico?**  
-Revisa las etiquetas para no sumar el mismo activo dos veces, sobre todo zinc, ácido fólico y vitaminas A y D.
+Revisa las etiquetas para no repetir activos, sobre todo zinc, ácido fólico y vitaminas A y D.
 
 ## Fuentes
 
-- [MedlinePlus: biotina](https://medlineplus.gov/spanish/druginfo/natural/313.html)
-- [FDA: biotina y pruebas de troponina](https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference)
+- [Academia Americana de Dermatología: causas de la caída](https://www.aad.org/public/diseases/hair-loss/causes/18-causes)
+- [Patel y colaboradores, Skin Appendage Disord 2017: biotina](https://pubmed.ncbi.nlm.nih.gov/28879195/)
+- [MedlinePlus: biotina y ácido pantoténico](https://medlineplus.gov/spanish/ency/article/002410.htm)
 - [MedlinePlus: zinc en la dieta](https://medlineplus.gov/spanish/ency/article/002416.htm)
 - [MedlinePlus: ácido fólico](https://medlineplus.gov/spanish/ency/article/002408.htm)
-- [NCCIH: uso adecuado de los suplementos dietéticos](https://www.nccih.nih.gov/health/espanol/uso-adecuado-de-los-suplementos-dieteticos)
+- [MedlinePlus: vitamina A](https://medlineplus.gov/spanish/ency/article/002400.htm)
+- [FDA: biotina y pruebas de troponina](https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 22 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 23 de diciembre de 2026.

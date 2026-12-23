@@ -1,37 +1,31 @@
 # Cortisol alto y estrés: qué es, cómo se mide y qué puedes hacer
 
-> El cortisol se volvió tendencia en redes, muchas veces con explicaciones que asustan. Es una hormona que necesitas, sube y baja cada día, y solo un análisis puede decir si está alterada.
+> El cortisol es la hormona que te activa por la mañana y te ayuda a responder al estrés. La buena noticia es que hay mucho que puedes hacer para llevar mejor los días intensos.
 
 ## Qué es el cortisol
 
-Es una hormona que producen las glándulas suprarrenales, situadas encima de los riñones, y actúa en casi todos los órganos. [MedlinePlus](https://medlineplus.gov/spanish/pruebas-de-laboratorio/prueba-de-cortisol/) explica que lo normal es que esté más alto en la mañana y mucho más bajo hacia las 4 de la tarde.
+Es una hormona que producen las glándulas suprarrenales, encima de los riñones. Lo normal es que esté más alta en la mañana y mucho más baja hacia las 4 de la tarde, explica [MedlinePlus](https://medlineplus.gov/spanish/pruebas-de-laboratorio/prueba-de-cortisol/). El estrés y el ejercicio pueden elevarla, y eso es parte de su trabajo.
 
-El estrés y el ejercicio pueden elevarlo. Que suba en un día difícil no significa que tengas una enfermedad.
+## Qué puedes hacer desde hoy
 
-## Cómo saber si está alto de verdad
-
-Con una prueba de sangre, orina o saliva que pide un médico. Un test de internet o una foto no sirven. Un resultado fuera de lo normal tampoco dice la causa por sí solo: suelen hacer falta más pruebas.
-
-El cortisol muy alto durante mucho tiempo se llama síndrome de Cushing. Según [MedlinePlus](https://medlineplus.gov/spanish/ency/article/000410.htm), su causa más común es tomar demasiados corticoides, como la prednisona. Si los usas, no los suspendas por tu cuenta.
-
-## ¿Existe la «cara de cortisol»?
-
-La cara redonda, roja y llena es uno de los signos del síndrome de Cushing, que es una enfermedad y se acompaña de otros síntomas. Amanecer con la cara hinchada no basta para concluir que tienes el cortisol alto. Si el cambio es persistente o viene con otros síntomas, consulta.
-
-## Qué dicen los estudios sobre la ashwagandha
-
-Una [revisión de 2026 con 23 ensayos y 1706 personas](https://pubmed.ncbi.nlm.nih.gov/41740946/) encontró una reducción del cortisol frente al placebo, aunque los estudios eran muy distintos entre sí y sus autores piden ensayos mejor estandarizados.
-
-Bajar un número no es lo mismo que sentirse mejor. Otra [revisión de 2025](https://pubmed.ncbi.nlm.nih.gov/40746175/) también vio menos cortisol, pero sin un cambio significativo en el estrés que las personas decían sentir. Una [tercera, de 2024](https://pubmed.ncbi.nlm.nih.gov/39348746/), sí encontró mejoras en las escalas de estrés y ansiedad. La respuesta sigue abierta.
-
-Esos ensayos usaron extractos y dosis concretos, así que no se pueden trasladar sin más a una gomita. Antes de tomarla, lee [para quién no es la ashwagandha](https://chiclove-ec.com/ashwagandha-en-gomitas): hay casos raros de daño al hígado y precauciones con la tiroides y el embarazo.
-
-## Qué puedes hacer hoy
-
-- Cuida el sueño con un horario fijo. Aquí tienes [hábitos concretos para dormir mejor](https://chiclove-ec.com/como-dormir-mejor).
+- Duerme con un horario fijo. Aquí tienes [hábitos concretos para dormir mejor](https://chiclove-ec.com/como-dormir-mejor).
 - Baja la cafeína de la tarde y muévete con regularidad.
-- Reserva un momento diario para relajarte: respiración, lectura o un baño caliente.
-- Si el estrés dura semanas o te impide hacer tu vida normal, habla con un profesional de la salud mental.
+- Reserva un momento diario para ti: respiración, lectura o un baño caliente.
+- Habla de lo que te preocupa. Si el estrés dura semanas o frena tu vida, busca a un profesional de la salud mental.
+
+## Ashwagandha y cortisol: qué se ha visto
+
+Una [revisión de 2026 con 23 ensayos y 1706 personas](https://pubmed.ncbi.nlm.nih.gov/41740946/) encontró que la ashwagandha redujo el cortisol frente al placebo. [Otra, de 2024](https://pubmed.ncbi.nlm.nih.gov/39348746/), vio además mejores puntajes de estrés y ansiedad.
+
+Una [tercera, de 2025](https://pubmed.ncbi.nlm.nih.gov/40746175/), también midió menos cortisol, aunque sin un cambio claro en el estrés percibido. Los ensayos usaron extractos y dosis concretos, así que el efecto puede variar según el producto y la persona.
+
+## ¿Y la «cara de cortisol»?
+
+Amanecer con la cara hinchada no significa que tengas el cortisol alto. Solo una prueba de sangre, orina o saliva lo dice. Si el cambio es persistente o viene con otros síntomas, pide una cita: el cortisol muy alto por mucho tiempo se llama [síndrome de Cushing](https://medlineplus.gov/spanish/ency/article/000410.htm) y tiene tratamiento médico.
+
+## Un apoyo para los días intensos
+
+[Anti-Stress Gummies](https://chiclove-ec.com/anti-stress) reúne ashwagandha, melisa y ginseng para acompañar esas temporadas. No es para embarazo, lactancia ni enfermedades del hígado, autoinmunes o de la tiroides. Si tomas medicación, consulta antes y mira [cómo se toma](https://chiclove-ec.com/ashwagandha-en-gomitas).
 
 ## En nuestra tienda
 
@@ -41,25 +35,25 @@ Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra po
 
 ## Preguntas frecuentes
 
-**¿Cuáles son los síntomas del cortisol alto?**  
-En el síndrome de Cushing puede aparecer la cara redonda y llena, entre otros signos. Muchos se parecen a los de otros problemas, así que el diagnóstico lo hace un médico con análisis.
-
 **¿Las gomitas de ashwagandha bajan el cortisol?**  
-Varios ensayos con extractos de ashwagandha midieron menos cortisol que con placebo, pero no prueban que una gomita concreta tenga ese efecto ni que notes menos estrés.
+Varias revisiones de ensayos con extractos de ashwagandha midieron menos cortisol que con placebo. El efecto de cada producto puede variar y no sustituye un tratamiento.
 
-**¿A qué hora se mide el cortisol?**  
-En sangre se suele medir dos veces: en la mañana y alrededor de las 4 de la tarde, porque cambia a lo largo del día.
+**¿Cómo puedo bajar el estrés de forma natural?**  
+Empieza por dormir a horas fijas, moverte, reducir la cafeína y guardar un momento diario para relajarte. Un complemento puede acompañar esa rutina.
+
+**¿Cómo sé si tengo el cortisol alto?**  
+Con una prueba de sangre, orina o saliva que pide un médico. En sangre se suele medir en la mañana y alrededor de las 4 de la tarde.
 
 **¿Qué lleva Anti-Stress Gummies?**  
-Ashwagandha, melisa y ginseng. Es un complemento alimenticio para adultos y no sustituye un tratamiento.
+Ashwagandha, melisa y ginseng. Es un complemento alimenticio para adultos.
 
 ## Fuentes
 
 - [MedlinePlus: prueba de cortisol](https://medlineplus.gov/spanish/pruebas-de-laboratorio/prueba-de-cortisol/)
 - [MedlinePlus: síndrome de Cushing](https://medlineplus.gov/spanish/ency/article/000410.htm)
 - [Fornalik y colaboradores, Planta Medica 2026](https://pubmed.ncbi.nlm.nih.gov/41740946/)
-- [Albalawi, Nutrition and Health 2025](https://pubmed.ncbi.nlm.nih.gov/40746175/)
 - [Arumugam y colaboradores, Explore 2024](https://pubmed.ncbi.nlm.nih.gov/39348746/)
+- [Albalawi, Nutrition and Health 2025](https://pubmed.ncbi.nlm.nih.gov/40746175/)
 - [MedlinePlus: ashwagandha](https://medlineplus.gov/spanish/druginfo/natural/953.html)
 
 ---

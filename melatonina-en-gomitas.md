@@ -1,31 +1,34 @@
 # Gomitas de melatonina: para qué sirven y cómo tomarlas
 
-> La melatonina es la hormona que el cuerpo produce al anochecer para regular el ciclo de sueño. En gomitas se toma antes de dormir, pero no sirve para todos los problemas de sueño.
+> La melatonina es la hormona con la que tu cuerpo se prepara para dormir. En gomitas es una forma sencilla de acompañar esa señal cuando te cuesta conciliar el sueño.
 
-## Para qué puede servir
+## Para qué sirve la melatonina
 
-Según [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/940.html), es probablemente eficaz para conciliar el sueño en el síndrome de fase de sueño retrasada (quienes se duermen muy tarde aunque quieran dormir antes) y para algunos síntomas del desfase horario.
+Su punto fuerte es ayudarte a dormirte antes. Un [análisis de 19 estudios con 1683 personas](https://pubmed.ncbi.nlm.nih.gov/23691095/) con trastornos del sueño encontró que, frente al placebo, acorta el tiempo hasta dormirse, unos 7 minutos en promedio.
 
-Para el insomnio crónico no hay evidencia suficiente. En ese caso [el NCCIH](https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know) indica que se prueba primero la terapia cognitivo-conductual para el insomnio.
+[MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/940.html) la considera probablemente eficaz para quienes se duermen muy tarde aunque quieran acostarse antes. El [NCCIH](https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know) añade que también puede ayudar con el desfase horario de los viajes.
 
 ## Cómo se toman
 
-El mejor momento depende de lo que te pasa, así que consulta con un profesional si tu sueño no mejora. Como regla práctica, se toman antes de acostarse y nunca se supera la dosis de la etiqueta.
+- Antes de acostarte y dentro de la dosis de la etiqueta.
+- Con la luz baja y el celular lejos: la oscuridad es la señal natural de la melatonina.
+- Con un horario parecido cada noche, para que tu cuerpo reconozca la rutina.
+- Ya en casa: no conduzcas ni manejes maquinaria durante las 4 o 5 horas siguientes.
 
-Después de tomarla no conduzcas ni manejes maquinaria: MedlinePlus recomienda no hacerlo durante 4 a 5 horas.
+## Por qué la acompaña la vitamina B6
 
-## Efectos secundarios y quién debe evitarlas
+La [vitamina B6](https://medlineplus.gov/spanish/ency/article/002402.htm) ayuda a mantener la función normal del sistema nervioso. En Sleep Vitamins va junto a la melatonina en la misma gomita.
 
-Puede causar dolor de cabeza, somnolencia, mareo y náuseas. El uso a corto plazo parece seguro en la mayoría de los adultos; a largo plazo hay menos certeza.
+## Antes de tomarlas
 
-- No se recomienda en el embarazo ni la lactancia.
-- Consulta antes si tomas anticoagulantes, sedantes, anticonvulsivos, inmunosupresores o medicación para la diabetes o la presión.
-- En niños, solo por indicación médica: habla con el pediatra, según recuerda [HealthyChildren](https://www.healthychildren.org/spanish/healthy-living/sleep/paginas/melatonin-and-childrens-sleep.aspx).
-- En personas mayores puede durar más y dejar somnolencia durante el día.
+- No se recomiendan en el embarazo ni la lactancia. En niños, solo con indicación del pediatra.
+- Consulta a tu médico si tomas anticoagulantes, sedantes, anticonvulsivos, inmunosupresores o medicación para la diabetes o la presión.
+- A corto plazo la melatonina parece segura para la mayoría de los adultos. Puede dar somnolencia, dolor de cabeza, mareo o náuseas.
+- Si duermes mal desde hace un mes o más, un médico puede ayudarte a encontrar la causa.
 
-## Cómo elegir una gomita de melatonina
+## Tu gomita para la noche
 
-Lee la etiqueta completa. El NCCIH cita un estudio de 2023 en el que 22 de 25 gomitas de melatonina analizadas tenían una cantidad distinta a la declarada, así que conviene comprar a un vendedor identificado y guardar el frasco lejos de los niños.
+[Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins) reúne melatonina y vitamina B6 con sabor a fresa. Es fácil de recordar: queda en el velador y se toma sin agua.
 
 ## En nuestra tienda
 
@@ -35,22 +38,26 @@ Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra po
 
 ## Preguntas frecuentes
 
-**¿Las gomitas de melatonina causan dependencia?**  
-Las fuentes consultadas indican que el uso a corto plazo parece seguro, pero no hay certeza sobre el uso prolongado. Si las necesitas todas las noches, consulta a un médico.
+**¿A qué hora tomo las gomitas de melatonina?**  
+Antes de dormir, como indica la etiqueta, y cuando ya no vayas a conducir.
+
+**¿Qué tan rápido hacen efecto?**  
+Cambia según la persona. En los estudios, quienes tomaron melatonina se durmieron antes que quienes tomaron placebo.
+
+**¿Puedo tomarlas todas las noches?**  
+El uso a corto plazo parece seguro; a largo plazo hay menos datos. Si las necesitas a diario por mucho tiempo, coméntalo con tu médico.
 
 **¿Puedo tomarlas si estoy embarazada?**  
 No se recomienda durante el embarazo ni la lactancia.
 
-**¿Qué tan rápido hacen efecto?**  
-Depende de la persona y de la causa del mal sueño. No hay un plazo garantizado.
-
 ## Fuentes
 
+- [Ferracioli-Oda y colaboradores, PLoS One 2013](https://pubmed.ncbi.nlm.nih.gov/23691095/)
 - [MedlinePlus: melatonina](https://medlineplus.gov/spanish/druginfo/natural/940.html)
 - [NCCIH: Melatonin, what you need to know](https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know)
-- [HealthyChildren (AAP): melatonina y sueño infantil](https://www.healthychildren.org/spanish/healthy-living/sleep/paginas/melatonin-and-childrens-sleep.aspx)
+- [MedlinePlus: vitamina B6](https://medlineplus.gov/spanish/ency/article/002402.htm)
 - [NCCIH: uso adecuado de los suplementos dietéticos](https://www.nccih.nih.gov/health/espanol/uso-adecuado-de-los-suplementos-dieteticos)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 22 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 23 de diciembre de 2026.
