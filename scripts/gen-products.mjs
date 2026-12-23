@@ -24,6 +24,7 @@ import { renderProductGrid } from "./lib/product-card.mjs";
 import { RETURNS_OPENED_ES, SHIPPING_ZONE_ES, returnPolicy, returnsRuleEs } from "./lib/return-policy.mjs";
 import { REGIONAL_ALIASES, loadSiteConfig, pagePath } from "./lib/site-config.mjs";
 import { SHARE_IMAGES } from "./lib/share-image.mjs";
+import { webpSize } from "./lib/image-size.mjs";
 import { frontPhoto, frontPhotoAlt, frontPhotoObject, frontPhotoSmall, productImages } from "./lib/product-photos.mjs";
 import { shippingPolicy } from "./lib/shipping-policy.mjs";
 
@@ -1673,7 +1674,7 @@ for (const p of catalog.CL_PRODUCTS) {
   html = setText(html, "pd-sticky-variant", inStock ? "1 frasco" : "Agotado por ahora");
   html = html.replace(
     /<img id="pd-sticky-img"[^>]*>/,
-    '<img id="pd-sticky-img" src="' + p.bottle + '" alt="' + esc(p.name) + '" width="463" height="900" decoding="async">'
+    '<img id="pd-sticky-img" src="' + p.bottle + '" alt="' + esc(p.name) + '" width="' + webpSize(p.bottle).width + '" height="' + webpSize(p.bottle).height + '" decoding="async">'
   );
   html = renderRelatedGrid(html, p);
 
