@@ -13,8 +13,8 @@
   var scheduler = window.__CL_SCROLL_SCHEDULER__;
   var scrubbers = [];
   var viewportH = window.innerHeight;
-  // Misma condición que la hoja de estilos usa para fijar (sticky) promociones, belleza y
-  // certificaciones: leerla de una media query evita un getComputedStyle por fotograma.
+  // Misma condición que la hoja de estilos usa para fijar (sticky) promociones y
+  // belleza: leerla de una media query evita un getComputedStyle por fotograma.
   var pinQuery = window.matchMedia ? window.matchMedia("(min-width: 1025px) and (min-height: 760px)") : null;
   function pinsOnDesktop() { return !!(pinQuery && pinQuery.matches); }
 
@@ -304,6 +304,40 @@
     return product.goalLabel;
   }
 
+  /* El color se derrama: cada fórmula tiene un charco líquido que nace detrás de su frasco y
+     crece con el scroll hasta llenar la pantalla. Al subir, el color se recoge por donde vino.
+     Son siete trazos planos en un solo SVG; story.js solo escribe --fl (0 → 1). */
+  var SVG_NS = "http://www.w3.org/2000/svg";
+  var FLOOD_SHAPE = "M0-98C34-112 70-84 78-52C88-18 118-6 108 30C98 66 62 62 44 88C24 116-14 104-34 88C-60 68-98 74-104 36C-110 2-82-14-80-44C-78-78-40-84 0-98Z";
+  var FLOOD_DROPS = [[132, -46, 11], [-128, -30, 8], [70, 122, 7]];
+  function buildFloods(pin, products) {
+    var svg = document.createElementNS(SVG_NS, "svg");
+    svg.setAttribute("class", "fs-floods");
+    svg.setAttribute("aria-hidden", "true");
+    svg.setAttribute("focusable", "false");
+    var groups = products.map(function (product, index) {
+      var group = document.createElementNS(SVG_NS, "g");
+      group.setAttribute("class", "fs-flood");
+      group.setAttribute("data-formula", product.id);
+      // Cada charco cae girado de otra manera, para que ninguno repita el gesto anterior.
+      group.style.setProperty("--turn", (index * 67) % 360 + "deg");
+      var blob = document.createElementNS(SVG_NS, "path");
+      blob.setAttribute("d", FLOOD_SHAPE);
+      group.appendChild(blob);
+      FLOOD_DROPS.forEach(function (drop) {
+        var circle = document.createElementNS(SVG_NS, "circle");
+        circle.setAttribute("cx", drop[0]);
+        circle.setAttribute("cy", drop[1]);
+        circle.setAttribute("r", drop[2]);
+        group.appendChild(circle);
+      });
+      svg.appendChild(group);
+      return group;
+    });
+    pin.insertBefore(svg, pin.firstChild);
+    return groups;
+  }
+
   function initFormulaStory() {
     var section = document.querySelector("[data-formula-story]");
     if (!section || typeof CL_PRODUCTS === "undefined") return;
@@ -335,6 +369,8 @@
       rail.appendChild(item);
       return button;
     });
+
+    var floods = reduceMotion ? [] : buildFloods(pin, products);
 
     section.hidden = false;
     document.documentElement.classList.add("has-formula-story");
@@ -417,6 +453,13 @@
     });
 
     activate(0);
+    // Mientras una escena ocupa la pantalla, el aviso de privacidad se aparta: abajo está «Añadir».
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        document.body.classList.toggle("fs-on", entries[entries.length - 1].isIntersecting);
+      }, { rootMargin: "-50% 0px -50% 0px" }).observe(section);
+    }
+
     var initial = products.findIndex(function (product) { return window.location.hash === "#elige-" + product.id; });
     if (initial !== -1) {
       // Se espera a que la página termine de colocarse antes de saltar a la escena.
@@ -440,6 +483,14 @@
       syncHash(index);
       var active = scenes[index];
       setVar(active, "--lp", clamp(exact - index, 0, 1));
+      // El primer color brota mientras la lámina entra; los demás, un poco antes de su escena.
+      var entry = clamp((viewportH - rect.top) / viewportH, 0, 1);
+      floods.forEach(function (flood, i) {
+        var amount = i === 0 ? (entry - 0.3) / 0.7 : (exact - i + 0.14) / 0.42;
+        // Al cuadrado: brota despacio detrás del frasco y se abre de golpe.
+        amount = clamp(amount, 0, 1);
+        setVar(flood, "--fl", amount * amount);
+      });
       if (bar) {
         var transform = "scaleX(" + p.toFixed(4) + ")";
         if (bar.style.transform !== transform) bar.style.transform = transform;
@@ -865,32 +916,19 @@
     observer.observe(section, { childList: true, subtree: true });
   }
 
-  /* ---------- certificaciones: la sección se fija y cada sello se estampa en su sitio ---------- */
+  /* ---------- certificaciones: los sellos se estampan de izquierda a derecha al entrar ---------- */
   function initCertsStory() {
     var section = document.querySelector("#certificaciones");
     if (!section) return;
     var items = Array.from(section.querySelectorAll(".cert-item"));
-    var wrap = section.querySelector(".wrap");
-    if (!items.length || !wrap) return;
+    if (!items.length) return;
     section.classList.add("is-story");
     addScrubber(section, function (rect, tops) {
-      var p = tops ? 0 : pinnedProgress(rect);
-      var entry = clamp((viewportH - rect.top) / viewportH, 0, 1);
       items.forEach(function (item, i) {
-        var s;
-        if (!tops) {
-          // El primer sello cae antes de fijarse la sección; el último, a mitad del tramo.
-          var start = 0.2 + i * 0.1;
-          s = clamp((entry * 0.5 + p - start) / 0.16, 0, 1);
-        } else {
-          s = clamp((viewportH * 0.95 - tops[i]) / (viewportH * 0.4), 0, 1);
-        }
-        setVar(item, "--s", s);
+        setVar(item, "--s", clamp((viewportH * 0.98 - tops[i] - (i % 6) * viewportH * 0.035) / (viewportH * 0.22), 0, 1));
       });
     }, function () {
-      return pinsOnDesktop() ? null : items.map(function (item) {
-        return item.getBoundingClientRect().top;
-      });
+      return items.map(function (item) { return item.getBoundingClientRect().top; });
     });
   }
 
@@ -919,6 +957,15 @@
       var entering = clamp((viewportH - rect.top) / viewportH, 0, 1);
       setVar(section, "--cin", ease(clamp(entering * 0.45 + p * 1.1, 0, 1)));
       setVar(section, "--ctext", ease(clamp((p - 0.3) / 0.35, 0, 1)));
+    });
+  }
+
+  /* ---------- cierre: el último charco se extiende bajo el frasco ---------- */
+  function initFinale() {
+    var banner = document.querySelector(".cta-pour");
+    if (!banner) return;
+    addScrubber(banner, function (rect) {
+      setVar(banner, "--cp", ease(clamp((viewportH - rect.top) / (viewportH * 0.8), 0, 1)));
     });
   }
 
@@ -984,6 +1031,7 @@
       initPromoStory();
       initCertsStory();
       initCinema();
+      initFinale();
     } else {
       document.querySelectorAll("[data-words]").forEach(function (text) { text.classList.add("is-lit"); });
     }

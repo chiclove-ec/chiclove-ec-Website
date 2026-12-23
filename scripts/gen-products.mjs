@@ -1731,10 +1731,17 @@ for (const file of guidePages.files()) {
 function renderHomeGuides(html) {
   const pattern = /(<!-- guias:start -->)[\s\S]*?(\n *<!-- guias:end -->)/;
   if (!pattern.test(html)) throw new Error("La portada perdió el bloque de guías");
-  const cards = GUIDES.map((g) =>
-    '          <li><a href="' + g.slug + '"><strong>' + esc(g.h1) + "</strong><span>" + esc(g.summary) + "</span></a></li>");
+  // Cada guía lleva el color y el frasco de la fórmula de la que habla; la general, ninguno.
+  const cards = GUIDES.map((g) => {
+    const product = g.products.length > 2 ? null : catalog.CL_PRODUCTS.find((p) => p.id === g.products[0]);
+    const bottle = product
+      ? '<img src="' + product.splashSmall + '" alt="" width="' + product.splashWidth + '" height="1600" loading="lazy" decoding="async">'
+      : "";
+    return '          <li' + (product ? ' data-formula="' + product.id + '"' : "") + '><a href="' + g.slug + '"><strong>' +
+      esc(g.h1) + "</strong><span>" + esc(g.summary) + "</span>" + bottle + "</a></li>";
+  });
   return html.replace(pattern, (_, open, close) =>
-    open + '\n        <ul class="guide-cards reveal">\n' + cards.join("\n") + "\n        </ul>" + close);
+    open + '\n        <ul class="guide-cards guide-shelf">\n' + cards.join("\n") + "\n        </ul>" + close);
 }
 
 writeFileSync(resolve(root, "index.html"), renderHomeGuides(renderHomeGrid(homeTemplate)));

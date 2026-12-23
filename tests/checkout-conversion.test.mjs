@@ -173,6 +173,7 @@ test("el aviso de privacidad se aparta mientras el carrito o el menú están abi
 });
 
 test("en las fichas móviles el aviso sube por encima de la barra fija de compra", () => {
+  assert.match(css, /body\.fs-on \.cl-consent-banner\s*\{[^}]*display:\s*none/);
   assert.match(css, /body\.pd-sticky-on \.cl-consent-banner\s*\{[^}]*bottom:/);
   assert.match(read("js/product-page.js"), /classList\.toggle\("pd-sticky-on", shouldShow\)/);
 });
