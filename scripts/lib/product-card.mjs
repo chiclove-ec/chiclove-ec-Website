@@ -15,13 +15,14 @@ function productUrl(product, baseUrl) {
   return String(baseUrl || "") + encodeURIComponent(pagePath(product.id + ".html"));
 }
 
-export function renderProductCard(product, { headingLevel = 3, baseUrl = "" } = {}) {
+export function renderProductCard(product, { page = "home", headingLevel = 3, baseUrl = "" } = {}) {
   const heading = Number(headingLevel) === 2 ? "h2" : "h3";
   const url = productUrl(product, baseUrl);
-  const image = product.splash;
-  const imageSmall = product.splashSmall;
-  const width = product.splashWidth;
-  const height = 1600;
+  const isStoreImage = page === "store" || page === "product";
+  const image = isStoreImage ? product.store : product.splash;
+  const imageSmall = isStoreImage ? product.storeSmall : product.splashSmall;
+  const width = isStoreImage ? 900 : product.splashWidth;
+  const height = isStoreImage ? 1361 : 1600;
   const inStock = catalog.clInStock(product);
   // Agotado manda sobre la promoción, igual que en productCard (js/main.js).
   const promo = inStock ? catalog.clActivePromo(product) : null;

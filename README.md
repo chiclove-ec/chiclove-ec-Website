@@ -39,7 +39,6 @@ propio y `dist/` (el único artefacto publicable) se arma copiando por lista bla
 | `js/product-page.js` | Render de la página de producto |
 | `js/story.js` | Scrollytelling: la gomita que se muerde, las escenas de cada fórmula, el día en gomitas, los activos de cada ficha y la barra de compra móvil |
 | `js/gomita.js` | Dibuja en WebGL la gomita translúcida de cada fórmula; sin WebGL quedan las imágenes `gomita-*.webp` |
-| `assets/fonts/` | Tipografías propias (Bagel Fat One y Figtree) con su licencia OFL |
 | `js/analytics.js` | Consentimiento y eventos de analítica (GA4) |
 | `js/frame-guard.js` | Guard anti-frame para hosts sin cabeceras configurables |
 | `css/styles.css` | Todos los estilos |
@@ -705,10 +704,13 @@ La especificación canónica y exhaustiva para mantener la estética uniforme, e
 y la calidad del código se encuentra en [`docs/estandares-de-diseno-y-desarrollo.md`](docs/estandares-de-diseno-y-desarrollo.md).
 
 Principios clave que todo agente y desarrollador debe seguir:
-- **Identidad «La gomita»:** color a sangre, tinta siempre del mismo tono que el fondo y una gomita con la
-  forma de cada fórmula. Solo los tokens de `css/styles.css` y las parejas `--piso`/`--tinta` por producto.
-- **Tipografía propia:** Bagel Fat One y Figtree, servidas desde `assets/fonts` (licencia OFL). Sin Google
-  Fonts, para respetar la CSP.
+- **Estética editorial, cálida y dopaminérgica:** Uso exclusivo de los tokens oficiales de `css/styles.css`
+  (`--paper` #f7f4ef, `--card` #fffdfb, `--ink` #111112, `--muted` #716a63, `--line` rgba(19, 19, 19, 0.09)
+  y los acentos de las 7 fórmulas).
+- **Tipografía de sistema:** `ui-rounded`/`system-ui` fluido con `clamp()`. Sin Google Fonts para respetar
+  la CSP y maximizar la velocidad.
+- **Las gomitas ponen el color:** portada que se muerde y una gomita con la forma de cada fórmula, sobre el papel
+  crema de siempre. No sustituyen a los frascos ni a las secciones.
 - **Sin estilos inline:** La CSP no permite `unsafe-inline`. Toda variación visual se apoya en clases de utilidad.
 - **Mobile-First estricto:** Cero desbordamiento horizontal (`scrollWidth - clientWidth === 0`) verificado en 320px y 390px.
 - **Verificación obligatoria:** Ejecución de `npm run gen && npm run check` antes de cualquier commit o pull request.
