@@ -105,7 +105,8 @@ estas reglas:
 - **El fondo sigue siendo papel crema** con los tonos suaves de cada fórmula. El color fuerte lo ponen la
   gomita y el frasco, nunca una pantalla entera.
 - **La gomita acompaña al frasco, no lo sustituye.** Sale en la portada, junto a cada frasco de «Encuentra tu
-  fórmula», en la esquina de las tarjetas y en «Un día en gomitas».
+  fórmula», en la esquina de las tarjetas, en la escena de ingredientes, en las guías, en «Cómo elegir», en el 404 y en
+  «Un día en gomitas».
 - **Ninguna sección se quita** (manifiesto con frascos, ritual de tres pasos, comunidad, certificaciones,
   preguntas, guías) sin que el dueño lo pida.
 - `CLGomita.create(canvas)` la dibuja en WebGL. Hay **un solo lienzo**, que `story.js` mueve entre el hueco
@@ -173,7 +174,7 @@ progreso de scroll de cada sección en propiedades CSS y la hoja de estilos las 
 
 | Gancho HTML | Propiedad | Efecto |
 |---|---|---|
-| `.bocado` | `--leave` | La gomita de la portada se muerde tres veces: «Nada de pastillas», «Nada que preparar», «Solo muerde» |
+| `.bocado` | `--leave` | La gomita de la portada se muerde tres veces y con cada mordisco se completa la frase «El bienestar, en su versión más dulce.» |
 | `data-manifesto` + `data-words` | `--mp` | Las palabras del manifiesto se encienden una a una |
 | `data-formula-story` | `--lp` | Una escena fijada por fórmula, pintada desde `CL_PRODUCTS` (precio, pauta, activos y «Añadir»). Cada escena tiene enlace propio (`/#elige-<id>`, actualizado con `replaceState`) y se recorre con las flechas mientras está fijada |
 | `data-actives-story` | `--ap` | En la ficha, un activo por escena desde `CL_ACTIVES`, con órbita alrededor del frasco |

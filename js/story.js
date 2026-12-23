@@ -237,6 +237,8 @@
   }
 
   /* ---------- portada: la gomita que se muerde al hacer scroll ---------- */
+  // Cada mordisco completa un trozo de la frase.
+  var BITES = [0.2, 0.4, 0.6];
   function initBocado() {
     var section = document.querySelector(".bocado");
     if (!section) return;
@@ -249,16 +251,12 @@
       var leave = ease(span(p, 0, 0.16));
       section.style.setProperty("--leave", leave.toFixed(4));
       base.inert = leave > 0.6;
-      var step = p < 0.18 || p > 0.93 ? -1 : Math.min(2, Math.floor((p - 0.18) / 0.24));
-      lines.forEach(function (line, i) {
-        line.classList.toggle("is-on", i === step);
-        line.classList.toggle("is-past", p > 0.18 + (i + 1) * 0.24);
-      });
+      lines.forEach(function (line, i) { line.classList.toggle("is-on", p > BITES[i]); });
       if (goma) {
         goma.show(slot, {
           from: "corazon", to: "corazon", mix: 0, tint: tint,
           rx: -8 + p * 10, ry: -20 + leave * 24 - span(p, 0.18, 0.9) * 26, rz: 8 - leave * 12,
-          bite: [p > 0.21 ? 1 : 0, p > 0.45 ? 1 : 0, p > 0.69 ? 1 : 0]
+          bite: BITES.map(function (at) { return p > at ? 1 : 0; })
         });
       }
     }, 0.5);
