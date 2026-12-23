@@ -22,7 +22,10 @@
   --font-display: ui-rounded, "Avenir Next", "Segoe UI", system-ui, sans-serif;
   --font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --header-h: 78px;
+  /* Alto real de franja y menú. story.js lo mide; este valor evita un salto al cargar. */
+  --site-top-h: 117px;
 }
+@media (max-width: 720px) { :root { --site-top-h: 98px; } }
 
 /* frame-guard.js solo revela la interfaz cuando es la ventana superior. */
 html:not(.top-level) body > * { visibility: hidden; }
@@ -4197,14 +4200,14 @@ html.story-ready .manifesto-copy { transform: translate3d(0, calc((1 - var(--me,
   background-clip: text; -webkit-background-clip: text; color: transparent;
 }
 
-.bocado.is-live { height: 300vh; }
-.bocado.is-live .bo-pin { position: sticky; top: var(--site-top-h, 113px); height: calc(100vh - var(--site-top-h, 113px)); height: calc(100svh - var(--site-top-h, 113px)); }
-.bocado.is-live .bo-title { position: absolute; inset: 0 0 auto; transform: translate3d(0, calc(var(--leave, 0) * -75svh), 0); }
-.bocado.is-live .bo-goma { position: absolute; left: 50%; top: 59%; margin: 0; transform: translate(calc(-50% + var(--leave, 0) * 21vw), calc(-50% - var(--leave, 0) * 9svh)) scale(calc(1 + var(--leave, 0) * 0.3)); }
-.bocado.is-live .bo-base { position: absolute; left: 50%; bottom: 0; transform: translate(-50%, calc(var(--leave, 0) * 40svh)); opacity: calc(1 - var(--leave, 0) * 1.4); }
-.bocado.is-live .bo-lines { position: absolute; left: max(24px, calc((100vw - 1180px) / 2)); top: 50%; padding: 0; text-align: left; transform: translate3d(0, -52%, 0); pointer-events: none; }
-.bocado.is-live .bo-line { opacity: 0; transform: translate3d(0, 0.45em, 0); transition: opacity 0.5s ease, transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1); }
-.bocado.is-live .bo-line.is-on { opacity: 1; transform: none; }
+.with-motion .bocado { height: 300vh; }
+.with-motion .bocado .bo-pin { position: sticky; top: var(--site-top-h, 113px); height: calc(100vh - var(--site-top-h, 113px)); height: calc(100svh - var(--site-top-h, 113px)); }
+.with-motion .bocado .bo-title { position: absolute; inset: 0 0 auto; transform: translate3d(0, calc(var(--leave, 0) * -75svh), 0); }
+.with-motion .bocado .bo-goma { position: absolute; left: 50%; top: 59%; margin: 0; transform: translate(calc(-50% + var(--leave, 0) * 21vw), calc(-50% - var(--leave, 0) * 9svh)) scale(calc(1 + var(--leave, 0) * 0.3)); }
+.with-motion .bocado .bo-base { position: absolute; left: 50%; bottom: 0; transform: translate(-50%, calc(var(--leave, 0) * 40svh)); opacity: calc(1 - var(--leave, 0) * 1.4); }
+.with-motion .bocado .bo-lines { position: absolute; left: max(24px, calc((100vw - 1180px) / 2)); top: 50%; padding: 0; text-align: left; transform: translate3d(0, -52%, 0); pointer-events: none; }
+.with-motion .bocado .bo-line { opacity: 0; transform: translate3d(0, 0.45em, 0); transition: opacity 0.5s ease, transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.with-motion .bocado .bo-line.is-on { opacity: 1; transform: none; }
 
 /* ---------- La gomita de cada fórmula, junto a su frasco ---------- */
 .fs-gummy { position: absolute; z-index: 3; right: 2%; bottom: 2%; width: 36%; aspect-ratio: 1; pointer-events: none; }
@@ -4288,13 +4291,13 @@ main :is(.section-head, .split, .faq-aside, .cta-copy, .cta-banner, .about-hero 
   .bo-buy { width: 100%; }
   .bo-base .hero-ctas { flex-wrap: nowrap; justify-content: center; }
   .bo-base .hero-ctas .btn { display: inline-flex; flex: 1 1 0; width: auto; min-width: 0; padding-inline: 8px; font-size: 14px; }
-  .bocado:not(.is-live) .bo-goma { margin-top: 0; }
-  .bocado.is-live { height: 270vh; }
+  html:not(.with-motion) .bocado .bo-goma { margin-top: 0; }
+  .with-motion .bocado { height: 270vh; }
   /* La gomita ocupa el hueco entre el título y la compra, sea cual sea el alto de la pantalla. */
   .bo-pin { --bo-top: calc(54px + 23vw); --bo-free: calc(100svh - var(--site-top-h, 98px) - var(--bo-top) - 236px); }
-  .bocado.is-live .bo-goma { width: clamp(150px, calc(var(--bo-free) * 1.12), 96vw); top: calc(var(--bo-top) + var(--bo-free) / 2); }
-  .bocado.is-live .bo-goma { transform: translate(-50%, calc(-50% + var(--leave, 0) * 5svh)) scale(calc(1 - var(--leave, 0) * 0.08)); }
-  .bocado.is-live .bo-lines { left: 16px; right: 16px; top: 4.5%; text-align: center; font-size: min(12.6vw, 84px); transform: none; }
+  .with-motion .bocado .bo-goma { width: clamp(150px, calc(var(--bo-free) * 1.12), 96vw); top: calc(var(--bo-top) + var(--bo-free) / 2); }
+  .with-motion .bocado .bo-goma { transform: translate(-50%, calc(-50% + var(--leave, 0) * 5svh)) scale(calc(1 - var(--leave, 0) * 0.08)); }
+  .with-motion .bocado .bo-lines { left: 16px; right: 16px; top: 4.5%; text-align: center; font-size: min(12.6vw, 84px); transform: none; }
   .guide-cards a[data-product-id] { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 6px 14px; align-content: start; }
   .guide-cards a[data-product-id]::before { grid-row: span 2; }
   .as-stage::after { right: 18%; bottom: 0; width: 60px; }
@@ -4324,7 +4327,7 @@ body.is-buying .cl-consent-banner:not(:focus-within) { visibility: hidden; opaci
 .doc-facts + p { margin-top: 24px; }
 .pd-faq-more .btn { text-align: center; }
 @media (max-width: 720px) { .guide-cards.reveal { opacity: 1; transform: none; } }
-.bocado:not(.is-live) .bo-lines { padding-bottom: 120px; }
+html:not(.with-motion) .bocado .bo-lines { padding-bottom: 120px; }
 
 /* Portada: tres guías a la vista y el resto, para quien quiera seguir leyendo. */
 .guide-more { margin-top: 28px; }

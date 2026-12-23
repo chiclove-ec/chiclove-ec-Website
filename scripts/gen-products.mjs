@@ -1630,7 +1630,7 @@ for (const p of catalog.CL_PRODUCTS) {
   html = html.replace(
     /<img id="pd-img"[^>]*>/,
     '<img id="pd-img" src="' + p.heroSmall + '" srcset="' + p.heroSmall + " 640w, " + p.hero +
-      ' 1080w" sizes="(max-width: 720px) 84vw, (max-width: 1024px) 440px, 520px" alt="' + esc(imgAlt) +
+      ' 1080w" sizes="(max-width: 720px) 70vw, (max-width: 1024px) 440px, 500px" alt="' + esc(imgAlt) +
       '" width="1080" height="1350" decoding="async" fetchpriority="high">'
   );
   html = html.replace('<body class="page-product">', '<body class="page-product" data-product-id="' + p.id + '">');
