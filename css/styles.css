@@ -4396,3 +4396,18 @@ body.is-buying .cl-consent-banner:not(:focus-within) { visibility: hidden; opaci
 .pd-faq-more .btn { text-align: center; }
 @media (max-width: 720px) { .guide-cards.reveal { opacity: 1; transform: none; } }
 .bocado:not(.is-live) .bo-lines { padding-bottom: 120px; }
+
+/* Portada: tres guías a la vista y el resto, para quien quiera seguir leyendo. */
+.guide-more { margin-top: 28px; }
+.guide-more > summary { display: flex; width: fit-content; min-height: 48px; margin-inline: auto; list-style: none; cursor: pointer; }
+.guide-more > summary::-webkit-details-marker { display: none; }
+.guide-more > summary::after { content: ""; width: 8px; height: 8px; margin: -4px 0 0 4px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform 0.3s ease, margin 0.3s ease; }
+.guide-more[open] > summary::after { margin-top: 5px; transform: rotate(-135deg); }
+.guide-more-close, .guide-more[open] .guide-more-open { display: none; }
+.guide-more[open] .guide-more-close { display: inline; }
+.guide-more .guide-cards { margin-top: 28px; }
+.guide-more[open] .guide-cards { animation: cl-faq-in 0.42s cubic-bezier(0.22, 0.61, 0.36, 1); }
+@media (prefers-reduced-motion: reduce) { .guide-more[open] .guide-cards { animation: none; } }
+@media (min-width: 721px) { [aria-labelledby="guides-title"] .guide-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.guide-more > summary:focus-visible { border-radius: 999px; }
+@media (min-width: 721px) and (max-width: 900px) { [aria-labelledby="guides-title"] .guide-cards a[data-product-id] { display: flex; } }
