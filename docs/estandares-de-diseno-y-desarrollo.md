@@ -5,96 +5,74 @@
 
 ---
 
-## 1. Filosofía y Dirección de Arte
+## 1. Identidad: «La gomita»
 
-El sitio web de **Chic & Love Ecuador** se rige por una estética **editorial, cálida, minimalista y dopaminérgica**:
-- **Editorial y sofisticada:** Inspirada en editoriales de belleza y bienestar premium (rituales diarios, composiciones balanceadas, fotografía de producto limpia con fondos transparentes).
-- **Cálida y orgánica:** Fondo tonal hueso/lino (`--paper`), superficies blanco roto suave (`--card`), tinta tipográfica profunda pero humana (`--ink`, `--ink-2`) y líneas casi imperceptibles (`--line`). Jamás fondos blancos clínicos fríos (`#ffffff` absoluto para el body) ni negros puros (`#000000`).
-- **Dopaminérgica:** Colores vibrantes y alegres pero perfectamente controlados por fórmula (lavanda, rosa, verde manzana, celeste, magenta, azul rey). Gradiente insignia dopaminérgico (`--grad-dopamine`) para acentos sutiles de conversión.
-- **Enfocada en conversión sin agresividad:** Jerarquía visual impecable, botones de píldora con micro-interacciones sutiles de elevación, badges claros de ahorro y checkout directo y humano a WhatsApp.
+Chic&Love Ecuador vende gomitas, y la web se comporta como una: es de color, es blanda y se muerde.
+El dueño la pidió así en diciembre de 2026 porque la anterior (crema, editorial, minimalista) le
+parecía genérica. Tres ideas la sostienen:
+
+- **Color a sangre.** Cada fórmula inunda la pantalla con su color. Encima se escribe con una tinta del
+  mismo tono, nunca con negro, gris o crema.
+- **La forma dice cuál es.** Corazón, luna, disco, mora u osito: cada fórmula se reconoce por su gomita
+  antes de leer el nombre.
+- **El scroll hace algo.** Muerde la gomita, derrama el color, mueve el sol. Si un efecto no cuenta nada, sobra.
+
+**No debe parecerse** a las otras webs del dueño (Miniápolis, Racing Hobbies, Sim Racing Ecuador). Quedan
+fuera sus recursos: fondos negros, neón, titulares condensados en mayúsculas, numeración de secciones,
+marcadores tipo tablero, marquesinas y palabras en contorno. También las etiquetas en mayúsculas espaciadas.
 
 ---
 
-## 2. Tokens del Sistema de Diseño (Variables CSS Oficiales)
+## 2. Tokens (`:root` de `css/styles.css`)
 
-Todos los estilos visuales deben consumir exclusivamente las propiedades personalizadas definidas en `:root` dentro de `css/styles.css`. **Está terminantemente prohibido introducir colores, radios o sombras arbitrarias ad-hoc.**
+### 2.1. Color
 
-### 2.1. Paleta Cromática y Neutros
+| Token | Valor | Uso |
+|---|---|---|
+| `--paper` | `#ffeef0` | Fondo general |
+| `--card` | `#fffafa` | Cabecera, carrito, opciones de compra |
+| `--ink` / `--ink-2` / `--muted` | `#4d0820` / `#6b2238` / `#8a4358` | Tinta de cereza, de más a menos |
+| `--line` | `rgba(77, 8, 32, 0.14)` | Filetes |
+| `--rojo` | `#d3122f` | La marca: botón principal, titulares sobre rosa, pie |
+| `--rosa` | `#ffb3c1` | Primera pantalla de portada, tienda y páginas de texto |
 
-```css
-:root {
-  /* Lienzo y Superficies */
-  --paper: #f7f4ef;          /* Fondo editorial base del viewport y secciones */
-  --card: #fffdfb;           /* Fondo de tarjetas, modales y contenedores elevados */
+### 2.2. Una pareja por fórmula
 
-  /* Tipografía y Contraste */
-  --ink: #111112;            /* Tinta principal: títulos, CTA primarios, textos destacados */
-  --ink-2: #35312e;          /* Tinta secundaria: párrafos de lectura, subtítulos */
-  --muted: #716a63;          /* Tinta terciaria: metadatos, disclaimers, kickers */
-  --line: rgba(19, 19, 19, 0.09); /* Separadores sutiles, bordes suaves de tarjetas y botones */
+`--piso` es el fondo de su escena, su tarjeta y su ficha; `--tinta`, lo que se escribe encima y el fondo de
+sus botones. Van siempre juntas y se activan con `data-product-id`.
 
-  /* Acento Activo (se redefine contextualmente por producto) */
-  --a: #8c6fc9;              /* Acento principal por defecto (lavanda) */
-  --a-dark: #6a4fa8;         /* Acento oscuro para contraste de texto y estados hover */
-  --a-soft: #f1ebfb;         /* Acento suave para fondos de etiquetas, píldoras y badges */
+| Fórmula | `--piso` | `--tinta` | Gomita |
+|---|---|---|---|
+| Hair & Nails Forte | `#cdb8f7` | `#35136b` | osito |
+| Radiant Skin Vitamins | `#ffb3c1` | `#6e0522` | corazón |
+| Vinagre de Manzana | `#c3ee7f` | `#1c430d` | disco |
+| Sleep Vitamins | `#0c5568` | `#bdf5f0` | luna |
+| Sexual Booster Women | `#f59fd2` | `#580a3b` | mora |
+| Sexual Booster Men | `#a5dcee` | `#0b3b55` | mora |
+| Anti-Stress Gummies | `#2b4fc7` | `#ffdccb` | osito |
 
-  /* Gradiente Dopamínico Insignia */
-  --grad-dopamine: linear-gradient(
-    90deg,
-    #8c6fc9, #e88998, #35b34a, #4fa8d8, #b3538f, #2b4fc7, #8c6fc9
-  );
-}
-```
+Los acentos `accent`/`accentDark` del catálogo siguen existiendo para detalles pequeños sobre fondo claro.
+Todo texto cumple 4,5:1 (3:1 en titulares).
 
-### 2.2. Paleta Específica por Fórmula (Las 7 Fórmulas)
+### 2.3. Radios y sombras
 
-Cada producto tiene una identidad cromática única derivada de su presentación y empaque:
+`--r-lg` 44px, `--r-md` 32px, `--r-sm` 18px y píldora de 999px. `--shadow-1` y `--shadow-2` son de tinta
+cereza y solo las usan los elementos que flotan (cabecera, barra de compra). Las tarjetas a color no llevan sombra.
 
-| Fórmula | Color Hex | Acento Soft | Acento Dark | Significado / Objetivo |
-|---|---|---|---|---|
-| **Hair & Nails Forte** | `#8c6fc9` (Lavanda) | `#f1ebfb` | `#6a4fa8` | Cabello y uñas, biotina |
-| **Radiant Skin Vitamins** | `#f2a2ae` / `#e88998` (Rosa) | `#fdf0f2` | `#c66776` | Piel y colágeno |
-| **Vinagre de Manzana ACV** | `#35b34a` (Verde) | `#eaf8ec` | `#238734` | Digestión y detox |
-| **Sleep Vitamins** | `#4fa8d8` (Celeste) | `#ecf6fc` | `#2b7da8` | Sueño y melatonina |
-| **Sexual Booster Women** | `#b3538f` (Magenta) | `#faedf5` | `#853065` | Vitalidad femenina |
-| **Sexual Booster Men** | `#2e7fc2` (Teal / Azul) | `#eaf3fa` | `#1c5a8e` | Rendimiento masculino |
-| **Anti-Stress Gummies** | `#2b4fc7` (Azul Rey) | `#eceffb` | `#1c3796` | Calma y ashwagandha |
+### 2.4. Tipografía
 
-### 2.3. Radios de Curvatura (`border-radius`)
+- **Bagel Fat One** (`--font-display`): titulares, nombres de fórmula y precios. Tiene un solo peso, así que
+  va siempre a `font-weight: 400`; pedir más da una negrita falsa. Interlineado de 0,86 a 0,95.
+- **Figtree** (`--font-body`, variable): todo lo que se lee, incluidas las preguntas frecuentes.
+- Se sirven desde `assets/fonts` con su licencia `OFL.txt`. Nada de orígenes externos: la CSP los bloquea.
 
-```css
-:root {
-  --r-lg: 30px; /* Grandes contenedores, tarjetas de sección, hero cards */
-  --r-md: 20px; /* Tarjetas de producto (.pcard), bloques intermedios, modales */
-  --r-sm: 12px; /* Badges, píldoras, tags, selectores secundarios, inputs */
-}
-/* Botones de acción y chips de filtrado siempre usan píldora completa: border-radius: 999px; */
-```
+### 2.5. La gomita (`js/gomita.js`)
 
-### 2.4. Sombras y Profundidad
-
-```css
-:root {
-  --shadow-1: 0 10px 32px -24px rgba(17, 17, 18, 0.32); /* Elevación sutil en descanso */
-  --shadow-2: 0 28px 70px -34px rgba(17, 17, 18, 0.36); /* Elevación en hover o tarjetas flotantes */
-}
-```
-
-### 2.5. Tipografía y Fuentes
-
-El sitio utiliza una **pila de fuentes nativa del sistema**, prescindiendo de peticiones externas (Google Fonts / Typekit) para garantizar un rendimiento instantáneo (LCP < 0.8s) y cumplir con la política estricta de seguridad (CSP sin orígenes externos):
-
-```css
-:root {
-  --font-display: ui-rounded, "Avenir Next", "Segoe UI", system-ui, sans-serif;
-  --font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --header-h: 78px; /* Altura oficial de la barra de navegación */
-}
-```
-
-- **Titulares (`h1`, `h2`, `h3`):** Se renderizan con `var(--font-display)`. Tienen peso `700` o `800`, tracking ligeramente compensado, y alturas de línea compactas (`line-height: 1.15` a `1.25`).
-- **Cuerpo de texto (`body`, `p`):** Se renderizan con `var(--font-body)`. Peso regular `400` o semibold `600`, `line-height: 1.6`, tamaño base de `16px`.
-- **Escalado fluido:** Uso de `clamp()` para transiciones naturales entre móvil y escritorio sin saltos abruptos (ej. `clamp(30px, 4.4vw, 46px)` para encabezados principales).
+`CLGomita.create(canvas)` dibuja en WebGL una gomita translúcida: forma, color, mezcla entre dos formas,
+mordiscos y giro. Hay **un solo lienzo**, que `story.js` mueve entre los huecos `[data-goma-slot]`, baja de
+resolución si el equipo va lento y se detiene fuera de pantalla. Sin WebGL, o con «reducir movimiento»,
+quedan las imágenes `gomita-*.webp`. Una fórmula nueva necesita su `gummy` en `js/products.js`, sus dos
+imágenes y su pareja de colores; lo vigila `tests/identidad.test.mjs`.
 
 ---
 
@@ -102,28 +80,20 @@ El sitio utiliza una **pila de fuentes nativa del sistema**, prescindiendo de pe
 
 ### 3.1. Botones (`.btn`)
 
-Los botones deben mantener un aspecto consistente de píldora redondeada (`border-radius: 999px`), área de toque generosa (mínimo 44px de altura) y transiciones fluidas:
+Píldora de 44px o más. `.btn-primary` es rojo con texto blanco; dentro de una escena o ficha toma
+`--tinta` de fondo y `--piso` de texto. `.btn-ghost` lleva borde de 2px y fondo transparente. Al pasar el
+cursor se aplastan un poco, como una gomita, en vez de levantarse.
 
-- `.btn-primary`: Fondo `var(--ink)` con texto blanco. Sombra sutil. En hover: `transform: translateY(-3px)` con elevación. En active: `transform: scale(0.97)`.
-- `.btn-accent`: Fondo derivado de `var(--a-dark)`, texto blanco. Hover con halo de sombra tintado en `var(--a)`.
-- `.btn-ghost`: Fondo transparente, borde de `1.5px solid var(--line)`. En hover: `border-color: var(--ink); transform: translateY(-2px);`.
-- `.btn-white`: Fondo blanco puro `#ffffff` con texto `var(--ink)`, diseñado para destacar sobre fondos oscuros o bandas promocionales.
-- `.btn-wide`: Modificador de ancho completo `width: 100%`.
+### 3.2. Tarjetas de producto (`.pcard`)
 
-### 3.2. Tarjetas de Producto (`.pcard`)
-
-Las tarjetas de producto son el componente núcleo de conversión del sitio:
-- **Contenedor:** Fondo `var(--card)`, borde `1px solid var(--line)`, radio `var(--r-md)`.
-- **Imagen del frasco:** Imagen WebP centrada con fondo transparente. Al hacer hover en la tarjeta, la imagen experimenta una ligera elevación y micro-rotación (`transform: translateY(-6px) scale(1.03)`).
-- **Kicker y Títulos:** Categoría/objetivo en tipografía compacta seguido de H3 con el nombre de la fórmula.
-- **Claims y Beneficios:** Lista condensada de 2 a 3 activos clave en bullets limpios.
-- **Precios:** Formato oficial con precio principal destacado en negrita. En promociones, el precio anterior se tacha con `<del>` y se acompaña de la píldora de ahorro (`.pcard-saving`) y la chapa superior (`.pcard-promo-tag`).
-- **Estado de Promoción (`.is-promo`):** Acentúa el contorno de la tarjeta con el color activo del producto o gradiente correspondiente.
+Fondo `--piso`, sin borde ni sombra, radio `--r-md`, frasco recortado y su gomita en la esquina, que gira al
+pasar el cursor. Precio en Bagel. En promoción: chapa `.pcard-promo-tag`, precio anterior tachado y línea de
+ahorro. Agotado: chapa «Agotado» y botón «Avísame» en contorno de `--tinta`.
 
 ### 3.3. Cabecera y Navegación Sticky
 
 - **Topbar:** Anuncio sutil superior con micro-separadores entre beneficios ("Envío gratis desde $49.99", "IVA incluido", "Distribuidor oficial").
-- **Header Glassmorphism:** Fondo traslúcido con desenfoque de fondo (`backdrop-filter: blur(14px); background: rgba(247, 244, 239, 0.94);`).
+- **Cabecera:** píldora flotante de `--card`. El color de la primera sección empieza detrás de ella.
 - **Menú Móvil:** Drawer limpio accesible mediante `.nav-toggle` que bloquea el scroll del fondo agregando `.ui-locked` al `body`. Debe preservar contraste y accesibilidad con atributos `aria-expanded`.
 
 ### 3.3.1. Sin separadores «·»
@@ -149,20 +119,18 @@ todo lo publicado y los generadores.
 
 ### 3.6. Scrollytelling (`js/story.js`)
 
-La portada se lee como una historia por capítulos y cada ficha cuenta sus activos. `story.js` convierte el
-progreso de scroll de cada sección en propiedades CSS y la hoja de estilos las consume **solo** en
-`transform`, `scale`, `translate`, `opacity` y `clip-path`:
+`story.js` convierte el progreso de scroll de cada sección en propiedades CSS, y la hoja de estilos las usa
+solo en `transform`, `opacity`, `clip-path` y colores:
 
-| Gancho HTML | Propiedad | Efecto |
-|---|---|---|
-| `data-hero-scrub` | `--hp` | Los frascos del hero se separan y la portada se aleja |
-| `data-manifesto` + `data-words` | `--mp` | Las palabras del manifiesto se encienden una a una |
-| `data-formula-story` | `--lp` | Una escena fijada por fórmula, pintada desde `CL_PRODUCTS` (precio, pauta, activos y «Añadir»). Cada escena tiene enlace propio (`/#elige-<id>`, actualizado con `replaceState`) y se recorre con las flechas mientras está fijada |
-| `data-actives-story` | `--ap` | En la ficha, un activo por escena desde `CL_ACTIVES`, con órbita alrededor del frasco |
-| `data-stack-card` | `--sp` | Las tarjetas del ritual se apilan y la de abajo se retira |
-| `data-cinema` | `--cin`, `--ctext` | La foto de comunidad se abre a pantalla completa |
-| `data-parallax` | `--pp` | Parallax suave de fotografías |
-| `data-chapter="…"` | — | Nombra el capítulo de la sección (solo marca semántica; el sitio ya no muestra índice lateral ni barra de progreso) |
+| Sección o gancho | Qué cuenta |
+|---|---|
+| `.bocado` | La gomita se muerde tres veces y su rojo inunda la pantalla hasta el manifiesto (`data-words`) |
+| `.derrite` | Ese rojo se derrite sobre la sección siguiente |
+| `data-formula-story` | Una escena por fórmula, pintada desde `CL_PRODUCTS`: el color se derrama y la gomita cambia de forma. Enlace propio (`/#elige-<id>`) y flechas del teclado |
+| `data-adentro` | La foto dentro de un corazón que se abre |
+| `data-dia` | De la mañana a la noche: el sol y la luna son gomitas y cada momento dice qué se toma. Las dosis repiten el catálogo, y `tests/identidad.test.mjs` lo comprueba |
+| `data-cinema` | La foto de comunidad se abre a pantalla completa |
+| `data-actives-story` | En la ficha, un activo por escena desde `CL_ACTIVES` |
 
 Reglas: las escenas que pinta JavaScript van con `hidden` en el HTML (sin JS no ocupan espacio y la
 colección estática sigue ahí); ningún precio se escribe a mano en esas escenas; las escenas inactivas
@@ -274,7 +242,7 @@ Antes de proponer o confirmar cualquier cambio en el repositorio, cada agente de
 
 ```mermaid
 flowchart TD
-    A[Inicio de Tarea] --> B[Analizar Requisitos sin romper Estética]
+    A[Inicio de Tarea] --> B[Analizar Requisitos sin romper la identidad]
     B --> C[Consultar Tokens en css/styles.css y js/products.js]
     C --> D[Realizar Cambios sin Estilos Inline]
     D --> E[Ejecutar npm run gen]
@@ -291,6 +259,6 @@ flowchart TD
 - [ ] ¿Se evitó cualquier estilo inline (`style="..."`) o script inline?
 - [ ] ¿Si se tocó CSS o JS, se actualizó el token `?v=` en todos los HTMLs?
 - [ ] ¿Si se tocó el catálogo `js/products.js`, se ejecutó `npm run gen`?
-- [ ] ¿Se ejecutó `npm run check` y los 196+ tests de `node:test` pasan con éxito?
+- [ ] ¿Se ejecutó `npm run check` y los tests de `node:test` pasan con éxito?
 - [ ] ¿La interfaz móvil mantiene `scrollWidth === clientWidth` a 320px y 390px?
 - [ ] ¿El diff de git contiene únicamente los archivos previstos sin residuos accidentales?
