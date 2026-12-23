@@ -12,7 +12,7 @@ Los estudios se hicieron sobre todo con vinagre líquido y no se pueden traslada
 
 No por sí solas. Una gomita no reemplaza una alimentación equilibrada ni la actividad física, y no hay buena evidencia de que el vinagre de manzana adelgace.
 
-## Precauciones
+## Efectos secundarios y precauciones
 
 - Puede bajar el potasio, sobre todo en grandes cantidades y uso prolongado. No lo uses si tu potasio ya es bajo.
 - Consulta antes si tomas insulina u otra medicación para la diabetes, diuréticos o digoxina.
