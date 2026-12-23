@@ -647,7 +647,7 @@ p, li { text-wrap: pretty; }
 
 /* Historia — foto de la colección */
 .story-photo { align-self: start; border-radius: 32px; overflow: hidden; border: 1px solid var(--line); background: radial-gradient(120% 90% at 50% 0%, #fff 0 42%, #f4f0f8 100%); display: grid; place-items: center; padding: 30px; }
-.story-photo img { display: block; width: auto; max-width: 100%; max-height: 600px; filter: drop-shadow(0 24px 34px rgba(77, 8, 32,0.14)); }
+.story-photo img { display: block; width: auto; height: auto; max-width: 100%; max-height: 600px; filter: drop-shadow(0 24px 34px rgba(77, 8, 32,0.14)); }
 
 /* Sección Laboratorios Lira (distribuidor oficial) */
 .lira-section { background: #f2eef7; }

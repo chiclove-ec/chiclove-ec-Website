@@ -112,7 +112,7 @@ export const GUIDES = Object.freeze([
         p: ["No por sí solas. Una gomita no reemplaza una alimentación equilibrada ni la actividad física, y no hay buena evidencia de que el vinagre de manzana adelgace."]
       },
       {
-        h: "Precauciones",
+        h: "Efectos secundarios y precauciones",
         ul: [
           "Puede bajar el potasio, sobre todo en grandes cantidades y uso prolongado. No lo uses si tu potasio ya es bajo.",
           "Consulta antes si tomas insulina u otra medicación para la diabetes, diuréticos o digoxina.",
@@ -249,7 +249,7 @@ export const GUIDES = Object.freeze([
         ]
       },
       {
-        h: "Cuánto tiempo se puede tomar",
+        h: "Efectos secundarios y cuánto tiempo tomarla",
         p: ["Puede ser segura hasta por 3 meses; no se sabe qué ocurre con un uso más largo. Puede dar somnolencia, malestar de estómago, diarrea o vómito, y se han descrito casos raros de daño al hígado."]
       },
       {

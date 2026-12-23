@@ -502,7 +502,7 @@ function productFaqMarkup(p) {
       esc(p.dose) + " Cada frasco trae " + catalog.CL_SERVINGS + " gomitas de sabor " +
         esc(p.flavor.toLowerCase()) + ". " + esc(bottleDurationLabel(p)) + " con la pauta indicada."
     ]],
-    ["¿Cuánto cuestan en Ecuador?", [
+    ["¿Cuál es el precio en Ecuador?", [
       esc(p.name) + ": " + esc(packLadder(p)) + ". IVA incluido. " + (catalog.clInStock(p) ? "" : "Agotado por ahora: escríbenos por WhatsApp y te avisamos cuando vuelva. ") + "Envío gratis en compras desde " +
         esc(clFreeShippingLabel()) + ". Si tu compra no llega a ese monto, el costo del envío depende de la zona y te lo confirmamos antes de pagar."
     ]],
