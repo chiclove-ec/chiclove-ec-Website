@@ -15,6 +15,7 @@ import { REGIONAL_ALIASES, loadSiteConfig, pagePath } from "./lib/site-config.mj
 import { collectionPageImages, SHARE_IMAGES } from "./lib/share-image.mjs";
 import { fillContactLinks } from "./lib/contact-links.mjs";
 import { shippingPolicy } from "./lib/shipping-policy.mjs";
+import { plainText } from "./lib/plain-text.mjs";
 
 // El dominio sale de site.config.json; el build lo reescribe si se publica en otro.
 const siteConfig = loadSiteConfig();
@@ -27,33 +28,6 @@ const { clSinglePrice, clFreeShippingLabel } = catalog;
 // Los perfiles oficiales que enlazan de vuelta a este sitio: así Google une la web, el
 // Instagram y el Facebook en una sola entidad de marca.
 const BRAND_PROFILES = ["https://www.instagram.com/" + catalog.CL_INSTAGRAM, catalog.CL_FACEBOOK];
-
-const HTML_ENTITIES = Object.freeze({ amp: "&", quot: '"', lt: "<", gt: ">" });
-function plainText(html) {
-  let text = "";
-  let inTag = false;
-  for (let index = 0; index < html.length; index += 1) {
-    const character = html[index];
-    if (character === "<") {
-      inTag = true;
-      continue;
-    }
-    if (inTag) {
-      if (character === ">") inTag = false;
-      continue;
-    }
-    if (character === "&") {
-      const entity = html.slice(index).match(/^&(amp|quot|lt|gt);/);
-      if (entity) {
-        text += HTML_ENTITIES[entity[1]];
-        index += entity[0].length - 1;
-        continue;
-      }
-    }
-    text += character;
-  }
-  return text.replace(/\s+/g, " ").trim();
-}
 
 // El número de WhatsApp y el usuario de Instagram que main.js escribe en los elementos
 // marcados se dejan también escritos en el HTML: quien lee sin JavaScript (rastreadores,

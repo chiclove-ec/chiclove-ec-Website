@@ -19,6 +19,7 @@ import { loadCatalog, projectRoot as root } from "./lib/catalog.mjs";
 import { anchorFor, createAgentDocs, spanishDate } from "./lib/agent-docs.mjs";
 import { AGENT_CONTENT_REVIEWED, BRAND_FACTS, CATEGORY_QUERIES, EXAMPLE_CITIES, FORMAT_SYNONYMS, PRODUCT_NOTES, ROUTINES, ACTIVE_CAUTIONS } from "./lib/agent-knowledge.mjs";
 import { createGuidePages } from "./lib/guide-pages.mjs";
+import { plainText } from "./lib/plain-text.mjs";
 import { GUIDES, GUIDES_HUB, guideForProduct, guidesForProduct } from "./lib/guides.mjs";
 import { renderProductGrid } from "./lib/product-card.mjs";
 import { RETURNS_OPENED_ES, SHIPPING_ZONE_ES, returnPolicy, returnsRuleEs } from "./lib/return-policy.mjs";
@@ -539,8 +540,7 @@ function productFaqMarkup(p) {
    lo visible. Google retiró el resultado enriquecido de preguntas en 2026; esto lo siguen
    leyendo otros buscadores y asistentes. */
 function productFaqLd(p, url) {
-  const text = (html) => html.replace(/<\/p><p>/g, " ").replace(/<[^>]+>/g, "")
-    .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&amp;/g, "&").trim();
+  const text = (html) => plainText(html.replaceAll("</p><p>", " "));
   const items = [...productFaqMarkup(p).matchAll(/<summary>([\s\S]*?)<\/summary>\s*<div class="faq-body">([\s\S]*?)<\/div>/g)];
   return {
     "@context": "https://schema.org",

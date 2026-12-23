@@ -5,6 +5,7 @@ import { test } from "node:test";
 
 import { loadCatalog, projectRoot } from "../scripts/lib/catalog.mjs";
 import { GUIDES, GUIDES_HUB, guideForProduct } from "../scripts/lib/guides.mjs";
+import { plainText } from "../scripts/lib/plain-text.mjs";
 import { loadPublicFiles } from "./public-files.mjs";
 
 const read = (file) => readFileSync(resolve(projectRoot, file), "utf8");
@@ -63,7 +64,6 @@ test("guías y preguntas de la ficha avisan de lo que está agotado, y solo de e
 });
 
 test("cada guía publica un Article completo y unas preguntas iguales a las visibles", () => {
-  const decode = (text) => text.replace(/<[^>]+>/g, "").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
   for (const guide of GUIDES) {
     const html = read(guide.slug + ".html");
     const nodes = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(([, json]) => JSON.parse(json));
@@ -75,7 +75,7 @@ test("cada guía publica un Article completo y unas preguntas iguales a las visi
     assert.ok(article.publisher.logo.url.endsWith("logo-square.png"), guide.slug);
     assert.deepEqual((article.mentions || []).map((term) => term.name), [...guide.actives], guide.slug);
     const visible = [...html.matchAll(/<summary>([\s\S]*?)<\/summary>\s*<div class="faq-body">([\s\S]*?)<\/div>/g)]
-      .map(([, question, answer]) => [decode(question), decode(answer)]);
+      .map(([, question, answer]) => [plainText(question), plainText(answer)]);
     const marked = nodes.find((node) => node["@type"] === "FAQPage").mainEntity.map((q) => [q.name, q.acceptedAnswer.text]);
     assert.deepEqual(marked, visible, guide.slug + ": el marcado no coincide con lo visible");
   }
