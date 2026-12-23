@@ -124,7 +124,9 @@ test("el comando marca y repone de principio a fin, y reponer lo deja como estab
     // Se parte de todo disponible, falte lo que falte hoy en la tienda.
     stock("reponer", "todos");
     assertPublished(root, []);
-    const before = read("anti-stress.html", root).replace(/\?v=[\d-]+/g, "");
+    // Marcar y reponer cambian el token de caché y la fecha de modificación: lo demás debe volver igual.
+    const page = () => read("anti-stress.html", root).replace(/\?v=[\d-]+/g, "").replace(/"dateModified":"[\d-]+"/g, "");
+    const before = page();
     const token = JSON.parse(read("asset-version.json", root)).token;
 
     assert.match(stock("agotar", "Anti-Stress", "vinagre"), /AÚN NO PUBLICADO/);
@@ -142,7 +144,7 @@ test("el comando marca y repone de principio a fin, y reponer lo deja como estab
 
     stock("reponer", "anti-stress", "vinagre-de-manzana");
     assertPublished(root, []);
-    assert.equal(read("anti-stress.html", root).replace(/\?v=[\d-]+/g, ""), before);
+    assert.equal(page(), before);
   } finally {
     rmSync(root, { recursive: true, force: true });
   }
