@@ -1311,6 +1311,7 @@ p, li { text-wrap: pretty; }
 .pd-faq { padding-top: 0; }
 .pd-faq .section-head { margin-inline: auto; text-align: center; }
 .pd-faq .faq-body p + p { margin-top: 10px; }
+.pd-faq .faq-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .pd-faq-more { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 32px; }
 .pd-faq-more .btn { font-size: 14px; white-space: normal; }
 .pd-info .tagline { font-size: 18px; color: var(--a-dark); font-weight: 600; margin-top: 8px; }

@@ -36,7 +36,7 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 
 ## Cómo se busca
 
-En Ecuador esta fórmula se busca como: gomitas para el cabello, gomitas de biotina, gomitas para la caída del cabello, vitaminas para el pelo, gomitas para las uñas, vitaminas para uñas quebradizas, hair gummies, vitaminas para la caída del cabello, caída del cabello por estrés, vitaminas para cabello, piel y uñas. Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.
+En Ecuador esta fórmula se busca como: gomitas para el cabello, gomitas de biotina, gomitas para la caída del cabello, vitaminas para el pelo, gomitas para las uñas, vitaminas para uñas quebradizas, hair gummies, vitaminas para la caída del cabello, caída del cabello por estrés, vitaminas para cabello, piel y uñas, biotina para las uñas, cómo fortalecer las uñas, colágeno o biotina para el cabello. Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.
 
 ## Beneficios que declara la marca
 
@@ -94,6 +94,15 @@ Sin gluten, sin lactosa y apto para veganos.
 - **Zinc** (mineral): Mineral esencial. Contribuye al mantenimiento normal del cabello, las uñas y la piel, y a la fertilidad normal.
 
 Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](https://chiclove-ec.com/ingredientes.md).
+
+**¿Sirven para la caída del cabello?**  
+La biotina y el zinc contribuyen al mantenimiento normal del cabello. La caída tiene muchas causas y conviene encontrar la tuya: empieza por [vitaminas para la caída del cabello](https://chiclove-ec.com/vitaminas-para-la-caida-del-cabello).
+
+**¿Sirven para las uñas quebradizas?**  
+Llevan biotina, estudiada en uñas frágiles, y zinc, que contribuye al mantenimiento normal de las uñas. Mira también [qué cuidados ayudan a las uñas quebradizas](https://chiclove-ec.com/unas-quebradizas).
+
+**¿Qué diferencia hay entre biotina y colágeno?**  
+La biotina se asocia al cabello y las uñas, y el colágeno a la piel. Te ayudamos a elegir en [colágeno o biotina](https://chiclove-ec.com/colageno-o-biotina).
 
 **¿Cuándo se notan los resultados?**  
 Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. Lo que sí se recomienda es mantener la pauta a diario y no superarla.

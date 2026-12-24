@@ -33,7 +33,7 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 
 ## Cómo se busca
 
-En Ecuador esta fórmula se busca como: gomitas para la libido masculina, maca para hombres, vitaminas para la fertilidad masculina, gomitas de maca para hombre, L-arginina, rendimiento sexual natural, gomitas para el hombre, fenogreco para hombres. Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.
+En Ecuador esta fórmula se busca como: gomitas para la libido masculina, maca para hombres, vitaminas para la fertilidad masculina, gomitas de maca para hombre, L-arginina, rendimiento sexual natural, gomitas para el hombre, fenogreco para hombres, fenogreco para qué sirve, vitaminas para el hombre, maca y fenogreco. Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.
 
 ## Beneficios que declara la marca
 
@@ -88,6 +88,12 @@ Sin gluten, sin lactosa y apto para veganos.
 - **L-arginina** (aminoácido): Aminoácido semiesencial. Es precursor del óxido nítrico, implicado en el flujo sanguíneo.
 
 Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](https://chiclove-ec.com/ingredientes.md).
+
+**¿Para qué sirve el fenogreco en el hombre?**  
+Se usa tradicionalmente como apoyo de la vitalidad masculina. Te contamos lo que se ha estudiado en [fenogreco para hombres](https://chiclove-ec.com/fenogreco-para-hombres).
+
+**¿Aumentan la testosterona?**  
+No está demostrado y no lo prometemos. La fórmula acompaña tu energía con maca, fenogreco, zinc y L-arginina. Más sobre la [maca para hombres](https://chiclove-ec.com/maca-en-gomitas).
 
 **¿Cuándo se notan los resultados?**  
 Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. Lo que sí se recomienda es mantener la pauta a diario y no superarla.

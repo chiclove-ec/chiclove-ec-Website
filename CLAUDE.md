@@ -98,13 +98,16 @@ deduzcas ni prometas una fecha de llegada.
 ## Guías para buscadores
 
 `/guias` y las páginas por activo (`/melatonina-en-gomitas`, etc.) salen de
-`scripts/lib/guides.mjs` con `npm run gen`; no edites su HTML. Son contenido de salud:
+`scripts/lib/guides.mjs` y `scripts/lib/guides-more.mjs` con `npm run gen`; no edites su HTML. Son contenido de salud:
 cada afirmación lleva su fuente abierta y comprobada y nunca se promete alivio ni curación (art. 46 de la
 normativa ARCSA de suplementos). El dueño pidió en diciembre de 2026 que apoyen la compra: primero lo
 que el ingrediente aporta, después los límites y precauciones en una frase neutra, y al final la
 fórmula que lo lleva. Resumir un límite sí; callar uno que cambie lo que el cliente puede esperar o su
 seguridad, no. Los precios salen del catálogo. Una guía nueva se añade también en
-`MARKDOWN_TWINS` y en `publicFiles`; `tests/guides.test.mjs` lo vigila.
+`MARKDOWN_TWINS`, en `publicFiles` y en un tema de `GUIDE_TOPICS`; `tests/guides.test.mjs` lo vigila.
+
+Las preguntas propias de cada ficha (la búsqueda del ingrediente, con enlace a su guía) viven en
+`scripts/lib/product-questions.mjs`. Dos guías nunca comparten la primera `keyword`: competirían entre sí.
 
 Las guías de tendencia (cortisol, magnesio o melatonina, caída del cabello, vinagre y peso) siguen
 la misma regla: si el tema habla de algo que no vendemos, la guía lo dice. Cada una lleva `keywords`

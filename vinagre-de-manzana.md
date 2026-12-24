@@ -31,7 +31,7 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 
 ## Cómo se busca
 
-En Ecuador esta fórmula se busca como: gomitas de vinagre de manzana, vinagre de manzana en gomitas, apple cider vinegar gummies, gomitas ACV, gomitas para la hinchazón, gomitas para la digestión, gomitas para bajar de peso, vinagre de manzana para bajar de peso, vinagre de manzana en ayunas, gomitas de vinagre de manzana con jengibre. Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.
+En Ecuador esta fórmula se busca como: gomitas de vinagre de manzana, vinagre de manzana en gomitas, apple cider vinegar gummies, gomitas ACV, gomitas para la hinchazón, gomitas para la digestión, gomitas para bajar de peso, vinagre de manzana para bajar de peso, vinagre de manzana en ayunas, gomitas de vinagre de manzana con jengibre, barriga hinchada, hinchazón después de comer, jengibre para la digestión. Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.
 
 ## Beneficios que declara la marca
 
@@ -84,6 +84,15 @@ Sin gluten, sin lactosa y apto para veganos.
 - **Extracto de jengibre** (extracto botánico): Extracto del rizoma del jengibre. Se usa tradicionalmente para el bienestar digestivo.
 
 Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](https://chiclove-ec.com/ingredientes.md).
+
+**¿Sirven para bajar de peso?**  
+No adelgazan por sí solas. Acompañan una alimentación equilibrada y el movimiento diario: te contamos [qué esperar del vinagre de manzana y el peso](https://chiclove-ec.com/vinagre-de-manzana-para-bajar-de-peso).
+
+**¿Es mejor tomarlas en ayunas?**  
+Puedes tomar 2 en ayunas o 1 después de la comida. Elige lo que te resulte más fácil de mantener. Más detalles en [vinagre de manzana en gomitas](https://chiclove-ec.com/vinagre-de-manzana-en-gomitas).
+
+**¿Ayudan con la hinchazón?**  
+El jengibre y el vinagre de manzana se usan por tradición para acompañar la digestión. La hinchazón suele depender de qué comes y con qué prisa: mira [qué puedes hacer con la hinchazón](https://chiclove-ec.com/hinchazon-abdominal).
 
 **¿Cuándo se notan los resultados?**  
 Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. Lo que sí se recomienda es mantener la pauta a diario y no superarla.

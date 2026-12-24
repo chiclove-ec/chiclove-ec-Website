@@ -236,12 +236,12 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
     const q = query.toLowerCase();
     if (EXAMPLE_CITIES.some((city) => q.includes(city.toLowerCase()))) return Q_CITIES;
     if (/vegan|sin gluten/.test(q)) return Q_VEGAN;
-    if (/mujeres|hombres|maca/.test(q)) return Q_GENDER;
+    if (/mujeres|hombres|maca|fenogreco|damiana/.test(q)) return Q_GENDER;
     const byActive = [
       [/colágeno|piel|q10/, "radiant-skin"],
       [/melatonina|dormir|sueño/, "sleep-vitamins"],
-      [/ashwagandha|estrés|cortisol|adaptógeno/, "anti-stress"],
-      [/vinagre de manzana|digestión|hinchazón|peso/, "vinagre-de-manzana"],
+      [/ashwagandha|estrés|cortisol|adaptógeno|toronjil|melisa|ginseng|nervios/, "anti-stress"],
+      [/vinagre de manzana|digestión|hinchazón|hinchada|jengibre|peso/, "vinagre-de-manzana"],
       [/biotina|cabello|pelo|uñas/, "hair-nails-forte"]
     ].find(([pattern]) => pattern.test(q));
     return byActive ? productHeading(byId(byActive[1])) : Q_WHERE;

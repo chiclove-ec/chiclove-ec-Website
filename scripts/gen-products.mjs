@@ -20,6 +20,7 @@ import { anchorFor, createAgentDocs, spanishDate } from "./lib/agent-docs.mjs";
 import { AGENT_CONTENT_REVIEWED, BRAND_FACTS, CATEGORY_QUERIES, EXAMPLE_CITIES, FORMAT_SYNONYMS, PRODUCT_NOTES, ROUTINES, ACTIVE_CAUTIONS } from "./lib/agent-knowledge.mjs";
 import { createGuidePages } from "./lib/guide-pages.mjs";
 import { plainText } from "./lib/plain-text.mjs";
+import { PRODUCT_QUESTIONS } from "./lib/product-questions.mjs";
 import { GUIDES, GUIDES_HUB, guideForProduct, guidesForProduct } from "./lib/guides.mjs";
 import { renderProductGrid } from "./lib/product-card.mjs";
 import { RETURNS_OPENED_ES, SHIPPING_ZONE_ES, returnPolicy, returnsRuleEs } from "./lib/return-policy.mjs";
@@ -50,14 +51,16 @@ const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").repl
 /* La palabra con la que se busca cada fórmula va PRIMERO en el <title> y en el H1: Google
    corta los títulos largos y lo primero es lo único que se lee siempre. `lead` es esa
    frase; `name` añade el nombre de la fórmula cuando no la repite ya. */
+// `lead` se ve en la ficha; `title` solo si el título completo no cabe en Google, y `with`
+// es lo que distingue a cada fórmula en la descripción del resultado.
 const productSearch = {
-  "hair-nails-forte": { lead: "Gomitas de biotina para cabello y uñas", name: "Hair & Nails Forte" },
-  "radiant-skin": { lead: "Gomitas de colágeno para la piel", name: "Radiant Skin" },
-  "vinagre-de-manzana": { lead: "Gomitas de vinagre de manzana con jengibre" },
-  "sleep-vitamins": { lead: "Gomitas de melatonina con vitamina B6", name: "Sleep Vitamins" },
-  "sexual-booster-women": { lead: "Gomitas de maca y damiana para mujeres" },
-  "sexual-booster-men": { lead: "Gomitas de maca y fenogreco para hombres" },
-  "anti-stress": { lead: "Gomitas de ashwagandha y melisa", name: "Anti-Stress" }
+  "hair-nails-forte": { lead: "Gomitas de biotina para cabello y uñas", with: "Con zinc, ácido fólico y vitaminas A, B12 y D" },
+  "radiant-skin": { lead: "Gomitas de colágeno para la piel", name: "Radiant Skin", with: "Con coenzima Q10, biotina y vitaminas C y E" },
+  "vinagre-de-manzana": { lead: "Gomitas de vinagre de manzana con jengibre", with: "Para acompañar la digestión, sin sabor ácido" },
+  "sleep-vitamins": { lead: "Gomitas de melatonina con vitamina B6", title: "Gomitas de melatonina para dormir", with: "Para tu rutina de noche, sabor a fresa" },
+  "sexual-booster-women": { lead: "Gomitas de maca y damiana para mujeres", with: "Con ashwagandha y sabor a cereza" },
+  "sexual-booster-men": { lead: "Gomitas de maca y fenogreco para hombres", with: "Con zinc, L-arginina y sabor a cereza" },
+  "anti-stress": { lead: "Gomitas de ashwagandha y melisa", name: "Anti-Stress", with: "Con ginseng, para los días intensos" }
 };
 
 const catalog = loadCatalog();
@@ -458,6 +461,11 @@ function productFaq(p) {
     "",
     "Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](" + BASE + "ingredientes.md).",
     "",
+    ...PRODUCT_QUESTIONS[p.id].flatMap(([question, answer]) => [
+      "**" + question + "**  ",
+      answer.map((part) => typeof part === "string" ? part : "[" + part.text + "](" + BASE + part.slug + ")").join(""),
+      ""
+    ]),
     "**¿Cuándo se notan los resultados?**  ",
     "Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. " +
       "Lo que sí se recomienda es mantener la pauta a diario y no superarla.",
@@ -517,7 +525,9 @@ function productFaqMarkup(p) {
       vegan
         ? "Son veganas, sin gluten y sin lactosa."
         : "Son sin gluten y sin lactosa, pero no son veganas: su colágeno es de origen bovino."
-    ]]
+    ]],
+    ...PRODUCT_QUESTIONS[p.id].map(([question, answer]) => [question, [answer.map((part) =>
+      typeof part === "string" ? esc(part) : '<a href="' + part.slug + '">' + esc(part.text) + "</a>").join("")]])
   ];
   return [
     "",
@@ -1413,7 +1423,7 @@ const promoted = [];
 for (const p of catalog.CL_PRODUCTS) {
   const url = BASE + pagePath(p.id + ".html");
   const search = productSearch[p.id];
-  const title = search.lead + (search.name ? ": " + search.name : "") + " — " + SITE_NAME;
+  const title = (search.title || search.lead + (search.name ? ": " + search.name : "")) + " — " + SITE_NAME;
   const promo = catalog.clActivePromo(p);
   const inStock = catalog.clInStock(p);
   const price = catalog.clSinglePrice(p).toFixed(2);
@@ -1421,10 +1431,9 @@ for (const p of catalog.CL_PRODUCTS) {
   // umbral de envío gratis. Son los motivos para elegir este resultado frente a Instagram,
   // un revendedor o la marca global. El precio sale del catálogo (también el de promoción)
   // y refresh-catalog lo regenera cuando cambia.
-  const metaDesc = search.lead + ". $" + price +
-    " el frasco de " + catalog.CL_SERVINGS + " gomitas, IVA incluido. " + (inStock
-      ? "Tienda oficial en Ecuador, envío gratis desde " + clFreeShippingLabel() + "."
-      : "Agotado por ahora: te avisamos por WhatsApp.");
+  const metaDesc = search.lead + ". " + search.with + ". $" + price + " con IVA. " + (inStock
+    ? "Tienda oficial en Ecuador, envío gratis desde " + clFreeShippingLabel() + "."
+    : "Agotado por ahora: te avisamos.");
   const ogDesc = p.tagline + " " + p.desc;
   const imgAlt = "Frasco de " + p.name;
   if (promo && inStock) promoted.push(p.id + " a $" + price + " hasta " + promo.priceValidUntil);

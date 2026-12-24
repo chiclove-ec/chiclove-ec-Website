@@ -4,7 +4,7 @@ import { resolve } from "node:path";
 import { test } from "node:test";
 
 import { loadCatalog, projectRoot } from "../scripts/lib/catalog.mjs";
-import { GUIDES, GUIDES_HUB, guideForProduct } from "../scripts/lib/guides.mjs";
+import { GUIDES, GUIDES_HUB, GUIDE_TOPICS, guideForProduct, relatedGuides } from "../scripts/lib/guides.mjs";
 import { plainText } from "../scripts/lib/plain-text.mjs";
 import { loadPublicFiles } from "./public-files.mjs";
 
@@ -38,7 +38,7 @@ test("cada ficha enlaza su guía y muestra sus preguntas", () => {
 });
 
 test("las guías citan fuentes, no prometen curas y no escriben precios a mano", () => {
-  const source = read("scripts/lib/guides.mjs");
+  const source = read("scripts/lib/guides.mjs") + read("scripts/lib/guides-more.mjs");
   assert.doesNotMatch(source, /\$\s?\d/, "un precio escrito a mano quedaría viejo");
   for (const guide of GUIDES) {
     assert.ok(guide.sources.length >= 2, guide.slug + ": sin fuentes suficientes");
@@ -113,5 +113,25 @@ test("el menú de todas las páginas lleva a las guías y las guías lo marcan c
   }
   for (const slug of slugs) {
     assert.equal((read(slug + ".html").match(/<a href="guias" aria-current="page">Guías<\/a>/g) || []).length, 2, slug);
+  }
+});
+
+test("cada guía tiene un solo tema, recibe enlaces de otras cuatro y no repite palabra principal", () => {
+  const byTopic = GUIDE_TOPICS.flatMap((topic) => topic.guides);
+  assert.equal(byTopic.length, GUIDES.length);
+  assert.equal(new Set(byTopic).size, GUIDES.length);
+  const incoming = new Map(GUIDES.map((guide) => [guide.slug, 0]));
+  for (const guide of GUIDES) for (const other of relatedGuides(guide)) incoming.set(other.slug, incoming.get(other.slug) + 1);
+  assert.deepEqual([...new Set(incoming.values())], [4]);
+  // Dos páginas con la misma palabra principal compiten entre sí en Google.
+  assert.equal(new Set(GUIDES.map((guide) => guide.keywords[0])).size, GUIDES.length);
+  assert.equal(new Set(GUIDES.map((guide) => guide.title)).size, GUIDES.length);
+});
+
+test("los enlaces internos de guías y fichas llevan a páginas publicadas", () => {
+  const published = loadPublicFiles();
+  for (const page of [...slugs, ...catalog.CL_PRODUCTS.map((product) => product.id)]) {
+    const main = read(page + ".html").split("<main>")[1].split("</main>")[0];
+    for (const [, href] of main.matchAll(/href="([a-z0-9-]+)"/g)) assert.ok(published.has(href + ".html"), page + " enlaza " + href);
   }
 });
