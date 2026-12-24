@@ -4,4 +4,9 @@
 
 if (window.self === window.top) {
   document.documentElement.classList.add("top-level");
+  // La portada se dibuja ya fijada desde el primer fotograma. Si esperara a story.js, el
+  // titular, la gomita y los botones saltarían de sitio al cargar (CLS de 0,6 en móvil).
+  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.documentElement.classList.add("with-motion");
+  }
 }

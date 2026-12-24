@@ -246,7 +246,6 @@
     var lines = Array.from(section.querySelectorAll(".bo-line"));
     var base = section.querySelector(".bo-base");
     var tint = window.CLGomita ? window.CLGomita.hexToRgb("#e0142f") : null;
-    section.classList.add("is-live");
     var render = chase(function (p) {
       var leave = ease(span(p, 0, 0.16));
       section.style.setProperty("--leave", leave.toFixed(4));
@@ -1170,6 +1169,8 @@
     var cinema = document.querySelector("[data-cinema] .cinema-copy");
     var manifesto = document.querySelector("[data-manifesto] .manifesto-copy");
     var dock = makeEl("div", "home-dock");
+    dock.setAttribute("role", "region");
+    dock.setAttribute("aria-label", "Compra rápida");
     var label = makeEl("span", "home-dock-copy");
     label.appendChild(makeEl("small", "", "60 gummies, " + CL_VAT_NOTE));
     label.appendChild(makeEl("strong", "", "Desde " + clMoney(clCurrentSingleMinimum())));

@@ -9,7 +9,7 @@
 
 ## Melatonina: la señal de la noche
 
-Es la hormona que tu cuerpo produce cuando oscurece. El [NCCIH](https://www.nccih.nih.gov/health/sleep-disorders-in-depth) cita una revisión de 2022 con 2666 participantes en la que ayudó a personas con insomnio a dormirse antes y a tener menos sueño durante el día. También puede ayudar con el desfase horario y los turnos de trabajo.
+Es la hormona que tu cuerpo produce cuando oscurece. El [NCCIH](https://www.nccih.nih.gov/health/sleep-disorders-and-complementary-health-approaches) cita una revisión de 2022 con 2666 participantes en la que ayudó a personas con insomnio a dormirse antes y a tener menos sueño durante el día. También puede ayudar con el desfase horario y los turnos de trabajo.
 
 Su efecto está en el momento de dormirse, no en los despertares de la noche.
 
@@ -49,7 +49,7 @@ Cuando dormir mal afecta tu día, dura semanas o viene con ronquidos fuertes y p
 
 ## Fuentes
 
-- [NCCIH: trastornos del sueño y enfoques complementarios](https://www.nccih.nih.gov/health/sleep-disorders-in-depth)
+- [NCCIH: trastornos del sueño y enfoques complementarios](https://www.nccih.nih.gov/health/sleep-disorders-and-complementary-health-approaches)
 - [MedlinePlus: melatonina](https://medlineplus.gov/spanish/druginfo/natural/940.html)
 - [Mah y Pitre, BMC Complement Med Ther 2021](https://pubmed.ncbi.nlm.nih.gov/33865376/)
 - [Lopresti y colaboradores, J Diet Suppl 2026](https://pubmed.ncbi.nlm.nih.gov/42661485/)

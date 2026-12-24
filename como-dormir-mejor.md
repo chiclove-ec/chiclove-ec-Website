@@ -27,7 +27,7 @@ No te quedes peleando con la almohada. Si llevas unos 15 minutos despierto, [Med
 
 ## Cuándo ir al médico
 
-Si dormir mal afecta tus días o dura un mes o más, pide una cita. La [terapia cognitivo-conductual para el insomnio](https://www.nccih.nih.gov/health/sleep-disorders-in-depth) es el tratamiento más recomendado.
+Si dormir mal afecta tus días o dura un mes o más, pide una cita. La [terapia cognitivo-conductual para el insomnio](https://www.nccih.nih.gov/health/sleep-disorders-and-complementary-health-approaches) es el tratamiento más recomendado.
 
 ## Cierra el día con algo rico
 
@@ -53,7 +53,7 @@ La melatonina puede ayudar a dormirse antes. Acompáñala con una rutina de noch
 ## Fuentes
 
 - [MedlinePlus: ¿no puede dormir? Pruebe con estos consejos](https://medlineplus.gov/spanish/ency/patientinstructions/000853.htm)
-- [NCCIH: trastornos del sueño y enfoques complementarios](https://www.nccih.nih.gov/health/sleep-disorders-in-depth)
+- [NCCIH: trastornos del sueño y enfoques complementarios](https://www.nccih.nih.gov/health/sleep-disorders-and-complementary-health-approaches)
 
 ---
 

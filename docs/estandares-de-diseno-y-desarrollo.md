@@ -174,7 +174,7 @@ progreso de scroll de cada sección en propiedades CSS y la hoja de estilos las 
 
 | Gancho HTML | Propiedad | Efecto |
 |---|---|---|
-| `.bocado` | `--leave` | La gomita de la portada se muerde tres veces y con cada mordisco se completa la frase «El bienestar, en su versión más dulce.» |
+| `.bocado` | `--leave` | La gomita de la portada se muerde tres veces y con cada mordisco se completa la frase «El bienestar, en su versión más dulce.» Su composición fijada depende de `html.with-motion`, que pone `js/frame-guard.js` antes de pintar: si la activara `story.js`, la portada saltaría al cargar |
 | `data-manifesto` + `data-words` | `--mp` | Las palabras del manifiesto se encienden una a una |
 | `data-formula-story` | `--lp` | Una escena fijada por fórmula, pintada desde `CL_PRODUCTS` (precio, pauta, activos y «Añadir»). Cada escena tiene enlace propio (`/#elige-<id>`, actualizado con `replaceState`) y se recorre con las flechas mientras está fijada |
 | `data-actives-story` | `--ap` | En la ficha, un activo por escena desde `CL_ACTIVES`, con órbita alrededor del frasco |
