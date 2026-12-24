@@ -1,6 +1,14 @@
 # Cómo dormir mejor: hábitos que puedes probar esta noche
 
-> Dormir bien se construye con pequeños gestos que se repiten. Aquí tienes una rutina sencilla, basada en los consejos de MedlinePlus, y cómo sumar tus gomitas.
+> Dormir bien cambia el día siguiente. Con una rutina sencilla y la melatonina en su momento justo, le das a tu cuerpo las dos señales que necesita: que ya es de noche y que ya puedes parar.
+
+## Melatonina: lo que ha visto la ciencia
+
+- **1683 personas. Dormirse antes y dormir más.** En 19 estudios con personas con problemas de sueño, la melatonina acortó unos 7 minutos el tiempo hasta dormirse y sumó unos 8 de sueño. [Ferracioli-Oda y colaboradores, PLoS One 2013: melatonina](https://pubmed.ncbi.nlm.nih.gov/23691095/)
+- **2666 personas. Dormirse antes y rendir mejor de día.** En una revisión de 2022, la melatonina ayudó a personas con insomnio a dormirse antes y a tener menos sueño durante el día. [NCCIH: trastornos del sueño y enfoques complementarios](https://www.nccih.nih.gov/health/sleep-disorders-and-complementary-health-approaches)
+- **26 ensayos. Tomarla con tiempo ayuda más.** Con más margen entre la melatonina y la hora de acostarse, las personas se durmieron antes que al dejarla para el último momento. [Cruz-Sanabria y colaboradores, J Pineal Res 2024: melatonina](https://pubmed.ncbi.nlm.nih.gov/38888087/)
+
+Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
 
 ## Tu rutina de noche, paso a paso
 
@@ -10,9 +18,9 @@
 - Haz algo tranquilo: un baño caliente, leer o una bebida tibia sin cafeína.
 - Deja la habitación fresca, oscura y silenciosa.
 
-## Dónde entran las gomitas
+## Dónde entran tus gomitas
 
-La melatonina acompaña justo ese momento: puede ayudarte a dormirte antes, sobre todo si cambiaste de horario. Tómala antes de acostarte, con la luz ya baja, y deja que sea parte del ritual. Mira [cómo se toman las gomitas de melatonina](https://chiclove-ec.com/melatonina-en-gomitas) y [en qué se diferencia del magnesio](https://chiclove-ec.com/magnesio-o-melatonina-para-dormir).
+La melatonina acompaña justo ese momento. Tómala con algo de margen antes de acostarte, con la luz ya baja: en un [análisis de 26 ensayos](https://pubmed.ncbi.nlm.nih.gov/38888087/), adelantarla ayudó más que dejarla para el final. Mira [cómo se toman las gomitas de melatonina](https://chiclove-ec.com/melatonina-en-gomitas) y [en qué se diferencia del magnesio](https://chiclove-ec.com/magnesio-o-melatonina-para-dormir).
 
 ## Lo que haces de día también cuenta
 
@@ -54,7 +62,9 @@ La melatonina puede ayudar a dormirse antes. Acompáñala con una rutina de noch
 
 - [MedlinePlus: ¿no puede dormir? Pruebe con estos consejos](https://medlineplus.gov/spanish/ency/patientinstructions/000853.htm)
 - [NCCIH: trastornos del sueño y enfoques complementarios](https://www.nccih.nih.gov/health/sleep-disorders-and-complementary-health-approaches)
+- [Ferracioli-Oda y colaboradores, PLoS One 2013: melatonina](https://pubmed.ncbi.nlm.nih.gov/23691095/)
+- [Cruz-Sanabria y colaboradores, J Pineal Res 2024: melatonina](https://pubmed.ncbi.nlm.nih.gov/38888087/)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 23 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.

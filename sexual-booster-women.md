@@ -41,6 +41,14 @@ En Ecuador esta fórmula se busca como: gomitas para la libido femenina, maca pa
 - Con ashwagandha, planta de uso tradicional en periodos de estrés.
 - Maca y damiana: ingredientes activos 100% naturales.
 
+## Lo que ha visto la ciencia
+
+- **8 semanas. Más deseo y satisfacción.** De 80 mujeres con poco deseo, las que tomaron ashwagandha mejoraron más que las de placebo en deseo, excitación, orgasmo y satisfacción. [Ajgaonkar y colaboradores, Cureus 2022: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/36447681/)
+- **6 semanas. Mejor ánimo y vida íntima.** En un ensayo con 14 mujeres en la menopausia, con maca bajaron los puntajes de ansiedad, desánimo y dificultades sexuales. [Brooks y colaboradores, Menopause 2008: maca](https://pubmed.ncbi.nlm.nih.gov/18784609/)
+- **86 %. Mejoró su función sexual.** Fue el resultado de un estudio piloto con 29 mujeres en la posmenopausia que tomaron una fórmula con damiana y otras plantas. No hubo grupo de placebo. [Palacios y colaboradores, BMC Women's Health 2019: damiana](https://pubmed.ncbi.nlm.nih.gov/31039769/)
+
+Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+
 ## Cómo comprarlo
 
 Tu carrito se prepara directamente en tu navegador. Cuando pulsas «Enviar pedido»,
@@ -88,10 +96,10 @@ Sin gluten, sin lactosa y apto para veganos.
 Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](https://chiclove-ec.com/ingredientes.md).
 
 **¿Para qué sirven la maca y la damiana?**  
-Son plantas que se usan tradicionalmente como apoyo de la libido y como tónico. Lo que se ha estudiado está en [gomitas de maca](https://chiclove-ec.com/maca-en-gomitas).
+Para acompañar el deseo y la energía. La maca mejoró la vida íntima de mujeres en la menopausia en un ensayo pequeño, y la damiana es un tónico tradicional. Lo que se ha estudiado está en [gomitas de maca](https://chiclove-ec.com/maca-en-gomitas).
 
 **¿Por qué baja la libido femenina?**  
-El cansancio, el estrés, las hormonas, algunos medicamentos y la relación influyen. Lee [libido femenina: causas y qué ayuda](https://chiclove-ec.com/libido-femenina).
+El cansancio, el estrés, las hormonas, algunos medicamentos y la relación influyen. La fórmula lleva ashwagandha, que en un ensayo con 80 mujeres mejoró el deseo más que el placebo. Lee [libido femenina: causas y qué ayuda](https://chiclove-ec.com/libido-femenina).
 
 **¿Cuándo se notan los resultados?**  
 Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. Lo que sí se recomienda es mantener la pauta a diario y no superarla.

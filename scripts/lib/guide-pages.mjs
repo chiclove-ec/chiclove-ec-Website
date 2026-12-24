@@ -3,6 +3,7 @@
 // navegador. La cabecera, el menú y el pie salen de about.html, para que las guías no se
 // separen del resto del sitio; la CSP se copia de ahí tal cual.
 import { GUIDES, GUIDES_HUB, GUIDE_TOPICS, relatedGuides } from "./guides.mjs";
+import { findingsHtml, findingsMarkdown } from "./guide-findings.mjs";
 import { webpSize } from "./image-size.mjs";
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -112,14 +113,32 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
     "    </section>"
   ].join("\n");
 
-  const productCard = (p) =>
-    '          <li><a href="' + pagePath(p.id + ".html") + '"><img src="' + esc(p.bottle) +
-    '" alt="Frasco de ' + esc(p.name) + '" width="' + webpSize(p.bottle).width + '" height="' + webpSize(p.bottle).height + '" loading="lazy" decoding="async">' +
-    "<span><strong>" + esc(p.name) + "</strong><small>" + esc(p.tagline) + "</small>" +
-    '<b>' + esc(clMoney(clSinglePrice(p))) + " el frasco" + (catalog.clInStock(p) ? "" : ", agotado por ahora") + "</b></span></a></li>";
-
   const guideCard = (g) =>
     '          <li><a href="' + g.slug + '" data-product-id="' + g.products[0] + '"><strong>' + esc(g.h1) + "</strong><span>" + esc(g.summary) + "</span></a></li>";
+
+  const duration = (p) => {
+    const { min, max } = catalog.clBottleDuration(p);
+    return "60 gomitas, " + (min === max ? min : "de " + min + " a " + max) + " días";
+  };
+
+  /* La compra, justo después de los hallazgos. Sin JavaScript el botón lleva a la ficha;
+     main.js lo convierte en «Añadir al carrito» si hay existencias. */
+  const buyRow = (guide) => (p) => {
+    const href = pagePath(p.id + ".html");
+    const size = webpSize(p.bottle);
+    return [
+      '            <li data-product-id="' + p.id + '" data-guide-buy>',
+      '              <img src="' + esc(p.bottle) + '" alt="Frasco de ' + esc(p.name) + '" width="' + size.width + '" height="' + size.height + '" loading="lazy" decoding="async">',
+      '              <div class="guide-buy-copy">',
+      "                <h3>" + '<a href="' + href + '">' + esc(p.name) + "</a></h3>",
+      "                <p>" + esc(guide.offer[p.id]) + "</p>",
+      '                <p class="guide-buy-price"><strong data-guide-price>' + esc(clMoney(clSinglePrice(p))) + "</strong> " +
+        esc(catalog.clInStock(p) ? duration(p) : "Agotado por ahora") + "</p>",
+      "              </div>",
+      '              <a class="btn btn-accent" href="' + href + '" data-guide-add>' + (catalog.clInStock(p) ? "Ver y comprar" : "Avísame cuando vuelva") + "</a>",
+      "            </li>"
+    ].join("\n");
+  };
 
   function guideHtml(guide) {
     const title = guide.title + " — " + SITE_NAME;
@@ -132,6 +151,11 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
       '      <div class="wrap">',
       '        <article class="doc">',
       '          <p class="crumbs guide-crumbs"><a href="/">Inicio</a> / <a href="' + GUIDES_HUB.slug + '">Guías</a> / ' + esc(guide.crumb) + "</p>",
+      '          <h2 id="hallazgos">' + esc(guide.findingsTitle) + "</h2>",
+      findingsHtml(guide.findings, products[0].id, "          "),
+      '          <ul class="guide-buy">',
+      ...products.map(buyRow(guide)),
+      "          </ul>",
       ...guide.sections.flatMap((section) => [
         "          <h2>" + esc(section.h) + "</h2>",
         ...(section.p || []).map((p) => "          <p>" + inlineHtml(p) + "</p>"),
@@ -141,8 +165,8 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
       '        <div class="doc">',
       "          <h2>En nuestra tienda</h2>",
       "          <p>Precio con IVA incluido y envío a todo el Ecuador, gratis desde " + esc(clFreeShippingLabel()) + ". El pedido se cierra por WhatsApp y se paga con transferencia bancaria.</p>",
-      '          <ul class="guide-products">',
-      ...products.map(productCard),
+      '          <ul class="guide-buy">',
+      ...products.map(buyRow(guide)),
       "          </ul>",
       "        </div>",
       '        <div class="doc">',
@@ -250,6 +274,9 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
       "",
       "> " + plain(guide.intro),
       "",
+      "## " + guide.findingsTitle,
+      "",
+      ...findingsMarkdown(guide.findings),
       ...guide.sections.flatMap((section) => [
         "## " + section.h,
         "",

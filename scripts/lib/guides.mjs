@@ -7,15 +7,18 @@
 //   - Primero lo que el activo aporta según esa fuente; después, los límites y las
 //     precauciones, en pocas palabras y con tono neutro. Se resumen, no se esconden: si
 //     un dato cambia lo que alguien puede esperar o su seguridad, está en la guía.
+//   - Cada guía abre con tres hallazgos (`findings`, de guide-findings.mjs) y con la compra
+//     (`offer`: una frase por fórmula). La intro dice en la primera línea qué gana quien lee.
 //   - La última sección enlaza la fórmula que lleva el activo.
 //   - ARCSA (art. 46 de la resolución ARCSA-DE-028-2016-YMIH) prohíbe prometer alivio,
 //     tratamiento o curación: se describe la evidencia, no se promete nada.
 //   - Nunca un precio escrito: los precios salen del catálogo al generar.
+import { findingsByKey } from "./guide-findings.mjs";
 import { MORE_GUIDES } from "./guides-more.mjs";
 
 export const GUIDES_PUBLISHED = "2026-12-22";
-const REVIEWED = "2026-12-23";
-const REVIEWED_LABEL = "23 de diciembre de 2026";
+const REVIEWED = "2026-12-24";
+const REVIEWED_LABEL = "24 de diciembre de 2026";
 
 export const GUIDES_HUB = Object.freeze({
   slug: "guias",
@@ -32,8 +35,16 @@ const SUPPLEMENT_SOURCE = [
   "https://www.nccih.nih.gov/health/espanol/uso-adecuado-de-los-suplementos-dieteticos"
 ];
 
-const base = (guide) =>
-  Object.freeze({ published: GUIDES_PUBLISHED, reviewed: REVIEWED, reviewedLabel: REVIEWED_LABEL, ...guide });
+/* Las fuentes de los hallazgos se suman solas a la lista de la guía, sin repetir. */
+const base = (guide) => {
+  const findings = findingsByKey(guide.findings);
+  const sources = new Map([...guide.sources, ...findings.map((f) => f.source)].map((source) => [source[1], source]));
+  for (const id of guide.products) if (!guide.offer[id]) throw new Error(guide.slug + ": sin frase de compra para " + id);
+  return Object.freeze({
+    findingsTitle: "Lo que ha visto la ciencia", published: GUIDES_PUBLISHED, reviewed: REVIEWED, reviewedLabel: REVIEWED_LABEL,
+    ...guide, findings, sources: [...sources.values()]
+  });
+};
 
 // Segunda tanda: temas que están en tendencia y que tocan una de nuestras fórmulas.
 const added = (guide) =>
@@ -46,33 +57,37 @@ export const GUIDES = Object.freeze([
     title: "Gomitas de melatonina: para qué sirven y cómo tomarlas",
     h1: "Gomitas de melatonina: para qué sirven y cómo tomarlas",
     linkText: "Guía: cómo tomar las gomitas de melatonina",
-    summary: "Cómo te ayudan a dormirte antes, cuándo tomarlas y cómo sumarlas a tu noche.",
+    summary: "Dormirte antes y dormir mejor: qué se ha medido y cómo tomarlas.",
     description:
       "Para qué sirven las gomitas de melatonina, cuándo tomarlas para dormirte antes, precauciones y cuánto cuestan en Ecuador. Con fuentes médicas.",
     intro:
-      "La melatonina es la hormona con la que tu cuerpo se prepara para dormir. En gomitas es una forma sencilla de acompañar esa señal cuando te cuesta conciliar el sueño.",
+      "Dormirte antes, dormir un poco más y dormir mejor: las tres cosas se han medido con la melatonina, la hormona con la que tu cuerpo se prepara para la noche. En gomita es tan fácil como apagar la luz.",
     products: ["sleep-vitamins"],
+    findings: ["melatoninaAntes", "melatoninaCalidad", "melatoninaMomento"],
+    offer: {
+      "sleep-vitamins": "Melatonina y vitamina B6 con sabor a fresa, para que apagar la luz sea lo último que hagas."
+    },
     keywords: ["gomitas de melatonina", "melatonina para dormir", "melatonina efectos secundarios", "cómo tomar melatonina", "gomitas para dormir"],
     actives: ["Melatonina", "Vitamina B6"],
     sections: [
       {
-        h: "Para qué sirve la melatonina",
+        h: "Lo que hace por tu noche",
         p: [
-          "Su punto fuerte es ayudarte a dormirte antes. Un [análisis de 19 estudios con 1683 personas](https://pubmed.ncbi.nlm.nih.gov/23691095/) con trastornos del sueño encontró que, frente al placebo, acorta el tiempo hasta dormirse, unos 7 minutos en promedio.",
+          "Te ayuda a dormirte antes y mejora el conjunto del descanso. En un [análisis de 19 estudios con 1683 personas](https://pubmed.ncbi.nlm.nih.gov/23691095/) con problemas de sueño, acortó el tiempo hasta dormirse, alargó el sueño y mejoró su calidad. Y el efecto no se perdió al seguir tomándola.",
           "[MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/940.html) la considera probablemente eficaz para quienes se duermen muy tarde aunque quieran acostarse antes. El [NCCIH](https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know) añade que también puede ayudar con el desfase horario de los viajes."
         ]
       },
       {
         h: "Cómo se toman",
         ul: [
-          "Antes de acostarte y dentro de la dosis de la etiqueta.",
+          "Con algo de margen antes de acostarte y dentro de la dosis de la etiqueta. Un [análisis de 26 ensayos](https://pubmed.ncbi.nlm.nih.gov/38888087/) vio que adelantar la toma ayuda más que dejarla para el último momento.",
           "Con la luz baja y el celular lejos: la oscuridad es la señal natural de la melatonina.",
           "Con un horario parecido cada noche, para que tu cuerpo reconozca la rutina.",
           "Ya en casa: no conduzcas ni manejes maquinaria durante las 4 o 5 horas siguientes."
         ]
       },
       {
-        h: "Por qué la acompaña la vitamina B6",
+        h: "Con vitamina B6, no solo melatonina",
         p: ["La [vitamina B6](https://medlineplus.gov/spanish/ency/article/002402.htm) ayuda a mantener la función normal del sistema nervioso. En Sleep Vitamins va junto a la melatonina en la misma gomita."]
       },
       {
@@ -85,13 +100,15 @@ export const GUIDES = Object.freeze([
         ]
       },
       {
-        h: "Tu gomita para la noche",
-        p: ["[Sleep Vitamins](sleep-vitamins) reúne melatonina y vitamina B6 con sabor a fresa. Es fácil de recordar: queda en el velador y se toma sin agua."]
+        h: "Tu noche empieza con algo rico",
+        p: [
+          "[Sleep Vitamins](sleep-vitamins) reúne melatonina y vitamina B6 con sabor a fresa. Queda en el velador, se toma sin agua y se vuelve la señal de que el día terminó."
+        ]
       }
     ],
     faq: [
       ["¿A qué hora tomo las gomitas de melatonina?", "Antes de dormir, como indica la etiqueta, y cuando ya no vayas a conducir."],
-      ["¿Qué tan rápido hacen efecto?", "Cambia según la persona. En los estudios, quienes tomaron melatonina se durmieron antes que quienes tomaron placebo."],
+      ["¿Qué tan rápido hacen efecto?", "Cambia según la persona. En los estudios, quienes tomaron melatonina se durmieron antes que quienes tomaron placebo, unos 7 minutos en promedio."],
       ["¿Puedo tomarlas todas las noches?", "El uso a corto plazo parece seguro; a largo plazo hay menos datos. Si las necesitas a diario por mucho tiempo, coméntalo con tu médico."],
       ["¿Puedo tomarlas si estoy embarazada?", "No se recomienda durante el embarazo ni la lactancia."]
     ],
@@ -109,25 +126,36 @@ export const GUIDES = Object.freeze([
     title: "Vinagre de manzana en gomitas: para qué sirve",
     h1: "Vinagre de manzana en gomitas: para qué sirve y cómo tomarlo",
     linkText: "Guía: para qué sirve el vinagre de manzana en gomitas",
-    summary: "Vinagre de manzana y jengibre: qué aportan y cómo sumarlos a tu día.",
+    summary: "Lo que se ha visto con el jengibre y la inflamación, y cómo te ayuda a sentirte más ligero.",
     description:
-      "Gomitas de vinagre de manzana con jengibre: para qué sirven, qué se ha estudiado, cómo tomarlas, precauciones y precio en Ecuador. Con fuentes.",
+      "Gomitas de vinagre de manzana con jengibre: qué muestran los estudios sobre inflamación, digestión y azúcar en la sangre, cómo tomarlas y precio en Ecuador.",
     intro:
-      "El vinagre de manzana es un clásico de la cocina y del bienestar. En gomitas conservas la costumbre y te ahorras el sabor ácido del vinagre líquido.",
+      "Esta gomita une dos clásicos del bienestar. El jengibre bajó los marcadores de inflamación en 29 ensayos clínicos, y el vinagre de manzana ayuda a que la glucosa suba menos después de comer. Todo con sabor a manzana y sin el trago ácido.",
     products: ["vinagre-de-manzana"],
-    keywords: ["gomitas de vinagre de manzana", "vinagre de manzana para qué sirve", "gomitas ACV", "vinagre de manzana con jengibre", "vinagre de manzana efectos secundarios"],
+    findings: ["jengibreInflamacion", "jengibreDigestion", "vinagreGlucosa"],
+    offer: {
+      "vinagre-de-manzana": "Jengibre y vinagre de manzana cada día, con sabor a manzana y sin el trago ácido."
+    },
+    keywords: ["gomitas de vinagre de manzana", "vinagre de manzana para qué sirve", "gomitas ACV", "vinagre de manzana con jengibre", "jengibre para la inflamación", "vinagre de manzana para desinflamar", "vinagre de manzana efectos secundarios"],
     actives: ["Vinagre de manzana", "Extracto de jengibre"],
     sections: [
       {
-        h: "Qué aporta el vinagre de manzana",
+        h: "Jengibre e inflamación: su punto fuerte",
         p: [
-          "Es el jugo fermentado de la manzana y contiene ácido acético. Según [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/816.html), podría ayudar a reducir el azúcar en la sangre después de comer. Se ha estudiado sobre todo con vinagre líquido."
+          "Cuando hay inflamación, tu hígado produce [proteína C reactiva](https://medlineplus.gov/spanish/pruebas-de-laboratorio/prueba-de-proteina-c-reactiva-pcr/), y por eso los médicos la miden en la sangre. Una [revisión de 2025 con 29 ensayos](https://pubmed.ncbi.nlm.nih.gov/41123858/) vio que con jengibre baja esa proteína y también otros dos marcadores, el TNF-α y la IL-6. Además mejoró la capacidad antioxidante.",
+          "No es un dato aislado: [otra revisión, con 16 ensayos y 1010 personas](https://pubmed.ncbi.nlm.nih.gov/32763761/), ya había medido menos proteína C reactiva y menos TNF-α. Es un apoyo diario desde la alimentación y no reemplaza un antiinflamatorio ni un tratamiento."
         ]
       },
       {
-        h: "Y el jengibre",
+        h: "Una barriga más ligera después de comer",
         p: [
-          "El jengibre se usa tradicionalmente para acompañar la digestión. En un [ensayo con 24 personas sanas](https://pubmed.ncbi.nlm.nih.gov/18403946/), tomarlo en cápsulas hizo que el estómago se vaciara más rápido que con placebo. Es un dato sobre el ritmo del estómago, no una promesa de alivio."
+          "Si lo que sientes es llenura o hinchazón, el jengibre también suma. En [126 personas con digestión pesada](https://pubmed.ncbi.nlm.nih.gov/25954317/), cuatro semanas de jengibre con alcachofa redujeron las dos cosas más que el placebo. Y en [24 personas sanas](https://pubmed.ncbi.nlm.nih.gov/18403946/), el estómago se vació en la mitad de tiempo. Tienes más ideas en [qué hacer con la hinchazón](hinchazon-abdominal)."
+        ]
+      },
+      {
+        h: "Lo que suma el vinagre de manzana",
+        p: [
+          "Contiene ácido acético, y su mejor momento es la comida: una [revisión de ensayos](https://pubmed.ncbi.nlm.nih.gov/28292654/) vio que la glucosa y la insulina suben menos cuando se toma vinagre al comer. [Otra, de 9 estudios](https://pubmed.ncbi.nlm.nih.gov/34187442/), midió además menos colesterol total. Se ha estudiado sobre todo con vinagre líquido."
         ]
       },
       {
@@ -140,28 +168,37 @@ export const GUIDES = Object.freeze([
       },
       {
         h: "Cómo sacarle provecho",
-        p: ["Tómala como indica la etiqueta y súmala a comidas equilibradas, agua y movimiento. Si tu meta es el peso, mira [cómo encaja el vinagre de manzana en un plan realista](vinagre-de-manzana-para-bajar-de-peso)."]
+        p: [
+          "Toma 2 en ayunas o 1 después de la comida, todos los días. Los estudios con jengibre midieron cambios después de semanas, así que la constancia es tu mejor aliada, y ahí una gomita rica gana al vaso de vinagre. Si tu meta es el peso, mira [cómo encaja en un plan realista](vinagre-de-manzana-para-bajar-de-peso)."
+        ]
       },
       {
         h: "Antes de tomarlas",
         ul: [
-          "Consulta a tu médico si usas insulina u otra medicación para la diabetes, diuréticos o digoxina, o si tienes el potasio bajo.",
+          "Consulta a tu médico si usas anticoagulantes, insulina u otra medicación para la diabetes, diuréticos o digoxina, o si tienes el potasio bajo.",
           "Pregunta también si tienes reflujo o gastritis activa, o si estás en embarazo o lactancia.",
           "No superes la dosis de la etiqueta."
         ]
       },
       {
-        h: "El ritual, sin el sabor ácido",
-        p: ["[Vinagre de Manzana](vinagre-de-manzana) de Chic&Love combina vinagre de manzana y extracto de jengibre en una gomita vegana con sabor a manzana."]
+        h: "Las dos cosas, en una gomita",
+        p: [
+          "[Vinagre de Manzana](vinagre-de-manzana) de Chic&Love reúne vinagre de manzana y extracto de jengibre. Es vegana, sin gluten y sin lactosa, y cabe en la cartera."
+        ]
       }
     ],
     faq: [
-      ["¿Para qué sirven las gomitas de vinagre de manzana?", "Son una forma cómoda de sumar vinagre de manzana y jengibre a tu rutina, junto a una alimentación equilibrada."],
+      ["¿Para qué sirven las gomitas de vinagre de manzana?", "Para sumar jengibre y vinagre de manzana a tu día. El jengibre es el que tiene mejores datos en marcadores de inflamación y en digestión; el vinagre, en la glucosa después de comer."],
+      ["¿El vinagre de manzana desinflama?", "En esta fórmula, lo que se ha estudiado para la inflamación es el jengibre: 29 ensayos midieron marcadores más bajos. El vinagre por sí solo todavía no tiene ese respaldo, y por eso van juntos."],
       ["¿Las gomitas de vinagre de manzana adelgazan?", "Por sí solas no. Pueden acompañar un plan con buena alimentación y actividad física, que es lo que hace el cambio."],
       ["¿Puedo tomarlas si tengo diabetes?", "Consulta primero: el vinagre puede interactuar con la insulina y los antidiabéticos."],
-      ["¿Qué ventaja tienen frente al vinagre líquido?", "La comodidad y el sabor: no hay que medir, diluir ni aguantar la acidez."]
+      ["¿Qué ventaja tienen frente al vinagre líquido?", "Llevan jengibre, saben a manzana y no hay que medir, diluir ni aguantar la acidez. Así es más fácil tomarlas todos los días."]
     ],
     sources: [
+      ["Hadi y colaboradores, BMC Complement Med Ther 2021: vinagre de manzana", "https://pubmed.ncbi.nlm.nih.gov/34187442/"],
+      ["Giacosa y colaboradores, 2015: jengibre y alcachofa", "https://pubmed.ncbi.nlm.nih.gov/25954317/"],
+      ["Morvaridzadeh y colaboradores, Cytokine 2020: jengibre", "https://pubmed.ncbi.nlm.nih.gov/32763761/"],
+      ["MedlinePlus: prueba de proteína C reactiva", "https://medlineplus.gov/spanish/pruebas-de-laboratorio/prueba-de-proteina-c-reactiva-pcr/"],
       ["MedlinePlus: vinagre de sidra de manzana", "https://medlineplus.gov/spanish/druginfo/natural/816.html"],
       ["Wu y colaboradores, Eur J Gastroenterol Hepatol 2008: jengibre", "https://pubmed.ncbi.nlm.nih.gov/18403946/"],
       SUPPLEMENT_SOURCE
@@ -173,25 +210,36 @@ export const GUIDES = Object.freeze([
     title: "Gomitas para el cabello y las uñas: biotina y zinc",
     h1: "Gomitas para el cabello y las uñas: qué hacen la biotina y el zinc",
     linkText: "Guía: biotina y zinc para cabello y uñas",
-    summary: "Los nutrientes que tu cabello y tus uñas necesitan, y cómo tomarlos bien.",
+    summary: "Biotina, zinc, vitamina D y ashwagandha: qué han visto los estudios.",
     description:
       "Gomitas para el cabello y las uñas: qué hacen la biotina, el zinc y las vitaminas del grupo B, cómo tomarlas y cuánto cuestan en Ecuador. Con fuentes.",
     intro:
-      "El cabello y las uñas crecen todos los días, y para eso necesitan nutrientes. La biotina y el zinc son dos de los más conocidos, y una gomita diaria hace fácil no olvidarlos.",
+      "Cabello más denso y uñas más firmes: eso es lo que han medido los estudios con varios de los activos de esta fórmula. Reúne biotina, zinc, vitamina D y ashwagandha en dos gomitas al día, para darle a tu cabello lo que necesita mientras crece.",
     products: ["hair-nails-forte"],
+    findings: ["ashwaCabello", "biotinaUnas", "vitaminaDCabello"],
+    offer: {
+      "hair-nails-forte": "Siete activos para tu cabello y tus uñas en 2 gomitas con sabor a arándanos."
+    },
     keywords: ["gomitas para el cabello", "gomitas de biotina", "biotina para el cabello", "vitaminas para las uñas", "uñas quebradizas"],
     actives: ["Biotina", "Zinc", "Ácido fólico", "Vitamina B12", "Vitamina A"],
     sections: [
       {
-        h: "Biotina, la vitamina del cabello",
+        h: "Biotina: uñas más firmes y cabello bien nutrido",
         p: [
-          "La [biotina](https://medlineplus.gov/spanish/ency/article/002410.htm) ayuda al cuerpo a aprovechar los alimentos y es necesaria para crecer. La [Academia Americana de Dermatología](https://www.aad.org/public/diseases/hair-loss/causes/18-causes) explica que, si falta biotina, hierro, proteína o zinc, la caída puede notarse, y que el cabello puede volver a crecer cuando el cuerpo recibe lo que le faltaba.",
-          "Una [revisión de 18 casos publicados](https://pubmed.ncbi.nlm.nih.gov/28879195/) con problemas de cabello o uñas vio mejoría en todos los que tomaron biotina. Eran personas con una causa de fondo, como una carencia o uñas quebradizas, y ahí es donde más respaldo tiene. Si ya cubres tus niveles, su papel es mantenerlos."
+          "En las uñas es donde más brilla: en un estudio con uñas frágiles, [41 de las 45 personas evaluadas](https://pubmed.ncbi.nlm.nih.gov/2648686/) las tuvieron más firmes y duras con biotina diaria. Y una [revisión de 18 casos](https://pubmed.ncbi.nlm.nih.gov/28879195/) con problemas de cabello o uñas vio mejoría en todos los que la tomaron.",
+          "Eran personas con una carencia o con uñas quebradizas, y ahí es donde más se nota. La [Academia Americana de Dermatología](https://www.aad.org/public/diseases/hair-loss/causes/18-causes) lo explica así: si falta biotina, hierro, proteína o zinc, el cabello se cae, y puede volver a crecer cuando el cuerpo recibe lo que le faltaba. Si ya cubres tus niveles, te ayuda a mantenerlos."
         ]
       },
       {
-        h: "Zinc y vitaminas que la acompañan",
+        h: "Ashwagandha: el activo que sorprende",
+        p: [
+          "Se conoce por el estrés, pero en 2026 un [ensayo de 75 días](https://pubmed.ncbi.nlm.nih.gov/41770039/) la probó en personas con caída del cabello o problemas de piel. Con ashwagandha mejoraron la densidad y el crecimiento del cabello más que con placebo. Está en nuestra fórmula."
+        ]
+      },
+      {
+        h: "Zinc, vitamina D y el resto del equipo",
         ul: [
+          "La vitamina D: en una [revisión de 23 estudios](https://pubmed.ncbi.nlm.nih.gov/38010941/), quienes tenían caída del cabello solían tenerla baja con más frecuencia.",
           "El [zinc](https://medlineplus.gov/spanish/ency/article/002416.htm) participa en la división y el crecimiento de las células.",
           "El [ácido fólico](https://medlineplus.gov/spanish/ency/article/002408.htm) ayuda al crecimiento de los tejidos y trabaja junto con la vitamina B12.",
           "La [vitamina A](https://medlineplus.gov/spanish/ency/article/002400.htm) ayuda a formar y mantener la piel sana."
@@ -212,16 +260,19 @@ export const GUIDES = Object.freeze([
         ]
       },
       {
-        h: "Siete activos en una gomita",
-        p: ["[Hair & Nails Forte](hair-nails-forte) reúne biotina, zinc, ácido fólico, vitaminas A, B12 y D, y ashwagandha. Es la fórmula con la que nació la marca."]
+        h: "Siete activos, un solo hábito",
+        p: [
+          "[Hair & Nails Forte](hair-nails-forte) reúne biotina, zinc, ácido fólico, vitaminas A, B12 y D, y ashwagandha. Es vegana y es la fórmula con la que nació la marca."
+        ]
       }
     ],
     faq: [
-      ["¿En cuánto tiempo se nota la biotina en el cabello?", "No hay un plazo garantizado: depende de cada persona y de si tenía una carencia. El cabello crece despacio, así que dale constancia."],
+      ["¿En cuánto tiempo se nota la biotina en el cabello?", "No hay un plazo garantizado. En los estudios, los cambios en el cabello con ashwagandha se midieron a los 75 días, y los de las uñas con biotina, tras unos 5 meses. Dale constancia."],
       ["¿Las gomitas para cabello sirven también para las uñas?", "Sí están pensadas para las dos cosas: el cabello y las uñas comparten nutrientes como la biotina y el zinc."],
       ["¿Puedo tomarlas junto a otro multivitamínico?", "Revisa las etiquetas para no repetir activos, sobre todo zinc, ácido fólico y vitaminas A y D."]
     ],
     sources: [
+      ["Floersheim, Z Hautkr 1989: biotina y uñas", "https://pubmed.ncbi.nlm.nih.gov/2648686/"],
       ["Academia Americana de Dermatología: causas de la caída", "https://www.aad.org/public/diseases/hair-loss/causes/18-causes"],
       ["Patel y colaboradores, Skin Appendage Disord 2017: biotina", "https://pubmed.ncbi.nlm.nih.gov/28879195/"],
       ["MedlinePlus: biotina y ácido pantoténico", "https://medlineplus.gov/spanish/ency/article/002410.htm"],
@@ -241,26 +292,32 @@ export const GUIDES = Object.freeze([
     description:
       "Gomitas de colágeno para la piel: qué dicen los estudios sobre hidratación y elasticidad, por qué va con vitamina C y precio en Ecuador.",
     intro:
-      "El colágeno es la proteína que da estructura y firmeza a la piel. Tomarlo es una forma sencilla de cuidarla desde dentro, y cuenta con ensayos clínicos.",
+      "Una piel más hidratada y elástica: es lo que encontraron 26 ensayos clínicos con 1721 personas que tomaron colágeno. Es la proteína que da estructura a tu piel, y cuidarla puede ser tan rico como una gomita de frutos rojos.",
     products: ["radiant-skin"],
+    findings: ["colagenoPiel", "colagenoVitaminas", "colagenoTiempo"],
+    offer: {
+      "radiant-skin": "Colágeno, coenzima Q10, biotina y vitaminas C y E en 2 gomitas con sabor a frutos rojos."
+    },
     keywords: ["gomitas de colágeno", "colágeno hidrolizado", "péptidos de colágeno", "colágeno para la piel", "colágeno con vitamina C", "coenzima Q10"],
     actives: ["Colágeno", "Vitamina C", "Coenzima Q10", "Vitamina E", "Biotina"],
     sections: [
       {
-        h: "Hidratación y elasticidad: lo que se ha visto",
+        h: "Más hidratación y elasticidad",
         p: [
-          "Una [revisión de 26 ensayos con 1721 personas](https://pubmed.ncbi.nlm.nih.gov/37432180/) encontró que el colágeno hidrolizado mejoró la hidratación y la elasticidad de la piel frente al placebo. [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/1606.html) lo califica como posiblemente eficaz para la piel seca y para el envejecimiento de la piel.",
-          "Los ensayos usaron sobre todo de 2,5 a 10 gramos al día, en periodos de hasta 6 meses. La investigación sigue: un [reanálisis de 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13618891/) no ve probado el beneficio y pide más estudios independientes de la industria."
+          "Es el beneficio mejor estudiado. La [revisión de 26 ensayos](https://pubmed.ncbi.nlm.nih.gov/37432180/) lo vio frente al placebo, y [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/1606.html) califica el colágeno como posiblemente eficaz para la piel seca y para el envejecimiento de la piel. Una [revisión más reciente, de 2026](https://pubmed.ncbi.nlm.nih.gov/43047141/), añade que la piel también pierde menos agua.",
+          "Los ensayos usaron sobre todo de 2,5 a 10 gramos al día, en periodos de hasta 6 meses. No todos los expertos están convencidos: [otro análisis de 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13618891/) pide más estudios independientes."
         ]
       },
       {
-        h: "Por qué se combina con vitamina C",
-        p: ["Porque tu cuerpo necesita [vitamina C](https://medlineplus.gov/spanish/ency/article/002404.htm) para formar su propio colágeno, el de la piel, los tendones y los vasos sanguíneos. Además es antioxidante. Por eso es una pareja tan habitual."]
+        h: "El secreto está en la mezcla",
+        p: [
+          "Tu cuerpo necesita [vitamina C](https://medlineplus.gov/spanish/ency/article/002404.htm) para fabricar su propio colágeno. Por eso tiene sentido tomarlos juntos: en un [ensayo con 72 mujeres](https://pubmed.ncbi.nlm.nih.gov/31627309/), una bebida con colágeno, vitaminas C y E, biotina y zinc mejoró la hidratación, la elasticidad, la suavidad y la densidad de la piel en 12 semanas. Buena parte de esa mezcla está en Radiant Skin."
+        ]
       },
       {
-        h: "Coenzima Q10, vitamina E y biotina",
+        h: "Y un extra: la coenzima Q10",
         p: [
-          "La [vitamina E](https://medlineplus.gov/spanish/ency/article/002406.htm) es un antioxidante que protege los tejidos del daño de los radicales libres. La coenzima Q10 es una sustancia que tu cuerpo ya produce, y la biotina completa la fórmula."
+          "En un [ensayo de 12 semanas](https://pubmed.ncbi.nlm.nih.gov/27548886/), quienes la tomaron tuvieron la piel más suave y menos arrugas visibles que con placebo. La contamos entera en [coenzima Q10 para la piel](coenzima-q10-para-la-piel). La [vitamina E](https://medlineplus.gov/spanish/ency/article/002406.htm) completa la fórmula: protege los tejidos del daño de los radicales libres."
         ]
       },
       {
@@ -289,13 +346,14 @@ export const GUIDES = Object.freeze([
       }
     ],
     faq: [
-      ["¿Para qué sirve el colágeno en gomitas?", "Para acompañar el cuidado de la piel desde dentro. Los estudios con colágeno hidrolizado observaron sobre todo mejoras en hidratación y elasticidad."],
-      ["¿El colágeno quita las arrugas?", "No las borra. Podría ayudar a reducirlas, aunque no está claro que el cambio se note a simple vista."],
-      ["¿Cuánto tiempo hay que tomar colágeno?", "Los estudios duran hasta 6 meses. No hay un plazo garantizado, y la constancia es lo que cuenta."],
+      ["¿Para qué sirve el colágeno en gomitas?", "Para cuidar la piel desde dentro. Los estudios con colágeno hidrolizado midieron una piel más hidratada y elástica que con placebo."],
+      ["¿El colágeno quita las arrugas?", "No las borra. Donde los estudios coinciden es en una piel más hidratada y elástica, que se ve y se siente mejor cuidada. Sobre las arrugas faltan datos firmes."],
+      ["¿Cuánto tiempo hay que tomar colágeno?", "Dale al menos 12 semanas, que es cuando los estudios ven la mejora en la elasticidad. No es un plazo garantizado, y la constancia es lo que cuenta."],
       ["¿El colágeno en gomitas es vegano?", "No, el de Radiant Skin es de origen bovino."],
       ["¿Puedo tomarlo con biotina?", "Radiant Skin ya lleva biotina, así que no necesitas sumar otro complemento con biotina."]
     ],
     sources: [
+      ["Žmitek y colaboradores, BioFactors 2017: coenzima Q10", "https://pubmed.ncbi.nlm.nih.gov/27548886/"],
       ["Pu y colaboradores, Nutrients 2023", "https://pubmed.ncbi.nlm.nih.gov/37432180/"],
       ["MedlinePlus: péptidos de colágeno", "https://medlineplus.gov/spanish/druginfo/natural/1606.html"],
       ["Grimes y Mahto, J Cosmet Dermatol 2026", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13618891/"],
@@ -310,30 +368,36 @@ export const GUIDES = Object.freeze([
     title: "Gomitas de ashwagandha: para qué sirven",
     h1: "Gomitas de ashwagandha: para qué sirven y cómo tomarlas",
     linkText: "Guía: ashwagandha para el estrés y el descanso",
-    summary: "Una planta para los días intensos: estrés, descanso y cómo tomarla.",
+    summary: "Menos estrés, menos cortisol y mejor descanso: lo que se ha medido.",
     description:
       "Gomitas de ashwagandha: qué dicen los estudios sobre estrés y sueño, qué aportan la melisa y el ginseng, precauciones y precio en Ecuador.",
     intro:
-      "La ashwagandha (Withania somnifera) se usa desde hace siglos en la medicina ayurvédica. Hoy cuenta con varios ensayos clínicos sobre el estrés y el descanso.",
+      "El estrés percibido bajó un 44 % en 60 días. Es lo que midió un ensayo clínico con extracto de ashwagandha, frente a un 5,5 % con placebo. Por eso esta raíz de la medicina ayurvédica interesa tanto a quienes viven a mil.",
     products: ["anti-stress"],
+    findings: ["ashwaEstres", "ashwaCortisol", "ashwaSueno"],
+    offer: {
+      "anti-stress": "Ashwagandha, melisa y ginseng en 2 gomitas con sabor a naranja, para tus semanas más intensas."
+    },
     keywords: ["gomitas de ashwagandha", "ashwagandha para qué sirve", "ashwagandha efectos secundarios", "ashwagandha contraindicaciones", "adaptógenos"],
     actives: ["Ashwagandha", "Melisa", "Ginseng"],
     sections: [
       {
-        h: "Estrés: lo que han visto los estudios",
+        h: "Menos estrés, y se nota en la sangre",
         p: [
-          "Una [revisión de 9 ensayos con 558 personas](https://pubmed.ncbi.nlm.nih.gov/39348746/) encontró mejores puntajes de estrés y ansiedad con ashwagandha que con placebo. El [NCCIH](https://www.nccih.nih.gov/health/ashwagandha) indica que algunas preparaciones pueden ayudar con el estrés y el insomnio, y [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/953.html) la considera posiblemente eficaz para ambos.",
-          "Los ensayos usaron extractos concretos, así que la respuesta puede variar de una persona a otra. Si te interesa el cortisol, lo contamos en [cortisol y estrés](cortisol-y-estres)."
+          "En ese [ensayo con 64 adultos con estrés crónico](https://pubmed.ncbi.nlm.nih.gov/23439798/) bajó también el cortisol, la hormona del estrés: un 28 % con ashwagandha y un 8 % con placebo. Y no está solo: una [revisión de 9 ensayos con 558 personas](https://pubmed.ncbi.nlm.nih.gov/39348746/) encontró mejores puntajes de estrés y ansiedad.",
+          "El [NCCIH](https://www.nccih.nih.gov/health/ashwagandha) indica que algunas preparaciones pueden ayudar con el estrés y el insomnio, y [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/953.html) la considera posiblemente eficaz para ambos. Cada ensayo usó su extracto, así que la respuesta varía de una persona a otra. Si te interesa el cortisol, sigue en [cortisol y estrés](cortisol-y-estres)."
         ]
       },
       {
-        h: "También se estudia para el descanso",
-        p: ["Otra [revisión de 5 ensayos con 400 personas](https://pubmed.ncbi.nlm.nih.gov/34559859/) vio un efecto pequeño pero significativo sobre el sueño, más claro en quienes tenían insomnio y con 8 semanas o más de uso."]
+        h: "Descansas mejor y rindes mejor",
+        p: [
+          "Una [revisión de 5 ensayos con 400 personas](https://pubmed.ncbi.nlm.nih.gov/34559859/) vio una mejora pequeña pero clara del sueño, mayor en quienes tenían insomnio y a partir de 8 semanas. Y en un [ensayo con 120 adultos](https://pubmed.ncbi.nlm.nih.gov/39498904/) mejoraron la memoria, la atención, el ánimo y el vigor."
+        ]
       },
       {
-        h: "Melisa y ginseng, sus compañeros",
+        h: "Con melisa y ginseng, mejor acompañada",
         p: [
-          "La melisa, o toronjil, es una planta tradicional para la calma. Una [revisión de ensayos clínicos](https://pubmed.ncbi.nlm.nih.gov/34449930/) encontró mejores puntajes de ansiedad que con placebo, con pocos estudios y distintos entre sí. El ginseng se usa tradicionalmente como tónico."
+          "La melisa, o [toronjil](toronjil-para-los-nervios), es la planta de la calma: una [revisión de ensayos clínicos](https://pubmed.ncbi.nlm.nih.gov/34449930/) encontró mejores puntajes de ansiedad y ánimo que con placebo. El [ginseng](ginseng-para-que-sirve) aporta el lado contrario, el de las ganas: 19 ensayos vieron un efecto pequeño pero favorable sobre el cansancio."
         ]
       },
       {
@@ -354,12 +418,14 @@ export const GUIDES = Object.freeze([
       }
     ],
     faq: [
-      ["¿Para qué sirve la ashwagandha?", "Se usa sobre todo en periodos de estrés y para acompañar el descanso, que son los dos usos con más estudios."],
+      ["¿Para qué sirve la ashwagandha?", "Para llevar mejor las temporadas de estrés y descansar mejor, que son sus dos usos con más estudios."],
       ["¿La ashwagandha quita la ansiedad?", "No es un tratamiento. Algunos estudios vieron mejores puntajes de ansiedad que con placebo, pero no reemplaza la ayuda profesional."],
       ["¿Puedo tomarla de noche?", "Sí, siguiendo la etiqueta. A algunas personas les da sueño, así que no conduzcas después."],
       ["¿Sirve si tengo problemas de tiroides?", "No sin indicación de tu médico: puede influir en las hormonas tiroideas."]
     ],
     sources: [
+      ["Li y colaboradores, J Integr Complement Med 2023: ginseng", "https://pubmed.ncbi.nlm.nih.gov/36730693/"],
+      ["Kale y colaboradores, J Psychoactive Drugs 2026: ashwagandha", "https://pubmed.ncbi.nlm.nih.gov/39498904/"],
       ["Arumugam y colaboradores, Explore 2024", "https://pubmed.ncbi.nlm.nih.gov/39348746/"],
       ["Cheah y colaboradores, PLoS One 2021", "https://pubmed.ncbi.nlm.nih.gov/34559859/"],
       ["Ghazizadeh y colaboradores, Phytother Res 2021: melisa", "https://pubmed.ncbi.nlm.nih.gov/34449930/"],
@@ -377,31 +443,36 @@ export const GUIDES = Object.freeze([
     description:
       "Gomitas de maca para hombres y mujeres: qué se ha estudiado sobre el deseo, qué aportan el fenogreco y la L-arginina, y precio en Ecuador.",
     intro:
-      "La maca crece en lo alto de los Andes y se usa desde hace siglos como alimento y como apoyo de la libido. Hoy también se estudia, con primeros resultados alentadores.",
+      "Más deseo desde la semana 8: es lo que notaron los hombres sanos que tomaron maca en un ensayo clínico. En mujeres en la menopausia también mejoró la vida íntima. Esta raíz de los Andes lleva siglos con esa fama, y aquí tienes lo que se ha medido.",
     products: ["sexual-booster-women", "sexual-booster-men"],
+    findings: ["macaHombres", "macaMujeres", "fenogrecoLibido"],
+    offer: {
+      "sexual-booster-women": "Maca, damiana y ashwagandha para ella, con sabor a cereza.",
+      "sexual-booster-men": "Maca, fenogreco, zinc y L-arginina para él, con sabor a cereza."
+    },
     keywords: ["gomitas de maca", "maca para qué sirve", "maca para hombres", "maca para mujeres", "libido"],
     actives: ["Maca", "Damiana", "Fenogreco", "L-arginina", "Zinc", "Ashwagandha"],
     sections: [
       {
-        h: "Maca y deseo",
+        h: "Maca: el deseo, medido",
         p: [
-          "En un [ensayo de 12 semanas con hombres sanos](https://pubmed.ncbi.nlm.nih.gov/12472620/), quienes tomaron maca notaron más deseo sexual que con placebo a partir de la semana 8. Una [revisión de cuatro ensayos](https://pmc.ncbi.nlm.nih.gov/articles/PMC2928177/) recoge resultados positivos en mujeres en la menopausia y en hombres.",
-          "Son estudios pequeños y no todos coinciden, así que lo tomamos como un apoyo a tu bienestar, no como una garantía."
+          "En un [ensayo de 12 semanas con hombres sanos](https://pubmed.ncbi.nlm.nih.gov/12472620/), quienes tomaron maca notaron más deseo sexual que con placebo desde la semana 8, sin que cambiaran sus hormonas. En [14 mujeres en la menopausia](https://pubmed.ncbi.nlm.nih.gov/18784609/) bajaron, en 6 semanas, los puntajes de ansiedad, desánimo y dificultades sexuales.",
+          "Una [revisión de cuatro ensayos](https://pmc.ncbi.nlm.nih.gov/articles/PMC2928177/) recoge resultados positivos en los dos. Son estudios pequeños y no todos coinciden, así que tómala como un apoyo y no como una garantía."
         ]
       },
       {
-        h: "En la fórmula para ellos",
+        h: "Para él: maca con fenogreco, zinc y L-arginina",
         ul: [
-          "Fenogreco: en un [ensayo con 60 hombres sanos](https://pubmed.ncbi.nlm.nih.gov/21312304/), un extracto combinado con minerales mejoró aspectos de la libido, como la excitación, en 6 semanas.",
+          "Fenogreco: en un [ensayo con 60 hombres sanos](https://pubmed.ncbi.nlm.nih.gov/21312304/), un extracto combinado con minerales mejoró la excitación y el orgasmo en 6 semanas. Más en [fenogreco para hombres](fenogreco-para-hombres).",
           "[L-arginina](https://medlineplus.gov/spanish/druginfo/natural/875.html): el cuerpo la convierte en óxido nítrico, que abre los vasos sanguíneos y mejora el flujo de la sangre. Los estudios sobre función sexual usaron varios gramos al día, más de lo que cabe esperar en una gomita.",
           "[Zinc](https://medlineplus.gov/spanish/ency/article/002416.htm): participa en la división y el crecimiento de las células."
         ]
       },
       {
-        h: "En la fórmula para ellas",
+        h: "Para ella: maca con damiana y ashwagandha",
         ul: [
-          "Damiana: planta de uso tradicional como tónico.",
-          "[Ashwagandha](ashwagandha-en-gomitas): planta estudiada para los periodos de estrés."
+          "[Ashwagandha](ashwagandha-en-gomitas): en un [ensayo con 80 mujeres con poco deseo](https://pubmed.ncbi.nlm.nih.gov/36447681/) mejoró el deseo, la excitación y la satisfacción más que el placebo en 8 semanas.",
+          "Damiana: planta de uso tradicional como tónico. Con otras tres plantas, en un estudio piloto sin placebo, mejoró el deseo. Lo contamos en [libido femenina](libido-femenina)."
         ]
       },
       {
@@ -419,17 +490,21 @@ export const GUIDES = Object.freeze([
         ]
       },
       {
-        h: "Una fórmula para cada uno",
-        p: ["[Sexual Booster Women](sexual-booster-women) combina maca, damiana y ashwagandha. [Sexual Booster Men](sexual-booster-men) combina maca, fenogreco, zinc y L-arginina."]
+        h: "Una para ella, otra para él",
+        p: [
+          "[Sexual Booster Women](sexual-booster-women) combina maca, damiana y ashwagandha. [Sexual Booster Men](sexual-booster-men) combina maca, fenogreco, zinc y L-arginina. Las dos saben a cereza y se toman después del desayuno: es fácil llevar el hábito en pareja."
+        ]
       }
     ],
     faq: [
-      ["¿Para qué sirven las gomitas de maca?", "La maca se usa tradicionalmente como apoyo de la libido y la energía. Algunos ensayos pequeños observaron más deseo sexual que con placebo."],
+      ["¿Para qué sirven las gomitas de maca?", "Para acompañar el deseo y la energía. En un ensayo con hombres sanos, la maca aumentó el deseo desde la semana 8, y en mujeres en la menopausia mejoró la vida íntima."],
       ["¿Sirven para hombres y mujeres?", "Hay una fórmula para cada uno, Sexual Booster Men y Sexual Booster Women. No son intercambiables."],
       ["¿Cuánto tardan en notarse?", "No hay un plazo garantizado. En el ensayo con hombres sanos, la diferencia apareció a las 8 semanas."],
       ["¿Puedo combinarlas con medicamentos para la disfunción eréctil?", "Consulta antes, sobre todo si usas nitratos o medicación para la presión."]
     ],
     sources: [
+      ["Palacios y colaboradores, BMC Women's Health 2019: damiana", "https://pubmed.ncbi.nlm.nih.gov/31039769/"],
+      ["Ajgaonkar y colaboradores, Cureus 2022: ashwagandha", "https://pubmed.ncbi.nlm.nih.gov/36447681/"],
       ["Gonzales y colaboradores, Andrologia 2002: maca", "https://pubmed.ncbi.nlm.nih.gov/12472620/"],
       ["Shin y colaboradores, BMC 2010: revisión sobre maca", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2928177/"],
       ["Steels y colaboradores, Phytother Res 2011: fenogreco", "https://pubmed.ncbi.nlm.nih.gov/21312304/"],
@@ -449,20 +524,27 @@ export const GUIDES = Object.freeze([
     description:
       "Cómo elegir vitaminas en gomitas en Ecuador según tu objetivo: cabello, piel, sueño, digestión, estrés o energía. Qué mirar en la etiqueta y a quién comprar.",
     intro:
-      "La mejor vitamina es la que no se te olvida. Las gomitas son ricas, no necesitan agua y convierten el cuidado diario en un momento agradable. Así encuentras la tuya.",
+      "Dormir mejor, uñas más firmes, menos inflamación, una piel más hidratada: cada objetivo tiene un ingrediente con estudios detrás. Y la mejor vitamina es la que no se te olvida, así que mejor si sabe rico.",
     products: ["hair-nails-forte", "sleep-vitamins", "vinagre-de-manzana"],
+    findings: ["jengibreInflamacion", "melatoninaAntes", "biotinaUnas"],
+    findingsTitle: "Lo que ha visto la ciencia de sus ingredientes",
+    offer: {
+      "hair-nails-forte": "Biotina, zinc, vitamina D y ashwagandha para tu cabello y tus uñas.",
+      "sleep-vitamins": "Melatonina y vitamina B6 para dormirte antes.",
+      "vinagre-de-manzana": "Jengibre y vinagre de manzana, sin el trago ácido."
+    },
     keywords: ["vitaminas en gomitas", "gomitas de vitaminas Ecuador", "gomitas para adultos", "suplementos alimenticios ARCSA", "gummies de vitaminas"],
     actives: [],
     sections: [
       {
-        h: "Empieza por tu objetivo",
+        h: "Empieza por lo que quieres sentir",
         ul: [
-          "Cabello y uñas: [biotina y zinc](gomitas-para-cabello-y-unas).",
-          "Piel: [colágeno con vitamina C](colageno-en-gomitas).",
-          "Sueño: [melatonina](melatonina-en-gomitas).",
-          "Digestión: [vinagre de manzana con jengibre](vinagre-de-manzana-en-gomitas).",
-          "Días de estrés: [ashwagandha y melisa](ashwagandha-en-gomitas).",
-          "Deseo y energía: [maca](maca-en-gomitas)."
+          "Cabello más denso y uñas más firmes: [biotina, zinc y ashwagandha](gomitas-para-cabello-y-unas).",
+          "Una piel más hidratada y elástica: [colágeno con vitamina C](colageno-en-gomitas).",
+          "Dormirte antes: [melatonina](melatonina-en-gomitas).",
+          "Menos hinchazón y una digestión ligera: [jengibre y vinagre de manzana](vinagre-de-manzana-en-gomitas).",
+          "Menos estrés en semanas intensas: [ashwagandha y melisa](ashwagandha-en-gomitas).",
+          "Más deseo: [maca, para él y para ella](maca-en-gomitas)."
         ]
       },
       {
@@ -514,15 +596,26 @@ export const GUIDES = Object.freeze([
     title: "Cortisol alto y estrés: qué es y qué puedes hacer",
     h1: "Cortisol alto y estrés: qué es, cómo se mide y qué puedes hacer",
     linkText: "Guía: cortisol, estrés y ashwagandha",
-    summary: "Qué es el cortisol, qué hábitos ayudan y qué se ha visto con la ashwagandha.",
+    summary: "La hormona del estrés, qué la baja y lo que se ha medido con la ashwagandha.",
     description:
       "Qué es el cortisol, qué hábitos te ayudan con el estrés, qué dicen los estudios sobre la ashwagandha y cuándo hacerse una prueba. Con fuentes médicas.",
     intro:
-      "El cortisol es la hormona que te activa por la mañana y te ayuda a responder al estrés. La buena noticia es que hay mucho que puedes hacer para llevar mejor los días intensos.",
+      "El cortisol es la hormona del estrés, y se puede hacer mucho por ella. Dormir y moverte ayuda, y hay una planta con 23 ensayos clínicos detrás: con ashwagandha, el cortisol bajó más que con placebo.",
     products: ["anti-stress"],
+    findings: ["ashwaCortisol", "ashwaCortisolRevision", "melisaEstres"],
+    offer: {
+      "anti-stress": "Ashwagandha, melisa y ginseng en 2 gomitas con sabor a naranja."
+    },
     keywords: ["cortisol alto", "cortisol y estrés", "cara de cortisol", "cómo bajar el cortisol", "ashwagandha y cortisol", "gomitas para el estrés"],
     actives: ["Ashwagandha", "Melisa", "Ginseng"],
     sections: [
+      {
+        h: "Ashwagandha: la más estudiada para el cortisol",
+        p: [
+          "La [revisión de 2026 con 23 ensayos y 1706 personas](https://pubmed.ncbi.nlm.nih.gov/41740946/) encontró menos cortisol con ashwagandha que con placebo. En un [ensayo de 60 días](https://pubmed.ncbi.nlm.nih.gov/23439798/) bajó un 28 %, y el estrés percibido, un 44 %. [Otra revisión, de 2024](https://pubmed.ncbi.nlm.nih.gov/39348746/), vio mejores puntajes de estrés y ansiedad.",
+          "Una [tercera, de 2025](https://pubmed.ncbi.nlm.nih.gov/40746175/), también midió menos cortisol, aunque sin un cambio claro en el estrés percibido. Cada ensayo usó su extracto y su dosis, así que el efecto varía."
+        ]
+      },
       {
         h: "Qué es el cortisol",
         p: [
@@ -539,25 +632,20 @@ export const GUIDES = Object.freeze([
         ]
       },
       {
-        h: "Ashwagandha y cortisol: qué se ha visto",
-        p: [
-          "Una [revisión de 2026 con 23 ensayos y 1706 personas](https://pubmed.ncbi.nlm.nih.gov/41740946/) encontró que la ashwagandha redujo el cortisol frente al placebo. [Otra, de 2024](https://pubmed.ncbi.nlm.nih.gov/39348746/), vio además mejores puntajes de estrés y ansiedad.",
-          "Una [tercera, de 2025](https://pubmed.ncbi.nlm.nih.gov/40746175/), también midió menos cortisol, aunque sin un cambio claro en el estrés percibido. Los ensayos usaron extractos y dosis concretos, así que el efecto puede variar según el producto y la persona."
-        ]
-      },
-      {
         h: "¿Y la «cara de cortisol»?",
         p: [
           "Amanecer con la cara hinchada no significa que tengas el cortisol alto. Solo una prueba de sangre, orina o saliva lo dice. Si el cambio es persistente o viene con otros síntomas, pide una cita: el cortisol muy alto por mucho tiempo se llama [síndrome de Cushing](https://medlineplus.gov/spanish/ency/article/000410.htm) y tiene tratamiento médico."
         ]
       },
       {
-        h: "Un apoyo para los días intensos",
-        p: ["[Anti-Stress Gummies](anti-stress) reúne ashwagandha, melisa y ginseng para acompañar esas temporadas. No es para embarazo, lactancia ni enfermedades del hígado, autoinmunes o de la tiroides. Si tomas medicación, consulta antes y mira [cómo se toma](ashwagandha-en-gomitas)."]
+        h: "Tu apoyo para las semanas intensas",
+        p: [
+          "[Anti-Stress Gummies](anti-stress) suma a la ashwagandha dos plantas más: [melisa](toronjil-para-los-nervios), para la calma, y [ginseng](ginseng-para-que-sirve), para el cansancio. No es para embarazo, lactancia ni enfermedades del hígado, autoinmunes o de la tiroides. Si tomas medicación, consulta antes y mira [cómo se toma](ashwagandha-en-gomitas)."
+        ]
       }
     ],
     faq: [
-      ["¿Las gomitas de ashwagandha bajan el cortisol?", "Varias revisiones de ensayos con extractos de ashwagandha midieron menos cortisol que con placebo. El efecto de cada producto puede variar y no sustituye un tratamiento."],
+      ["¿Las gomitas de ashwagandha bajan el cortisol?", "Es lo que midieron 23 ensayos con extractos de ashwagandha frente al placebo. El efecto de cada producto puede variar y no sustituye un tratamiento."],
       ["¿Cómo puedo bajar el estrés de forma natural?", "Empieza por dormir a horas fijas, moverte, reducir la cafeína y guardar un momento diario para relajarte. Un complemento puede acompañar esa rutina."],
       ["¿Cómo sé si tengo el cortisol alto?", "Con una prueba de sangre, orina o saliva que pide un médico. En sangre se suele medir en la mañana y alrededor de las 4 de la tarde."],
       ["¿Qué lleva Anti-Stress Gummies?", "Ashwagandha, melisa y ginseng. Es un complemento alimenticio para adultos."]
@@ -581,8 +669,13 @@ export const GUIDES = Object.freeze([
     description:
       "Magnesio o melatonina para dormir: en qué se diferencian, qué dicen los estudios y cuál elegir si te cuesta conciliar el sueño. Con fuentes.",
     intro:
-      "Los dos suenan mucho cuando se habla de dormir, pero no hacen lo mismo. Si lo que te cuesta es conciliar el sueño, la melatonina es la que tiene más estudios.",
+      "Si lo que te cuesta es dormirte, la respuesta corta es melatonina: tiene decenas de ensayos con miles de personas. El magnesio suena mucho, pero sobre el sueño se ha investigado bastante menos.",
     products: ["sleep-vitamins"],
+    findings: ["melatoninaDia", "melatoninaAntes", "melatoninaCalidad"],
+    findingsTitle: "Por qué la melatonina va por delante",
+    offer: {
+      "sleep-vitamins": "Melatonina y vitamina B6 con sabor a fresa, para dormirte antes."
+    },
     keywords: ["magnesio para dormir", "magnesio o melatonina", "melatonina para dormir", "gomitas para dormir", "suplementos para el sueño"],
     actives: ["Melatonina", "Vitamina B6"],
     sections: [
@@ -596,8 +689,8 @@ export const GUIDES = Object.freeze([
       {
         h: "Melatonina: la señal de la noche",
         p: [
-          "Es la hormona que tu cuerpo produce cuando oscurece. El [NCCIH](https://www.nccih.nih.gov/health/sleep-disorders-and-complementary-health-approaches) cita una revisión de 2022 con 2666 participantes en la que ayudó a personas con insomnio a dormirse antes y a tener menos sueño durante el día. También puede ayudar con el desfase horario y los turnos de trabajo.",
-          "Su efecto está en el momento de dormirse, no en los despertares de la noche."
+          "Es la hormona que tu cuerpo produce cuando oscurece. La revisión de 2022 que cita el [NCCIH](https://www.nccih.nih.gov/health/sleep-disorders-and-complementary-health-approaches), con 2666 participantes, vio que ayudó a dormirse antes y a tener menos sueño durante el día. También puede ayudar con el desfase horario y los turnos de trabajo.",
+          "Su fuerte es el momento de dormirse, más que los despertares de la noche."
         ]
       },
       {
@@ -642,8 +735,13 @@ export const GUIDES = Object.freeze([
     description:
       "Cómo dormir mejor: horario fijo, luz, pantallas, café, siestas, qué hacer si te despiertas a media noche y cómo sumar la melatonina. Con fuentes.",
     intro:
-      "Dormir bien se construye con pequeños gestos que se repiten. Aquí tienes una rutina sencilla, basada en los consejos de MedlinePlus, y cómo sumar tus gomitas.",
+      "Dormir bien cambia el día siguiente. Con una rutina sencilla y la melatonina en su momento justo, le das a tu cuerpo las dos señales que necesita: que ya es de noche y que ya puedes parar.",
     products: ["sleep-vitamins"],
+    findings: ["melatoninaAntes", "melatoninaDia", "melatoninaMomento"],
+    findingsTitle: "Melatonina: lo que ha visto la ciencia",
+    offer: {
+      "sleep-vitamins": "Tu ritual de noche: melatonina y vitamina B6 con sabor a fresa."
+    },
     keywords: ["cómo dormir mejor", "higiene del sueño", "no puedo dormir", "me despierto a media noche", "rutina de noche", "algo natural para dormir"],
     actives: ["Melatonina", "Vitamina B6"],
     sections: [
@@ -658,9 +756,9 @@ export const GUIDES = Object.freeze([
         ]
       },
       {
-        h: "Dónde entran las gomitas",
+        h: "Dónde entran tus gomitas",
         p: [
-          "La melatonina acompaña justo ese momento: puede ayudarte a dormirte antes, sobre todo si cambiaste de horario. Tómala antes de acostarte, con la luz ya baja, y deja que sea parte del ritual. Mira [cómo se toman las gomitas de melatonina](melatonina-en-gomitas) y [en qué se diferencia del magnesio](magnesio-o-melatonina-para-dormir)."
+          "La melatonina acompaña justo ese momento. Tómala con algo de margen antes de acostarte, con la luz ya baja: en un [análisis de 26 ensayos](https://pubmed.ncbi.nlm.nih.gov/38888087/), adelantarla ayudó más que dejarla para el final. Mira [cómo se toman las gomitas de melatonina](melatonina-en-gomitas) y [en qué se diferencia del magnesio](magnesio-o-melatonina-para-dormir)."
         ]
       },
       {
@@ -703,20 +801,30 @@ export const GUIDES = Object.freeze([
     title: "Vitaminas para la caída del cabello: ¿cuál te falta?",
     h1: "Vitaminas para la caída del cabello: cuáles importan y por qué",
     linkText: "Guía: vitaminas y caída del cabello",
-    summary: "Los nutrientes que más importan, las causas frecuentes y qué puedes hacer.",
+    summary: "Biotina, zinc y vitamina D: los nutrientes que tu cabello echa de menos.",
     description:
       "Qué vitaminas y minerales importan en la caída del cabello, causas como el posparto o el estrés, qué puedes hacer y cuándo ir al dermatólogo.",
     intro:
-      "Ver más cabello en el cepillo preocupa, y muchas veces tiene una causa que se puede encontrar. Entender la causa y darle a tu cuerpo los nutrientes que necesita es un buen comienzo.",
+      "Tu cabello puede volver a crecer cuando el cuerpo recibe lo que le faltaba. Biotina, zinc y vitamina D son tres de los nombres que más se repiten en los estudios, y los tres están en una sola gomita.",
     products: ["hair-nails-forte"],
+    findings: ["nutrientesCabello", "vitaminaDCabello", "ashwaCabello"],
+    offer: {
+      "hair-nails-forte": "Biotina, zinc, vitaminas D, A y B12, ácido fólico y ashwagandha en 2 gomitas al día."
+    },
     keywords: ["vitaminas para la caída del cabello", "caída del cabello en mujeres", "caída del cabello posparto", "caída del cabello por estrés", "vitaminas para el pelo", "biotina para el cabello"],
     actives: ["Biotina", "Zinc", "Vitamina D", "Vitamina A", "Vitamina B12", "Ácido fólico"],
     sections: [
       {
         h: "Los nutrientes que más importan",
         p: [
-          "La [Academia Americana de Dermatología](https://www.aad.org/public/diseases/hair-loss/causes/18-causes) señala que la falta de biotina, hierro, proteína o zinc puede causar una caída visible, y que el cabello puede volver a crecer cuando el cuerpo recibe lo que le faltaba.",
-          "Una [revisión sobre vitaminas y minerales](https://pubmed.ncbi.nlm.nih.gov/30547302/) recuerda que tienen un papel importante en el ciclo normal del cabello, y que corregir una carencia es un factor que sí puedes cambiar. Un análisis de sangre te dice si te falta algo."
+          "La [Academia Americana de Dermatología](https://www.aad.org/public/diseases/hair-loss/causes/18-causes) señala cuatro: biotina, hierro, proteína y zinc. Si falta alguno, la caída se nota; al reponerlo, el cabello puede volver a crecer. La vitamina D también cuenta: en una [revisión de 23 estudios](https://pubmed.ncbi.nlm.nih.gov/38010941/), a quienes perdían cabello les faltaba con más frecuencia.",
+          "Una [revisión sobre vitaminas y minerales](https://pubmed.ncbi.nlm.nih.gov/30547302/) recuerda que corregir una carencia es de lo poco que está en tus manos. Un análisis de sangre te dice si te falta algo."
+        ]
+      },
+      {
+        h: "Y si el estrés tiene la culpa",
+        p: [
+          "El estrés es una causa frecuente de caída, y por eso nos gusta tanto la ashwagandha en esta fórmula. En un [ensayo de 75 días](https://pubmed.ncbi.nlm.nih.gov/41770039/) con adultos con caída del cabello o problemas de piel, mejoró la densidad y el crecimiento del cabello más que el placebo."
         ]
       },
       {
@@ -747,8 +855,10 @@ export const GUIDES = Object.freeze([
         p: ["Si se te cae rápido o en parches, si hay dolor, picazón o escamas, o si también notas acné, vello facial o cambios en la menstruación."]
       },
       {
-        h: "Una gomita para cada día",
-        p: ["[Hair & Nails Forte](hair-nails-forte) lleva biotina, zinc, vitamina B12, ácido fólico, vitaminas A y D, y ashwagandha. No contiene hierro. En embarazo o lactancia, con una enfermedad del hígado, autoinmune o de la tiroides, o si tomas medicación, consulta antes. Conoce más sobre [la biotina y el zinc](gomitas-para-cabello-y-unas)."]
+        h: "Todo eso, en 2 gomitas al día",
+        p: [
+          "[Hair & Nails Forte](hair-nails-forte) lleva biotina, zinc, vitamina B12, ácido fólico, vitaminas A y D, y ashwagandha. No contiene hierro. En embarazo o lactancia, con una enfermedad del hígado, autoinmune o de la tiroides, o si tomas medicación, consulta antes. Conoce más sobre [la biotina y el zinc](gomitas-para-cabello-y-unas)."
+        ]
       }
     ],
     faq: [
@@ -769,19 +879,25 @@ export const GUIDES = Object.freeze([
     title: "Vinagre de manzana para bajar de peso: qué esperar",
     h1: "Vinagre de manzana para bajar de peso: qué esperar y cómo usarlo",
     linkText: "Guía: vinagre de manzana y peso, con un plan realista",
-    summary: "Cómo encaja en un plan realista, con hábitos que sí hacen la diferencia.",
+    summary: "Hambre, azúcar en la sangre y un plan sencillo que puedes sostener.",
     description:
       "Vinagre de manzana y peso: qué puedes esperar, cómo sumarlo a un plan con buena alimentación y movimiento, y precauciones. Con fuentes médicas.",
     intro:
-      "El vinagre de manzana puede ser un buen compañero de los hábitos que de verdad mueven la balanza. Por sí solo no adelgaza, así que aquí tienes un plan sencillo para sacarle provecho.",
+      "Menos hambre con jengibre y menos subida de azúcar con vinagre: son dos buenos aliados cuando estás cuidando lo que comes. Los kilos los mueven la comida y el movimiento, y esta gomita hace más fácil sostener el plan.",
     products: ["vinagre-de-manzana"],
+    findings: ["jengibreHambre", "vinagreGlucosa", "vinagreColesterol"],
+    findingsTitle: "Lo que sí se ha visto",
+    offer: {
+      "vinagre-de-manzana": "Jengibre y vinagre de manzana para acompañar tu plan, con sabor a manzana."
+    },
     keywords: ["vinagre de manzana para bajar de peso", "gomitas para bajar de peso", "vinagre de manzana adelgaza", "gomitas ACV", "vinagre de manzana en ayunas"],
     actives: ["Vinagre de manzana", "Extracto de jengibre"],
     sections: [
       {
-        h: "Qué puedes esperar",
+        h: "Qué puede hacer por tu plan",
         p: [
-          "[MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/816.html) indica que podría ayudar a reducir el azúcar en la sangre después de comer. Para bajar de peso no hay buena evidencia, y el [ensayo de 2024 que se hizo viral fue retirado](https://bmjgroup.com/bmj-group-retracts-trial-on-apple-cider-vinegar-and-weight-loss/). Por eso no te prometemos kilos: te proponemos un hábito fácil dentro de un plan."
+          "Ayudarte con dos cosas que hacen difícil cuidarse: el hambre y los picos de azúcar. En un [estudio piloto](https://pubmed.ncbi.nlm.nih.gov/22538118/), una bebida de jengibre con el desayuno dejó menos hambre, y varios ensayos vieron que [el vinagre suaviza la subida de glucosa](https://pubmed.ncbi.nlm.nih.gov/28292654/) después de comer.",
+          "Lo que no vas a leer aquí es una promesa de kilos. Por sí solo no adelgaza, y el [ensayo de 2024 que se hizo viral fue retirado](https://bmjgroup.com/bmj-group-retracts-trial-on-apple-cider-vinegar-and-weight-loss/)."
         ]
       },
       {
@@ -795,22 +911,24 @@ export const GUIDES = Object.freeze([
         ]
       },
       {
-        h: "Por qué muchas personas la eligen",
+        h: "Por qué en gomita se sostiene mejor",
         p: [
-          "Porque quieren el vinagre de manzana sin su sabor ácido, sin medir y sin diluir. La nuestra suma extracto de jengibre, de uso tradicional para acompañar la digestión. Aquí te contamos [qué aporta cada uno](vinagre-de-manzana-en-gomitas)."
+          "Porque un vaso de vinagre cada mañana cansa pronto. Aquí no hay que medir, diluir ni aguantar la acidez, y llevas jengibre en la misma toma. Mira [qué aporta cada uno](vinagre-de-manzana-en-gomitas), también para la inflamación."
         ]
       },
       {
         h: "Antes de tomarlas",
         ul: [
-          "Consulta a tu médico si usas insulina u otra medicación para la diabetes, diuréticos o digoxina, o si tienes el potasio bajo.",
+          "Consulta a tu médico si usas anticoagulantes, insulina u otra medicación para la diabetes, diuréticos o digoxina, o si tienes el potasio bajo.",
           "Pregunta también si tienes reflujo o gastritis activa, estás en embarazo o lactancia, o has tenido un trastorno de la conducta alimentaria.",
           "Si el peso afecta tu salud, un profesional puede armar un plan contigo."
         ]
       },
       {
         h: "Súmala a tu plan",
-        p: ["[Vinagre de Manzana](vinagre-de-manzana) de Chic&Love lleva vinagre de manzana y jengibre, es vegana y sabe a manzana."]
+        p: [
+          "[Vinagre de Manzana](vinagre-de-manzana) de Chic&Love lleva vinagre de manzana y jengibre, es vegana y sabe a manzana. Un hábito fácil de mantener dentro de tu plan."
+        ]
       }
     ],
     faq: [

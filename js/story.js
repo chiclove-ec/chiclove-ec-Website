@@ -302,7 +302,7 @@
       });
       document.body.classList.toggle("is-buying", seen.size > 0);
     }, { rootMargin: "-55% 0px -5% 0px" });
-    document.querySelectorAll(".bo-buy, .formula-story").forEach(function (el) { observer.observe(el); });
+    document.querySelectorAll(".bo-buy, .formula-story, .guide-buy").forEach(function (el) { observer.observe(el); });
   }
 
   /* ---------- hero: los frascos se separan y la portada se aleja (sin reacción al cursor) ---------- */

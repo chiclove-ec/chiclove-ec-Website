@@ -45,6 +45,14 @@ En Ecuador esta fórmula se busca como: gomitas para el cabello, gomitas de biot
 - Acompaña tu rutina de cuidado de cabello y uñas.
 - Vitaminas del grupo B, vitamina A y vitamina D en dos gummies al día.
 
+## Lo que ha visto la ciencia
+
+- **75 días. Cabello más denso.** Adultos con caída del cabello o problemas de piel ganaron más densidad y crecimiento con extracto de ashwagandha que con placebo. [Jillella y colaboradores, Phytother Res 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/41770039/)
+- **9 de cada 10. Uñas más firmes y duras.** Con biotina diaria, mejoraron 41 de las 45 personas con uñas frágiles que se pudieron evaluar, tras unos 5 meses y medio. No hubo placebo. [Floersheim, Z Hautkr 1989: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/2648686/)
+- **23 estudios. Vitamina D y cabello, muy ligados.** Entre 3374 personas con caída del cabello, la falta de vitamina D fue bastante más frecuente que entre quienes no la tenían. [Chen y colaboradores, J Cosmet Dermatol 2024: vitamina D](https://pubmed.ncbi.nlm.nih.gov/38010941/)
+
+Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+
 ## Cómo comprarlo
 
 Tu carrito se prepara directamente en tu navegador. Cuando pulsas «Enviar pedido»,
@@ -96,10 +104,10 @@ Sin gluten, sin lactosa y apto para veganos.
 Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](https://chiclove-ec.com/ingredientes.md).
 
 **¿Sirven para la caída del cabello?**  
-La biotina y el zinc contribuyen al mantenimiento normal del cabello. La caída tiene muchas causas y conviene encontrar la tuya: empieza por [vitaminas para la caída del cabello](https://chiclove-ec.com/vitaminas-para-la-caida-del-cabello).
+Llevan biotina, zinc y vitamina D, nutrientes que el cabello nota cuando faltan, y ashwagandha, que en un ensayo de 75 días mejoró su densidad más que el placebo. La caída tiene muchas causas, así que mira también [vitaminas para la caída del cabello](https://chiclove-ec.com/vitaminas-para-la-caida-del-cabello).
 
 **¿Sirven para las uñas quebradizas?**  
-Llevan biotina, estudiada en uñas frágiles, y zinc, que contribuye al mantenimiento normal de las uñas. Mira también [qué cuidados ayudan a las uñas quebradizas](https://chiclove-ec.com/unas-quebradizas).
+Llevan biotina, la vitamina más estudiada en uñas frágiles: en un estudio sin placebo, 41 de las 45 personas evaluadas las tuvieron más firmes. El zinc contribuye a su mantenimiento normal. Mira también [qué cuidados ayudan a las uñas quebradizas](https://chiclove-ec.com/unas-quebradizas).
 
 **¿Qué diferencia hay entre biotina y colágeno?**  
 La biotina se asocia al cabello y las uñas, y el colágeno a la piel. Te ayudamos a elegir en [colágeno o biotina](https://chiclove-ec.com/colageno-o-biotina).

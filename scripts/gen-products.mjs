@@ -21,6 +21,7 @@ import { AGENT_CONTENT_REVIEWED, BRAND_FACTS, CATEGORY_QUERIES, EXAMPLE_CITIES, 
 import { createGuidePages } from "./lib/guide-pages.mjs";
 import { plainText } from "./lib/plain-text.mjs";
 import { PRODUCT_QUESTIONS } from "./lib/product-questions.mjs";
+import { findingsForProduct, findingsHtml, findingsMarkdown } from "./lib/guide-findings.mjs";
 import { GUIDES, GUIDES_HUB, guideForProduct, guidesForProduct } from "./lib/guides.mjs";
 import { renderProductGrid } from "./lib/product-card.mjs";
 import { RETURNS_OPENED_ES, SHIPPING_ZONE_ES, returnPolicy, returnsRuleEs } from "./lib/return-policy.mjs";
@@ -242,6 +243,9 @@ function productMarkdown(p, url) {
     "",
     ...p.benefits.map((benefit) => "- " + benefit),
     "",
+    "## Lo que ha visto la ciencia",
+    "",
+    ...findingsMarkdown(findingsForProduct(p.id)),
     "## Cómo comprarlo",
     "",
     "Tu carrito se prepara directamente en tu navegador. Cuando pulsas «Enviar pedido»,",
@@ -500,6 +504,20 @@ function productFaq(p) {
 /* Las mismas preguntas, visibles en la ficha HTML. Es el texto que responde a las búsquedas
    largas («cómo se toman las gomitas de melatonina», «cuánto cuestan en Ecuador») y sale
    del catálogo: sin precios escritos a mano y sin afirmaciones que la marca no publique. */
+function productScienceMarkup(p) {
+  const guide = guideForProduct(p.id);
+  return [
+    "",
+    '        <div class="section-head reveal">',
+    '          <span class="eyebrow">Sus ingredientes, en estudios</span>',
+    '          <h2 id="pd-science-title">Lo que ha visto la ciencia</h2>',
+    "        </div>",
+    findingsHtml(findingsForProduct(p.id), p.id, "        "),
+    '        <p class="pd-faq-more reveal"><a class="btn btn-ghost" href="' + guide.slug + '">' + esc(guide.linkText) + "</a></p>",
+    "      "
+  ].join("\n");
+}
+
 function productFaqMarkup(p) {
   const notes = PRODUCT_NOTES[p.id];
   const vegan = p.badges.includes("Vegano");
@@ -1669,6 +1687,7 @@ for (const p of catalog.CL_PRODUCTS) {
   html = setText(html, "pd-name", p.name);
   html = setText(html, "pd-kw", search.lead);
   html = replaceInner(html, "pd-faq", productFaqMarkup(p));
+  html = replaceInner(html, "pd-science", productScienceMarkup(p));
   html = setText(html, "pd-tagline", p.tagline);
   html = setText(html, "pd-desc", p.desc);
   html = setText(html, "pd-flavor", "Sabor " + p.flavor.toLowerCase());

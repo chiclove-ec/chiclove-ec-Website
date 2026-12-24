@@ -40,6 +40,14 @@ En Ecuador esta fórmula se busca como: gomitas de vinagre de manzana, vinagre d
 - Sin el sabor ácido del vinagre líquido.
 - Se toma en ayunas o después de la comida.
 
+## Lo que ha visto la ciencia
+
+- **29 ensayos. Menos inflamación medida en la sangre.** Con jengibre bajaron la proteína C reactiva y otros dos marcadores de inflamación. El cambio fue más claro en personas con alguna condición de salud. [Rjabi y colaboradores, Inflammopharmacology 2025: jengibre](https://pubmed.ncbi.nlm.nih.gov/41123858/)
+- **12 semanas. Una digestión más cómoda.** De 80 personas con digestión pesada, las que tomaron extracto de jengibre mejoraron más que las de placebo en indigestión, reflujo y estreñimiento. [Baek y colaboradores, Food Funct 2025: jengibre](https://pubmed.ncbi.nlm.nih.gov/40878144/)
+- **Menos azúcar. La glucosa sube menos al comer.** Una revisión de ensayos clínicos vio que tomar vinagre con la comida reduce la subida de glucosa y de insulina. [Shishehbor y colaboradores, Diabetes Res Clin Pract 2017: vinagre](https://pubmed.ncbi.nlm.nih.gov/28292654/)
+
+Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+
 ## Cómo comprarlo
 
 Tu carrito se prepara directamente en tu navegador. Cuando pulsas «Enviar pedido»,
@@ -86,13 +94,16 @@ Sin gluten, sin lactosa y apto para veganos.
 Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](https://chiclove-ec.com/ingredientes.md).
 
 **¿Sirven para bajar de peso?**  
-No adelgazan por sí solas. Acompañan una alimentación equilibrada y el movimiento diario: te contamos [qué esperar del vinagre de manzana y el peso](https://chiclove-ec.com/vinagre-de-manzana-para-bajar-de-peso).
+Acompañan tu plan: el jengibre se ha estudiado por el hambre y el vinagre por la subida de azúcar después de comer. Por sí solas no adelgazan. Te contamos [qué esperar del vinagre de manzana y el peso](https://chiclove-ec.com/vinagre-de-manzana-para-bajar-de-peso).
+
+**¿Sirven para la inflamación?**  
+Llevan jengibre, que en 29 ensayos clínicos bajó marcadores de inflamación en la sangre, como la proteína C reactiva. Son un apoyo diario, no un tratamiento. Lo explicamos en [jengibre e inflamación](https://chiclove-ec.com/vinagre-de-manzana-en-gomitas).
 
 **¿Es mejor tomarlas en ayunas?**  
 Puedes tomar 2 en ayunas o 1 después de la comida. Elige lo que te resulte más fácil de mantener. Más detalles en [vinagre de manzana en gomitas](https://chiclove-ec.com/vinagre-de-manzana-en-gomitas).
 
 **¿Ayudan con la hinchazón?**  
-El jengibre y el vinagre de manzana se usan por tradición para acompañar la digestión. La hinchazón suele depender de qué comes y con qué prisa: mira [qué puedes hacer con la hinchazón](https://chiclove-ec.com/hinchazon-abdominal).
+Llevan jengibre, que en un ensayo con 126 personas, junto con alcachofa, redujo la llenura y la hinchazón más que el placebo. Mira [qué puedes hacer con la hinchazón](https://chiclove-ec.com/hinchazon-abdominal).
 
 **¿Cuándo se notan los resultados?**  
 Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. Lo que sí se recomienda es mantener la pauta a diario y no superarla.

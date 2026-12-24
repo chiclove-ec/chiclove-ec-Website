@@ -41,6 +41,14 @@ En Ecuador esta fórmula se busca como: gomitas de ashwagandha, ashwagandha en g
 - El ginseng es una planta de uso tradicional como tónico.
 - Ashwagandha, melisa y ginseng en una gummy sabor naranja.
 
+## Lo que ha visto la ciencia
+
+- **−44 %. El estrés percibido, casi a la mitad.** Eso bajó en 60 días con extracto de ashwagandha; con placebo, un 5,5 %. Participaron 64 adultos con estrés crónico. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
+- **−28 %. Menos cortisol, la hormona del estrés.** En un ensayo de 60 días con adultos con estrés crónico, eso bajó en la sangre con ashwagandha; con placebo, un 8 %. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
+- **87 %. Dijo dormir mejor.** Fue la respuesta de quienes tomaron extracto de melisa, frente al 30 % con placebo, en un ensayo con 30 personas. El sueño profundo aumentó. [Di Pierro y colaboradores, Nutrients 2024: melisa](https://pubmed.ncbi.nlm.nih.gov/39683592/)
+
+Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+
 ## Cómo comprarlo
 
 Tu carrito se prepara directamente en tu navegador. Cuando pulsas «Enviar pedido»,
@@ -88,10 +96,10 @@ Sin gluten, sin lactosa y apto para veganos.
 Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](https://chiclove-ec.com/ingredientes.md).
 
 **¿La melisa es lo mismo que el toronjil?**  
-Sí, es la misma planta de las aguas aromáticas. Mira [para qué sirve el toronjil](https://chiclove-ec.com/toronjil-para-los-nervios).
+Sí, es la misma planta de las aguas aromáticas. En los estudios dio más calma y mejor sueño que el placebo. Mira [para qué sirve el toronjil](https://chiclove-ec.com/toronjil-para-los-nervios).
 
 **¿Sirven para bajar el cortisol?**  
-No son un tratamiento para el cortisol alto. La ashwagandha se ha estudiado en periodos de estrés: lo explicamos en [cortisol y estrés](https://chiclove-ec.com/cortisol-y-estres).
+Llevan ashwagandha, y 23 ensayos con sus extractos midieron menos cortisol que con placebo. No son un tratamiento para el cortisol alto. Lo explicamos en [cortisol y estrés](https://chiclove-ec.com/cortisol-y-estres).
 
 **¿Dan sueño o dan energía?**  
 Depende de cada persona. La ashwagandha puede relajar y el ginseng, tomado tarde, puede quitar el sueño, así que mejor de día. Más en [ginseng: para qué sirve](https://chiclove-ec.com/ginseng-para-que-sirve).

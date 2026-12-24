@@ -1,6 +1,20 @@
 # Uñas quebradizas: por qué pasa, cómo cuidarlas y qué vitaminas ayudan
 
-> Uñas que se abren en capas, se doblan o se rompen al primer golpe. Suele tener solución, y casi siempre empieza por cuidados sencillos.
+> En un estudio con uñas frágiles, 9 de cada 10 personas evaluadas las tuvieron más firmes con biotina diaria. Si las tuyas se abren en capas o se rompen al primer golpe, aquí tienes por qué pasa y qué puedes hacer desde hoy.
+
+## Lo que ha visto la ciencia
+
+- **9 de cada 10. Uñas más firmes y duras.** Con biotina diaria, mejoraron 41 de las 45 personas con uñas frágiles que se pudieron evaluar, tras unos 5 meses y medio. No hubo placebo. [Floersheim, Z Hautkr 1989: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/2648686/)
+- **+25 %. Uñas más gruesas.** Un estudio suizo midió ese aumento en uñas frágiles con biotina. En otro grupo de 35 pacientes, 22 mejoraron. No hubo placebo. [Hochman y colaboradores, Cutis 1993: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/8477615/)
+- **Zinc y biotina. Si faltan, el cabello lo nota.** Y puede volver a crecer cuando tu cuerpo recibe lo que le faltaba, explica la Academia Americana de Dermatología. [Academia Americana de Dermatología: causas de la caída](https://www.aad.org/public/diseases/hair-loss/causes/18-causes)
+
+Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+
+## Biotina: la vitamina de las uñas firmes
+
+Es la más estudiada para esto. Con biotina diaria, [41 de las 45 personas evaluadas](https://pubmed.ncbi.nlm.nih.gov/2648686/) tuvieron las uñas más firmes y duras tras unos 5 meses y medio. En [otra serie de 35 pacientes](https://pubmed.ncbi.nlm.nih.gov/8477615/) mejoraron 22, y un estudio suizo midió uñas un 25 % más gruesas.
+
+Son estudios pequeños y sin grupo de placebo, con dosis más altas que las de la dieta. No aseguran que te funcione, pero animan a darle unos meses.
 
 ## Por qué se rompen
 
@@ -11,12 +25,6 @@ Estas son algunas de las causas que recoge [MedlinePlus](https://medlineplus.gov
 - El esmalte usado sin descanso, que puede pelarlas y descascararlas.
 - Algunas enfermedades, como las de la tiroides, y la falta de nutrientes.
 - La anemia por falta de hierro, que puede dejar uñas finas y hundidas.
-
-## Qué se sabe de la biotina
-
-Es la vitamina más estudiada para esto. En una [serie de 35 pacientes](https://pubmed.ncbi.nlm.nih.gov/8477615/) con uñas frágiles que la tomaron a diario, 22 mejoraron y 13 no notaron cambios. En [otro estudio](https://pubmed.ncbi.nlm.nih.gov/2648686/), las uñas quedaron más firmes tras unos 5 meses.
-
-Son estudios pequeños, antiguos y sin grupo de placebo, con dosis más altas que las habituales de la dieta. Animan, pero no aseguran que te funcione.
 
 ## Cuidados que ayudan
 
@@ -35,7 +43,7 @@ Si cambian de color o de forma, se despegan, duelen o se inflaman, o si además 
 - Avisa que la tomas antes de un análisis de sangre: puede alterar algunos resultados.
 - Hair & Nails Forte lleva también vitamina A y ashwagandha: no la tomes en el embarazo, la lactancia o con enfermedades del hígado, autoinmunes o de la tiroides sin indicación médica.
 
-## Biotina y zinc en una gomita
+## Biotina y zinc, todos los días
 
 [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) lleva biotina y zinc, que contribuye al mantenimiento normal de las uñas. Son 2 gomitas al día después de comer, con sabor a arándanos. Si también cuidas tu cabello, lee [gomitas para el cabello y las uñas](https://chiclove-ec.com/gomitas-para-cabello-y-unas).
 
@@ -54,7 +62,7 @@ Puede faltar biotina o hierro, pero muchas veces la causa es la humedad, el esma
 Una uña de la mano tarda varios meses en renovarse por completo, así que cualquier cambio necesita paciencia.
 
 **¿Las gomitas de biotina sirven para las uñas?**  
-La biotina se ha estudiado en uñas frágiles con resultados alentadores en estudios pequeños. El zinc contribuye al mantenimiento normal de las uñas.
+La biotina es la vitamina más estudiada en uñas frágiles: en un estudio, 41 de las 45 personas evaluadas las tuvieron más firmes. El zinc contribuye además a su mantenimiento normal.
 
 **¿Qué significan las manchas blancas?**  
 A menudo se deben a medicamentos o enfermedades. Si aparecen en muchas uñas o no se van, consúltalo.
@@ -66,7 +74,8 @@ A menudo se deben a medicamentos o enfermedades. Si aparecen en muchas uñas o n
 - [Floersheim, Z Hautkr 1989: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/2648686/)
 - [MedlinePlus: biotina y ácido pantoténico](https://medlineplus.gov/spanish/ency/article/002410.htm)
 - [MedlinePlus: zinc en la dieta](https://medlineplus.gov/spanish/ency/article/002416.htm)
+- [Academia Americana de Dermatología: causas de la caída](https://www.aad.org/public/diseases/hair-loss/causes/18-causes)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 23 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.

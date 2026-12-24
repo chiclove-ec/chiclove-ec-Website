@@ -1,6 +1,14 @@
 # Magnesio o melatonina: ¿cuál elegir para dormir?
 
-> Los dos suenan mucho cuando se habla de dormir, pero no hacen lo mismo. Si lo que te cuesta es conciliar el sueño, la melatonina es la que tiene más estudios.
+> Si lo que te cuesta es dormirte, la respuesta corta es melatonina: tiene decenas de ensayos con miles de personas. El magnesio suena mucho, pero sobre el sueño se ha investigado bastante menos.
+
+## Por qué la melatonina va por delante
+
+- **2666 personas. Dormirse antes y rendir mejor de día.** En una revisión de 2022, la melatonina ayudó a personas con insomnio a dormirse antes y a tener menos sueño durante el día. [NCCIH: trastornos del sueño y enfoques complementarios](https://www.nccih.nih.gov/health/sleep-disorders-and-complementary-health-approaches)
+- **1683 personas. Dormirse antes y dormir más.** En 19 estudios con personas con problemas de sueño, la melatonina acortó unos 7 minutos el tiempo hasta dormirse y sumó unos 8 de sueño. [Ferracioli-Oda y colaboradores, PLoS One 2013: melatonina](https://pubmed.ncbi.nlm.nih.gov/23691095/)
+- **23 ensayos. Un sueño de mejor calidad.** Adultos con distintas condiciones de salud puntuaron mejor su sueño con melatonina que con placebo, también quienes tenían trastornos del sueño. [Fatemeh y colaboradores, J Neurol 2022: melatonina](https://pubmed.ncbi.nlm.nih.gov/33417003/)
+
+Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
 
 ## La respuesta corta
 
@@ -9,9 +17,9 @@
 
 ## Melatonina: la señal de la noche
 
-Es la hormona que tu cuerpo produce cuando oscurece. El [NCCIH](https://www.nccih.nih.gov/health/sleep-disorders-and-complementary-health-approaches) cita una revisión de 2022 con 2666 participantes en la que ayudó a personas con insomnio a dormirse antes y a tener menos sueño durante el día. También puede ayudar con el desfase horario y los turnos de trabajo.
+Es la hormona que tu cuerpo produce cuando oscurece. La revisión de 2022 que cita el [NCCIH](https://www.nccih.nih.gov/health/sleep-disorders-and-complementary-health-approaches), con 2666 participantes, vio que ayudó a dormirse antes y a tener menos sueño durante el día. También puede ayudar con el desfase horario y los turnos de trabajo.
 
-Su efecto está en el momento de dormirse, no en los despertares de la noche.
+Su fuerte es el momento de dormirse, más que los despertares de la noche.
 
 ## Magnesio: un mineral en estudio
 
@@ -53,7 +61,9 @@ Cuando dormir mal afecta tu día, dura semanas o viene con ronquidos fuertes y p
 - [MedlinePlus: melatonina](https://medlineplus.gov/spanish/druginfo/natural/940.html)
 - [Mah y Pitre, BMC Complement Med Ther 2021](https://pubmed.ncbi.nlm.nih.gov/33865376/)
 - [Lopresti y colaboradores, J Diet Suppl 2026](https://pubmed.ncbi.nlm.nih.gov/42661485/)
+- [Ferracioli-Oda y colaboradores, PLoS One 2013: melatonina](https://pubmed.ncbi.nlm.nih.gov/23691095/)
+- [Fatemeh y colaboradores, J Neurol 2022: melatonina](https://pubmed.ncbi.nlm.nih.gov/33417003/)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 23 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.

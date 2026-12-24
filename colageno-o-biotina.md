@@ -1,16 +1,24 @@
 # ¿Colágeno o biotina? Cuál elegir para piel, cabello y uñas
 
-> Se venden casi siempre juntos, pero hacen cosas distintas. La respuesta corta: colágeno si piensas en tu piel, biotina si piensas en tu cabello y tus uñas.
+> Colágeno para una piel más hidratada y elástica, biotina para uñas más firmes y un cabello bien nutrido. Las dos tienen estudios detrás, y puedes elegir una o llevarlas juntas.
 
-## Qué hace el colágeno
+## Lo que ha visto la ciencia
 
-Es la proteína que da estructura a la piel. En una [revisión de 26 ensayos](https://pubmed.ncbi.nlm.nih.gov/37432180/), el colágeno hidrolizado mejoró la hidratación y la elasticidad de la piel frente al placebo. Aún se piden estudios más grandes, y lo contamos en [colágeno en gomitas](https://chiclove-ec.com/colageno-en-gomitas).
+- **1721 personas. Piel más hidratada y elástica.** En 26 ensayos clínicos, el colágeno hidrolizado mejoró la hidratación y la elasticidad de la piel frente al placebo. [Pu y colaboradores, Nutrients 2023: colágeno](https://pubmed.ncbi.nlm.nih.gov/37432180/)
+- **9 de cada 10. Uñas más firmes y duras.** Con biotina diaria, mejoraron 41 de las 45 personas con uñas frágiles que se pudieron evaluar, tras unos 5 meses y medio. No hubo placebo. [Floersheim, Z Hautkr 1989: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/2648686/)
+- **−42 %. Menos uñas rotas.** Es lo que se vio en 25 personas con uñas frágiles tras 24 semanas de colágeno. Además crecieron un 12 % más rápido. No hubo placebo. [Hexsel y colaboradores, J Cosmet Dermatol 2017: colágeno y uñas](https://pubmed.ncbi.nlm.nih.gov/28786550/)
 
-## Qué hace la biotina
+Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
 
-Es una vitamina del grupo B que contribuye al mantenimiento normal del cabello y la piel. Cuando falta, puede haber caída del cabello y uñas quebradizas, según [MedlinePlus](https://medlineplus.gov/spanish/ency/article/002410.htm).
+## Colágeno: piel más hidratada y elástica
 
-Donde mejor se ha visto su efecto es en personas con una carencia o con uñas frágiles, según una [revisión de casos publicados](https://pubmed.ncbi.nlm.nih.gov/28879195/). Si comes variado, lo normal es que ya recibas suficiente.
+Es la proteína que da estructura a la piel. En una [revisión de 26 ensayos con 1721 personas](https://pubmed.ncbi.nlm.nih.gov/37432180/) mejoró la hidratación y la elasticidad frente al placebo. Y también se nota en las manos: en [25 personas con uñas frágiles](https://pubmed.ncbi.nlm.nih.gov/28786550/) se rompieron un 42 % menos, en un estudio sin placebo. Más en [colágeno en gomitas](https://chiclove-ec.com/colageno-en-gomitas).
+
+## Biotina: uñas firmes y cabello nutrido
+
+Es una vitamina del grupo B que contribuye al mantenimiento normal del cabello y la piel. En un estudio con uñas frágiles, [41 de las 45 personas evaluadas](https://pubmed.ncbi.nlm.nih.gov/2648686/) las tuvieron más firmes tras unos meses de biotina diaria.
+
+Cuando falta, puede haber caída del cabello y uñas quebradizas, según [MedlinePlus](https://medlineplus.gov/spanish/ency/article/002410.htm). En personas con esa carencia o con uñas frágiles es donde [más se ha visto su efecto](https://pubmed.ncbi.nlm.nih.gov/28879195/).
 
 ## Cuál elegir según lo que buscas
 
@@ -46,13 +54,13 @@ Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra po
 La biotina, junto al zinc, es la que contribuye al mantenimiento normal del cabello. El colágeno se ha estudiado sobre todo en la piel.
 
 **¿Qué es mejor para las arrugas?**  
-El colágeno cuenta con más estudios en la piel. No borra las arrugas; el protector solar diario sigue siendo lo más importante.
+El colágeno tiene más estudios en la piel, sobre todo en hidratación y elasticidad. No borra las arrugas; acompáñalo con protector solar a diario.
 
 **¿Puedo tomar colágeno y biotina el mismo día?**  
 Sí. Revisa las etiquetas para no repetir biotina en varios complementos.
 
 **¿Cuánto tardan en notarse?**  
-No hay un plazo garantizado. Los estudios con colágeno duran hasta 6 meses, y el cabello y las uñas crecen despacio.
+No hay un plazo garantizado. En los estudios, la piel cambió a partir de 12 semanas de colágeno, y las uñas, tras unos 5 meses de biotina.
 
 ## Fuentes
 
@@ -60,7 +68,9 @@ No hay un plazo garantizado. Los estudios con colágeno duran hasta 6 meses, y e
 - [Patel y colaboradores, Skin Appendage Disord 2017: biotina](https://pubmed.ncbi.nlm.nih.gov/28879195/)
 - [MedlinePlus: biotina y ácido pantoténico](https://medlineplus.gov/spanish/ency/article/002410.htm)
 - [MedlinePlus: péptidos de colágeno](https://medlineplus.gov/spanish/druginfo/natural/1606.html)
+- [Floersheim, Z Hautkr 1989: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/2648686/)
+- [Hexsel y colaboradores, J Cosmet Dermatol 2017: colágeno y uñas](https://pubmed.ncbi.nlm.nih.gov/28786550/)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 23 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.

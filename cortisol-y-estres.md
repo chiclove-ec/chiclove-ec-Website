@@ -1,6 +1,20 @@
 # Cortisol alto y estrés: qué es, cómo se mide y qué puedes hacer
 
-> El cortisol es la hormona que te activa por la mañana y te ayuda a responder al estrés. La buena noticia es que hay mucho que puedes hacer para llevar mejor los días intensos.
+> El cortisol es la hormona del estrés, y se puede hacer mucho por ella. Dormir y moverte ayuda, y hay una planta con 23 ensayos clínicos detrás: con ashwagandha, el cortisol bajó más que con placebo.
+
+## Lo que ha visto la ciencia
+
+- **−28 %. Menos cortisol, la hormona del estrés.** En un ensayo de 60 días con adultos con estrés crónico, eso bajó en la sangre con ashwagandha; con placebo, un 8 %. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
+- **1706 personas. El cortisol baja, ensayo tras ensayo.** Una revisión de 2026 reunió 23 ensayos y encontró menos cortisol con ashwagandha que con placebo. [Fornalik y colaboradores, Planta Medica 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/41740946/)
+- **1 hora. Más tranquilos bajo presión.** Una hora después de una sola toma de melisa, 18 voluntarios sanos se sintieron más calmados en una prueba de estrés que con placebo. [Kennedy y colaboradores, Psychosom Med 2004: melisa](https://pubmed.ncbi.nlm.nih.gov/15272110/)
+
+Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+
+## Ashwagandha: la más estudiada para el cortisol
+
+La [revisión de 2026 con 23 ensayos y 1706 personas](https://pubmed.ncbi.nlm.nih.gov/41740946/) encontró menos cortisol con ashwagandha que con placebo. En un [ensayo de 60 días](https://pubmed.ncbi.nlm.nih.gov/23439798/) bajó un 28 %, y el estrés percibido, un 44 %. [Otra revisión, de 2024](https://pubmed.ncbi.nlm.nih.gov/39348746/), vio mejores puntajes de estrés y ansiedad.
+
+Una [tercera, de 2025](https://pubmed.ncbi.nlm.nih.gov/40746175/), también midió menos cortisol, aunque sin un cambio claro en el estrés percibido. Cada ensayo usó su extracto y su dosis, así que el efecto varía.
 
 ## Qué es el cortisol
 
@@ -13,19 +27,13 @@ Es una hormona que producen las glándulas suprarrenales, encima de los riñones
 - Reserva un momento diario para ti: respiración, lectura o un baño caliente.
 - Habla de lo que te preocupa. Si el estrés dura semanas o frena tu vida, busca a un profesional de la salud mental.
 
-## Ashwagandha y cortisol: qué se ha visto
-
-Una [revisión de 2026 con 23 ensayos y 1706 personas](https://pubmed.ncbi.nlm.nih.gov/41740946/) encontró que la ashwagandha redujo el cortisol frente al placebo. [Otra, de 2024](https://pubmed.ncbi.nlm.nih.gov/39348746/), vio además mejores puntajes de estrés y ansiedad.
-
-Una [tercera, de 2025](https://pubmed.ncbi.nlm.nih.gov/40746175/), también midió menos cortisol, aunque sin un cambio claro en el estrés percibido. Los ensayos usaron extractos y dosis concretos, así que el efecto puede variar según el producto y la persona.
-
 ## ¿Y la «cara de cortisol»?
 
 Amanecer con la cara hinchada no significa que tengas el cortisol alto. Solo una prueba de sangre, orina o saliva lo dice. Si el cambio es persistente o viene con otros síntomas, pide una cita: el cortisol muy alto por mucho tiempo se llama [síndrome de Cushing](https://medlineplus.gov/spanish/ency/article/000410.htm) y tiene tratamiento médico.
 
-## Un apoyo para los días intensos
+## Tu apoyo para las semanas intensas
 
-[Anti-Stress Gummies](https://chiclove-ec.com/anti-stress) reúne ashwagandha, melisa y ginseng para acompañar esas temporadas. No es para embarazo, lactancia ni enfermedades del hígado, autoinmunes o de la tiroides. Si tomas medicación, consulta antes y mira [cómo se toma](https://chiclove-ec.com/ashwagandha-en-gomitas).
+[Anti-Stress Gummies](https://chiclove-ec.com/anti-stress) suma a la ashwagandha dos plantas más: [melisa](https://chiclove-ec.com/toronjil-para-los-nervios), para la calma, y [ginseng](https://chiclove-ec.com/ginseng-para-que-sirve), para el cansancio. No es para embarazo, lactancia ni enfermedades del hígado, autoinmunes o de la tiroides. Si tomas medicación, consulta antes y mira [cómo se toma](https://chiclove-ec.com/ashwagandha-en-gomitas).
 
 ## En nuestra tienda
 
@@ -36,7 +44,7 @@ Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra po
 ## Preguntas frecuentes
 
 **¿Las gomitas de ashwagandha bajan el cortisol?**  
-Varias revisiones de ensayos con extractos de ashwagandha midieron menos cortisol que con placebo. El efecto de cada producto puede variar y no sustituye un tratamiento.
+Es lo que midieron 23 ensayos con extractos de ashwagandha frente al placebo. El efecto de cada producto puede variar y no sustituye un tratamiento.
 
 **¿Cómo puedo bajar el estrés de forma natural?**  
 Empieza por dormir a horas fijas, moverte, reducir la cafeína y guardar un momento diario para relajarte. Un complemento puede acompañar esa rutina.
@@ -51,11 +59,13 @@ Ashwagandha, melisa y ginseng. Es un complemento alimenticio para adultos.
 
 - [MedlinePlus: prueba de cortisol](https://medlineplus.gov/spanish/pruebas-de-laboratorio/prueba-de-cortisol/)
 - [MedlinePlus: síndrome de Cushing](https://medlineplus.gov/spanish/ency/article/000410.htm)
-- [Fornalik y colaboradores, Planta Medica 2026](https://pubmed.ncbi.nlm.nih.gov/41740946/)
+- [Fornalik y colaboradores, Planta Medica 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/41740946/)
 - [Arumugam y colaboradores, Explore 2024](https://pubmed.ncbi.nlm.nih.gov/39348746/)
 - [Albalawi, Nutrition and Health 2025](https://pubmed.ncbi.nlm.nih.gov/40746175/)
 - [MedlinePlus: ashwagandha](https://medlineplus.gov/spanish/druginfo/natural/953.html)
+- [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
+- [Kennedy y colaboradores, Psychosom Med 2004: melisa](https://pubmed.ncbi.nlm.nih.gov/15272110/)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 23 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.
