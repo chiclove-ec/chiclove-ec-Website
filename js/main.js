@@ -996,6 +996,23 @@ function renderGrids() {
   document.dispatchEvent(new CustomEvent("cl:catalogrender"));
 }
 
+/* ---------- compra dentro de una guía ---------- */
+// El HTML trae un enlace a la ficha; con existencias pasa a añadir al carrito sin salir.
+function renderGuideBuy() {
+  document.querySelectorAll("[data-guide-buy]").forEach(function (row) {
+    var product = clFindProduct(row.getAttribute("data-product-id"));
+    if (!product) return;
+    row.querySelector("[data-guide-price]").textContent = clMoney(clSinglePrice(product));
+    var link = row.querySelector("a[data-guide-add]");
+    if (!link || !clInStock(product)) return;
+    var button = makeEl("button", link.className, "Añadir al carrito");
+    button.type = "button";
+    button.setAttribute("aria-label", "Añadir " + product.name + " al carrito");
+    button.addEventListener("click", function () { cartAdd(product.id, "uno", 1); });
+    link.replaceWith(button);
+  });
+}
+
 /* chips de filtro (tienda) */
 function initChips() {
   var bar = document.querySelector("[data-chips]");
@@ -1325,6 +1342,7 @@ function refreshPromotionState() {
   renderPromoBand();
   renderGrids();
   renderEditorialPrices();
+  renderGuideBuy();
   renderCart();
   document.dispatchEvent(new Event("cl:promotionchange"));
   clScrollScheduler.request();
@@ -1369,6 +1387,7 @@ document.addEventListener("DOMContentLoaded", function () {
   observeLazyImages(document);
 
   renderEditorialPrices();
+  renderGuideBuy();
   initPromoClock();
 
   var header = document.querySelector(".header");

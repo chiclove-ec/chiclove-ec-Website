@@ -115,6 +115,13 @@ y `actives`, que van al JSON-LD (`Article`, `WebPage` y `FAQPage`). El `FAQPage`
 Google ya no lo enseña como resultado enriquecido (lo retiró en 2026): sirve a otros buscadores.
 Primero `npm run gen` y después `npm run bump-assets`, que necesita el HTML nuevo en disco.
 
+Cada guía abre con tres hallazgos y un botón de compra (`findings` y `offer`); las fichas enseñan los suyos. Los
+hallazgos viven en `scripts/lib/guide-findings.mjs`: cifra real, en quién se midió, enlace al estudio y, si no hubo
+placebo o se probó una mezcla, se dice ahí mismo. La nota `FINDINGS_NOTE` no se quita. El dueño pidió en diciembre
+de 2026 que las guías den ganas de comprar: beneficio primero, tono cercano. No cites el ensayo de vinagre y peso
+retirado (PubMed 38966098) ni la revisión que lo incluye (41010525). En la fórmula de vinagre, lo estudiado para la
+inflamación es el jengibre, no el vinagre.
+
 ## Estándares de diseño y estética para agentes
 
 Antes de proponer o tocar cualquier archivo de la interfaz, el agente debe verificar que cumple la

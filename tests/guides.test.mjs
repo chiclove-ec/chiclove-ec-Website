@@ -4,6 +4,7 @@ import { resolve } from "node:path";
 import { test } from "node:test";
 
 import { loadCatalog, projectRoot } from "../scripts/lib/catalog.mjs";
+import { FINDINGS, FINDINGS_NOTE, findingsForProduct } from "../scripts/lib/guide-findings.mjs";
 import { GUIDES, GUIDES_HUB, GUIDE_TOPICS, guideForProduct, relatedGuides } from "../scripts/lib/guides.mjs";
 import { plainText } from "../scripts/lib/plain-text.mjs";
 import { loadPublicFiles } from "./public-files.mjs";
@@ -133,5 +134,36 @@ test("los enlaces internos de guías y fichas llevan a páginas publicadas", () 
   for (const page of [...slugs, ...catalog.CL_PRODUCTS.map((product) => product.id)]) {
     const main = read(page + ".html").split("<main>")[1].split("</main>")[0];
     for (const [, href] of main.matchAll(/href="([a-z0-9-]+)"/g)) assert.ok(published.has(href + ".html"), page + " enlaza " + href);
+  }
+});
+
+test("cada guía abre con sus hallazgos, su fuente y la compra antes del texto", () => {
+  for (const guide of GUIDES) {
+    assert.equal(guide.findings.length, 3, guide.slug);
+    const html = read(guide.slug + ".html");
+    const article = html.match(/<article class="doc">([\s\S]*?)<\/article>/)[1];
+    assert.equal((article.match(/class="findings-figure"/g) || []).length, 3, guide.slug);
+    assert.ok(article.indexOf('class="guide-buy"') < article.indexOf(">" + guide.sections[0].h.replace(/&/g, "&amp;") + "<"), guide.slug + ": la compra va antes del texto");
+    // Lo que limita el hallazgo va siempre a su lado, también en el markdown.
+    assert.ok(article.includes(FINDINGS_NOTE), guide.slug);
+    assert.ok(read(guide.slug + ".md").includes(FINDINGS_NOTE), guide.slug);
+    const urls = guide.sources.map(([, url]) => url);
+    for (const { source } of guide.findings) assert.ok(urls.includes(source[1]), guide.slug + ": hallazgo sin su fuente");
+    assert.equal(new Set(urls).size, urls.length, guide.slug + ": fuente repetida");
+    for (const id of guide.products) {
+      const price = catalog.clMoney(catalog.clSinglePrice(catalog.CL_PRODUCTS.find((p) => p.id === id)));
+      assert.ok(article.includes('data-product-id="' + id + '" data-guide-buy') && article.includes(price), guide.slug + ": " + id);
+    }
+  }
+});
+
+test("los hallazgos no citan ensayos retirados y las fichas enseñan los suyos", () => {
+  const all = read("scripts/lib/guide-findings.mjs") + read("scripts/lib/guides.mjs") + read("scripts/lib/guides-more.mjs");
+  // 38966098: vinagre y peso, retirado por BMJ. 41010525: revisión que lo incluye.
+  assert.doesNotMatch(all, /38966098|41010525/);
+  for (const { text } of Object.values(FINDINGS)) assert.ok(text.length <= 165, text);
+  for (const product of catalog.CL_PRODUCTS) {
+    const html = read(product.id + ".html");
+    for (const { title } of findingsForProduct(product.id)) assert.ok(html.includes("<strong>" + title + "</strong>"), product.id + ": " + title);
   }
 });

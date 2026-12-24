@@ -1,6 +1,14 @@
 # A qué hora tomar las vitaminas y cuáles puedes combinar
 
-> La mejor hora es la que puedes repetir cada día. Aun así, algunas vitaminas van mejor con comida y otras tienen su momento. Aquí tienes el horario de cada gomita.
+> 60 días para el estrés, 12 semanas para la piel: en los estudios, los cambios se midieron después de semanas de toma diaria. La mejor hora es la que puedes repetir, y aquí tienes la de cada gomita.
+
+## La constancia tiene premio
+
+- **−44 %. El estrés percibido, casi a la mitad.** Eso bajó en 60 días con extracto de ashwagandha; con placebo, un 5,5 %. Participaron 64 adultos con estrés crónico. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
+- **26 ensayos. Tomarla con tiempo ayuda más.** Con más margen entre la melatonina y la hora de acostarse, las personas se durmieron antes que al dejarla para el último momento. [Cruz-Sanabria y colaboradores, J Pineal Res 2024: melatonina](https://pubmed.ncbi.nlm.nih.gov/38888087/)
+- **12 semanas. El tiempo que pide tu piel.** Una revisión de 2026 confirma que el colágeno mejora la hidratación, la elasticidad y la barrera de la piel. Sobre las arrugas aún faltan datos. [Batool y colaboradores, J Cosmet Dermatol 2026: colágeno](https://pubmed.ncbi.nlm.nih.gov/43047141/)
+
+Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
 
 ## Con comida o en ayunas
 
@@ -70,7 +78,10 @@ Depende de la fórmula. Las de ashwagandha y ginseng son para temporadas. Si pie
 - [MedlinePlus: Panax ginseng](https://medlineplus.gov/spanish/druginfo/natural/1000.html)
 - [MedlinePlus: melatonina](https://medlineplus.gov/spanish/druginfo/natural/940.html)
 - [NCCIH: uso adecuado de los suplementos dietéticos](https://www.nccih.nih.gov/health/espanol/uso-adecuado-de-los-suplementos-dieteticos)
+- [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
+- [Cruz-Sanabria y colaboradores, J Pineal Res 2024: melatonina](https://pubmed.ncbi.nlm.nih.gov/38888087/)
+- [Batool y colaboradores, J Cosmet Dermatol 2026: colágeno](https://pubmed.ncbi.nlm.nih.gov/43047141/)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 23 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.

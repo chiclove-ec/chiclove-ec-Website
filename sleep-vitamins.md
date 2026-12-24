@@ -40,6 +40,14 @@ En Ecuador esta fórmula se busca como: gomitas de melatonina, melatonina en gom
 - La vitamina B6 contribuye al funcionamiento normal del sistema nervioso.
 - Melatonina y vitamina B6 en una gummy sabor fresa.
 
+## Lo que ha visto la ciencia
+
+- **1683 personas. Dormirse antes y dormir más.** En 19 estudios con personas con problemas de sueño, la melatonina acortó unos 7 minutos el tiempo hasta dormirse y sumó unos 8 de sueño. [Ferracioli-Oda y colaboradores, PLoS One 2013: melatonina](https://pubmed.ncbi.nlm.nih.gov/23691095/)
+- **23 ensayos. Un sueño de mejor calidad.** Adultos con distintas condiciones de salud puntuaron mejor su sueño con melatonina que con placebo, también quienes tenían trastornos del sueño. [Fatemeh y colaboradores, J Neurol 2022: melatonina](https://pubmed.ncbi.nlm.nih.gov/33417003/)
+- **26 ensayos. Tomarla con tiempo ayuda más.** Con más margen entre la melatonina y la hora de acostarse, las personas se durmieron antes que al dejarla para el último momento. [Cruz-Sanabria y colaboradores, J Pineal Res 2024: melatonina](https://pubmed.ncbi.nlm.nih.gov/38888087/)
+
+Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+
 ## Cómo comprarlo
 
 Tu carrito se prepara directamente en tu navegador. Cuando pulsas «Enviar pedido»,
@@ -89,7 +97,7 @@ Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](https://chi
 Antes de acostarte, con la luz baja y el celular lejos. Después de tomarlas no conduzcas. Lee [cómo tomar la melatonina](https://chiclove-ec.com/melatonina-en-gomitas).
 
 **¿Es mejor la melatonina o el magnesio?**  
-La melatonina ayuda a dormirte antes. Sleep Vitamins no contiene magnesio. Compara los dos en [magnesio o melatonina para dormir](https://chiclove-ec.com/magnesio-o-melatonina-para-dormir).
+Para dormirte antes, la melatonina es la que tiene más estudios. Sleep Vitamins no contiene magnesio. Compara los dos en [magnesio o melatonina para dormir](https://chiclove-ec.com/magnesio-o-melatonina-para-dormir).
 
 **¿Qué más puedo hacer para dormir mejor?**  
 Un horario fijo, el cuarto oscuro y menos café en la tarde. Aquí tienes [hábitos para dormir mejor](https://chiclove-ec.com/como-dormir-mejor).

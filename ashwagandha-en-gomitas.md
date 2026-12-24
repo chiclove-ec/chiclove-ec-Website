@@ -1,20 +1,28 @@
 # Gomitas de ashwagandha: para qué sirven y cómo tomarlas
 
-> La ashwagandha (Withania somnifera) se usa desde hace siglos en la medicina ayurvédica. Hoy cuenta con varios ensayos clínicos sobre el estrés y el descanso.
+> El estrés percibido bajó un 44 % en 60 días. Es lo que midió un ensayo clínico con extracto de ashwagandha, frente a un 5,5 % con placebo. Por eso esta raíz de la medicina ayurvédica interesa tanto a quienes viven a mil.
 
-## Estrés: lo que han visto los estudios
+## Lo que ha visto la ciencia
 
-Una [revisión de 9 ensayos con 558 personas](https://pubmed.ncbi.nlm.nih.gov/39348746/) encontró mejores puntajes de estrés y ansiedad con ashwagandha que con placebo. El [NCCIH](https://www.nccih.nih.gov/health/ashwagandha) indica que algunas preparaciones pueden ayudar con el estrés y el insomnio, y [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/953.html) la considera posiblemente eficaz para ambos.
+- **−44 %. El estrés percibido, casi a la mitad.** Eso bajó en 60 días con extracto de ashwagandha; con placebo, un 5,5 %. Participaron 64 adultos con estrés crónico. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
+- **−28 %. Menos cortisol, la hormona del estrés.** En un ensayo de 60 días con adultos con estrés crónico, eso bajó en la sangre con ashwagandha; con placebo, un 8 %. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
+- **400 personas. También se duerme mejor.** Cinco ensayos vieron una mejora pequeña pero clara del sueño, mayor en personas con insomnio y a partir de 8 semanas. [Cheah y colaboradores, PLoS One 2021: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/34559859/)
 
-Los ensayos usaron extractos concretos, así que la respuesta puede variar de una persona a otra. Si te interesa el cortisol, lo contamos en [cortisol y estrés](https://chiclove-ec.com/cortisol-y-estres).
+Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
 
-## También se estudia para el descanso
+## Menos estrés, y se nota en la sangre
 
-Otra [revisión de 5 ensayos con 400 personas](https://pubmed.ncbi.nlm.nih.gov/34559859/) vio un efecto pequeño pero significativo sobre el sueño, más claro en quienes tenían insomnio y con 8 semanas o más de uso.
+En ese [ensayo con 64 adultos con estrés crónico](https://pubmed.ncbi.nlm.nih.gov/23439798/) bajó también el cortisol, la hormona del estrés: un 28 % con ashwagandha y un 8 % con placebo. Y no está solo: una [revisión de 9 ensayos con 558 personas](https://pubmed.ncbi.nlm.nih.gov/39348746/) encontró mejores puntajes de estrés y ansiedad.
 
-## Melisa y ginseng, sus compañeros
+El [NCCIH](https://www.nccih.nih.gov/health/ashwagandha) indica que algunas preparaciones pueden ayudar con el estrés y el insomnio, y [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/953.html) la considera posiblemente eficaz para ambos. Cada ensayo usó su extracto, así que la respuesta varía de una persona a otra. Si te interesa el cortisol, sigue en [cortisol y estrés](https://chiclove-ec.com/cortisol-y-estres).
 
-La melisa, o toronjil, es una planta tradicional para la calma. Una [revisión de ensayos clínicos](https://pubmed.ncbi.nlm.nih.gov/34449930/) encontró mejores puntajes de ansiedad que con placebo, con pocos estudios y distintos entre sí. El ginseng se usa tradicionalmente como tónico.
+## Descansas mejor y rindes mejor
+
+Una [revisión de 5 ensayos con 400 personas](https://pubmed.ncbi.nlm.nih.gov/34559859/) vio una mejora pequeña pero clara del sueño, mayor en quienes tenían insomnio y a partir de 8 semanas. Y en un [ensayo con 120 adultos](https://pubmed.ncbi.nlm.nih.gov/39498904/) mejoraron la memoria, la atención, el ánimo y el vigor.
+
+## Con melisa y ginseng, mejor acompañada
+
+La melisa, o [toronjil](https://chiclove-ec.com/toronjil-para-los-nervios), es la planta de la calma: una [revisión de ensayos clínicos](https://pubmed.ncbi.nlm.nih.gov/34449930/) encontró mejores puntajes de ansiedad y ánimo que con placebo. El [ginseng](https://chiclove-ec.com/ginseng-para-que-sirve) aporta el lado contrario, el de las ganas: 19 ensayos vieron un efecto pequeño pero favorable sobre el cansancio.
 
 ## Cómo tomarla
 
@@ -39,7 +47,7 @@ Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra po
 ## Preguntas frecuentes
 
 **¿Para qué sirve la ashwagandha?**  
-Se usa sobre todo en periodos de estrés y para acompañar el descanso, que son los dos usos con más estudios.
+Para llevar mejor las temporadas de estrés y descansar mejor, que son sus dos usos con más estudios.
 
 **¿La ashwagandha quita la ansiedad?**  
 No es un tratamiento. Algunos estudios vieron mejores puntajes de ansiedad que con placebo, pero no reemplaza la ayuda profesional.
@@ -52,12 +60,15 @@ No sin indicación de tu médico: puede influir en las hormonas tiroideas.
 
 ## Fuentes
 
+- [Li y colaboradores, J Integr Complement Med 2023: ginseng](https://pubmed.ncbi.nlm.nih.gov/36730693/)
+- [Kale y colaboradores, J Psychoactive Drugs 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/39498904/)
 - [Arumugam y colaboradores, Explore 2024](https://pubmed.ncbi.nlm.nih.gov/39348746/)
-- [Cheah y colaboradores, PLoS One 2021](https://pubmed.ncbi.nlm.nih.gov/34559859/)
+- [Cheah y colaboradores, PLoS One 2021: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/34559859/)
 - [Ghazizadeh y colaboradores, Phytother Res 2021: melisa](https://pubmed.ncbi.nlm.nih.gov/34449930/)
 - [NCCIH: ashwagandha](https://www.nccih.nih.gov/health/ashwagandha)
 - [MedlinePlus: ashwagandha](https://medlineplus.gov/spanish/druginfo/natural/953.html)
+- [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 23 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.

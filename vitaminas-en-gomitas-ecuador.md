@@ -1,15 +1,23 @@
 # Vitaminas en gomitas en Ecuador: cómo elegir la tuya
 
-> La mejor vitamina es la que no se te olvida. Las gomitas son ricas, no necesitan agua y convierten el cuidado diario en un momento agradable. Así encuentras la tuya.
+> Dormir mejor, uñas más firmes, menos inflamación, una piel más hidratada: cada objetivo tiene un ingrediente con estudios detrás. Y la mejor vitamina es la que no se te olvida, así que mejor si sabe rico.
 
-## Empieza por tu objetivo
+## Lo que ha visto la ciencia de sus ingredientes
 
-- Cabello y uñas: [biotina y zinc](https://chiclove-ec.com/gomitas-para-cabello-y-unas).
-- Piel: [colágeno con vitamina C](https://chiclove-ec.com/colageno-en-gomitas).
-- Sueño: [melatonina](https://chiclove-ec.com/melatonina-en-gomitas).
-- Digestión: [vinagre de manzana con jengibre](https://chiclove-ec.com/vinagre-de-manzana-en-gomitas).
-- Días de estrés: [ashwagandha y melisa](https://chiclove-ec.com/ashwagandha-en-gomitas).
-- Deseo y energía: [maca](https://chiclove-ec.com/maca-en-gomitas).
+- **29 ensayos. Menos inflamación medida en la sangre.** Con jengibre bajaron la proteína C reactiva y otros dos marcadores de inflamación. El cambio fue más claro en personas con alguna condición de salud. [Rjabi y colaboradores, Inflammopharmacology 2025: jengibre](https://pubmed.ncbi.nlm.nih.gov/41123858/)
+- **1683 personas. Dormirse antes y dormir más.** En 19 estudios con personas con problemas de sueño, la melatonina acortó unos 7 minutos el tiempo hasta dormirse y sumó unos 8 de sueño. [Ferracioli-Oda y colaboradores, PLoS One 2013: melatonina](https://pubmed.ncbi.nlm.nih.gov/23691095/)
+- **9 de cada 10. Uñas más firmes y duras.** Con biotina diaria, mejoraron 41 de las 45 personas con uñas frágiles que se pudieron evaluar, tras unos 5 meses y medio. No hubo placebo. [Floersheim, Z Hautkr 1989: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/2648686/)
+
+Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+
+## Empieza por lo que quieres sentir
+
+- Cabello más denso y uñas más firmes: [biotina, zinc y ashwagandha](https://chiclove-ec.com/gomitas-para-cabello-y-unas).
+- Una piel más hidratada y elástica: [colágeno con vitamina C](https://chiclove-ec.com/colageno-en-gomitas).
+- Dormirte antes: [melatonina](https://chiclove-ec.com/melatonina-en-gomitas).
+- Menos hinchazón y una digestión ligera: [jengibre y vinagre de manzana](https://chiclove-ec.com/vinagre-de-manzana-en-gomitas).
+- Menos estrés en semanas intensas: [ashwagandha y melisa](https://chiclove-ec.com/ashwagandha-en-gomitas).
+- Más deseo: [maca, para él y para ella](https://chiclove-ec.com/maca-en-gomitas).
 
 ## Por qué en gomita
 
@@ -58,7 +66,10 @@ Las que indique la etiqueta de tu producto.
 
 - [ARCSA: normativa de suplementos alimenticios](https://www.controlsanitario.gob.ec/wp-content/uploads/downloads/2022/01/ARCSA-DE-028-2016-YMIH_NORMATIVA-SANITARIA-PARA-CONTROL-DE-SUPLEMENTOS-ALIMENTICIOS..pdf)
 - [NCCIH: uso adecuado de los suplementos dietéticos](https://www.nccih.nih.gov/health/espanol/uso-adecuado-de-los-suplementos-dieteticos)
+- [Rjabi y colaboradores, Inflammopharmacology 2025: jengibre](https://pubmed.ncbi.nlm.nih.gov/41123858/)
+- [Ferracioli-Oda y colaboradores, PLoS One 2013: melatonina](https://pubmed.ncbi.nlm.nih.gov/23691095/)
+- [Floersheim, Z Hautkr 1989: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/2648686/)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 23 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.

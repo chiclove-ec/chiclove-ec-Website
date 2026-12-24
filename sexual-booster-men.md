@@ -42,6 +42,14 @@ En Ecuador esta fórmula se busca como: gomitas para la libido masculina, maca p
 - Maca, fenogreco, zinc y L-arginina en una sola fórmula.
 - Ingredientes activos 100% naturales.
 
+## Lo que ha visto la ciencia
+
+- **120 hombres. Más vida sexual en 12 semanas.** Hombres sanos de 43 a 70 años que tomaron extracto de fenogreco reportaron relaciones más frecuentes y mejor función sexual que con placebo. [Rao y colaboradores, Aging Male 2016: fenogreco](https://pubmed.ncbi.nlm.nih.gov/26791805/)
+- **Semana 8. Más deseo en hombres sanos.** Desde esa semana, los hombres que tomaron maca notaron más deseo sexual que los de placebo, en un ensayo de 12 semanas. [Gonzales y colaboradores, Andrologia 2002: maca](https://pubmed.ncbi.nlm.nih.gov/12472620/)
+- **60 hombres. Más excitación y energía.** En 6 semanas, un extracto de fenogreco con minerales mejoró la excitación y el orgasmo, y se sintieron con más energía. [Steels y colaboradores, Phytother Res 2011: fenogreco](https://pubmed.ncbi.nlm.nih.gov/21312304/)
+
+Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+
 ## Cómo comprarlo
 
 Tu carrito se prepara directamente en tu navegador. Cuando pulsas «Enviar pedido»,
@@ -90,7 +98,7 @@ Sin gluten, sin lactosa y apto para veganos.
 Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](https://chiclove-ec.com/ingredientes.md).
 
 **¿Para qué sirve el fenogreco en el hombre?**  
-Se usa tradicionalmente como apoyo de la vitalidad masculina. Te contamos lo que se ha estudiado en [fenogreco para hombres](https://chiclove-ec.com/fenogreco-para-hombres).
+Para acompañar el deseo. En un ensayo de 12 semanas con 120 hombres sanos, su extracto mejoró la función sexual frente al placebo. Te contamos más en [fenogreco para hombres](https://chiclove-ec.com/fenogreco-para-hombres).
 
 **¿Aumentan la testosterona?**  
 No está demostrado y no lo prometemos. La fórmula acompaña tu energía con maca, fenogreco, zinc y L-arginina. Más sobre la [maca para hombres](https://chiclove-ec.com/maca-en-gomitas).

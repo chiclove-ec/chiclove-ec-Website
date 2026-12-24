@@ -43,6 +43,14 @@ En Ecuador esta fórmula se busca como: gomitas de colágeno, colágeno en gomit
 - La biotina contribuye al mantenimiento de la piel en condiciones normales.
 - La vitamina E contribuye a la protección de las células frente al daño oxidativo.
 
+## Lo que ha visto la ciencia
+
+- **1721 personas. Piel más hidratada y elástica.** En 26 ensayos clínicos, el colágeno hidrolizado mejoró la hidratación y la elasticidad de la piel frente al placebo. [Pu y colaboradores, Nutrients 2023: colágeno](https://pubmed.ncbi.nlm.nih.gov/37432180/)
+- **72 mujeres. Mejor con vitaminas C y E y biotina.** Una bebida con colágeno, esas vitaminas y zinc mejoró en 12 semanas la hidratación, la elasticidad, la suavidad y la densidad de la piel. [Bolke y colaboradores, Nutrients 2019: colágeno con vitaminas](https://pubmed.ncbi.nlm.nih.gov/31627309/)
+- **12 semanas. Menos arrugas visibles, más suavidad.** En un ensayo con 33 personas, quienes tomaron coenzima Q10 tuvieron la piel más suave y menos arrugas que con placebo. [Žmitek y colaboradores, BioFactors 2017: coenzima Q10](https://pubmed.ncbi.nlm.nih.gov/27548886/)
+
+Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+
 ## Cómo comprarlo
 
 Tu carrito se prepara directamente en tu navegador. Cuando pulsas «Enviar pedido»,
@@ -92,10 +100,10 @@ Sin gluten y sin lactosa. No es apto para veganos: el colágeno de esta fórmula
 Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](https://chiclove-ec.com/ingredientes.md).
 
 **¿Qué hace el colágeno en la piel?**  
-Los estudios con colágeno hidrolizado observaron sobre todo mejoras en la hidratación y la elasticidad. Los resultados varían y lo explicamos en [colágeno en gomitas](https://chiclove-ec.com/colageno-en-gomitas).
+En 26 ensayos con 1721 personas, el colágeno hidrolizado mejoró la hidratación y la elasticidad de la piel frente al placebo. Los resultados varían de una persona a otra. Más en [colágeno en gomitas](https://chiclove-ec.com/colageno-en-gomitas).
 
 **¿Para qué sirve la coenzima Q10?**  
-Es un antioxidante que tu cuerpo produce y que participa en la energía de las células. Lee [coenzima Q10 para la piel](https://chiclove-ec.com/coenzima-q10-para-la-piel).
+Es un antioxidante que tu cuerpo ya produce. En un ensayo de 12 semanas dejó la piel más suave y con menos arrugas visibles que el placebo. Lee [coenzima Q10 para la piel](https://chiclove-ec.com/coenzima-q10-para-la-piel).
 
 **¿Puedo tomarlas junto a Hair & Nails Forte?**  
 Sí, las dos después de comer. Ambas llevan biotina, así que no sumes otro complemento que la tenga. Compáralas en [colágeno o biotina](https://chiclove-ec.com/colageno-o-biotina).
