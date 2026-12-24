@@ -45,14 +45,24 @@ test("el catálogo y las fichas usan términos de búsqueda descriptivos", () =>
     ["radiant-skin", "gomitas de colágeno"],
     ["vinagre-de-manzana", "gomitas de vinagre de manzana"],
     ["sleep-vitamins", "gomitas de melatonina"],
-    ["sexual-booster-women", "maca y damiana para mujeres"],
-    ["sexual-booster-men", "maca y fenogreco para hombres"],
-    ["anti-stress", "gomitas de ashwagandha y melisa"]
+    ["sexual-booster-women", "gomitas de maca"],
+    ["sexual-booster-men", "gomitas de maca"],
+    ["anti-stress", "gomitas de ashwagandha"]
+  ]);
+  // Quien busca «chic and love hair and nails» quiere la ficha: el título nombra la fórmula.
+  const names = new Map([
+    ["hair-nails-forte", "hair &amp; nails forte"], ["radiant-skin", "radiant skin"],
+    ["vinagre-de-manzana", "vinagre de manzana"], ["sleep-vitamins", "sleep vitamins"],
+    ["sexual-booster-women", "sexual booster women"], ["sexual-booster-men", "sexual booster men"],
+    ["anti-stress", "anti-stress"]
   ]);
   for (const [page, term] of terms) {
     const html = read(page + ".html");
     const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
     assert.ok(title?.toLowerCase().includes(term), page + " necesita un título descriptivo");
+    assert.ok(title.toLowerCase().includes(names.get(page)), page + ": el título no nombra la fórmula");
+    assert.ok(title.replace(/&amp;/g, "&").length <= 60, page + ": Google cortaría el título");
+    assert.ok(html.includes('id="pd-kw">Gomitas de '), page + ": el H1 pierde la búsqueda genérica");
     assert.ok(html.includes('<meta property="og:title" id="pd-og-title" content="' + title + '">'));
     assert.match(html, /<h2 class="eyebrow" id="as-title">Ingredientes de las gomitas<\/h2>/);
   }

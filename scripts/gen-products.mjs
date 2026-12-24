@@ -49,19 +49,19 @@ function availabilityText(p) {
 const schemaAvailability = (p) => "https://schema.org/" + (catalog.clInStock(p) ? "InStock" : "OutOfStock");
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-/* La palabra con la que se busca cada fórmula va PRIMERO en el <title> y en el H1: Google
-   corta los títulos largos y lo primero es lo único que se lee siempre. `lead` es esa
-   frase; `name` añade el nombre de la fórmula cuando no la repite ya. */
-// `lead` se ve en la ficha; `title` solo si el título completo no cabe en Google, y `with`
-// es lo que distingue a cada fórmula en la descripción del resultado.
+/* `title`: el nombre de la fórmula y la palabra con la que se busca, en 60 caracteres con la
+   marca puesta. Lleva SIEMPRE el nombre: quien busca «chic and love hair and nails» está a
+   punto de comprar, y ahí compiten farmacias que lo escriben entero (24 dic 2026: 8.ª en
+   Ecuador, con Medicity primera). La búsqueda genérica la cubren además las guías.
+   `lead` es la frase del H1 y `with`, lo que distingue a cada fórmula en la descripción. */
 const productSearch = {
-  "hair-nails-forte": { lead: "Gomitas de biotina para cabello y uñas", with: "Con zinc, ácido fólico y vitaminas A, B12 y D" },
-  "radiant-skin": { lead: "Gomitas de colágeno para la piel", name: "Radiant Skin", with: "Con coenzima Q10, biotina y vitaminas C y E" },
-  "vinagre-de-manzana": { lead: "Gomitas de vinagre de manzana con jengibre", with: "Para acompañar la digestión, sin sabor ácido" },
-  "sleep-vitamins": { lead: "Gomitas de melatonina con vitamina B6", title: "Gomitas de melatonina para dormir", with: "Para tu rutina de noche, sabor a fresa" },
-  "sexual-booster-women": { lead: "Gomitas de maca y damiana para mujeres", with: "Con ashwagandha y sabor a cereza" },
-  "sexual-booster-men": { lead: "Gomitas de maca y fenogreco para hombres", with: "Con zinc, L-arginina y sabor a cereza" },
-  "anti-stress": { lead: "Gomitas de ashwagandha y melisa", name: "Anti-Stress", with: "Con ginseng, para los días intensos" }
+  "hair-nails-forte": { title: "Hair & Nails Forte: gomitas de biotina", lead: "Gomitas de biotina para cabello y uñas", with: "Con zinc, ácido fólico y vitaminas A, B12 y D" },
+  "radiant-skin": { title: "Radiant Skin: gomitas de colágeno", lead: "Gomitas de colágeno para la piel", with: "Con coenzima Q10, biotina y vitaminas C y E" },
+  "vinagre-de-manzana": { title: "Gomitas de Vinagre de Manzana x 60", lead: "Gomitas de vinagre de manzana con jengibre", with: "Para acompañar la digestión, sin sabor ácido" },
+  "sleep-vitamins": { title: "Sleep Vitamins: gomitas de melatonina", lead: "Gomitas de melatonina con vitamina B6", with: "Para tu rutina de noche, sabor a fresa" },
+  "sexual-booster-women": { title: "Sexual Booster Women: gomitas de maca", lead: "Gomitas de maca y damiana para mujeres", with: "Con ashwagandha y sabor a cereza" },
+  "sexual-booster-men": { title: "Sexual Booster Men: gomitas de maca", lead: "Gomitas de maca y fenogreco para hombres", with: "Con zinc, L-arginina y sabor a cereza" },
+  "anti-stress": { title: "Anti-Stress: gomitas de ashwagandha", lead: "Gomitas de ashwagandha y melisa", with: "Con ginseng, para los días intensos" }
 };
 
 const catalog = loadCatalog();
@@ -1441,7 +1441,7 @@ const promoted = [];
 for (const p of catalog.CL_PRODUCTS) {
   const url = BASE + pagePath(p.id + ".html");
   const search = productSearch[p.id];
-  const title = (search.title || search.lead + (search.name ? ": " + search.name : "")) + " — " + SITE_NAME;
+  const title = search.title + " — " + SITE_NAME;
   const promo = catalog.clActivePromo(p);
   const inStock = catalog.clInStock(p);
   const price = catalog.clSinglePrice(p).toFixed(2);

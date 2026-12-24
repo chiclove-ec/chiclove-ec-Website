@@ -49,7 +49,10 @@ export const MARKDOWN_TWINS = Object.freeze({
   "/hinchazon-abdominal.html": "/hinchazon-abdominal.md",
   "/fenogreco-para-hombres.html": "/fenogreco-para-hombres.md",
   "/libido-femenina.html": "/libido-femenina.md",
-  "/a-que-hora-tomar-las-vitaminas.html": "/a-que-hora-tomar-las-vitaminas.md"
+  "/a-que-hora-tomar-las-vitaminas.html": "/a-que-hora-tomar-las-vitaminas.md",
+  "/opiniones-chic-and-love.html": "/opiniones-chic-and-love.md",
+  "/biotina-para-que-sirve.html": "/biotina-para-que-sirve.md",
+  "/vitaminas-para-mujeres.html": "/vitaminas-para-mujeres.md"
 });
 
 /** Normaliza la ruta pedida al archivo HTML publicado que le corresponde. */

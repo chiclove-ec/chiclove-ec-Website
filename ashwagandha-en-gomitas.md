@@ -20,6 +20,12 @@ El [NCCIH](https://www.nccih.nih.gov/health/ashwagandha) indica que algunas prep
 
 Una [revisión de 5 ensayos con 400 personas](https://pubmed.ncbi.nlm.nih.gov/34559859/) vio una mejora pequeña pero clara del sueño, mayor en quienes tenían insomnio y a partir de 8 semanas. Y en un [ensayo con 120 adultos](https://pubmed.ncbi.nlm.nih.gov/39498904/) mejoraron la memoria, la atención, el ánimo y el vigor.
 
+## Ashwagandha en mujeres y en hombres
+
+- En mujeres: en un [ensayo con 80 participantes con poco deseo](https://pubmed.ncbi.nlm.nih.gov/36447681/), mejoró la función sexual más que el placebo en 8 semanas. No es para el embarazo ni la lactancia.
+- En hombres: en un [ensayo con hombres de 40 a 70 años con sobrepeso](https://pubmed.ncbi.nlm.nih.gov/30854916/), la testosterona subió un 14,7 % más que con placebo, pero el cansancio, el vigor y el bienestar sexual no mejoraron más que con él.
+- En los dos, su uso con más estudios es el estrés.
+
 ## Con melisa y ginseng, mejor acompañada
 
 La melisa, o [toronjil](https://chiclove-ec.com/toronjil-para-los-nervios), es la planta de la calma: una [revisión de ensayos clínicos](https://pubmed.ncbi.nlm.nih.gov/34449930/) encontró mejores puntajes de ansiedad y ánimo que con placebo. El [ginseng](https://chiclove-ec.com/ginseng-para-que-sirve) aporta el lado contrario, el de las ganas: 19 ensayos vieron un efecto pequeño pero favorable sobre el cansancio.
@@ -58,6 +64,9 @@ Sí, siguiendo la etiqueta. A algunas personas les da sueño, así que no conduz
 **¿Sirve si tengo problemas de tiroides?**  
 No sin indicación de tu médico: puede influir en las hormonas tiroideas.
 
+**¿Dónde comprar ashwagandha en Ecuador?**  
+La tienes en gomitas en [la ficha de Anti-Stress](https://chiclove-ec.com/anti-stress), con el precio con IVA y envío a todo el país. También se vende en cápsulas en farmacias y tiendas naturales.
+
 ## Fuentes
 
 - [Li y colaboradores, J Integr Complement Med 2023: ginseng](https://pubmed.ncbi.nlm.nih.gov/36730693/)
@@ -65,6 +74,8 @@ No sin indicación de tu médico: puede influir en las hormonas tiroideas.
 - [Arumugam y colaboradores, Explore 2024](https://pubmed.ncbi.nlm.nih.gov/39348746/)
 - [Cheah y colaboradores, PLoS One 2021: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/34559859/)
 - [Ghazizadeh y colaboradores, Phytother Res 2021: melisa](https://pubmed.ncbi.nlm.nih.gov/34449930/)
+- [Ajgaonkar y colaboradores, Cureus 2022: ashwagandha en mujeres](https://pubmed.ncbi.nlm.nih.gov/36447681/)
+- [Lopresti y colaboradores, Am J Mens Health 2019: ashwagandha en hombres](https://pubmed.ncbi.nlm.nih.gov/30854916/)
 - [NCCIH: ashwagandha](https://www.nccih.nih.gov/health/ashwagandha)
 - [MedlinePlus: ashwagandha](https://medlineplus.gov/spanish/druginfo/natural/953.html)
 - [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)

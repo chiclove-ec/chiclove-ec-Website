@@ -166,6 +166,13 @@ test("los hallazgos no citan ensayos retirados y las fichas enseñan los suyos",
   }
 });
 
+test("la guía de opiniones no publica reseñas ni notas, y dice quién la escribe", () => {
+  const html = read("opiniones-chic-and-love.html");
+  assert.doesNotMatch(html, /aggregateRating|"Review"|reviewRating|★|\d[.,]\d\s*(?:de|\/|sobre)\s*5/);
+  assert.match(html, /Somos la tienda de la marca en Ecuador/);
+  assert.match(html, /Hoy esta web no publica reseñas de clientes/);
+});
+
 /* Google recorta por ancho, sin cifra oficial: unos 60 caracteres de título y 155 de
    descripción caben en la mayoría de pantallas. El título cuenta con la marca puesta. */
 test("cómo se ven las guías en Google: título, descripción y foto", () => {
