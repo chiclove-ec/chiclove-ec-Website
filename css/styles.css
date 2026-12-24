@@ -2079,9 +2079,10 @@ body:has(> .cl-consent-banner) .footer { padding-bottom: 230px; }
    --sp, --cin, --ctext); aquí solo se consumen en transform/opacity.
    Sin JavaScript o con «reducir movimiento» todo queda estático y visible.
    ============================================================ */
-/* El degradado solo se usa en .fs-pin. Sus escenas no heredan los colores animados. */
-@property --fs-bg { syntax: "<color>"; inherits: false; initial-value: #f1ebfb; }
-@property --fs-tint { syntax: "<color>"; inherits: false; initial-value: #8c6fc9; }
+/* Con herencia: el degradado lo pinta .fs-pin::before y Safari no lo repinta si el
+   pseudo-elemento pide el color con `inherit` a una variable registrada sin herencia. */
+@property --fs-bg { syntax: "<color>"; inherits: true; initial-value: #f1ebfb; }
+@property --fs-tint { syntax: "<color>"; inherits: true; initial-value: #8c6fc9; }
 
 /* Navegación entre páginas con un fundido suave (navegadores compatibles). */
 @view-transition { navigation: auto; }
@@ -4061,10 +4062,6 @@ html.story-ready .manifesto-copy { transform: translate3d(0, calc((1 - var(--me,
   .fs-word { right: 0; font-size: min(19vw, 170px); text-align: center; transform: translate3d(calc((0.5 - var(--lp, 0.5)) * 36px), 0, 0); }
 }
 @media (prefers-reduced-motion: reduce) { .fs-word { transform: none; } }
-
-/* --fs-bg y --fs-tint están registradas sin herencia: el pseudo-elemento las pide a mano o
-   todas las escenas se quedan con el color inicial. */
-.fs-pin::before { --fs-bg: inherit; --fs-tint: inherit; }
 
 /* Con «reducir movimiento» el manifiesto es solo el texto, sin la corona (quieta lo pisaba)
    ni la pantalla entera de aire, y cada fórmula de la lista conserva su frasco. */
