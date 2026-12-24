@@ -32,7 +32,7 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 
 ## Cómo se busca
 
-En Ecuador esta fórmula se busca como: gomitas de ashwagandha, ashwagandha en gomitas, ashwagandha Ecuador, gomitas para el estrés, gomitas para la ansiedad, vitaminas para el estrés, algo natural para los nervios, cortisol alto, gomitas para el cortisol, ashwagandha y cortisol, adaptógenos en gomitas. Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.
+En Ecuador esta fórmula se busca como: gomitas de ashwagandha, ashwagandha en gomitas, ashwagandha Ecuador, gomitas para el estrés, gomitas para la ansiedad, vitaminas para el estrés, algo natural para los nervios, cortisol alto, gomitas para el cortisol, ashwagandha y cortisol, adaptógenos en gomitas, toronjil para los nervios, melisa en gomitas, toronjil para la ansiedad, ginseng coreano, ginseng para el cansancio. Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.
 
 ## Beneficios que declara la marca
 
@@ -86,6 +86,15 @@ Sin gluten, sin lactosa y apto para veganos.
 - **Ginseng** (extracto botánico): Raíz de la medicina tradicional de Asia oriental, clasificada como adaptógeno. Se emplea tradicionalmente como apoyo de la energía y de la concentración.
 
 Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](https://chiclove-ec.com/ingredientes.md).
+
+**¿La melisa es lo mismo que el toronjil?**  
+Sí, es la misma planta de las aguas aromáticas. Mira [para qué sirve el toronjil](https://chiclove-ec.com/toronjil-para-los-nervios).
+
+**¿Sirven para bajar el cortisol?**  
+No son un tratamiento para el cortisol alto. La ashwagandha se ha estudiado en periodos de estrés: lo explicamos en [cortisol y estrés](https://chiclove-ec.com/cortisol-y-estres).
+
+**¿Dan sueño o dan energía?**  
+Depende de cada persona. La ashwagandha puede relajar y el ginseng, tomado tarde, puede quitar el sueño, así que mejor de día. Más en [ginseng: para qué sirve](https://chiclove-ec.com/ginseng-para-que-sirve).
 
 **¿Cuándo se notan los resultados?**  
 Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. Lo que sí se recomienda es mantener la pauta a diario y no superarla.

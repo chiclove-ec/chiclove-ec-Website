@@ -2,7 +2,7 @@
 // /<slug> (HTML + gemelo markdown). Solo se usa al generar (`npm run gen`), nunca en el
 // navegador. La cabecera, el menú y el pie salen de about.html, para que las guías no se
 // separen del resto del sitio; la CSP se copia de ahí tal cual.
-import { GUIDES, GUIDES_HUB } from "./guides.mjs";
+import { GUIDES, GUIDES_HUB, GUIDE_TOPICS, relatedGuides } from "./guides.mjs";
 import { webpSize } from "./image-size.mjs";
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -125,10 +125,7 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
     const title = guide.title + " — " + SITE_NAME;
     const products = guide.products.map(product);
     const image = absolute("assets/img/frente-" + products[0].id + "-16x9.jpg");
-    // Las cuatro siguientes en la lista, dando la vuelta: así todas reciben
-    // los mismos enlaces internos y ninguna se queda al final sin ellos.
-    const at = GUIDES.indexOf(guide);
-    const related = [1, 2, 3, 4].map((n) => GUIDES[(at + n) % GUIDES.length]);
+    const related = relatedGuides(guide);
     const main = [
       hero("Guía", guide.h1, guide.intro),
       '    <section class="section pt-0">',
@@ -288,12 +285,14 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
       hero("Guías", hub.h1, hub.intro),
       '    <section class="section pt-0">',
       '      <div class="wrap">',
-      '        <div class="doc">',
-      "          <h2>Elige tu tema</h2>",
-      '          <ul class="guide-cards">',
-      ...GUIDES.map(guideCard),
-      "          </ul>",
-      "        </div>",
+      ...GUIDE_TOPICS.flatMap((topic) => [
+        '        <div class="doc">',
+        "          <h2>" + esc(topic.title) + "</h2>",
+        '          <ul class="guide-cards">',
+        ...topic.guides.map(guideCard),
+        "          </ul>",
+        "        </div>"
+      ]),
       "      </div>",
       "    </section>",
       "  </main>"
@@ -330,8 +329,12 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
       "",
       "> " + plain(GUIDES_HUB.intro),
       "",
-      ...GUIDES.map((g) => "- [" + g.h1 + "](" + BASE + g.slug + "): " + g.summary),
-      "",
+      ...GUIDE_TOPICS.flatMap((topic) => [
+        "## " + topic.title,
+        "",
+        ...topic.guides.map((g) => "- [" + g.h1 + "](" + BASE + g.slug + "): " + g.summary),
+        ""
+      ]),
       "Catálogo completo: " + BASE + "tienda.md",
       ""
     ].join("\n");

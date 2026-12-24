@@ -32,7 +32,7 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 
 ## Cómo se busca
 
-En Ecuador esta fórmula se busca como: gomitas para la libido femenina, maca para mujeres, vitaminas para el deseo sexual femenino, gomitas de maca, damiana, energía íntima mujer, gomitas para la mujer, adaptógenos para mujeres. Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.
+En Ecuador esta fórmula se busca como: gomitas para la libido femenina, maca para mujeres, vitaminas para el deseo sexual femenino, gomitas de maca, damiana, energía íntima mujer, gomitas para la mujer, adaptógenos para mujeres, cómo aumentar la libido femenina, damiana para qué sirve, vitaminas para la mujer. Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.
 
 ## Beneficios que declara la marca
 
@@ -86,6 +86,12 @@ Sin gluten, sin lactosa y apto para veganos.
 - **Ashwagandha** (extracto botánico): Raíz de la medicina ayurvédica, clasificada como adaptógeno. Se emplea tradicionalmente para acompañar periodos de estrés.
 
 Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](https://chiclove-ec.com/ingredientes.md).
+
+**¿Para qué sirven la maca y la damiana?**  
+Son plantas que se usan tradicionalmente como apoyo de la libido y como tónico. Lo que se ha estudiado está en [gomitas de maca](https://chiclove-ec.com/maca-en-gomitas).
+
+**¿Por qué baja la libido femenina?**  
+El cansancio, el estrés, las hormonas, algunos medicamentos y la relación influyen. Lee [libido femenina: causas y qué ayuda](https://chiclove-ec.com/libido-femenina).
 
 **¿Cuándo se notan los resultados?**  
 Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. Lo que sí se recomienda es mantener la pauta a diario y no superarla.

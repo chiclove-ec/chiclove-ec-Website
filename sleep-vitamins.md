@@ -31,7 +31,7 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 
 ## Cómo se busca
 
-En Ecuador esta fórmula se busca como: gomitas de melatonina, melatonina en gomitas, gomitas para dormir, vitaminas para dormir, algo natural para dormir, melatonina Ecuador, sleep gummies, magnesio o melatonina para dormir, gomitas para el insomnio, melatonina para el jet lag. Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.
+En Ecuador esta fórmula se busca como: gomitas de melatonina, melatonina en gomitas, gomitas para dormir, vitaminas para dormir, algo natural para dormir, melatonina Ecuador, sleep gummies, magnesio o melatonina para dormir, gomitas para el insomnio, melatonina para el jet lag, a qué hora tomar melatonina. Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.
 
 ## Beneficios que declara la marca
 
@@ -84,6 +84,15 @@ Sin gluten, sin lactosa y apto para veganos.
 - **Vitamina B6** (vitamina): Vitamina hidrosoluble del grupo B. Participa en el metabolismo de las proteínas y en el funcionamiento normal del sistema nervioso.
 
 Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](https://chiclove-ec.com/ingredientes.md).
+
+**¿Cuánto antes de dormir se toman?**  
+Antes de acostarte, con la luz baja y el celular lejos. Después de tomarlas no conduzcas. Lee [cómo tomar la melatonina](https://chiclove-ec.com/melatonina-en-gomitas).
+
+**¿Es mejor la melatonina o el magnesio?**  
+La melatonina ayuda a dormirte antes. Sleep Vitamins no contiene magnesio. Compara los dos en [magnesio o melatonina para dormir](https://chiclove-ec.com/magnesio-o-melatonina-para-dormir).
+
+**¿Qué más puedo hacer para dormir mejor?**  
+Un horario fijo, el cuarto oscuro y menos café en la tarde. Aquí tienes [hábitos para dormir mejor](https://chiclove-ec.com/como-dormir-mejor).
 
 **¿Cuándo se notan los resultados?**  
 Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. Lo que sí se recomienda es mantener la pauta a diario y no superarla.

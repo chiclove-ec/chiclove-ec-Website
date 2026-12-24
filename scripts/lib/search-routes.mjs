@@ -22,7 +22,16 @@ export const GUIDE_PATHS = Object.freeze([
   "/magnesio-o-melatonina-para-dormir",
   "/como-dormir-mejor",
   "/vitaminas-para-la-caida-del-cabello",
-  "/vinagre-de-manzana-para-bajar-de-peso"
+  "/vinagre-de-manzana-para-bajar-de-peso",
+  "/toronjil-para-los-nervios",
+  "/ginseng-para-que-sirve",
+  "/colageno-o-biotina",
+  "/coenzima-q10-para-la-piel",
+  "/unas-quebradizas",
+  "/hinchazon-abdominal",
+  "/fenogreco-para-hombres",
+  "/libido-femenina",
+  "/a-que-hora-tomar-las-vitaminas"
 ]);
 
 export const VERIFICATION_FILES = Object.freeze({

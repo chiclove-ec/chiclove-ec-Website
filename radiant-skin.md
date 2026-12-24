@@ -34,7 +34,7 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 
 ## Cómo se busca
 
-En Ecuador esta fórmula se busca como: gomitas de colágeno, colágeno en gomitas, gomitas para la piel, vitaminas para la piel, colágeno con biotina, gomitas antiedad, skin gummies, colágeno con vitamina C, colágeno hidrolizado en gomitas, gomitas con coenzima Q10, collagen gummies. Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.
+En Ecuador esta fórmula se busca como: gomitas de colágeno, colágeno en gomitas, gomitas para la piel, vitaminas para la piel, colágeno con biotina, gomitas antiedad, skin gummies, colágeno con vitamina C, colágeno hidrolizado en gomitas, gomitas con coenzima Q10, collagen gummies, coenzima Q10 para la piel, colágeno y biotina juntos, antioxidantes para la piel. Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.
 
 ## Beneficios que declara la marca
 
@@ -90,6 +90,15 @@ Sin gluten y sin lactosa. No es apto para veganos: el colágeno de esta fórmula
 - **Vitamina E** (vitamina): Vitamina liposoluble. Protege las células frente al daño oxidativo.
 
 Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](https://chiclove-ec.com/ingredientes.md).
+
+**¿Qué hace el colágeno en la piel?**  
+Los estudios con colágeno hidrolizado observaron sobre todo mejoras en la hidratación y la elasticidad. Los resultados varían y lo explicamos en [colágeno en gomitas](https://chiclove-ec.com/colageno-en-gomitas).
+
+**¿Para qué sirve la coenzima Q10?**  
+Es un antioxidante que tu cuerpo produce y que participa en la energía de las células. Lee [coenzima Q10 para la piel](https://chiclove-ec.com/coenzima-q10-para-la-piel).
+
+**¿Puedo tomarlas junto a Hair & Nails Forte?**  
+Sí, las dos después de comer. Ambas llevan biotina, así que no sumes otro complemento que la tenga. Compáralas en [colágeno o biotina](https://chiclove-ec.com/colageno-o-biotina).
 
 **¿Cuándo se notan los resultados?**  
 Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. Lo que sí se recomienda es mantener la pauta a diario y no superarla.

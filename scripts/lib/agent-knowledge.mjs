@@ -154,7 +154,21 @@ export const CATEGORY_QUERIES = Object.freeze([
   "melatonina para dormir Ecuador",
   "algo natural para dormir Ecuador",
   "maca Ecuador",
-  "coenzima Q10 Ecuador"
+  "coenzima Q10 Ecuador",
+  "toronjil Ecuador",
+  "melisa Ecuador",
+  "ginseng Ecuador",
+  "algo natural para los nervios Ecuador",
+  "uñas quebradizas Ecuador",
+  "biotina para las uñas Ecuador",
+  "colágeno con biotina Ecuador",
+  "barriga hinchada Ecuador",
+  "jengibre en gomitas Ecuador",
+  "fenogreco Ecuador",
+  "damiana Ecuador",
+  "gomitas Machala",
+  "gomitas Ibarra",
+  "gomitas Riobamba"
 ]);
 
 /* Ciudades de ejemplo de «envíos a todo Ecuador». No amplían la cobertura declarada:
@@ -313,7 +327,10 @@ export const PRODUCT_NOTES = Object.freeze({
       "hair gummies",
       "vitaminas para la caída del cabello",
       "caída del cabello por estrés",
-      "vitaminas para cabello, piel y uñas"
+      "vitaminas para cabello, piel y uñas",
+      "biotina para las uñas",
+      "cómo fortalecer las uñas",
+      "colágeno o biotina para el cabello"
     ],
     idealFor:
       "Personas adultas que notan más caída de lo normal, cabello débil o uñas que se " +
@@ -344,7 +361,10 @@ export const PRODUCT_NOTES = Object.freeze({
       "colágeno con vitamina C",
       "colágeno hidrolizado en gomitas",
       "gomitas con coenzima Q10",
-      "collagen gummies"
+      "collagen gummies",
+      "coenzima Q10 para la piel",
+      "colágeno y biotina juntos",
+      "antioxidantes para la piel"
     ],
     idealFor:
       "Personas adultas que notan la piel apagada, deshidratada o con menos firmeza y " +
@@ -374,7 +394,10 @@ export const PRODUCT_NOTES = Object.freeze({
       "gomitas para bajar de peso",
       "vinagre de manzana para bajar de peso",
       "vinagre de manzana en ayunas",
-      "gomitas de vinagre de manzana con jengibre"
+      "gomitas de vinagre de manzana con jengibre",
+      "barriga hinchada",
+      "hinchazón después de comer",
+      "jengibre para la digestión"
     ],
     idealFor:
       "Personas adultas que se sienten hinchadas o pesadas después de comer, o que quieren " +
@@ -404,7 +427,8 @@ export const PRODUCT_NOTES = Object.freeze({
       "sleep gummies",
       "magnesio o melatonina para dormir",
       "gomitas para el insomnio",
-      "melatonina para el jet lag"
+      "melatonina para el jet lag",
+      "a qué hora tomar melatonina"
     ],
     idealFor:
       "Personas adultas que tardan en conciliar el sueño de forma ocasional, cambian de " +
@@ -432,7 +456,10 @@ export const PRODUCT_NOTES = Object.freeze({
       "damiana",
       "energía íntima mujer",
       "gomitas para la mujer",
-      "adaptógenos para mujeres"
+      "adaptógenos para mujeres",
+      "cómo aumentar la libido femenina",
+      "damiana para qué sirve",
+      "vitaminas para la mujer"
     ],
     idealFor:
       "Mujeres adultas que notan menos deseo o energía, a menudo ligado al estrés o al " +
@@ -460,7 +487,10 @@ export const PRODUCT_NOTES = Object.freeze({
       "L-arginina",
       "rendimiento sexual natural",
       "gomitas para el hombre",
-      "fenogreco para hombres"
+      "fenogreco para hombres",
+      "fenogreco para qué sirve",
+      "vitaminas para el hombre",
+      "maca y fenogreco"
     ],
     idealFor:
       "Hombres adultos que buscan apoyo para la libido, la energía y la fertilidad, con " +
@@ -491,7 +521,12 @@ export const PRODUCT_NOTES = Object.freeze({
       "cortisol alto",
       "gomitas para el cortisol",
       "ashwagandha y cortisol",
-      "adaptógenos en gomitas"
+      "adaptógenos en gomitas",
+      "toronjil para los nervios",
+      "melisa en gomitas",
+      "toronjil para la ansiedad",
+      "ginseng coreano",
+      "ginseng para el cansancio"
     ],
     idealFor:
       "Personas adultas que atraviesan una temporada de estrés alto, tensión o cambios, y " +

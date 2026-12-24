@@ -40,7 +40,16 @@ export const MARKDOWN_TWINS = Object.freeze({
   "/magnesio-o-melatonina-para-dormir.html": "/magnesio-o-melatonina-para-dormir.md",
   "/como-dormir-mejor.html": "/como-dormir-mejor.md",
   "/vitaminas-para-la-caida-del-cabello.html": "/vitaminas-para-la-caida-del-cabello.md",
-  "/vinagre-de-manzana-para-bajar-de-peso.html": "/vinagre-de-manzana-para-bajar-de-peso.md"
+  "/vinagre-de-manzana-para-bajar-de-peso.html": "/vinagre-de-manzana-para-bajar-de-peso.md",
+  "/toronjil-para-los-nervios.html": "/toronjil-para-los-nervios.md",
+  "/ginseng-para-que-sirve.html": "/ginseng-para-que-sirve.md",
+  "/colageno-o-biotina.html": "/colageno-o-biotina.md",
+  "/coenzima-q10-para-la-piel.html": "/coenzima-q10-para-la-piel.md",
+  "/unas-quebradizas.html": "/unas-quebradizas.md",
+  "/hinchazon-abdominal.html": "/hinchazon-abdominal.md",
+  "/fenogreco-para-hombres.html": "/fenogreco-para-hombres.md",
+  "/libido-femenina.html": "/libido-femenina.md",
+  "/a-que-hora-tomar-las-vitaminas.html": "/a-que-hora-tomar-las-vitaminas.md"
 });
 
 /** Normaliza la ruta pedida al archivo HTML publicado que le corresponde. */

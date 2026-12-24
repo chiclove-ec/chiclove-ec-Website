@@ -11,6 +11,8 @@
 //   - ARCSA (art. 46 de la resolución ARCSA-DE-028-2016-YMIH) prohíbe prometer alivio,
 //     tratamiento o curación: se describe la evidencia, no se promete nada.
 //   - Nunca un precio escrito: los precios salen del catálogo al generar.
+import { MORE_GUIDES } from "./guides-more.mjs";
+
 export const GUIDES_PUBLISHED = "2026-12-22";
 const REVIEWED = "2026-12-23";
 const REVIEWED_LABEL = "23 de diciembre de 2026";
@@ -821,8 +823,34 @@ export const GUIDES = Object.freeze([
       ["BMJ Group: retirada del ensayo sobre vinagre y peso", "https://bmjgroup.com/bmj-group-retracts-trial-on-apple-cider-vinegar-and-weight-loss/"],
       SUPPLEMENT_SOURCE
     ]
-  })
+  }),
+  ...MORE_GUIDES.map((guide) => added(guide))
 ]);
+
+/** Las guías por tema, para agrupar /guias y enlazar cada una con las de su tema. */
+export const GUIDE_TOPICS = Object.freeze([
+  ["Dormir bien y bajar el ritmo", ["melatonina-en-gomitas", "como-dormir-mejor", "magnesio-o-melatonina-para-dormir", "cortisol-y-estres", "ashwagandha-en-gomitas", "toronjil-para-los-nervios", "ginseng-para-que-sirve"]],
+  ["Cabello, piel y uñas", ["gomitas-para-cabello-y-unas", "vitaminas-para-la-caida-del-cabello", "unas-quebradizas", "colageno-o-biotina", "colageno-en-gomitas", "coenzima-q10-para-la-piel"]],
+  ["Digestión y peso", ["hinchazon-abdominal", "vinagre-de-manzana-en-gomitas", "vinagre-de-manzana-para-bajar-de-peso"]],
+  ["Energía y deseo", ["maca-en-gomitas", "libido-femenina", "fenogreco-para-hombres"]],
+  ["Elegir y tomar tus gomitas", ["vitaminas-en-gomitas-ecuador", "a-que-hora-tomar-las-vitaminas"]]
+].map(([title, slugs]) => Object.freeze({
+  title,
+  guides: Object.freeze(slugs.map((slug) => {
+    const guide = GUIDES.find((g) => g.slug === slug);
+    if (!guide) throw new Error("Tema con una guía que no existe: " + slug);
+    return guide;
+  }))
+})));
+
+const byTopic = GUIDE_TOPICS.flatMap((topic) => topic.guides);
+if (new Set(byTopic).size !== GUIDES.length) throw new Error("Hay guías sin tema en GUIDE_TOPICS");
+
+/** Las cuatro siguientes, primero las de su tema: todas reciben los mismos enlaces internos. */
+export function relatedGuides(guide) {
+  const at = byTopic.indexOf(guide);
+  return [1, 2, 3, 4].map((n) => byTopic[(at + n) % byTopic.length]);
+}
 
 /** Guía que corresponde a una ficha de producto. */
 export function guideForProduct(id) {
