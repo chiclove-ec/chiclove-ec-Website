@@ -25,7 +25,7 @@ export const GUIDES_HUB = Object.freeze({
   title: "Guías de gomitas de vitaminas en Ecuador",
   h1: "Guías de gomitas de vitaminas",
   description:
-    "Sueño, cabello, piel, digestión, estrés y energía: qué aporta cada ingrediente, cómo tomarlo y qué gomita elegir en Ecuador. Con fuentes médicas.",
+    "Qué gomita va contigo y por qué: guías con estudios sobre inflamación, sueño, cabello, piel, estrés y deseo. Compara y compra en Ecuador.",
   intro:
     "Qué aporta cada ingrediente, cómo tomarlo y qué fórmula va contigo. Explicado con palabras sencillas y con sus fuentes a la vista."
 });
@@ -54,12 +54,12 @@ export const GUIDES = Object.freeze([
   base({
     slug: "melatonina-en-gomitas",
     crumb: "Melatonina en gomitas",
-    title: "Gomitas de melatonina: para qué sirven y cómo tomarlas",
+    title: "Gomitas de melatonina: para qué sirven",
     h1: "Gomitas de melatonina: para qué sirven y cómo tomarlas",
     linkText: "Guía: cómo tomar las gomitas de melatonina",
     summary: "Dormirte antes y dormir mejor: qué se ha medido y cómo tomarlas.",
     description:
-      "Para qué sirven las gomitas de melatonina, cuándo tomarlas para dormirte antes, precauciones y cuánto cuestan en Ecuador. Con fuentes médicas.",
+      "Dormirte antes y dormir mejor: lo que se midió con melatonina en 1683 personas, cuándo tomar tus gomitas y su precio en Ecuador.",
     intro:
       "Dormirte antes, dormir un poco más y dormir mejor: las tres cosas se han medido con la melatonina, la hormona con la que tu cuerpo se prepara para la noche. En gomita es tan fácil como apagar la luz.",
     products: ["sleep-vitamins"],
@@ -123,12 +123,12 @@ export const GUIDES = Object.freeze([
   base({
     slug: "vinagre-de-manzana-en-gomitas",
     crumb: "Vinagre de manzana en gomitas",
-    title: "Vinagre de manzana en gomitas: para qué sirve",
+    title: "Gomitas de vinagre de manzana y jengibre",
     h1: "Vinagre de manzana en gomitas: para qué sirve y cómo tomarlo",
     linkText: "Guía: para qué sirve el vinagre de manzana en gomitas",
     summary: "Lo que se ha visto con el jengibre y la inflamación, y cómo te ayuda a sentirte más ligero.",
     description:
-      "Gomitas de vinagre de manzana con jengibre: qué muestran los estudios sobre inflamación, digestión y azúcar en la sangre, cómo tomarlas y precio en Ecuador.",
+      "Con jengibre bajaron los marcadores de inflamación en 29 ensayos. Qué aporta junto al vinagre de manzana, cómo tomar las gomitas y precio en Ecuador.",
     intro:
       "Esta gomita une dos clásicos del bienestar. El jengibre bajó los marcadores de inflamación en 29 ensayos clínicos, y el vinagre de manzana ayuda a que la glucosa suba menos después de comer. Todo con sabor a manzana y sin el trago ácido.",
     products: ["vinagre-de-manzana"],
@@ -207,12 +207,12 @@ export const GUIDES = Object.freeze([
   base({
     slug: "gomitas-para-cabello-y-unas",
     crumb: "Gomitas para cabello y uñas",
-    title: "Gomitas para el cabello y las uñas: biotina y zinc",
+    title: "Gomitas para el cabello y las uñas",
     h1: "Gomitas para el cabello y las uñas: qué hacen la biotina y el zinc",
     linkText: "Guía: biotina y zinc para cabello y uñas",
     summary: "Biotina, zinc, vitamina D y ashwagandha: qué han visto los estudios.",
     description:
-      "Gomitas para el cabello y las uñas: qué hacen la biotina, el zinc y las vitaminas del grupo B, cómo tomarlas y cuánto cuestan en Ecuador. Con fuentes.",
+      "Cabello más denso y uñas más firmes: lo que se ha visto con ashwagandha y biotina, cómo tomar las gomitas y cuánto cuestan en Ecuador.",
     intro:
       "Cabello más denso y uñas más firmes: eso es lo que han medido los estudios con varios de los activos de esta fórmula. Reúne biotina, zinc, vitamina D y ashwagandha en dos gomitas al día, para darle a tu cabello lo que necesita mientras crece.",
     products: ["hair-nails-forte"],
@@ -285,12 +285,12 @@ export const GUIDES = Object.freeze([
   base({
     slug: "colageno-en-gomitas",
     crumb: "Colágeno en gomitas",
-    title: "Colágeno en gomitas: beneficios para la piel",
+    title: "Gomitas de colágeno para la piel",
     h1: "Colágeno en gomitas: qué aporta a tu piel",
     linkText: "Guía: qué aporta el colágeno a la piel",
     summary: "Hidratación, elasticidad y por qué va tan bien con la vitamina C.",
     description:
-      "Gomitas de colágeno para la piel: qué dicen los estudios sobre hidratación y elasticidad, por qué va con vitamina C y precio en Ecuador.",
+      "Piel más hidratada y elástica: lo que vieron 26 ensayos con colágeno, por qué va con vitamina C y precio de las gomitas en Ecuador.",
     intro:
       "Una piel más hidratada y elástica: es lo que encontraron 26 ensayos clínicos con 1721 personas que tomaron colágeno. Es la proteína que da estructura a tu piel, y cuidarla puede ser tan rico como una gomita de frutos rojos.",
     products: ["radiant-skin"],
@@ -370,7 +370,7 @@ export const GUIDES = Object.freeze([
     linkText: "Guía: ashwagandha para el estrés y el descanso",
     summary: "Menos estrés, menos cortisol y mejor descanso: lo que se ha medido.",
     description:
-      "Gomitas de ashwagandha: qué dicen los estudios sobre estrés y sueño, qué aportan la melisa y el ginseng, precauciones y precio en Ecuador.",
+      "El estrés percibido bajó un 44 % en 60 días en un ensayo con ashwagandha. Para qué sirve, cómo tomar las gomitas y precio en Ecuador.",
     intro:
       "El estrés percibido bajó un 44 % en 60 días. Es lo que midió un ensayo clínico con extracto de ashwagandha, frente a un 5,5 % con placebo. Por eso esta raíz de la medicina ayurvédica interesa tanto a quienes viven a mil.",
     products: ["anti-stress"],
@@ -436,12 +436,12 @@ export const GUIDES = Object.freeze([
   base({
     slug: "maca-en-gomitas",
     crumb: "Maca en gomitas",
-    title: "Gomitas de maca: para qué sirven en hombres y mujeres",
+    title: "Gomitas de maca: para qué sirven",
     h1: "Gomitas de maca: para qué sirven en hombres y mujeres",
     linkText: "Guía: maca para hombres y mujeres",
     summary: "La raíz andina de la energía y el deseo, y las plantas que la acompañan.",
     description:
-      "Gomitas de maca para hombres y mujeres: qué se ha estudiado sobre el deseo, qué aportan el fenogreco y la L-arginina, y precio en Ecuador.",
+      "Más deseo desde la semana 8 en un ensayo con hombres sanos. Qué aporta la maca a hombres y mujeres, cómo tomarla y precio en Ecuador.",
     intro:
       "Más deseo desde la semana 8: es lo que notaron los hombres sanos que tomaron maca en un ensayo clínico. En mujeres en la menopausia también mejoró la vida íntima. Esta raíz de los Andes lleva siglos con esa fama, y aquí tienes lo que se ha medido.",
     products: ["sexual-booster-women", "sexual-booster-men"],
@@ -517,12 +517,12 @@ export const GUIDES = Object.freeze([
   base({
     slug: "vitaminas-en-gomitas-ecuador",
     crumb: "Vitaminas en gomitas",
-    title: "Vitaminas en gomitas en Ecuador: cómo elegirlas",
+    title: "Vitaminas en gomitas: cómo elegir",
     h1: "Vitaminas en gomitas en Ecuador: cómo elegir la tuya",
     linkText: "Guía: cómo elegir vitaminas en gomitas",
     summary: "Qué fórmula va con tu objetivo y qué mirar antes de comprar.",
     description:
-      "Cómo elegir vitaminas en gomitas en Ecuador según tu objetivo: cabello, piel, sueño, digestión, estrés o energía. Qué mirar en la etiqueta y a quién comprar.",
+      "Cabello, piel, sueño, digestión, estrés o deseo: qué gomita va con cada objetivo, qué mirar en la etiqueta y dónde comprarla en Ecuador.",
     intro:
       "Dormir mejor, uñas más firmes, menos inflamación, una piel más hidratada: cada objetivo tiene un ingrediente con estudios detrás. Y la mejor vitamina es la que no se te olvida, así que mejor si sabe rico.",
     products: ["hair-nails-forte", "sleep-vitamins", "vinagre-de-manzana"],
@@ -539,12 +539,12 @@ export const GUIDES = Object.freeze([
       {
         h: "Empieza por lo que quieres sentir",
         ul: [
-          "Cabello más denso y uñas más firmes: [biotina, zinc y ashwagandha](gomitas-para-cabello-y-unas).",
-          "Una piel más hidratada y elástica: [colágeno con vitamina C](colageno-en-gomitas).",
-          "Dormirte antes: [melatonina](melatonina-en-gomitas).",
-          "Menos hinchazón y una digestión ligera: [jengibre y vinagre de manzana](vinagre-de-manzana-en-gomitas).",
-          "Menos estrés en semanas intensas: [ashwagandha y melisa](ashwagandha-en-gomitas).",
-          "Más deseo: [maca, para él y para ella](maca-en-gomitas)."
+          "Cabello más denso y uñas más firmes: [biotina, zinc y ashwagandha](gomitas-para-cabello-y-unas), en [Hair & Nails Forte](hair-nails-forte).",
+          "Una piel más hidratada y elástica: [colágeno con vitamina C](colageno-en-gomitas), en [Radiant Skin Vitamins](radiant-skin).",
+          "Dormirte antes: [melatonina](melatonina-en-gomitas), en [Sleep Vitamins](sleep-vitamins).",
+          "Menos hinchazón y una digestión ligera: [jengibre y vinagre de manzana](vinagre-de-manzana-en-gomitas), en [Vinagre de Manzana](vinagre-de-manzana).",
+          "Menos estrés en semanas intensas: [ashwagandha y melisa](ashwagandha-en-gomitas), en [Anti-Stress Gummies](anti-stress).",
+          "Más deseo: [maca](maca-en-gomitas), en [Sexual Booster Women](sexual-booster-women) para ella y [Sexual Booster Men](sexual-booster-men) para él."
         ]
       },
       {
@@ -593,12 +593,12 @@ export const GUIDES = Object.freeze([
   added({
     slug: "cortisol-y-estres",
     crumb: "Cortisol y estrés",
-    title: "Cortisol alto y estrés: qué es y qué puedes hacer",
+    title: "Cortisol alto y estrés: qué hacer",
     h1: "Cortisol alto y estrés: qué es, cómo se mide y qué puedes hacer",
     linkText: "Guía: cortisol, estrés y ashwagandha",
     summary: "La hormona del estrés, qué la baja y lo que se ha medido con la ashwagandha.",
     description:
-      "Qué es el cortisol, qué hábitos te ayudan con el estrés, qué dicen los estudios sobre la ashwagandha y cuándo hacerse una prueba. Con fuentes médicas.",
+      "Qué es el cortisol, qué hábitos ayudan con el estrés y qué vieron 23 ensayos con ashwagandha: menos cortisol que con placebo.",
     intro:
       "El cortisol es la hormona del estrés, y se puede hacer mucho por ella. Dormir y moverte ayuda, y hay una planta con 23 ensayos clínicos detrás: con ashwagandha, el cortisol bajó más que con placebo.",
     products: ["anti-stress"],
@@ -662,12 +662,12 @@ export const GUIDES = Object.freeze([
   added({
     slug: "magnesio-o-melatonina-para-dormir",
     crumb: "Magnesio o melatonina",
-    title: "Magnesio o melatonina: ¿cuál sirve para dormir?",
+    title: "¿Magnesio o melatonina para dormir?",
     h1: "Magnesio o melatonina: ¿cuál elegir para dormir?",
     linkText: "Guía: magnesio o melatonina para dormir",
     summary: "Qué hace cada uno y por qué la melatonina tiene más estudios para dormirse antes.",
     description:
-      "Magnesio o melatonina para dormir: en qué se diferencian, qué dicen los estudios y cuál elegir si te cuesta conciliar el sueño. Con fuentes.",
+      "En qué se diferencian el magnesio y la melatonina, qué dicen los estudios de cada uno y cuál elegir si te cuesta dormirte.",
     intro:
       "Si lo que te cuesta es dormirte, la respuesta corta es melatonina: tiene decenas de ensayos con miles de personas. El magnesio suena mucho, pero sobre el sueño se ha investigado bastante menos.",
     products: ["sleep-vitamins"],
@@ -728,12 +728,12 @@ export const GUIDES = Object.freeze([
   added({
     slug: "como-dormir-mejor",
     crumb: "Cómo dormir mejor",
-    title: "Cómo dormir mejor: hábitos que sí puedes probar hoy",
+    title: "Cómo dormir mejor: hábitos para hoy",
     h1: "Cómo dormir mejor: hábitos que puedes probar esta noche",
     linkText: "Guía: hábitos para dormir mejor",
     summary: "Una rutina de noche sencilla, y cómo sumar tus gomitas para dormir.",
     description:
-      "Cómo dormir mejor: horario fijo, luz, pantallas, café, siestas, qué hacer si te despiertas a media noche y cómo sumar la melatonina. Con fuentes.",
+      "Horario, luz, café, siestas y qué hacer si te despiertas a media noche. Una rutina sencilla para dormir mejor y cómo sumar la melatonina.",
     intro:
       "Dormir bien cambia el día siguiente. Con una rutina sencilla y la melatonina en su momento justo, le das a tu cuerpo las dos señales que necesita: que ya es de noche y que ya puedes parar.",
     products: ["sleep-vitamins"],
@@ -798,12 +798,12 @@ export const GUIDES = Object.freeze([
   added({
     slug: "vitaminas-para-la-caida-del-cabello",
     crumb: "Vitaminas y caída del cabello",
-    title: "Vitaminas para la caída del cabello: ¿cuál te falta?",
+    title: "Vitaminas para la caída del cabello",
     h1: "Vitaminas para la caída del cabello: cuáles importan y por qué",
     linkText: "Guía: vitaminas y caída del cabello",
     summary: "Biotina, zinc y vitamina D: los nutrientes que tu cabello echa de menos.",
     description:
-      "Qué vitaminas y minerales importan en la caída del cabello, causas como el posparto o el estrés, qué puedes hacer y cuándo ir al dermatólogo.",
+      "Biotina, zinc y vitamina D: qué vitaminas importan en la caída del cabello, sus causas más comunes, qué puedes hacer y cuándo ir al médico.",
     intro:
       "Tu cabello puede volver a crecer cuando el cuerpo recibe lo que le faltaba. Biotina, zinc y vitamina D son tres de los nombres que más se repiten en los estudios, y los tres están en una sola gomita.",
     products: ["hair-nails-forte"],
@@ -876,12 +876,12 @@ export const GUIDES = Object.freeze([
   added({
     slug: "vinagre-de-manzana-para-bajar-de-peso",
     crumb: "Vinagre de manzana y peso",
-    title: "Vinagre de manzana para bajar de peso: qué esperar",
+    title: "Vinagre de manzana para bajar de peso",
     h1: "Vinagre de manzana para bajar de peso: qué esperar y cómo usarlo",
     linkText: "Guía: vinagre de manzana y peso, con un plan realista",
     summary: "Hambre, azúcar en la sangre y un plan sencillo que puedes sostener.",
     description:
-      "Vinagre de manzana y peso: qué puedes esperar, cómo sumarlo a un plan con buena alimentación y movimiento, y precauciones. Con fuentes médicas.",
+      "Qué puedes esperar del vinagre de manzana y el jengibre sobre el hambre y el azúcar en la sangre, y cómo sumarlos a un plan para bajar de peso.",
     intro:
       "Menos hambre con jengibre y menos subida de azúcar con vinagre: son dos buenos aliados cuando estás cuidando lo que comes. Los kilos los mueven la comida y el movimiento, y esta gomita hace más fácil sostener el plan.",
     products: ["vinagre-de-manzana"],
