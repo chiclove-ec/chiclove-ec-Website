@@ -174,7 +174,7 @@ export const MORE_GUIDES = [
       "radiant-skin": "Para tu piel: colágeno, coenzima Q10, biotina y vitaminas C y E.",
       "hair-nails-forte": "Para tu cabello y tus uñas: biotina, zinc, vitamina D y ashwagandha."
     },
-    keywords: ["colágeno o biotina", "colágeno con biotina", "colágeno para el cabello", "biotina para qué sirve", "colágeno y biotina juntos", "vitaminas para piel, cabello y uñas"],
+    keywords: ["colágeno o biotina", "colágeno con biotina", "colágeno para el cabello", "colágeno y biotina juntos", "vitaminas para piel, cabello y uñas"],
     actives: ["Colágeno", "Biotina", "Vitamina C", "Zinc"],
     sections: [
       {
@@ -552,7 +552,7 @@ export const MORE_GUIDES = [
     offer: {
       "sexual-booster-women": "Maca, damiana y ashwagandha en 2 gomitas con sabor a cereza, después del desayuno."
     },
-    keywords: ["libido femenina", "falta de deseo sexual en la mujer", "damiana para qué sirve", "maca para mujeres", "cómo aumentar la libido femenina", "vitaminas para mujeres"],
+    keywords: ["libido femenina", "falta de deseo sexual en la mujer", "damiana para qué sirve", "maca para mujeres", "cómo aumentar la libido femenina", "potenciador sexual femenino natural"],
     actives: ["Damiana", "Maca", "Ashwagandha"],
     sections: [
       {
@@ -694,6 +694,256 @@ export const MORE_GUIDES = [
       ["MedlinePlus: Panax ginseng", "https://medlineplus.gov/spanish/druginfo/natural/1000.html"],
       ["MedlinePlus: melatonina", "https://medlineplus.gov/spanish/druginfo/natural/940.html"],
       SUPPLEMENTS
+    ]
+  },
+  // Cuarta tanda: lo que Google sugiere en Ecuador al escribir la marca o el ingrediente y
+  // ninguna página contestaba («chic and love opiniones», «biotina para qué sirve», «vitaminas
+  // para mujeres de 40 años»). La de opiniones no publica ni puntúa reseñas: no hay reales.
+  {
+    slug: "opiniones-chic-and-love",
+    published: "2026-12-24",
+    crumb: "Opiniones de Chic&Love",
+    title: "Opiniones de Chic&Love: qué mirar",
+    h1: "Opiniones de Chic&Love: qué mirar antes de comprar en Ecuador",
+    linkText: "Guía: opiniones de Chic&Love",
+    summary: "Dónde leer opiniones, cuáles sirven de verdad y qué puedes comprobar de esta tienda.",
+    description:
+      "¿Buscas opiniones de Chic and Love? Dónde leerlas, cómo saber cuáles sirven y qué puedes comprobar de la tienda de Ecuador antes de pagar.",
+    intro:
+      "Si buscaste «Chic and Love opiniones», haces bien: es lo que conviene mirar antes de comprar. Somos la tienda de la marca en Ecuador, así que no te vamos a dar nuestra propia nota. Te contamos dónde leer opiniones de otras personas y qué puedes comprobar por tu cuenta.",
+    products: ["hair-nails-forte", "radiant-skin", "vinagre-de-manzana"],
+    findingsTitle: "Lo que ha visto la ciencia de sus ingredientes",
+    findings: ["ashwaCabello", "colagenoPiel", "jengibreDigestion"],
+    offer: {
+      "hair-nails-forte": "Biotina, zinc, vitamina D y ashwagandha para el cabello y las uñas, con sabor a arándanos.",
+      "radiant-skin": "Colágeno, coenzima Q10, biotina y vitaminas C y E para la piel, con sabor a frutos rojos.",
+      "vinagre-de-manzana": "Vinagre de manzana y jengibre para acompañar la digestión, con sabor a manzana."
+    },
+    keywords: ["opiniones de Chic&Love", "opiniones de Hair & Nails Forte", "opiniones de gomitas de vinagre de manzana", "comprar Chic&Love en Ecuador"],
+    actives: [],
+    sections: [
+      {
+        h: "Dónde leer opiniones de otras personas",
+        ul: [
+          "En [Trustpilot](https://es.trustpilot.com/review/chiclove.com) hay opiniones sobre chiclove.com, la tienda de la marca en España. Las hay buenas y malas, y algunas hablan de sus envíos o de sus suscripciones.",
+          "En las tiendas en línea que venden la marca, busca las que indiquen compra verificada.",
+          "En Instagram, [@chicloveec](https://www.instagram.com/chicloveec/) es la cuenta de Ecuador. Puedes leer los comentarios y preguntar."
+        ]
+      },
+      {
+        h: "La tienda de España y la de Ecuador son distintas",
+        p: [
+          "Comparten las fórmulas, pero no el servicio. Aquí te atiende y te envía el pedido [Laboratorios Lira](https://www.laboratorioslira.com/chic-and-love), el distribuidor de la marca en Ecuador. No tenemos suscripciones ni cobros automáticos: cada pedido se confirma por WhatsApp y se paga por transferencia, una sola vez."
+        ]
+      },
+      {
+        h: "Cómo saber si una opinión te sirve",
+        ul: [
+          "Dice qué producto tomó la persona y durante cuánto tiempo. Con el cabello, las uñas y la piel, una semana no alcanza para opinar.",
+          "Cuenta algo concreto, como el sabor, la entrega o cómo le cayó, y no solo «buenísimo» o «no sirve».",
+          "Aclara si fue un regalo o una publicidad pagada.",
+          "Se parece a tu caso. Lo que funcionó para otra persona puede no notarse igual en ti."
+        ]
+      },
+      {
+        h: "Lo que puedes comprobar de nosotros",
+        ul: [
+          "Quién vende: la razón social, el RUC y la dirección están en [información de la empresa](about).",
+          "Que el WhatsApp es el oficial: Laboratorios Lira publica el mismo número en [su página de la marca](https://www.laboratorioslira.com/chic-and-love).",
+          "El precio final: está en cada ficha, con IVA incluido.",
+          "Qué pasa si algo sale mal: los [términos de compra](terms) explican las devoluciones y qué hacemos si el producto llega con un defecto."
+        ]
+      },
+      {
+        h: "Lo que dicen los estudios de cada ingrediente",
+        p: [
+          "Una opinión cuenta una experiencia; un ensayo compara a muchas personas. Mira qué se ha medido con la [biotina y el zinc](gomitas-para-cabello-y-unas), el [colágeno](colageno-en-gomitas), el [jengibre y el vinagre de manzana](vinagre-de-manzana-en-gomitas), la [melatonina](melatonina-en-gomitas), la [ashwagandha](ashwagandha-en-gomitas) y la [maca](maca-en-gomitas). Cada guía enlaza sus fuentes y dice también lo que no está demostrado."
+        ]
+      },
+      {
+        h: "¿Ya las probaste?",
+        p: [
+          "Cuéntanos cómo te fue por [WhatsApp o Instagram](contact), también si algo no te gustó. Hoy esta web no publica reseñas de clientes, y preferimos decirlo a ponerte estrellas que no puedes comprobar."
+        ]
+      }
+    ],
+    faq: [
+      ["¿Chic&Love es una marca confiable?", "Es una marca de gomitas desarrollada en España. En Ecuador la distribuye Laboratorios Lira S.A., un laboratorio ecuatoriano fundado en 1977. Puedes comprobar su RUC y sus datos de contacto antes de pagar."],
+      ["¿Las gomitas de Chic&Love funcionan?", "Depende del ingrediente, de tu punto de partida y de la constancia. Varios de sus activos tienen ensayos con resultados favorables, pero nadie puede garantizarte un resultado."],
+      ["¿Me van a cobrar una suscripción?", "No. En la tienda de Ecuador cada compra es única y la pagas por transferencia después de confirmar el pedido por WhatsApp."],
+      ["¿Dónde comprar Chic&Love en Ecuador?", "En [nuestra tienda en línea](tienda), con envío a todo el país. También la venden algunas farmacias y tiendas; revisa que el frasco llegue sellado y mira su fecha de vencimiento."]
+    ],
+    sources: [
+      ["Trustpilot: opiniones sobre chiclove.com, la tienda de España", "https://es.trustpilot.com/review/chiclove.com"],
+      ["Laboratorios Lira: Chic & Love", "https://www.laboratorioslira.com/chic-and-love"],
+      SUPPLEMENTS
+    ]
+  },
+  {
+    slug: "biotina-para-que-sirve",
+    published: "2026-12-24",
+    crumb: "Biotina",
+    title: "Biotina: para qué sirve y cómo tomarla",
+    h1: "Biotina: para qué sirve, cómo tomarla y cuánto tarda",
+    linkText: "Guía: biotina, para qué sirve",
+    summary: "Qué hace por tus uñas y tu cabello, cuánto se necesita al día y qué avisar antes de un examen.",
+    description:
+      "Para qué sirve la biotina en el cabello, las uñas y la piel, cuánta necesitas al día, cuánto tarda en notarse y qué avisar antes de un examen.",
+    intro:
+      "La biotina, o vitamina B7, es la vitamina del cabello y las uñas. Donde mejor se ha visto su efecto es en las uñas frágiles y en quienes tienen poca biotina. Aquí tienes qué hace, cuánta necesitas y cuándo merece la pena.",
+    products: ["hair-nails-forte", "radiant-skin"],
+    findings: ["biotinaUnas", "biotinaGrosor", "nutrientesCabello"],
+    offer: {
+      "hair-nails-forte": "Biotina con zinc, ácido fólico, ashwagandha y vitaminas A, B12 y D, para el cabello y las uñas.",
+      "radiant-skin": "Biotina con colágeno, coenzima Q10 y vitaminas C y E, para la piel."
+    },
+    keywords: ["biotina para qué sirve", "biotina cómo se toma", "biotina efectos secundarios", "biotina para mujeres", "biotina para hombres", "vitamina B7", "gomitas de biotina"],
+    actives: ["Biotina", "Zinc"],
+    sections: [
+      {
+        h: "Qué hace en tu cuerpo",
+        p: [
+          "Ayuda a que las enzimas aprovechen las grasas, los carbohidratos y otras sustancias de la comida, explica [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/313.html). También contribuye al mantenimiento normal del cabello y la piel. Está en alimentos como los huevos, la leche y el plátano."
+        ]
+      },
+      {
+        h: "Biotina para las uñas",
+        p: [
+          "Es su uso con mejores resultados. En un estudio, [41 de las 45 personas evaluadas](https://pubmed.ncbi.nlm.nih.gov/2648686/) tuvieron las uñas más firmes tras unos meses de biotina diaria, y en otro [se hicieron un 25 % más gruesas](https://pubmed.ncbi.nlm.nih.gov/8477615/). Eran personas con uñas frágiles y no hubo grupo de placebo. Más ideas en [uñas quebradizas](unas-quebradizas)."
+        ]
+      },
+      {
+        h: "Biotina para el cabello",
+        p: [
+          "Si te falta biotina, el cabello se afina y puede caerse, y al recuperarla mejora. Una [revisión de 18 casos](https://pubmed.ncbi.nlm.nih.gov/28879195/) vio mejoría en todos, pero cada persona tenía un problema de base. En gente sana y sin carencia no hay pruebas suficientes de que haga crecer más el cabello.",
+          "Por eso conviene mirar el conjunto: el zinc, la vitamina D, el hierro, el estrés y las hormonas también cuentan. Lo repasamos en [vitaminas para la caída del cabello](vitaminas-para-la-caida-del-cabello)."
+        ]
+      },
+      {
+        h: "Cuánta necesitas y cómo tomarla",
+        ul: [
+          "Un adulto necesita unos 30 microgramos al día, y 35 durante la lactancia, contando la comida.",
+          "Tómala a la misma hora, después de comer, y sigue la dosis de la etiqueta.",
+          "No sumes varios complementos con biotina: más cantidad no da más resultado.",
+          "Dale tiempo. En las uñas, los cambios se midieron tras unos 5 meses."
+        ]
+      },
+      {
+        h: "Antes de tomarla",
+        ul: [
+          "Avisa a tu médico y al laboratorio antes de un análisis de sangre: puede alterar los resultados, por ejemplo los de la tiroides, y quizá tengas que suspenderla unos días.",
+          "Por vía oral, es probable que sea segura para la mayoría de las personas.",
+          "Mira el resto de la fórmula: Hair & Nails Forte lleva ashwagandha y vitamina A, así que no es para el embarazo ni la lactancia sin indicación médica.",
+          "Si se te cae mucho el cabello, a parches o de golpe, ve al dermatólogo."
+        ]
+      },
+      {
+        h: "Tu biotina, bien acompañada",
+        p: [
+          "[Hair & Nails Forte](hair-nails-forte) es la fórmula para el cabello y las uñas, y es vegana. [Radiant Skin Vitamins](radiant-skin) lleva la biotina junto al colágeno, para la piel. Si dudas entre las dos, lee [colágeno o biotina](colageno-o-biotina)."
+        ]
+      }
+    ],
+    faq: [
+      ["¿Para qué sirve la biotina en las mujeres?", "Para lo mismo que en los hombres: contribuye al mantenimiento normal del cabello y la piel, y se ha estudiado en uñas frágiles. En la lactancia se necesita un poco más."],
+      ["¿Para qué sirve la biotina en los hombres?", "Contribuye al mantenimiento normal del cabello y la piel. No está demostrado que frene la calvicie hereditaria: si es tu caso, consulta con un dermatólogo."],
+      ["¿Cuánto tarda en hacer efecto la biotina?", "No hay un plazo garantizado. En los estudios con uñas frágiles, los cambios se evaluaron tras unos 5 meses de toma diaria."],
+      ["¿La biotina tiene efectos secundarios?", "Suele tolerarse bien. El punto que más cuidado pide es que puede alterar análisis de sangre, así que avisa siempre que la tomas."],
+      ["¿Es mejor la biotina en gomitas o en pastillas?", "La vitamina es la misma. Elige la que te resulte más fácil de tomar todos los días y compara la dosis de cada etiqueta."]
+    ],
+    sources: [
+      ["MedlinePlus: biotina", "https://medlineplus.gov/spanish/druginfo/natural/313.html"],
+      ["Patel y colaboradores, Skin Appendage Disord 2017: biotina y cabello", "https://pubmed.ncbi.nlm.nih.gov/28879195/"],
+      ["Dasgupta, Adv Clin Chem 2022: biotina y análisis de sangre", "https://pubmed.ncbi.nlm.nih.gov/35953126/"]
+    ]
+  },
+  {
+    slug: "vitaminas-para-mujeres",
+    published: "2026-12-24",
+    crumb: "Vitaminas para mujeres",
+    title: "Vitaminas para mujeres según tu edad",
+    h1: "Vitaminas para mujeres: qué mirar a los 30, a los 40 y a los 50",
+    linkText: "Guía: vitaminas para mujeres por edad",
+    summary: "Qué nutrientes pesan más en cada etapa y cuándo una gomita suma.",
+    description:
+      "Ácido fólico, hierro, calcio, vitamina D y B12: qué necesita más una mujer a los 30, 40 y 50 años, y qué gomitas acompañan cada objetivo.",
+    intro:
+      "No necesitas las mismas vitaminas a los 30 que a los 50. Cambian la regla, los huesos, el descanso y la piel. Esta guía resume qué nutrientes conviene cuidar en cada etapa y en qué puede sumar una gomita.",
+    products: ["hair-nails-forte", "radiant-skin", "sexual-booster-women"],
+    findingsTitle: "Lo que ha visto la ciencia de sus ingredientes",
+    findings: ["colagenoVitaminas", "ashwaMujer", "vitaminaDCabello"],
+    offer: {
+      "hair-nails-forte": "Cabello y uñas: biotina, zinc, ácido fólico, ashwagandha y vitaminas A, B12 y D.",
+      "radiant-skin": "Piel: colágeno, coenzima Q10, biotina y vitaminas C y E.",
+      "sexual-booster-women": "Deseo y energía: maca, damiana y ashwagandha, solo para ella."
+    },
+    keywords: ["vitaminas para mujeres", "vitaminas para mujeres de 40 años", "vitaminas para mujeres de 50 años", "vitaminas para mujeres de 30 años", "vitaminas en gomitas para mujer", "vitaminas para la menopausia"],
+    actives: ["Ácido fólico", "Vitamina D", "Vitamina B12", "Colágeno"],
+    sections: [
+      {
+        h: "De los 20 a los 39: ácido fólico y hierro",
+        ul: [
+          "Ácido fólico: en edad fértil, [MedlinePlus](https://medlineplus.gov/spanish/ency/article/002408.htm) indica al menos 400 microgramos diarios de suplemento, porque reduce el riesgo de ciertos defectos en el embarazo. Si buscas un bebé, pide a tu médico un suplemento prenatal: nuestras gomitas no lo reemplazan.",
+          "Hierro: con reglas abundantes es fácil quedarse corta. La [falta de hierro](https://medlineplus.gov/spanish/ency/article/002422.htm) da poca energía, dolor de cabeza o falta de aire, y se confirma con un análisis. No lo tomes sin ese dato."
+        ]
+      },
+      {
+        h: "A los 40: energía, cabello y piel",
+        ul: [
+          "Vitamina D: [ayuda a absorber el calcio](https://medlineplus.gov/spanish/ency/article/002405.htm) y muy pocos alimentos la llevan de forma natural. Un análisis dice si te falta.",
+          "Proteína y [colágeno](colageno-en-gomitas): en 26 ensayos, el colágeno hidrolizado mejoró la hidratación y la elasticidad de la piel.",
+          "Si el cabello se afina, mira primero [las causas y las vitaminas](vitaminas-para-la-caida-del-cabello) que importan."
+        ]
+      },
+      {
+        h: "Desde los 50: calcio, vitamina D y B12",
+        ul: [
+          "Calcio: la necesidad sube a [1200 miligramos al día](https://medlineplus.gov/spanish/ency/article/002412.htm) a partir de los 51. La mejor fuente son los lácteos; las sardinas con hueso también ayudan.",
+          "Vitamina B12: su falta es [más común después de los 50](https://medlineplus.gov/spanish/ency/article/002403.htm) y en dietas vegetarianas o veganas."
+        ]
+      },
+      {
+        h: "Deseo, estrés y descanso, a cualquier edad",
+        p: [
+          "En un [ensayo con 80 mujeres con poco deseo](https://pubmed.ncbi.nlm.nih.gov/36447681/), la ashwagandha mejoró la función sexual más que el placebo en 8 semanas. Lee más en [libido femenina](libido-femenina). Si lo que te pesa es el estrés, sigue en [cortisol y estrés](cortisol-y-estres), y si es la noche, en [cómo dormir mejor](como-dormir-mejor)."
+        ]
+      },
+      {
+        h: "Lo que una gomita no hace",
+        p: [
+          "Nuestras fórmulas no llevan hierro ni calcio y no son un multivitamínico completo. Cada una mira a un objetivo: el cabello y las uñas, la piel o el deseo. La base sigue siendo la comida: verduras, frutas, legumbres, proteína y lácteos o sus alternativas."
+        ]
+      },
+      {
+        h: "Antes de elegir",
+        ul: [
+          "Embarazo o lactancia: no tomes Hair & Nails Forte ni Sexual Booster Women, que llevan ashwagandha, y consulta antes de cualquier otro complemento.",
+          "Consulta también si tienes una enfermedad del hígado, autoinmune, de la tiroides o sensible a las hormonas, o si tomas medicación.",
+          "Avisa que tomas biotina antes de un análisis de sangre.",
+          "Si el cansancio no se va, pide un examen antes de sumar vitaminas."
+        ]
+      },
+      {
+        h: "Elige por objetivo",
+        p: [
+          "[Hair & Nails Forte](hair-nails-forte) para el cabello y las uñas, [Radiant Skin Vitamins](radiant-skin) para la piel y [Sexual Booster Women](sexual-booster-women) para el deseo. Hair & Nails y Radiant Skin llevan biotina las dos, así que no agregues un tercer complemento que la tenga."
+        ]
+      }
+    ],
+    faq: [
+      ["¿Qué vitaminas debe tomar una mujer de 40 años?", "No hay una lista igual para todas. Conviene cuidar la vitamina D, el calcio de la comida y el hierro si hay reglas abundantes. Un análisis dice si algo falta de verdad."],
+      ["¿Y una mujer de 50 años o en la menopausia?", "Suben las necesidades de calcio, y se vuelve más común que falte la vitamina B12. Pregunta a tu médico si te conviene revisar también los huesos."],
+      ["¿Las vitaminas engordan?", "Las vitaminas no aportan calorías. Las gomitas sí pueden aportar unas pocas por su base, así que mira la tabla nutricional de cada frasco."],
+      ["¿Cuáles son las mejores vitaminas en gomitas para mujer?", "Las que responden a tu objetivo y puedes tomar con constancia. Compara la dosis, los activos y las precauciones de cada etiqueta."]
+    ],
+    sources: [
+      ["MedlinePlus: ácido fólico en la dieta", "https://medlineplus.gov/spanish/ency/article/002408.htm"],
+      ["MedlinePlus: hierro en la dieta", "https://medlineplus.gov/spanish/ency/article/002422.htm"],
+      ["MedlinePlus: calcio en la dieta", "https://medlineplus.gov/spanish/ency/article/002412.htm"],
+      ["MedlinePlus: vitamina D", "https://medlineplus.gov/spanish/ency/article/002405.htm"],
+      ["MedlinePlus: vitamina B12", "https://medlineplus.gov/spanish/ency/article/002403.htm"],
+      ["Pu y colaboradores, Nutrients 2023: colágeno", "https://pubmed.ncbi.nlm.nih.gov/37432180/"],
+      ["Oficina para la Salud de la Mujer de EE. UU.: vitaminas y minerales", "https://womenshealth.gov/healthy-eating/how-eat-health/vitamins-and-minerals-women"]
     ]
   }
 ];

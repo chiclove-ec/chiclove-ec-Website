@@ -1,4 +1,4 @@
-# Gomitas de melatonina: para qué sirven y cómo tomarlas
+# Gomitas de melatonina para dormir: para qué sirven y cómo tomarlas
 
 > Dormirte antes, dormir un poco más y dormir mejor: las tres cosas se han medido con la melatonina, la hormona con la que tu cuerpo se prepara para la noche. En gomita es tan fácil como apagar la luz.
 
@@ -57,6 +57,12 @@ El uso a corto plazo parece seguro; a largo plazo hay menos datos. Si las necesi
 
 **¿Puedo tomarlas si estoy embarazada?**  
 No se recomienda durante el embarazo ni la lactancia.
+
+**¿Hay gomitas para dormir para niños?**  
+Sleep Vitamins es solo para adultos. En los niños, la melatonina se reserva para una necesidad médica, con la dosis que indique el pediatra.
+
+**¿Dónde comprar gomitas para dormir en Ecuador?**  
+En [la ficha de Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins) ves el precio con IVA y la pides por WhatsApp, con envío a todo el país. También hay otras marcas en farmacias y supermercados: compara cuántas gomitas trae el frasco y su dosis.
 
 ## Fuentes
 

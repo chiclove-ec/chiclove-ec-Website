@@ -31,7 +31,10 @@ export const GUIDE_PATHS = Object.freeze([
   "/hinchazon-abdominal",
   "/fenogreco-para-hombres",
   "/libido-femenina",
-  "/a-que-hora-tomar-las-vitaminas"
+  "/a-que-hora-tomar-las-vitaminas",
+  "/opiniones-chic-and-love",
+  "/biotina-para-que-sirve",
+  "/vitaminas-para-mujeres"
 ]);
 
 export const VERIFICATION_FILES = Object.freeze({

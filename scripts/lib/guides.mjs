@@ -54,8 +54,8 @@ export const GUIDES = Object.freeze([
   base({
     slug: "melatonina-en-gomitas",
     crumb: "Melatonina en gomitas",
-    title: "Gomitas de melatonina: para qué sirven",
-    h1: "Gomitas de melatonina: para qué sirven y cómo tomarlas",
+    title: "Gomitas para dormir con melatonina",
+    h1: "Gomitas de melatonina para dormir: para qué sirven y cómo tomarlas",
     linkText: "Guía: cómo tomar las gomitas de melatonina",
     summary: "Dormirte antes y dormir mejor: qué se ha medido y cómo tomarlas.",
     description:
@@ -67,7 +67,7 @@ export const GUIDES = Object.freeze([
     offer: {
       "sleep-vitamins": "Melatonina y vitamina B6 con sabor a fresa, para que apagar la luz sea lo último que hagas."
     },
-    keywords: ["gomitas de melatonina", "melatonina para dormir", "melatonina efectos secundarios", "cómo tomar melatonina", "gomitas para dormir"],
+    keywords: ["gomitas para dormir", "gomitas de melatonina", "melatonina para qué sirve", "gomitas para dormir adultos", "melatonina efectos secundarios", "cómo tomar melatonina"],
     actives: ["Melatonina", "Vitamina B6"],
     sections: [
       {
@@ -110,7 +110,9 @@ export const GUIDES = Object.freeze([
       ["¿A qué hora tomo las gomitas de melatonina?", "Antes de dormir, como indica la etiqueta, y cuando ya no vayas a conducir."],
       ["¿Qué tan rápido hacen efecto?", "Cambia según la persona. En los estudios, quienes tomaron melatonina se durmieron antes que quienes tomaron placebo, unos 7 minutos en promedio."],
       ["¿Puedo tomarlas todas las noches?", "El uso a corto plazo parece seguro; a largo plazo hay menos datos. Si las necesitas a diario por mucho tiempo, coméntalo con tu médico."],
-      ["¿Puedo tomarlas si estoy embarazada?", "No se recomienda durante el embarazo ni la lactancia."]
+      ["¿Puedo tomarlas si estoy embarazada?", "No se recomienda durante el embarazo ni la lactancia."],
+      ["¿Hay gomitas para dormir para niños?", "Sleep Vitamins es solo para adultos. En los niños, la melatonina se reserva para una necesidad médica, con la dosis que indique el pediatra."],
+      ["¿Dónde comprar gomitas para dormir en Ecuador?", "En [la ficha de Sleep Vitamins](sleep-vitamins) ves el precio con IVA y la pides por WhatsApp, con envío a todo el país. También hay otras marcas en farmacias y supermercados: compara cuántas gomitas trae el frasco y su dosis."]
     ],
     sources: [
       ["Ferracioli-Oda y colaboradores, PLoS One 2013", "https://pubmed.ncbi.nlm.nih.gov/23691095/"],
@@ -378,7 +380,7 @@ export const GUIDES = Object.freeze([
     offer: {
       "anti-stress": "Ashwagandha, melisa y ginseng en 2 gomitas con sabor a naranja, para tus semanas más intensas."
     },
-    keywords: ["gomitas de ashwagandha", "ashwagandha para qué sirve", "ashwagandha efectos secundarios", "ashwagandha contraindicaciones", "adaptógenos"],
+    keywords: ["gomitas de ashwagandha", "ashwagandha para qué sirve", "ashwagandha para mujeres", "ashwagandha para hombres", "ashwagandha efectos secundarios", "ashwagandha contraindicaciones", "adaptógenos"],
     actives: ["Ashwagandha", "Melisa", "Ginseng"],
     sections: [
       {
@@ -392,6 +394,14 @@ export const GUIDES = Object.freeze([
         h: "Descansas mejor y rindes mejor",
         p: [
           "Una [revisión de 5 ensayos con 400 personas](https://pubmed.ncbi.nlm.nih.gov/34559859/) vio una mejora pequeña pero clara del sueño, mayor en quienes tenían insomnio y a partir de 8 semanas. Y en un [ensayo con 120 adultos](https://pubmed.ncbi.nlm.nih.gov/39498904/) mejoraron la memoria, la atención, el ánimo y el vigor."
+        ]
+      },
+      {
+        h: "Ashwagandha en mujeres y en hombres",
+        ul: [
+          "En mujeres: en un [ensayo con 80 participantes con poco deseo](https://pubmed.ncbi.nlm.nih.gov/36447681/), mejoró la función sexual más que el placebo en 8 semanas. No es para el embarazo ni la lactancia.",
+          "En hombres: en un [ensayo con hombres de 40 a 70 años con sobrepeso](https://pubmed.ncbi.nlm.nih.gov/30854916/), la testosterona subió un 14,7 % más que con placebo, pero el cansancio, el vigor y el bienestar sexual no mejoraron más que con él.",
+          "En los dos, su uso con más estudios es el estrés."
         ]
       },
       {
@@ -421,7 +431,8 @@ export const GUIDES = Object.freeze([
       ["¿Para qué sirve la ashwagandha?", "Para llevar mejor las temporadas de estrés y descansar mejor, que son sus dos usos con más estudios."],
       ["¿La ashwagandha quita la ansiedad?", "No es un tratamiento. Algunos estudios vieron mejores puntajes de ansiedad que con placebo, pero no reemplaza la ayuda profesional."],
       ["¿Puedo tomarla de noche?", "Sí, siguiendo la etiqueta. A algunas personas les da sueño, así que no conduzcas después."],
-      ["¿Sirve si tengo problemas de tiroides?", "No sin indicación de tu médico: puede influir en las hormonas tiroideas."]
+      ["¿Sirve si tengo problemas de tiroides?", "No sin indicación de tu médico: puede influir en las hormonas tiroideas."],
+      ["¿Dónde comprar ashwagandha en Ecuador?", "La tienes en gomitas en [la ficha de Anti-Stress](anti-stress), con el precio con IVA y envío a todo el país. También se vende en cápsulas en farmacias y tiendas naturales."]
     ],
     sources: [
       ["Li y colaboradores, J Integr Complement Med 2023: ginseng", "https://pubmed.ncbi.nlm.nih.gov/36730693/"],
@@ -429,6 +440,8 @@ export const GUIDES = Object.freeze([
       ["Arumugam y colaboradores, Explore 2024", "https://pubmed.ncbi.nlm.nih.gov/39348746/"],
       ["Cheah y colaboradores, PLoS One 2021", "https://pubmed.ncbi.nlm.nih.gov/34559859/"],
       ["Ghazizadeh y colaboradores, Phytother Res 2021: melisa", "https://pubmed.ncbi.nlm.nih.gov/34449930/"],
+      ["Ajgaonkar y colaboradores, Cureus 2022: ashwagandha en mujeres", "https://pubmed.ncbi.nlm.nih.gov/36447681/"],
+      ["Lopresti y colaboradores, Am J Mens Health 2019: ashwagandha en hombres", "https://pubmed.ncbi.nlm.nih.gov/30854916/"],
       ["NCCIH: ashwagandha", "https://www.nccih.nih.gov/health/ashwagandha"],
       ["MedlinePlus: ashwagandha", "https://medlineplus.gov/spanish/druginfo/natural/953.html"]
     ]
@@ -948,10 +961,10 @@ export const GUIDES = Object.freeze([
 /** Las guías por tema, para agrupar /guias y enlazar cada una con las de su tema. */
 export const GUIDE_TOPICS = Object.freeze([
   ["Dormir bien y bajar el ritmo", ["melatonina-en-gomitas", "como-dormir-mejor", "magnesio-o-melatonina-para-dormir", "cortisol-y-estres", "ashwagandha-en-gomitas", "toronjil-para-los-nervios", "ginseng-para-que-sirve"]],
-  ["Cabello, piel y uñas", ["gomitas-para-cabello-y-unas", "vitaminas-para-la-caida-del-cabello", "unas-quebradizas", "colageno-o-biotina", "colageno-en-gomitas", "coenzima-q10-para-la-piel"]],
+  ["Cabello, piel y uñas", ["gomitas-para-cabello-y-unas", "vitaminas-para-la-caida-del-cabello", "biotina-para-que-sirve", "unas-quebradizas", "colageno-o-biotina", "colageno-en-gomitas", "coenzima-q10-para-la-piel"]],
   ["Digestión y peso", ["hinchazon-abdominal", "vinagre-de-manzana-en-gomitas", "vinagre-de-manzana-para-bajar-de-peso"]],
   ["Energía y deseo", ["maca-en-gomitas", "libido-femenina", "fenogreco-para-hombres"]],
-  ["Elegir y tomar tus gomitas", ["vitaminas-en-gomitas-ecuador", "a-que-hora-tomar-las-vitaminas"]]
+  ["Elegir y tomar tus gomitas", ["vitaminas-en-gomitas-ecuador", "vitaminas-para-mujeres", "a-que-hora-tomar-las-vitaminas", "opiniones-chic-and-love"]]
 ].map(([title, slugs]) => Object.freeze({
   title,
   guides: Object.freeze(slugs.map((slug) => {
