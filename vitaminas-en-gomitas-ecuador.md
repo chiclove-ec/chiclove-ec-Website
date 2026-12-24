@@ -12,12 +12,12 @@ Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. 
 
 ## Empieza por lo que quieres sentir
 
-- Cabello más denso y uñas más firmes: [biotina, zinc y ashwagandha](https://chiclove-ec.com/gomitas-para-cabello-y-unas).
-- Una piel más hidratada y elástica: [colágeno con vitamina C](https://chiclove-ec.com/colageno-en-gomitas).
-- Dormirte antes: [melatonina](https://chiclove-ec.com/melatonina-en-gomitas).
-- Menos hinchazón y una digestión ligera: [jengibre y vinagre de manzana](https://chiclove-ec.com/vinagre-de-manzana-en-gomitas).
-- Menos estrés en semanas intensas: [ashwagandha y melisa](https://chiclove-ec.com/ashwagandha-en-gomitas).
-- Más deseo: [maca, para él y para ella](https://chiclove-ec.com/maca-en-gomitas).
+- Cabello más denso y uñas más firmes: [biotina, zinc y ashwagandha](https://chiclove-ec.com/gomitas-para-cabello-y-unas), en [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte).
+- Una piel más hidratada y elástica: [colágeno con vitamina C](https://chiclove-ec.com/colageno-en-gomitas), en [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin).
+- Dormirte antes: [melatonina](https://chiclove-ec.com/melatonina-en-gomitas), en [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins).
+- Menos hinchazón y una digestión ligera: [jengibre y vinagre de manzana](https://chiclove-ec.com/vinagre-de-manzana-en-gomitas), en [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana).
+- Menos estrés en semanas intensas: [ashwagandha y melisa](https://chiclove-ec.com/ashwagandha-en-gomitas), en [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress).
+- Más deseo: [maca](https://chiclove-ec.com/maca-en-gomitas), en [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women) para ella y [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) para él.
 
 ## Por qué en gomita
 

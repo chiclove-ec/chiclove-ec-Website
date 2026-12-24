@@ -74,6 +74,9 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
       '  <meta property="og:description" content="' + esc(description) + '">',
       '  <meta property="og:url" content="' + url + '">',
       '  <meta property="og:image" content="' + image + '">',
+      '  <meta property="og:image:type" content="image/jpeg">',
+      '  <meta property="og:image:width" content="1200">',
+      '  <meta property="og:image:height" content="' + (article ? 675 : 630) + '">',
       '  <meta property="og:image:alt" content="' + esc(imageAlt) + '">',
       '  <meta name="twitter:card" content="summary_large_image">',
       '  <meta name="twitter:image" content="' + image + '">',
@@ -305,6 +308,10 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
     ].join("\n");
   }
 
+  /* Las siete fórmulas, con enlace a su ficha: el índice de guías también vende. */
+  const productCard = (p) =>
+    '          <li><a href="' + pagePath(p.id + ".html") + '" data-product-id="' + p.id + '"><strong>' + esc(p.name) + "</strong><span>" + esc(p.tagline) + "</span></a></li>";
+
   function hubHtml() {
     const hub = GUIDES_HUB;
     const image = absolute(shareImage);
@@ -320,6 +327,12 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
         "          </ul>",
         "        </div>"
       ]),
+      '        <div class="doc">',
+      '          <h2 id="formulas">Las siete gomitas de estas guías</h2>',
+      '          <ul class="guide-cards">',
+      ...catalog.CL_PRODUCTS.map(productCard),
+      "          </ul>",
+      "        </div>",
       "      </div>",
       "    </section>",
       "  </main>"
@@ -362,6 +375,10 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
         ...topic.guides.map((g) => "- [" + g.h1 + "](" + BASE + g.slug + "): " + g.summary),
         ""
       ]),
+      "## Las siete gomitas de estas guías",
+      "",
+      ...catalog.CL_PRODUCTS.map((p) => "- [" + p.name + "](" + BASE + pagePath(p.id + ".html") + "): " + p.tagline),
+      "",
       "Catálogo completo: " + BASE + "tienda.md",
       ""
     ].join("\n");

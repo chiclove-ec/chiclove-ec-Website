@@ -122,6 +122,9 @@ de 2026 que las guías den ganas de comprar: beneficio primero, tono cercano. No
 retirado (PubMed 38966098) ni la revisión que lo incluye (41010525). En la fórmula de vinagre, lo estudiado para la
 inflamación es el jengibre, no el vinagre.
 
+El `<title>` de una guía cabe en 60 caracteres **con la marca puesta**: `title` tiene 40 como mucho, empieza por lo que
+se busca y no repite «Ecuador», que ya va en la marca. `description`, de 100 a 155, da el beneficio con su estudio.
+
 ## Estándares de diseño y estética para agentes
 
 Antes de proponer o tocar cualquier archivo de la interfaz, el agente debe verificar que cumple la

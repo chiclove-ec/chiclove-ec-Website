@@ -38,4 +38,14 @@
 - [Vitaminas en gomitas en Ecuador: cómo elegir la tuya](https://chiclove-ec.com/vitaminas-en-gomitas-ecuador): Qué fórmula va con tu objetivo y qué mirar antes de comprar.
 - [A qué hora tomar las vitaminas y cuáles puedes combinar](https://chiclove-ec.com/a-que-hora-tomar-las-vitaminas): Mañana, después de comer o antes de dormir: el horario de cada gomita.
 
+## Las siete gomitas de estas guías
+
+- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Cabello más fuerte. Uñas de acero.
+- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Tu piel, en modo glow.
+- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Digestión ligera.
+- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Duerme profundo. Despierta increíble.
+- [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women): Enciende tu energía.
+- [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men): Rendimiento al máximo.
+- [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress): Serenidad para días intensos.
+
 Catálogo completo: https://chiclove-ec.com/tienda.md

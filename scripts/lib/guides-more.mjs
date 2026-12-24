@@ -9,12 +9,12 @@ export const MORE_GUIDES = [
   {
     slug: "toronjil-para-los-nervios",
     crumb: "Toronjil para los nervios",
-    title: "Toronjil o melisa: para qué sirve y cómo tomarlo",
+    title: "Toronjil o melisa: para qué sirve",
     h1: "Toronjil o melisa: para qué sirve y cómo tomarlo",
     linkText: "Guía: toronjil (melisa) para los nervios",
     summary: "Más calma y mejor sueño: lo que se ha medido con la planta de las aguas aromáticas.",
     description:
-      "Para qué sirve el toronjil o melisa, qué dicen los estudios sobre nervios y calma, cómo tomarlo en agua aromática o gomitas y precauciones.",
+      "Más calma y mejor sueño: qué se ha medido con el toronjil o melisa, cómo tomarlo en agua aromática o en gomitas y qué precauciones tener.",
     intro:
       "La abuela tenía razón con el agua de toronjil. En los estudios, la melisa, que es la misma planta, dio más calma en una hora y mejor sueño que el placebo. Y ahora también viene en gomita.",
     products: ["anti-stress"],
@@ -89,12 +89,12 @@ export const MORE_GUIDES = [
   {
     slug: "ginseng-para-que-sirve",
     crumb: "Ginseng",
-    title: "Ginseng: para qué sirve y quién no debe tomarlo",
+    title: "Ginseng: para qué sirve y cómo tomarlo",
     h1: "Ginseng: para qué sirve y quién no debe tomarlo",
     linkText: "Guía: ginseng para el cansancio",
     summary: "Menos cansancio y mente despierta: qué se ha medido con la raíz coreana.",
     description:
-      "Para qué sirve el ginseng coreano (Panax ginseng): cansancio, concentración y energía según los estudios, cómo tomarlo y contraindicaciones.",
+      "Menos cansancio: lo que vieron 19 ensayos con ginseng. Para qué sirve el ginseng coreano, cómo tomarlo y quién debe consultar antes.",
     intro:
       "Menos cansancio y la mente más despierta: por eso se busca el ginseng coreano, y es justo lo que se ha estudiado. Esta raíz de la medicina asiática va bien en las semanas en que todo se junta.",
     products: ["anti-stress"],
@@ -160,12 +160,12 @@ export const MORE_GUIDES = [
   {
     slug: "colageno-o-biotina",
     crumb: "Colágeno o biotina",
-    title: "¿Colágeno o biotina? Cuál elegir para piel y cabello",
+    title: "¿Colágeno o biotina? Cuál elegir",
     h1: "¿Colágeno o biotina? Cuál elegir para piel, cabello y uñas",
     linkText: "Guía: colágeno o biotina, cuál elegir",
     summary: "Uno mira más a la piel y la otra al cabello y las uñas. Así eliges.",
     description:
-      "Colágeno o biotina: qué hace cada uno, cuál elegir para la piel, el cabello o las uñas, si se pueden tomar juntos y precio en Ecuador.",
+      "El colágeno mira más a la piel; la biotina, al cabello y las uñas. Qué vieron los estudios, si van bien juntos y precio en Ecuador.",
     intro:
       "Colágeno para una piel más hidratada y elástica, biotina para uñas más firmes y un cabello bien nutrido. Las dos tienen estudios detrás, y puedes elegir una o llevarlas juntas.",
     products: ["radiant-skin", "hair-nails-forte"],
@@ -232,12 +232,12 @@ export const MORE_GUIDES = [
   {
     slug: "coenzima-q10-para-la-piel",
     crumb: "Coenzima Q10",
-    title: "Coenzima Q10 para la piel: para qué sirve",
+    title: "Coenzima Q10 para la piel: beneficios",
     h1: "Coenzima Q10 para la piel: para qué sirve y cómo tomarla",
     linkText: "Guía: coenzima Q10 para la piel",
     summary: "Suavidad y arrugas visibles: lo que se ha medido con este antioxidante.",
     description:
-      "Coenzima Q10 para la piel: para qué sirve, qué vieron los estudios sobre arrugas y suavidad, con qué se combina, precauciones y precio en Ecuador.",
+      "Piel más suave y menos arrugas visibles en 12 semanas: lo que se midió con coenzima Q10, con qué combinarla y precio en Ecuador.",
     intro:
       "Piel más suave y menos arrugas visibles en 12 semanas: es lo que vio un ensayo clínico con coenzima Q10. Es un antioxidante que tu cuerpo ya fabrica, y con colágeno hace muy buena pareja.",
     products: ["radiant-skin"],
@@ -303,12 +303,12 @@ export const MORE_GUIDES = [
   {
     slug: "unas-quebradizas",
     crumb: "Uñas quebradizas",
-    title: "Uñas quebradizas: causas, cuidados y vitaminas",
+    title: "Uñas quebradizas: causas y vitaminas",
     h1: "Uñas quebradizas: por qué pasa, cómo cuidarlas y qué vitaminas ayudan",
     linkText: "Guía: qué hacer con las uñas quebradizas",
     summary: "Uñas más firmes con biotina, y los cuidados que la acompañan.",
     description:
-      "Uñas quebradizas o débiles: causas más frecuentes, cuidados que sí ayudan, qué se sabe de la biotina y el zinc, y cuándo ir al médico.",
+      "Por qué se rompen las uñas, qué cuidados ayudan y qué pasó con la biotina: 9 de cada 10 personas evaluadas las tuvieron más firmes.",
     intro:
       "En un estudio con uñas frágiles, 9 de cada 10 personas evaluadas las tuvieron más firmes con biotina diaria. Si las tuyas se abren en capas o se rompen al primer golpe, aquí tienes por qué pasa y qué puedes hacer desde hoy.",
     products: ["hair-nails-forte"],
@@ -382,12 +382,12 @@ export const MORE_GUIDES = [
   {
     slug: "hinchazon-abdominal",
     crumb: "Hinchazón abdominal",
-    title: "Hinchazón abdominal: causas y qué puedes hacer",
+    title: "Hinchazón abdominal: causas y qué hacer",
     h1: "Hinchazón abdominal: por qué pasa y qué puedes hacer",
     linkText: "Guía: qué hacer con la hinchazón",
     summary: "Por qué te sientes inflado y qué se ha visto con el jengibre.",
     description:
-      "Hinchazón después de comer: causas frecuentes, qué alimentos y hábitos cambiar, qué se sabe del jengibre y cuándo ir al médico.",
+      "Por qué te hinchas después de comer, qué hábitos cambiar y qué se vio con jengibre y alcachofa: menos llenura e hinchazón en 4 semanas.",
     intro:
       "El pantalón que aprieta después del almuerzo tiene arreglo. Comer más despacio ayuda, y el jengibre también tiene lo suyo: en ensayos clínicos redujo la llenura y la hinchazón más que el placebo.",
     products: ["vinagre-de-manzana"],
@@ -470,7 +470,7 @@ export const MORE_GUIDES = [
     linkText: "Guía: fenogreco para hombres",
     summary: "Deseo, testosterona y precauciones de una semilla muy buscada.",
     description:
-      "Fenogreco para hombres: qué se ha estudiado sobre deseo y testosterona, con qué se combina, cómo tomarlo, precauciones y precio en Ecuador.",
+      "Mejor función sexual en 12 semanas en un ensayo con 120 hombres. Para qué sirve el fenogreco, cómo tomarlo y precio en Ecuador.",
     intro:
       "Más deseo, más energía y relaciones más frecuentes: es lo que reportaron hombres sanos que tomaron extracto de fenogreco en dos ensayos clínicos. Por eso esta semilla está en nuestra fórmula para ellos, junto a la maca.",
     products: ["sexual-booster-men"],
@@ -539,12 +539,12 @@ export const MORE_GUIDES = [
   {
     slug: "libido-femenina",
     crumb: "Libido femenina",
-    title: "Libido femenina baja: causas, damiana y maca",
+    title: "Libido femenina baja: causas y qué hacer",
     h1: "Libido femenina: por qué baja y qué se sabe de la damiana y la maca",
     linkText: "Guía: libido femenina, damiana y maca",
     summary: "Qué se ha visto con la ashwagandha, la maca y la damiana, y por qué cambia el deseo.",
     description:
-      "Libido femenina baja: causas frecuentes, hábitos que ayudan, qué se sabe de la damiana y la maca, precauciones y cuándo consultar.",
+      "Por qué baja el deseo, qué hábitos ayudan y qué se vio con ashwagandha, maca y damiana, las tres plantas de nuestra gomita para ellas.",
     intro:
       "Más deseo, más excitación y más satisfacción: es lo que midió en 8 semanas un ensayo con mujeres que tomaron ashwagandha. Junto a la maca y la damiana, es una de las tres plantas de nuestra fórmula para ellas.",
     products: ["sexual-booster-women"],
@@ -614,12 +614,12 @@ export const MORE_GUIDES = [
   {
     slug: "a-que-hora-tomar-las-vitaminas",
     crumb: "A qué hora tomar las vitaminas",
-    title: "A qué hora tomar las vitaminas y cuáles combinar",
+    title: "A qué hora tomar las vitaminas",
     h1: "A qué hora tomar las vitaminas y cuáles puedes combinar",
     linkText: "Guía: a qué hora tomar tus gomitas",
     summary: "Mañana, después de comer o antes de dormir: el horario de cada gomita.",
     description:
-      "A qué hora tomar las vitaminas: en ayunas, con comida o de noche. Horario de cada gomita, cuáles combinar y qué ingredientes no repetir.",
+      "En ayunas, después de comer o antes de dormir: el horario de cada gomita, cuáles puedes combinar y qué ingredientes no repetir.",
     intro:
       "60 días para el estrés, 12 semanas para la piel: en los estudios, los cambios se midieron después de semanas de toma diaria. La mejor hora es la que puedes repetir, y aquí tienes la de cada gomita.",
     products: ["hair-nails-forte", "radiant-skin", "sleep-vitamins", "anti-stress"],

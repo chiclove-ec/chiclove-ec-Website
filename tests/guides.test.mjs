@@ -45,8 +45,6 @@ test("las guías citan fuentes, no prometen curas y no escriben precios a mano",
     assert.ok(guide.sources.length >= 2, guide.slug + ": sin fuentes suficientes");
     assert.ok(guide.sources.every(([name, url]) => name && url.startsWith("https://")), guide.slug);
     const html = read(guide.slug + ".html");
-    assert.ok(guide.title.length <= 60, guide.slug + ": título demasiado largo");
-    assert.ok(guide.description.length <= 165, guide.slug + ": descripción demasiado larga");
     assert.match(html, /<article class="doc">/);
     assert.doesNotMatch(html.replace(/<[^>]+>/g, " "), /(?<!\b(?:no|ni) )\b(?:cura|curan|elimina la ansiedad|garantiza(?:do|mos)? resultados)\b/i);
     assert.equal(html.match(/<h1>/g).length, 1, guide.slug + ": un solo H1");
@@ -165,5 +163,36 @@ test("los hallazgos no citan ensayos retirados y las fichas enseñan los suyos",
   for (const product of catalog.CL_PRODUCTS) {
     const html = read(product.id + ".html");
     for (const { title } of findingsForProduct(product.id)) assert.ok(html.includes("<strong>" + title + "</strong>"), product.id + ": " + title);
+  }
+});
+
+/* Google recorta por ancho, sin cifra oficial: unos 60 caracteres de título y 155 de
+   descripción caben en la mayoría de pantallas. El título cuenta con la marca puesta. */
+test("cómo se ven las guías en Google: título, descripción y foto", () => {
+  const descriptions = new Set();
+  for (const slug of slugs) {
+    const html = read(slug + ".html");
+    const attribute = (pattern) => plainText(html.match(pattern)?.[1] ?? "");
+    const title = attribute(/<title>([^<]+)<\/title>/);
+    const description = attribute(/<meta name="description" content="([^"]+)">/);
+    assert.ok(title.length <= 60, slug + ": título de " + title.length + " caracteres");
+    assert.ok(description.length >= 100 && description.length <= 155, slug + ": descripción de " + description.length + " caracteres");
+    assert.equal(attribute(/<meta property="og:title" content="([^"]+)">/), title, slug);
+    assert.equal(attribute(/<meta property="og:description" content="([^"]+)">/), description, slug);
+    assert.match(html, /<meta property="og:image:width" content="1200">/, slug);
+    assert.match(html, /<meta property="og:image:height" content="(?:675|630)">/, slug);
+    descriptions.add(description);
+  }
+  assert.equal(descriptions.size, slugs.length, "dos guías comparten descripción");
+});
+
+test("cada guía enlaza sus fórmulas, y el índice y la guía general, las siete", () => {
+  const links = (slug, id) => read(slug + ".html").match(/<main>[\s\S]*<\/main>/)[0].split('href="' + id + '"').length - 1;
+  const all = catalog.CL_PRODUCTS.map((product) => product.id);
+  for (const guide of GUIDES) {
+    for (const id of guide.products) assert.ok(links(guide.slug, id) >= 4, guide.slug + ": poco enlazada con " + id);
+  }
+  for (const slug of [GUIDES_HUB.slug, "vitaminas-en-gomitas-ecuador"]) {
+    for (const id of all) assert.ok(links(slug, id) >= 1, slug + ": no enlaza " + id);
   }
 });
