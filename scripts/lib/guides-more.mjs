@@ -331,7 +331,7 @@ export const MORE_GUIDES = [
       ["¿Qué vitamina falta cuando las uñas se rompen?", "Puede faltar biotina o hierro, pero muchas veces la causa es la humedad, el esmalte o la edad. Un análisis lo aclara."],
       ["¿Cuánto tarda en crecer una uña sana?", "Una uña de la mano tarda varios meses en renovarse por completo, así que cualquier cambio necesita paciencia."],
       ["¿Las gomitas de biotina sirven para las uñas?", "La biotina se ha estudiado en uñas frágiles con resultados alentadores en estudios pequeños. El zinc contribuye al mantenimiento normal de las uñas."],
-      ["¿Qué significan las manchas blancas?", "Suelen deberse a golpes, medicamentos o enfermedades. Si aparecen en muchas uñas o no se van, consúltalo."]
+      ["¿Qué significan las manchas blancas?", "A menudo se deben a medicamentos o enfermedades. Si aparecen en muchas uñas o no se van, consúltalo."]
     ],
     sources: [
       ["MedlinePlus: anomalías de la uña", "https://medlineplus.gov/spanish/ency/article/003247.htm"],
