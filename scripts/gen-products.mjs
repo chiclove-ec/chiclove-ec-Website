@@ -1809,7 +1809,33 @@ function renderHomeGuides(html) {
     '\n        <ul class="guide-cards">\n' + cards.slice(HOME_GUIDES).join("\n") + "\n        </ul>\n        </details>" + close);
 }
 
-writeFileSync(resolve(root, "index.html"), renderHomeGuides(renderHomeGrid(homeTemplate)));
+/* Los precios sueltos de la portada (portada y foto editorial), escritos en el HTML con el
+   mismo marcado que js/main.js: sin JavaScript también se lee el precio, no «Consulta». */
+function renderHomePrices(html) {
+  const replaceOnce = (source, pattern, build) => {
+    if (!pattern.test(source)) throw new Error("La portada perdió un precio: " + pattern);
+    return source.replace(pattern, build);
+  };
+  const from = replaceOnce(html, /(<strong data-single-start>)[^<]*(<\/strong>)/, (_, open, close) =>
+    open + "Desde " + esc(clMoney(catalog.clCurrentSingleMinimum())) + close);
+  return replaceOnce(
+    from,
+    /(<a class="media-shop"[^>]*aria-label=")[^"]*("[^>]*data-editorial-product="([^"]+)">[\s\S]*?data-editorial-price>)[\s\S]*?(<\/small>)/,
+    (_, open, middle, id, close) => {
+      const p = catalog.CL_PRODUCTS.find((product) => product.id === id);
+      if (!p) throw new Error("La portada enlaza un producto que no existe: " + id);
+      const price = clMoney(clSinglePrice(p));
+      const promo = clActivePromo(p);
+      const label = "Ver " + p.name + " por " + price + (promo ? ", precio normal " + clMoney(p.price) : "");
+      const markup = promo
+        ? "<del>" + esc(clMoney(p.price)) + "</del><span>" + esc(price) + "</span><em>−" + clPromoPercent(p) + "%</em>"
+        : esc(price);
+      return open + esc(label) + middle + markup + close;
+    }
+  );
+}
+
+writeFileSync(resolve(root, "index.html"), renderHomePrices(renderHomeGuides(renderHomeGrid(homeTemplate))));
 writeFileSync(resolve(root, "tienda.html"), renderStoreGrid(storeTemplate));
 writeFileSync(resolve(root, "index.md"), homeMarkdown());
 writeFileSync(resolve(root, "tienda.md"), storeMarkdown());

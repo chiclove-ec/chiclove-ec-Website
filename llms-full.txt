@@ -4283,6 +4283,10 @@ La medición de campañas requiere un permiso adicional y voluntario. Al elegir 
 
 GA4 conserva los datos de usuario y eventos usados en exploraciones durante 14 meses; el plazo del usuario puede reiniciarse con actividad nueva. Los informes estadísticos agregados tienen su propio tratamiento de conservación.
 
+### Cookies
+
+Este sitio no guarda cookies de analítica ni de publicidad hasta que las aceptas. Si eliges «Solo analítica», Google Analytics 4 guarda las cookies `_ga` y las que empiezan por `_ga_`, que distinguen una visita de otra y duran hasta dos años. Si eliges «Analítica y campañas», Google puede guardar además cookies que empiezan por `_gcl_`, para medir el resultado de nuestros anuncios. Si rechazas o retiras tu permiso, borramos esas cookies de este sitio. Tu elección se guarda en el almacenamiento local de tu navegador.
+
 ### Al usar el carrito
 
 Los productos añadidos se guardan en el **almacenamiento local del navegador** (`localStorage`),
@@ -4340,7 +4344,7 @@ escribió.
 - [Índice para agentes](https://chiclove-ec.com/llms.txt)
 - [Versión HTML de esta página](https://chiclove-ec.com/privacy)
 
-Última revisión: 7 de septiembre de 2026.
+Última revisión: 25 de diciembre de 2026.
 
 ---
 

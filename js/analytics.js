@@ -478,7 +478,11 @@
     var copy = document.createElement("p");
     copy.textContent = state.consent === "granted" && !state.preferencesRecorded
       ? "Tu analítica sigue activa. Si quieres, Google puede medir también el resultado de nuestros anuncios, sin publicidad personalizada."
-      : "Solo medimos tu visita si lo permites. Con «Analítica y campañas», Google mide también el resultado de nuestros anuncios, sin publicidad personalizada. Nunca enviamos tus datos de contacto ni tus conversaciones.";
+      : "Usamos cookies de analítica solo si las aceptas. Con «Analítica y campañas», Google mide también el resultado de nuestros anuncios, sin publicidad personalizada. Nunca enviamos tus datos de contacto ni tus conversaciones.";
+    var policy = document.createElement("a");
+    policy.href = "/privacy";
+    policy.textContent = "Política de privacidad";
+    copy.append(" ", policy);
     var actions = document.createElement("div");
     actions.className = "cl-consent-actions";
     var reject = document.createElement("button");

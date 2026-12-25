@@ -1768,6 +1768,7 @@ body.ui-locked .cl-consent-banner { display: none; }
 body:has(> .cl-consent-banner) .footer { padding-bottom: 230px; }
 .cl-consent-banner strong { display: block; text-align: center; font-size: 15px; font-weight: 700; letter-spacing: 0.01em; color: var(--ink-2); }
 .cl-consent-banner p { max-width: 470px; margin: 7px auto 0; text-align: center; color: var(--muted); font-size: 12.5px; line-height: 1.5; }
+.cl-consent-banner p a { color: var(--ink-2); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
 .cl-consent-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 9px; margin-top: 14px; }
 .cl-consent-actions .btn {
   min-width: 142px;
