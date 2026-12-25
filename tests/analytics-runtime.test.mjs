@@ -268,3 +268,14 @@ test("el evento de compatibilidad no sobrescribe una elección nueva de campaña
   assert.equal(latestConsent(b).ad_user_data,"granted");
   assert.equal(JSON.parse(b.window.localStorage.getItem("cl_consent_preferences_v2")).campaigns,"granted");
 });
+
+test("el aviso nombra las cookies, enlaza la política y no carga nada antes de aceptar", () => {
+  const b=browser("");
+  const banner=b.document.getElementById("cl-consent-banner");
+  const [, copy, actions]=banner.children;
+  assert.match(copy.textContent,/cookies/);
+  assert.equal(copy.children.find((el)=>el.href==="/privacy")?.textContent,"Política de privacidad");
+  assert.deepEqual(actions.children.map((el)=>el.textContent),["Rechazar","Solo analítica","Analítica y campañas"]);
+  assert.equal(b.document.head.children.length,0,"ningún script externo antes de elegir");
+  assert.match(readFileSync(new URL("../privacy.html", import.meta.url),"utf8"),/<h3 id="cookies">Cookies<\/h3>/);
+});

@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { test } from "node:test";
 
-import { projectRoot } from "../scripts/lib/catalog.mjs";
+import { loadCatalog, projectRoot } from "../scripts/lib/catalog.mjs";
 
 const read = (file) => readFileSync(resolve(projectRoot, file), "utf8");
 
@@ -103,4 +103,15 @@ test("los precios se escriben siempre con punto, igual que en el carrito", () =>
   for (const file of ["index.html", "tienda.html", "producto.html", "terms.html", "anti-stress.html", "melatonina-en-gomitas.html", "llms.txt", "llms-full.txt"]) {
     assert.doesNotMatch(readFileSync(resolve(projectRoot, file), "utf8"), /\$\d+,\d{2}/, file);
   }
+});
+
+test("la portada lleva escrito el mismo precio que las fichas, sin esperar a JavaScript", () => {
+  const html = read("index.html");
+  const { CL_PRODUCTS, clActivePromo, clCurrentSingleMinimum, clMoney, clSinglePrice } = loadCatalog();
+  assert.doesNotMatch(html, /Consulta (?:el )?precios?/);
+  assert.ok(html.includes("<strong data-single-start>Desde " + clMoney(clCurrentSingleMinimum()) + "</strong>"));
+  const [, id, shown] = html.match(/data-editorial-product="([^"]+)">[\s\S]*?data-editorial-price>([\s\S]*?)<\/small>/);
+  const product = CL_PRODUCTS.find((item) => item.id === id);
+  assert.ok(shown.includes(clMoney(clSinglePrice(product))));
+  assert.equal(shown.includes("<del>"), Boolean(clActivePromo(product)));
 });
