@@ -292,19 +292,6 @@
     addScrubber(section, function (rect) { render(pinnedProgress(rect)); });
   }
 
-  function initConsentRoom() {
-    if (!("IntersectionObserver" in window)) return;
-    var seen = new Set();
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) seen.add(entry.target);
-        else seen.delete(entry.target);
-      });
-      document.body.classList.toggle("is-buying", seen.size > 0);
-    }, { rootMargin: "-55% 0px -5% 0px" });
-    document.querySelectorAll(".bo-buy, .formula-story, .guide-buy").forEach(function (el) { observer.observe(el); });
-  }
-
   /* ---------- hero: los frascos se separan y la portada se aleja (sin reacción al cursor) ---------- */
   function initHero() {
     var hero = document.querySelector("[data-hero-scrub]");
@@ -1202,7 +1189,6 @@
     measureSiteTop();
     if (!reduceMotion && document.querySelector("[data-goma-slot]")) initGoma();
     initFormulaStory();
-    initConsentRoom();
     initActivesStory();
     initStickyFilters();
     initShelfProgress();

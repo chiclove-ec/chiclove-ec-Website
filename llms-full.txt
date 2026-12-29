@@ -4274,18 +4274,18 @@ Ecuador. Puedes contactarnos en [ventas@laboratorioslira.com](mailto:ventas@labo
 ### Al navegar el sitio
 
 Si la persona acepta, usamos Google Analytics 4 y, cuando esté habilitado, Microsoft Clarity para
-conocer visitas, campañas de origen, páginas y productos consultados, navegación, profundidad de lectura, tiempo de interacción, rendimiento y fallos técnicos. La analítica es
+conocer visitas, páginas y productos consultados, navegación, profundidad de lectura, tiempo de interacción, rendimiento y fallos técnicos. La analítica es
 opcional y solo se activa después del consentimiento; si se rechaza, esas herramientas no cargan.
 No enviamos nombres, teléfonos ni conversaciones de WhatsApp. Con consentimiento enviamos eventos del catálogo público: productos, variantes, cantidades y valores de las interacciones con el carrito, sin identificar a la persona con sus datos de contacto. El proveedor de
 alojamiento puede registrar peticiones técnicas en sus propios registros.
 
-La medición de campañas requiere un permiso adicional y voluntario. Al elegir «Analítica y campañas», la persona permite que Google utilice los datos de actividad y las cookies correspondientes para medir resultados publicitarios. Esta opción no activa publicidad personalizada. Puede elegir «Solo analítica» o «Rechazar» y modificarlo después en las preferencias. Las aceptaciones anteriores de analítica no se amplían a campañas automáticamente.
+Elige «Aceptar» para permitir la analítica. Si además marcas la casilla de campañas, Google podrá medir el resultado de nuestros anuncios, sin personalizar publicidad. Puedes rechazar ambas opciones y seguir comprando. Para retirar tu permiso, abre «Configurar cookies» en el pie de página y elige «Rechazar».
 
 GA4 conserva los datos de usuario y eventos usados en exploraciones durante 14 meses; el plazo del usuario puede reiniciarse con actividad nueva. Los informes estadísticos agregados tienen su propio tratamiento de conservación.
 
 ### Cookies
 
-Este sitio no guarda cookies de analítica ni de publicidad hasta que las aceptas. Si eliges «Solo analítica», Google Analytics 4 guarda las cookies `_ga` y las que empiezan por `_ga_`, que distinguen una visita de otra y duran hasta dos años. Si eliges «Analítica y campañas», Google puede guardar además cookies que empiezan por `_gcl_`, para medir el resultado de nuestros anuncios. Si rechazas o retiras tu permiso, borramos esas cookies de este sitio. Tu elección se guarda en el almacenamiento local de tu navegador.
+Este sitio no guarda cookies de analítica ni de publicidad hasta que las aceptas. Si aceptas la analítica, Google Analytics 4 guarda las cookies `_ga` y las que empiezan por `_ga_`, que distinguen una visita de otra y duran hasta dos años. Si además marcas la casilla de campañas, Google puede guardar además cookies que empiezan por `_gcl_`, para medir el resultado de nuestros anuncios. Si rechazas o retiras tu permiso, borramos esas cookies de este sitio. Tu elección se guarda en el almacenamiento local de tu navegador.
 
 ### Al usar el carrito
 

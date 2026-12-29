@@ -63,6 +63,7 @@
 
   function googleDefaults() {
     var params = { page_location: window.location.origin + pageContext().page_path, page_referrer: cleanReferrer() };
+    if (state.campaignConsent !== "granted") return params;
     var query = new URLSearchParams(window.location.search);
     var campaigns = { utm_source: "campaign_source", utm_medium: "campaign_medium", utm_campaign: "campaign_name",
       utm_id: "campaign_id", utm_content: "campaign_content" };
@@ -100,7 +101,7 @@
         return { analytics: parsed.analytics, campaigns: parsed.analytics === "granted" ? parsed.campaigns : "denied", recorded: true };
       }
       var legacy = window.localStorage.getItem(CONSENT_KEY);
-      return { analytics: /^(granted|denied)$/.test(legacy) ? legacy : "", campaigns: "denied", recorded: false };
+      return legacy === "denied" ? { analytics: "denied", campaigns: "denied", recorded: true } : empty;
     } catch (e) { return empty; }
   }
 
@@ -140,6 +141,7 @@
 
   function startGoogleAnalytics() {
     if (!validGaId(config.ga4MeasurementId)) return;
+    initializeGoogleConsent();
     window["ga-disable-" + config.ga4MeasurementId] = false;
     updateGoogleConsent();
     window.gtag("js", new Date());
@@ -328,7 +330,9 @@
   }
 
   function clearGoogleCookies(analytics, campaigns) {
-    (document.cookie || "").split(";").forEach(function (entry) {
+    var cookies;
+    try { cookies = document.cookie || ""; } catch (e) { return; }
+    cookies.split(";").forEach(function (entry) {
       var key = entry.split("=")[0].trim();
       if (!(analytics && /^_ga(?:_|$)|^_gid$|^_gat/.test(key)) && !(campaigns && /^_gcl_/.test(key))) return;
       var base = key + "=; Max-Age=0; path=/; SameSite=Lax";
@@ -474,11 +478,9 @@
     banner.setAttribute("role", "dialog");
     banner.setAttribute("aria-label", "Preferencias de privacidad");
     var title = document.createElement("strong");
-    title.textContent = "Tu privacidad importa";
+    title.textContent = "Cookies opcionales";
     var copy = document.createElement("p");
-    copy.textContent = state.consent === "granted" && !state.preferencesRecorded
-      ? "Tu analítica sigue activa. Si quieres, Google puede medir también el resultado de nuestros anuncios, sin publicidad personalizada."
-      : "Usamos cookies de analítica solo si las aceptas. Con «Analítica y campañas», Google mide también el resultado de nuestros anuncios, sin publicidad personalizada. Nunca enviamos tus datos de contacto ni tus conversaciones.";
+    copy.textContent = "Si aceptas, usamos cookies de Google Analytics para saber qué páginas visitas y cómo usas la tienda. Puedes cambiar tu decisión en el pie de página.";
     var policy = document.createElement("a");
     policy.href = "/privacy";
     policy.textContent = "Política de privacidad";
@@ -493,15 +495,15 @@
     var accept = document.createElement("button");
     accept.type = "button";
     accept.className = "btn btn-primary";
-    accept.textContent = "Solo analítica";
-    accept.addEventListener("click", function () { setConsent("granted"); });
-    var campaigns = document.createElement("button");
-    campaigns.type = "button";
-    campaigns.className = "btn btn-primary";
-    campaigns.textContent = "Analítica y campañas";
-    campaigns.addEventListener("click", function () { setConsent("granted", true); });
-    actions.append(reject, accept, campaigns);
-    banner.append(title, copy, actions);
+    accept.textContent = "Aceptar";
+    var label = document.createElement("label");
+    var campaigns = document.createElement("input");
+    campaigns.type = "checkbox";
+    campaigns.checked = state.campaignConsent === "granted";
+    label.append(campaigns, "Permitir también que Google mida nuestras campañas");
+    accept.addEventListener("click", function () { setConsent("granted", campaigns.checked); });
+    actions.append(reject, accept);
+    banner.append(title, copy, label, actions);
     document.body.appendChild(banner);
   }
 
@@ -513,16 +515,29 @@
   };
 
   if (preferences.legacyWithdrawal) saveConsent("denied", "denied");
-  if (state.consent === "denied") clearGoogleCookies(true, true);
-  initializeGoogleConsent();
+  if (state.consent !== "granted") clearGoogleCookies(true, true);
   if (state.consent === "granted") activate();
   if (state.consent !== "denied" && !state.preferencesRecorded) {
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", showBanner);
     else showBanner();
   }
   trackClicks();
+  var privacy = document.querySelector('.footer a[href="privacy"], .footer a[href="/privacy"]');
+  if (privacy && privacy.closest("li")) {
+    var item = document.createElement("li");
+    var settings = document.createElement("button");
+    settings.type = "button";
+    settings.textContent = "Configurar cookies";
+    settings.setAttribute("data-privacy-settings", "");
+    item.append(settings);
+    privacy.closest("li").after(item);
+  }
   document.querySelectorAll("[data-privacy-settings]").forEach(function (button) {
-    button.addEventListener("click", showBanner);
+    button.addEventListener("click", function () {
+      showBanner();
+      var banner = document.getElementById("cl-consent-banner");
+      if (banner) banner.querySelector("input").focus();
+    });
   });
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", pageView);
   document.addEventListener("DOMContentLoaded", measureContent);
