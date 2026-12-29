@@ -28,7 +28,10 @@ test("cada fórmula tiene su gomita: forma conocida, color e imágenes que exist
 test("el recorrido del día repite la dosis del catálogo, palabra por palabra", () => {
   const byId = new Map(CL_PRODUCTS.map((p) => [p.id, p]));
   const doses = [...read("index.html").matchAll(/data-dose="([^"]+)"[^>]*>([^<]+)</g)];
-  assert.ok(doses.length > 0, "la portada ya no muestra ninguna dosis: retira también esta prueba");
+  assert.deepEqual(doses.map(([, id]) => id).sort(), [...byId.keys()].sort());
+  const section = read("index.html").split("data-dia")[1].split("</section>")[0];
+  assert.doesNotMatch(section, /loading="lazy"|inert|hidden|reveal/);
+  assert.doesNotMatch(read("css/styles.css"), /\.dia\.is-live/);
   for (const [, id, text] of doses) {
     assert.equal(text.trim(), byId.get(id)?.dose, id + ": la dosis de la portada no es la del catálogo");
   }
