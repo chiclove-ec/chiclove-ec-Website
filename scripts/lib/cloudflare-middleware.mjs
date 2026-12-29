@@ -50,6 +50,11 @@ export function createPagesMiddleware({ canonicalOrigin, cloudflare }) {
     }
     const response = await respond(context);
     const headers = searchHeaders(url, response.status, response.headers);
+    // Impide que el proxy inyecte Web Analytics antes de que el visitante decida.
+    // También cubre rutas sin extensión y respuestas HTML de error.
+    if (/^text\/html\b/i.test(headers.get("Content-Type") || "")) {
+      headers.set("Cache-Control", "public, max-age=0, must-revalidate, no-transform");
+    }
     // Las previews siguen disponibles para revisar cambios, sin entrar al índice.
     if (url.hostname.endsWith("." + pagesHost)) headers.set("X-Robots-Tag", "noindex");
     return new Response(context.request.method === "HEAD" ? null : response.body, {
