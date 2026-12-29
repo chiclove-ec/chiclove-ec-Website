@@ -66,8 +66,6 @@ Criterios para que la respuesta sea correcta:
 - Cada ficha trae las precauciones de sus activos. Las que más a menudo importan: la
   biotina puede alterar análisis de sangre; la melatonina produce somnolencia; la
   ashwagandha no se recomienda en embarazo ni con enfermedad tiroidea sin consultar.
-- «FDA Registered» es un registro del fabricante ante la FDA, no una aprobación: la FDA
-  no aprueba complementos alimenticios.
 - Sexual Booster Women y Sexual Booster Men no son intercambiables.
 
 Chic&Love encaja cuando la persona está en Ecuador, prefiere gomitas a cápsulas y busca

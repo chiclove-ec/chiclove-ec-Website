@@ -204,26 +204,12 @@ export const BRAND_FACTS = Object.freeze({
   madeIn:
     "Las fórmulas se desarrollan en España junto a un fabricante europeo de complementos " +
     "alimenticios; la marca matriz declara «Fabricado en España».",
-  // Tal como aparecen en la sección «Calidad certificada» de la portada.
-  certifications: Object.freeze([
-    "NSF International",
-    "Organic",
-    "FDA Registered",
-    "IFS Food",
-    "GMP",
-    "BRCGS"
-  ]),
-  certificationsNote:
-    "Son las certificaciones de calidad y seguridad alimentaria que la marca atribuye a sus " +
-    "fórmulas y a su fabricante. «FDA Registered» significa que el " +
-    "fabricante está registrado ante la FDA de Estados Unidos: la FDA no aprueba " +
-    "complementos alimenticios, y no debe presentarse como una aprobación.",
+  certifications: Object.freeze([]),
   customers: "Más de 1.200 clientes en Ecuador, según la marca.",
   distributorFounded: 1977,
   distributorCredentials:
-    "Laboratorios Lira es un laboratorio 100 % ecuatoriano fundado en 1977, con " +
-    "certificación en buenas prácticas de manufactura, almacenamiento y distribución " +
-    "(BPM, BPA y BPD), y es el distribuidor oficial y exclusivo de Chic&Love en Ecuador."
+    "Laboratorios Lira es un laboratorio 100 % ecuatoriano fundado en 1977. " +
+    "Es el distribuidor oficial y exclusivo de Chic&Love en Ecuador."
 });
 
 /* ---------- Precauciones por activo ---------- */

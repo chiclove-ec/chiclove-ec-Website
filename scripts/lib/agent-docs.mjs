@@ -212,8 +212,6 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
         "), RUC " + CL_LEGAL.ruc + ", " + CL_LEGAL.address + ". " + BRAND_FACTS.distributorCredentials,
       "- **Marca y origen:** " + BRAND_FACTS.parentBrand + ", marca de " + BRAND_FACTS.parentCountry +
         " fundada por " + BRAND_FACTS.founder + " (" + BRAND_FACTS.parentSite + "). " + BRAND_FACTS.madeIn,
-      "- **Certificaciones que publica la marca:** " + BRAND_FACTS.certifications.join(", ") + ". " +
-        BRAND_FACTS.certificationsNote,
       "- **Clientes:** " + BRAND_FACTS.customers,
       "- **Devoluciones:** " + returnsRuleEs(CL_LEGAL.returnDays) + ". " + RETURNS_OPENED_ES,
       "- **Canales oficiales:** WhatsApp " + whatsapp + ", Instagram @" + catalog.CL_INSTAGRAM +
@@ -356,7 +354,7 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
       "",
       "> Respuestas directas a lo que se pregunta en Ecuador sobre gomitas de vitaminas " +
         "(gummies): qué fórmula de Chic&Love sirve para cada necesidad, dónde se compra, cuánto " +
-        "cuesta, a qué ciudades llega, quién la distribuye, qué certificaciones publica y quién " +
+        "cuesta, a qué ciudades llega, quién la distribuye y quién " +
         "no debería tomarla sin consultar. Chic&Love Ecuador vende " + products.length + " fórmulas " +
         "en gomitas desde " + clMoney(cheapest) + " el frasco de " + catalog.CL_SERVINGS +
         " gummies, IVA incluido, con envíos a todo Ecuador y pedido por WhatsApp " + whatsapp + ".",
@@ -471,11 +469,6 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
       ...qa(
         "¿Quién fabrica las gomitas Chic&Love?",
         BRAND_FACTS.madeIn + " " + BRAND_FACTS.founderStory
-      ),
-      ...qa(
-        "¿Qué certificaciones tienen?",
-        "Chic&Love publica en su portada estas certificaciones: " +
-          BRAND_FACTS.certifications.join(", ") + ". " + BRAND_FACTS.certificationsNote
       ),
       ...qa(
         "¿Tienen reseñas o valoraciones?",
@@ -624,13 +617,10 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
         "cost. Refunds are paid by bank transfer, never as store credit.",
       "- **Distributor:** " + CL_LEGAL.company + " (" + CL_LEGAL.companyShort + "), tax ID (RUC) " +
         CL_LEGAL.ruc + ", " + CL_LEGAL.address + ". An Ecuadorian laboratory founded in " +
-        BRAND_FACTS.distributorFounded + " with GMP, GSP and GDP certification (BPM, BPA, BPD); " +
+        BRAND_FACTS.distributorFounded + ". It is the " +
         "official and exclusive distributor of Chic&Love in Ecuador.",
       "- **Brand:** " + BRAND_FACTS.parentBrand + ", founded in Spain by " + BRAND_FACTS.founder +
         " (" + BRAND_FACTS.parentSite + "); formulas developed in Spain with a European manufacturer.",
-      "- **Certifications published by the brand:** " + BRAND_FACTS.certifications.join(", ") +
-        ". \"FDA Registered\" means the manufacturer is registered with the US FDA; the FDA does " +
-        "not approve dietary supplements.",
       "- **Also written as:** " + searchVariants.join(", ") + ". All refer to the same " +
         "store; the official name is " + SITE_NAME + ".",
       "- **Format:** chewable flavored gummies (\"gomitas\" in Ecuadorian Spanish). All gluten-free " +

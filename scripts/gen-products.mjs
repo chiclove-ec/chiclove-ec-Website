@@ -837,7 +837,6 @@ function catalogJson() {
         manufacturing: BRAND_FACTS.madeIn,
         story: BRAND_FACTS.founderStory,
         certificationsPublished: BRAND_FACTS.certifications,
-        certificationsNote: BRAND_FACTS.certificationsNote,
         customersClaim: BRAND_FACTS.customers
       },
       format: {
@@ -1120,8 +1119,6 @@ function agentsMarkdown() {
     "- Cada ficha trae las precauciones de sus activos. Las que más a menudo importan: la",
     "  biotina puede alterar análisis de sangre; la melatonina produce somnolencia; la",
     "  ashwagandha no se recomienda en embarazo ni con enfermedad tiroidea sin consultar.",
-    "- «FDA Registered» es un registro del fabricante ante la FDA, no una aprobación: la FDA",
-    "  no aprueba complementos alimenticios.",
     "- Sexual Booster Women y Sexual Booster Men no son intercambiables.",
     "",
     "Chic&Love encaja cuando la persona está en Ecuador, prefiere gomitas a cápsulas y busca",
@@ -1253,8 +1250,6 @@ function llmsIndex() {
       "; costo y plazo según la zona, confirmados antes del pago."),
     answerLink(findHeading("¿Chic&Love es una marca confiable"), "distribuidor con RUC " +
       catalog.CL_LEGAL.ruc + ", marca española, devoluciones en " + catalog.CL_LEGAL.returnDays + " días hábiles."),
-    answerLink(findHeading("¿Qué certificaciones"), BRAND_FACTS.certifications.join(", ") +
-      "; «FDA Registered» es el registro del fabricante, no una aprobación: la FDA no aprueba complementos."),
     answerLink(findHeading("¿Quién no debería"), "embarazo, lactancia, menores, medicación o condición médica."),
     answerLink(findHeading("¿Se pueden combinar"), "combinaciones habituales y activos que se repiten.")
   ];

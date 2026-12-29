@@ -13,8 +13,8 @@
   var scheduler = window.__CL_SCROLL_SCHEDULER__;
   var scrubbers = [];
   var viewportH = window.innerHeight;
-  // Misma condición que la hoja de estilos usa para fijar (sticky) promociones, belleza y
-  // certificaciones: leerla de una media query evita un getComputedStyle por fotograma.
+  // Misma condición que la hoja de estilos usa para fijar (sticky) promociones y belleza.
+  // leerla de una media query evita un getComputedStyle por fotograma.
   var pinQuery = window.matchMedia ? window.matchMedia("(min-width: 1025px) and (min-height: 760px)") : null;
   function pinsOnDesktop() { return !!(pinQuery && pinQuery.matches); }
 
@@ -951,7 +951,7 @@
     if (!document.body.classList.contains("page-home") || !("IntersectionObserver" in window)) return;
     var nav = document.querySelector(".nav-links");
     if (!nav) return;
-    var links = { certificaciones: "/#certificaciones", faq: "/#faq", "guias-home": "guias" };
+    var links = { faq: "/#faq", "guias-home": "guias" };
     var observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         nav.querySelector('a[href="' + links[entry.target.dataset.spy] + '"]').classList.toggle("is-here", entry.isIntersecting);
@@ -1089,35 +1089,6 @@
     observer.observe(section, { childList: true, subtree: true });
   }
 
-  /* ---------- certificaciones: la sección se fija y cada sello se estampa en su sitio ---------- */
-  function initCertsStory() {
-    var section = document.querySelector("#certificaciones");
-    if (!section) return;
-    var items = Array.from(section.querySelectorAll(".cert-item"));
-    var wrap = section.querySelector(".wrap");
-    if (!items.length || !wrap) return;
-    section.classList.add("is-story");
-    addScrubber(section, function (rect, tops) {
-      var p = tops ? 0 : pinnedProgress(rect);
-      var entry = clamp((viewportH - rect.top) / viewportH, 0, 1);
-      items.forEach(function (item, i) {
-        var s;
-        if (!tops) {
-          // El primer sello cae antes de fijarse la sección; el último, a mitad del tramo.
-          var start = 0.2 + i * 0.1;
-          s = clamp((entry * 0.5 + p - start) / 0.16, 0, 1);
-        } else {
-          s = clamp((viewportH * 0.95 - tops[i]) / (viewportH * 0.4), 0, 1);
-        }
-        setVar(item, "--s", s);
-      });
-    }, function () {
-      return pinsOnDesktop() ? null : items.map(function (item) {
-        return item.getBoundingClientRect().top;
-      });
-    });
-  }
-
   /* ---------- tu momento: cada tarjeta se retira cuando la siguiente la cubre ---------- */
   function initStack() {
     var cards = Array.from(document.querySelectorAll("[data-stack-card]"));
@@ -1212,7 +1183,6 @@
       initGallery();
       initSplitStory();
       initPromoStory();
-      initCertsStory();
       initCinema();
     } else {
       document.querySelectorAll("[data-words]").forEach(function (text) { text.classList.add("is-lit"); });

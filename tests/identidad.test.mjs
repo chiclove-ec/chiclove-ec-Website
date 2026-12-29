@@ -41,7 +41,15 @@ test("la paleta y las secciones de siempre siguen en su sitio", () => {
     assert.ok(css.includes(`[data-product-id="${p.id}"] { --gomita:`), p.id + " no tiene su gomita en las tarjetas");
   }
   const home = read("index.html");
-  for (const hook of ["data-manifesto", "data-formula-story", "data-benefits", 'id="ritual"', "data-stack-card", "data-dia", "data-cinema", 'id="certificaciones"', 'id="faq"']) {
+  for (const hook of ["data-manifesto", "data-formula-story", "data-benefits", 'id="ritual"', "data-stack-card", "data-dia", "data-cinema", 'id="faq"']) {
     assert.ok(home.includes(hook), "la portada perdió " + hook);
+  }
+});
+
+test("sin documentos de respaldo no se publican sellos ni enlaces a ellos", () => {
+  const files = ["index.html", "tienda.html", "nosotros.html", "catalog.json", "llms-full.txt",
+    ...CL_PRODUCTS.map(product => product.id + ".html")];
+  for (const file of files) {
+    assert.doesNotMatch(read(file), /#certificaciones|cert-\w+\.webp|FDA Registered|NSF International|BRCGS|IFS Food|BPM, BPA/i, file);
   }
 });
