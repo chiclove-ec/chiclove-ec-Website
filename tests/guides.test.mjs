@@ -203,3 +203,19 @@ test("cada guía enlaza sus fórmulas, y el índice y la guía general, las siet
     for (const id of all) assert.ok(links(slug, id) >= 1, slug + ": no enlaza " + id);
   }
 });
+
+test("las afirmaciones sobre ingredientes llevan fuentes y contexto, sin plazos de resultados", () => {
+  for (const guide of GUIDES) {
+    const urls = new Set(guide.sources.map(([, url]) => url));
+    const copy = JSON.stringify([guide.sections, guide.faq]);
+    for (const [, url] of copy.matchAll(/\]\((https:\/\/[^)]+)\)/g)) {
+      if (new URL(url).hostname === "www.instagram.com") continue;
+      assert.ok(urls.has(url), guide.slug + " cita una fuente que falta en la bibliografía: " + url);
+    }
+    const opening = [guide.intro, guide.summary, guide.description, ...Object.values(guide.offer)].join(" ");
+    assert.doesNotMatch(opening, /notarás|resultados en \d+|desde la semana \d+|en \d+ (días|semanas)|garantizad[oa]s?/i, guide.slug);
+  }
+  assert.match(read("biotina-para-que-sirve.md"), /análisis de sangre/);
+  assert.match(read("ashwagandha-en-gomitas.md"), /tiroides/);
+  assert.match(read("melatonina-en-gomitas.md"), /somnolencia/);
+});

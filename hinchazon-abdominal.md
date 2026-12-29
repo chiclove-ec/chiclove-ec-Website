@@ -1,20 +1,20 @@
 # Hinchazón abdominal: por qué pasa y qué puedes hacer
 
-> El pantalón que aprieta después del almuerzo tiene arreglo. Comer más despacio ayuda, y el jengibre también tiene lo suyo: en ensayos clínicos redujo la llenura y la hinchazón más que el placebo.
+> Comer despacio y observar qué alimentos te sientan bien puede ayudarte a disfrutar más las comidas. El jengibre se ha estudiado tanto por el ritmo de la digestión como por la sensación de llenura.
 
-## Jengibre y digestión: lo que ha visto la ciencia
+## Estudios sobre jengibre y digestión
 
-- **126 personas. Menos llenura e hinchazón.** En personas con digestión pesada, cuatro semanas de jengibre con alcachofa redujeron la llenura, la hinchazón y las náuseas más que el placebo. [Giacosa y colaboradores, 2015: jengibre y alcachofa](https://pubmed.ncbi.nlm.nih.gov/25954317/)
-- **12 semanas. Una digestión más cómoda.** De 80 personas con digestión pesada, las que tomaron extracto de jengibre mejoraron más que las de placebo en indigestión, reflujo y estreñimiento. [Baek y colaboradores, Food Funct 2025: jengibre](https://pubmed.ncbi.nlm.nih.gov/40878144/)
-- **13 minutos. El estómago avanza más rápido.** Eso tardó en vaciarse a la mitad con jengibre, frente a 27 con placebo, en 24 personas sanas. Se midió el ritmo, no las molestias. [Wu y colaboradores, Eur J Gastroenterol Hepatol 2008: jengibre](https://pubmed.ncbi.nlm.nih.gov/18403946/)
+- **126 personas. Jengibre con alcachofa.** En personas con digestión pesada, cuatro semanas de jengibre con alcachofa redujeron la llenura, la hinchazón y las náuseas más que el placebo. [Giacosa y colaboradores, 2015: jengibre y alcachofa](https://pubmed.ncbi.nlm.nih.gov/25954317/)
+- **12 semanas. Jengibre y digestión.** De 80 personas con digestión pesada, las que tomaron extracto de jengibre mejoraron más que las de placebo en indigestión, reflujo y estreñimiento. [Baek y colaboradores, Food Funct 2025: jengibre](https://pubmed.ncbi.nlm.nih.gov/40878144/)
+- **13 minutos. Tiempo de vaciamiento gástrico.** Eso tardó en vaciarse a la mitad con jengibre, frente a 27 con placebo, en 24 personas sanas. Se midió el ritmo, no las molestias. [Wu y colaboradores, Eur J Gastroenterol Hepatol 2008: jengibre](https://pubmed.ncbi.nlm.nih.gov/18403946/)
 
-Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
-## Jengibre: menos llenura, menos hinchazón
+## El jengibre después de las comidas
 
 En un [ensayo con 126 personas con digestión pesada](https://pubmed.ncbi.nlm.nih.gov/25954317/), tomar jengibre con alcachofa antes de comer redujo la llenura, la hinchazón y las náuseas en 4 semanas. En [otro, de 12 semanas y 80 personas](https://pubmed.ncbi.nlm.nih.gov/40878144/), el extracto de jengibre mejoró la indigestión, el reflujo y el estreñimiento más que el placebo.
 
-Parte de la explicación está en el ritmo: en [personas sanas](https://pubmed.ncbi.nlm.nih.gov/18403946/), el estómago se vació en la mitad de tiempo. No todos los estudios coinciden: en [uno con 11 personas](https://pubmed.ncbi.nlm.nih.gov/21218090/) el estómago también fue más rápido, pero las molestias no cambiaron.
+Un [estudio en personas sanas](https://pubmed.ncbi.nlm.nih.gov/18403946/) midió un vaciamiento gástrico más rápido con jengibre. El tiempo que tarda el estómago en vaciarse y la sensación de alivio se miden por separado.
 
 ## Las causas más frecuentes
 
@@ -36,7 +36,7 @@ Parte de la explicación está en el ritmo: en [personas sanas](https://pubmed.n
 
 ## ¿Y el vinagre de manzana?
 
-Se toma por tradición para acompañar la digestión, y lo mejor estudiado es otra cosa: que la glucosa suba menos después de comer. Para la hinchazón, el protagonista es el jengibre. Lo contamos todo en [vinagre de manzana en gomitas](https://chiclove-ec.com/vinagre-de-manzana-en-gomitas).
+El vinagre de manzana aporta ácido acético. En las gomitas se combina con extracto de jengibre, que se ha estudiado por separado y con otras plantas. Conoce los ingredientes de [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana-en-gomitas).
 
 ## Cuándo ir al médico
 
@@ -59,13 +59,13 @@ Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra po
 ## Preguntas frecuentes
 
 **¿Qué tomar para la hinchazón de la barriga?**  
-El jengibre es el que tiene mejores estudios: redujo la llenura y la hinchazón más que el placebo. Súmale comer despacio, menos gas y una caminata corta.
+Empieza por observar qué comidas te sientan mejor. Un estudio con jengibre y alcachofa encontró menos sensación de llenura en adultos con digestión pesada. Consulta si el malestar persiste.
 
 **¿Por qué me hincho después de comer?**  
 Lo más común es comer rápido o demasiado, las bebidas con gas o un alimento que no digieres bien, como la lactosa.
 
 **¿El vinagre de manzana desinflama el abdomen?**  
-Con el vinagre solo no está demostrado. En nuestra fórmula va con jengibre, que sí se ha estudiado para la llenura y la hinchazón.
+La fórmula combina vinagre y jengibre. En los estudios sobre la sensación de llenura se investigaron preparaciones de jengibre, en ocasiones junto con alcachofa. Esos resultados corresponden a las preparaciones estudiadas.
 
 **¿Estar hinchado es lo mismo que tener grasa?**  
 No. La hinchazón cambia a lo largo del día y suele bajar en horas; la grasa abdominal no.
@@ -83,4 +83,4 @@ No. La hinchazón cambia a lo largo del día y suele bajar en horas; la grasa ab
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.

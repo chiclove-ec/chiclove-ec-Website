@@ -1,18 +1,18 @@
 # ¿Colágeno o biotina? Cuál elegir para piel, cabello y uñas
 
-> Colágeno para una piel más hidratada y elástica, biotina para uñas más firmes y un cabello bien nutrido. Las dos tienen estudios detrás, y puedes elegir una o llevarlas juntas.
+> La biotina contribuye al mantenimiento normal del cabello y la piel. El colágeno da estructura a la piel. Si quieres cuidar también las uñas, fíjate en el zinc. Estos tres ingredientes te ayudan a distinguir las fórmulas.
 
-## Lo que ha visto la ciencia
+## Qué sabemos de los ingredientes
 
-- **1721 personas. Piel más hidratada y elástica.** En 26 ensayos clínicos, el colágeno hidrolizado mejoró la hidratación y la elasticidad de la piel frente al placebo. [Pu y colaboradores, Nutrients 2023: colágeno](https://pubmed.ncbi.nlm.nih.gov/37432180/)
-- **9 de cada 10. Uñas más firmes y duras.** Con biotina diaria, mejoraron 41 de las 45 personas con uñas frágiles que se pudieron evaluar, tras unos 5 meses y medio. No hubo placebo. [Floersheim, Z Hautkr 1989: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/2648686/)
-- **−42 %. Menos uñas rotas.** Es lo que se vio en 25 personas con uñas frágiles tras 24 semanas de colágeno. Además crecieron un 12 % más rápido. No hubo placebo. [Hexsel y colaboradores, J Cosmet Dermatol 2017: colágeno y uñas](https://pubmed.ncbi.nlm.nih.gov/28786550/)
+- **Vitamina C. Formación de colágeno.** La vitamina C participa en la formación normal de colágeno, una proteína que da estructura a la piel. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **Zinc y biotina. Mantenimiento normal del cabello.** Ambos nutrientes contribuyen al mantenimiento normal del cabello. El zinc también contribuye al mantenimiento de las uñas. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **1721 personas. Hidratación y elasticidad.** Una revisión de 26 ensayos con colágeno hidrolizado observó mejoras promedio en estas dos medidas. Los resultados varían según el diseño del estudio. [Pu y colaboradores, Nutrients 2023: colágeno](https://pubmed.ncbi.nlm.nih.gov/37432180/)
 
-Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
 ## Colágeno: piel más hidratada y elástica
 
-Es la proteína que da estructura a la piel. En una [revisión de 26 ensayos con 1721 personas](https://pubmed.ncbi.nlm.nih.gov/37432180/) mejoró la hidratación y la elasticidad frente al placebo. Y también se nota en las manos: en [25 personas con uñas frágiles](https://pubmed.ncbi.nlm.nih.gov/28786550/) se rompieron un 42 % menos, en un estudio sin placebo. Más en [colágeno en gomitas](https://chiclove-ec.com/colageno-en-gomitas).
+El colágeno da estructura a la piel. Una [revisión de 26 ensayos](https://pubmed.ncbi.nlm.nih.gov/37432180/) encontró cambios favorables en hidratación y elasticidad con algunas preparaciones de colágeno hidrolizado. Las dosis y las fórmulas estudiadas varían. Más en [colágeno en gomitas](https://chiclove-ec.com/colageno-en-gomitas).
 
 ## Biotina: uñas firmes y cabello nutrido
 
@@ -29,7 +29,7 @@ Cuando falta, puede haber caída del cabello y uñas quebradizas, según [Medlin
 
 ## ¿Se pueden tomar juntos?
 
-Sí, y Radiant Skin ya los lleva en la misma gomita. Si además tomas Hair & Nails Forte, que también tiene biotina, no sumes un tercer complemento con biotina.
+Radiant Skin combina colágeno y biotina. Si te interesa añadir otra fórmula, compara las etiquetas y consulta con un profesional para evitar duplicar ingredientes.
 
 ## Antes de tomarlos
 
@@ -54,23 +54,23 @@ Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra po
 La biotina, junto al zinc, es la que contribuye al mantenimiento normal del cabello. El colágeno se ha estudiado sobre todo en la piel.
 
 **¿Qué es mejor para las arrugas?**  
-El colágeno tiene más estudios en la piel, sobre todo en hidratación y elasticidad. No borra las arrugas; acompáñalo con protector solar a diario.
+Los ensayos con colágeno se han centrado en la hidratación y la elasticidad. Para cuidar la piel, incluye protección solar en tu rutina diaria.
 
 **¿Puedo tomar colágeno y biotina el mismo día?**  
 Sí. Revisa las etiquetas para no repetir biotina en varios complementos.
 
 **¿Cuánto tardan en notarse?**  
-No hay un plazo garantizado. En los estudios, la piel cambió a partir de 12 semanas de colágeno, y las uñas, tras unos 5 meses de biotina.
+Cada estudio define cuándo evaluar la piel o las uñas. Esos tiempos corresponden a preparaciones concretas y la respuesta individual varía.
 
 ## Fuentes
 
+- [Biotina y uñas frágiles, estudio de Floersheim](https://pubmed.ncbi.nlm.nih.gov/2648686/)
 - [Pu y colaboradores, Nutrients 2023: colágeno](https://pubmed.ncbi.nlm.nih.gov/37432180/)
 - [Patel y colaboradores, Skin Appendage Disord 2017: biotina](https://pubmed.ncbi.nlm.nih.gov/28879195/)
 - [MedlinePlus: biotina y ácido pantoténico](https://medlineplus.gov/spanish/ency/article/002410.htm)
 - [MedlinePlus: péptidos de colágeno](https://medlineplus.gov/spanish/druginfo/natural/1606.html)
-- [Floersheim, Z Hautkr 1989: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/2648686/)
-- [Hexsel y colaboradores, J Cosmet Dermatol 2017: colágeno y uñas](https://pubmed.ncbi.nlm.nih.gov/28786550/)
+- [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.

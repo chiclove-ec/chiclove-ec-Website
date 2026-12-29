@@ -1,24 +1,24 @@
 # Colágeno en gomitas: qué aporta a tu piel
 
-> Una piel más hidratada y elástica: es lo que encontraron 26 ensayos clínicos con 1721 personas que tomaron colágeno. Es la proteína que da estructura a tu piel, y cuidarla puede ser tan rico como una gomita de frutos rojos.
+> El colágeno es una proteína que da estructura a la piel. La vitamina C participa en su formación normal y la biotina contribuye al mantenimiento de la piel. Radiant Skin reúne estos ingredientes en gomitas de frutos rojos.
 
-## Lo que ha visto la ciencia
+## Qué sabemos de los ingredientes
 
-- **1721 personas. Piel más hidratada y elástica.** En 26 ensayos clínicos, el colágeno hidrolizado mejoró la hidratación y la elasticidad de la piel frente al placebo. [Pu y colaboradores, Nutrients 2023: colágeno](https://pubmed.ncbi.nlm.nih.gov/37432180/)
-- **72 mujeres. Mejor con vitaminas C y E y biotina.** Una bebida con colágeno, esas vitaminas y zinc mejoró en 12 semanas la hidratación, la elasticidad, la suavidad y la densidad de la piel. [Bolke y colaboradores, Nutrients 2019: colágeno con vitaminas](https://pubmed.ncbi.nlm.nih.gov/31627309/)
-- **12 semanas. El tiempo que pide tu piel.** Una revisión de 2026 confirma que el colágeno mejora la hidratación, la elasticidad y la barrera de la piel. Sobre las arrugas aún faltan datos. [Batool y colaboradores, J Cosmet Dermatol 2026: colágeno](https://pubmed.ncbi.nlm.nih.gov/43047141/)
+- **Vitamina C. Formación de colágeno.** La vitamina C participa en la formación normal de colágeno, una proteína que da estructura a la piel. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **1721 personas. Hidratación y elasticidad.** Una revisión de 26 ensayos con colágeno hidrolizado observó mejoras promedio en estas dos medidas. Los resultados varían según el diseño del estudio. [Pu y colaboradores, Nutrients 2023: colágeno](https://pubmed.ncbi.nlm.nih.gov/37432180/)
+- **72 mujeres. Una bebida con varios nutrientes.** En un ensayo de 12 semanas, las participantes que tomaron una bebida con colágeno, vitaminas C y E, biotina y zinc mostraron mejoras en hidratación. [Bolke y colaboradores, Nutrients 2019: colágeno con vitaminas](https://pubmed.ncbi.nlm.nih.gov/31627309/)
 
-Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
-## Más hidratación y elasticidad
+## Qué se ha estudiado sobre hidratación y elasticidad
 
-Es el beneficio mejor estudiado. La [revisión de 26 ensayos](https://pubmed.ncbi.nlm.nih.gov/37432180/) lo vio frente al placebo, y [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/1606.html) califica el colágeno como posiblemente eficaz para la piel seca y para el envejecimiento de la piel. Una [revisión más reciente, de 2026](https://pubmed.ncbi.nlm.nih.gov/43047141/), añade que la piel también pierde menos agua.
+Una [revisión de 26 ensayos](https://pubmed.ncbi.nlm.nih.gov/37432180/) encontró mejoras promedio de hidratación y elasticidad con colágeno hidrolizado frente a placebo.
 
-Los ensayos usaron sobre todo de 2,5 a 10 gramos al día, en periodos de hasta 6 meses. No todos los expertos están convencidos: [otro análisis de 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13618891/) pide más estudios independientes.
+La formulación y el diseño del ensayo importan. En [otra revisión](https://pubmed.ncbi.nlm.nih.gov/40324552/), los resultados variaron según la calidad y la financiación de los estudios. El beneficio mejor establecido de la vitamina C es su papel en la formación de colágeno.
 
-## El secreto está en la mezcla
+## Por qué la fórmula incluye vitamina C
 
-Tu cuerpo necesita [vitamina C](https://medlineplus.gov/spanish/ency/article/002404.htm) para fabricar su propio colágeno. Por eso tiene sentido tomarlos juntos: en un [ensayo con 72 mujeres](https://pubmed.ncbi.nlm.nih.gov/31627309/), una bebida con colágeno, vitaminas C y E, biotina y zinc mejoró la hidratación, la elasticidad, la suavidad y la densidad de la piel en 12 semanas. Buena parte de esa mezcla está en Radiant Skin.
+Tu cuerpo necesita [vitamina C](https://medlineplus.gov/spanish/ency/article/002404.htm) para fabricar su propio colágeno. Un [ensayo con 72 mujeres](https://pubmed.ncbi.nlm.nih.gov/31627309/) estudió una bebida con colágeno, vitaminas C y E, biotina y zinc. Las participantes mostraron mejoras de hidratación y elasticidad con esa combinación concreta.
 
 ## Y un extra: la coenzima Q10
 
@@ -53,13 +53,13 @@ Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra po
 ## Preguntas frecuentes
 
 **¿Para qué sirve el colágeno en gomitas?**  
-Para cuidar la piel desde dentro. Los estudios con colágeno hidrolizado midieron una piel más hidratada y elástica que con placebo.
+El colágeno es una proteína estructural de la piel. En Radiant Skin se combina con vitamina C, que participa en la formación normal de colágeno.
 
-**¿El colágeno quita las arrugas?**  
-No las borra. Donde los estudios coinciden es en una piel más hidratada y elástica, que se ve y se siente mejor cuidada. Sobre las arrugas faltan datos firmes.
+**¿Qué se ha estudiado sobre el colágeno y la piel?**  
+Algunos ensayos con colágeno hidrolizado observaron mejoras en la hidratación y la elasticidad. Los resultados varían según la preparación y la calidad del estudio.
 
 **¿Cuánto tiempo hay que tomar colágeno?**  
-Dale al menos 12 semanas, que es cuando los estudios ven la mejora en la elasticidad. No es un plazo garantizado, y la constancia es lo que cuenta.
+Los estudios siguieron a los participantes durante varias semanas o meses. La duración de un ensayo indica cuándo se hicieron las mediciones. Para tomar Radiant Skin, sigue la pauta del frasco.
 
 **¿El colágeno en gomitas es vegano?**  
 No, el de Radiant Skin es de origen bovino.
@@ -72,13 +72,13 @@ Radiant Skin ya lleva biotina, así que no necesitas sumar otro complemento con 
 - [Žmitek y colaboradores, BioFactors 2017: coenzima Q10](https://pubmed.ncbi.nlm.nih.gov/27548886/)
 - [Pu y colaboradores, Nutrients 2023: colágeno](https://pubmed.ncbi.nlm.nih.gov/37432180/)
 - [MedlinePlus: péptidos de colágeno](https://medlineplus.gov/spanish/druginfo/natural/1606.html)
-- [Grimes y Mahto, J Cosmet Dermatol 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13618891/)
+- [Estudios sobre colágeno según su calidad y financiación, 2025](https://pubmed.ncbi.nlm.nih.gov/40324552/)
 - [MedlinePlus: vitamina C](https://medlineplus.gov/spanish/ency/article/002404.htm)
 - [MedlinePlus: vitamina E](https://medlineplus.gov/spanish/ency/article/002406.htm)
 - [NCCIH: coenzima Q10](https://www.nccih.nih.gov/health/coenzyme-q10)
+- [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
 - [Bolke y colaboradores, Nutrients 2019: colágeno con vitaminas](https://pubmed.ncbi.nlm.nih.gov/31627309/)
-- [Batool y colaboradores, J Cosmet Dermatol 2026: colágeno](https://pubmed.ncbi.nlm.nih.gov/43047141/)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.

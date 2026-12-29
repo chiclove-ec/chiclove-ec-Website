@@ -1,18 +1,18 @@
 # Coenzima Q10 para la piel: para qué sirve y cómo tomarla
 
-> Piel más suave y menos arrugas visibles en 12 semanas: es lo que vio un ensayo clínico con coenzima Q10. Es un antioxidante que tu cuerpo ya fabrica, y con colágeno hace muy buena pareja.
+> La coenzima Q10 participa en la producción de energía de las células y actúa como antioxidante. En estudios pequeños con adultos se ha investigado también su relación con la textura de la piel.
 
-## Lo que ha visto la ciencia
+## Qué sabemos de los ingredientes
 
-- **12 semanas. Menos arrugas visibles, más suavidad.** En un ensayo con 33 personas, quienes tomaron coenzima Q10 tuvieron la piel más suave y menos arrugas que con placebo. [Žmitek y colaboradores, BioFactors 2017: coenzima Q10](https://pubmed.ncbi.nlm.nih.gov/27548886/)
-- **34 mujeres. Con colágeno, una piel más densa.** De 40 a 65 años, mejoraron la densidad de la dermis, la suavidad y las arrugas del contorno de los ojos al tomar las dos cosas juntas. [Žmitek y colaboradores, Nutrients 2020: coenzima Q10 y colágeno](https://pubmed.ncbi.nlm.nih.gov/32120787/)
-- **72 mujeres. Mejor con vitaminas C y E y biotina.** Una bebida con colágeno, esas vitaminas y zinc mejoró en 12 semanas la hidratación, la elasticidad, la suavidad y la densidad de la piel. [Bolke y colaboradores, Nutrients 2019: colágeno con vitaminas](https://pubmed.ncbi.nlm.nih.gov/31627309/)
+- **12 semanas. Textura de la piel y coenzima Q10.** En un ensayo con 33 personas, quienes tomaron coenzima Q10 tuvieron la piel más suave y menos arrugas que con placebo. [Žmitek y colaboradores, BioFactors 2017: coenzima Q10](https://pubmed.ncbi.nlm.nih.gov/27548886/)
+- **34 mujeres. Coenzima Q10 con colágeno.** De 40 a 65 años, mejoraron la densidad de la dermis, la suavidad y las arrugas del contorno de los ojos al tomar las dos cosas juntas. [Žmitek y colaboradores, Nutrients 2020: coenzima Q10 y colágeno](https://pubmed.ncbi.nlm.nih.gov/32120787/)
+- **Vitamina C. Formación de colágeno.** La vitamina C participa en la formación normal de colágeno, una proteína que da estructura a la piel. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
 
-Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
-## Más suavidad, menos arrugas visibles
+## Qué se midió en la piel
 
-En un [ensayo de 12 semanas con 33 personas](https://pubmed.ncbi.nlm.nih.gov/27548886/), quienes tomaron coenzima Q10 terminaron con la piel más suave y menos arrugas visibles que con placebo. La hidratación no cambió, y para eso está el colágeno. Es un estudio pequeño, con una forma soluble, así que orienta más que asegura.
+Un [ensayo de 12 semanas con 33 personas](https://pubmed.ncbi.nlm.nih.gov/27548886/) observó mejoras en la suavidad de la piel y en algunas líneas de expresión con la preparación de coenzima Q10 estudiada frente al placebo.
 
 ## Coenzima Q10 y colágeno, juntos
 
@@ -37,7 +37,7 @@ La [vitamina C](https://medlineplus.gov/spanish/ency/article/002404.htm) es nece
 
 ## Las dos juntas, en una gomita
 
-[Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin) combina coenzima Q10, colágeno, biotina y vitaminas C y E con sabor a frutos rojos. Todo tu cuidado de la piel en 2 gomitas después de comer. Su colágeno es bovino, así que no es vegana.
+[Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin) combina coenzima Q10, colágeno, biotina y vitaminas C y E en dos gomitas de frutos rojos que se toman después de la comida.
 
 ## En nuestra tienda
 
@@ -66,8 +66,8 @@ Puede causar insomnio leve en algunas personas. Por eso es mejor tomarla de día
 - [NCCIH: coenzima Q10](https://www.nccih.nih.gov/health/coenzyme-q10)
 - [MedlinePlus: vitamina C](https://medlineplus.gov/spanish/ency/article/002404.htm)
 - [MedlinePlus: vitamina E](https://medlineplus.gov/spanish/ency/article/002406.htm)
-- [Bolke y colaboradores, Nutrients 2019: colágeno con vitaminas](https://pubmed.ncbi.nlm.nih.gov/31627309/)
+- [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.

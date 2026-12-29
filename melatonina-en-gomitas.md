@@ -1,18 +1,18 @@
 # Gomitas de melatonina para dormir: para qué sirven y cómo tomarlas
 
-> Dormirte antes, dormir un poco más y dormir mejor: las tres cosas se han medido con la melatonina, la hormona con la que tu cuerpo se prepara para la noche. En gomita es tan fácil como apagar la luz.
+> Cuando baja la luz, el cuerpo produce melatonina como señal de que se acerca la hora de dormir. En estudios sobre el inicio del sueño, algunos participantes conciliaron el sueño antes al tomarla.
 
-## Lo que ha visto la ciencia
+## Qué sabemos de los ingredientes
 
-- **1683 personas. Dormirse antes y dormir más.** En 19 estudios con personas con problemas de sueño, la melatonina acortó unos 7 minutos el tiempo hasta dormirse y sumó unos 8 de sueño. [Ferracioli-Oda y colaboradores, PLoS One 2013: melatonina](https://pubmed.ncbi.nlm.nih.gov/23691095/)
-- **23 ensayos. Un sueño de mejor calidad.** Adultos con distintas condiciones de salud puntuaron mejor su sueño con melatonina que con placebo, también quienes tenían trastornos del sueño. [Fatemeh y colaboradores, J Neurol 2022: melatonina](https://pubmed.ncbi.nlm.nih.gov/33417003/)
-- **26 ensayos. Tomarla con tiempo ayuda más.** Con más margen entre la melatonina y la hora de acostarse, las personas se durmieron antes que al dejarla para el último momento. [Cruz-Sanabria y colaboradores, J Pineal Res 2024: melatonina](https://pubmed.ncbi.nlm.nih.gov/38888087/)
+- **1683 personas. Tiempo para conciliar el sueño.** En 19 estudios con personas con problemas de sueño, la melatonina acortó unos 7 minutos el tiempo hasta dormirse y sumó unos 8 de sueño. [Ferracioli-Oda y colaboradores, PLoS One 2013: melatonina](https://pubmed.ncbi.nlm.nih.gov/23691095/)
+- **23 ensayos. Calidad del sueño percibida.** Adultos con distintas condiciones de salud puntuaron mejor su sueño con melatonina que con placebo, también quienes tenían trastornos del sueño. [Fatemeh y colaboradores, J Neurol 2022: melatonina](https://pubmed.ncbi.nlm.nih.gov/33417003/)
+- **26 ensayos. El horario de la toma.** Con más margen entre la melatonina y la hora de acostarse, las personas se durmieron antes que al dejarla para el último momento. [Cruz-Sanabria y colaboradores, J Pineal Res 2024: melatonina](https://pubmed.ncbi.nlm.nih.gov/38888087/)
 
-Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
-## Lo que hace por tu noche
+## La melatonina y el inicio del sueño
 
-Te ayuda a dormirte antes y mejora el conjunto del descanso. En un [análisis de 19 estudios con 1683 personas](https://pubmed.ncbi.nlm.nih.gov/23691095/) con problemas de sueño, acortó el tiempo hasta dormirse, alargó el sueño y mejoró su calidad. Y el efecto no se perdió al seguir tomándola.
+En un [análisis de 19 estudios](https://pubmed.ncbi.nlm.nih.gov/23691095/) con 1683 personas con dificultades de sueño, quienes recibieron melatonina se durmieron unos siete minutos antes y durmieron unos ocho minutos más, en promedio, que quienes recibieron placebo.
 
 [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/940.html) la considera probablemente eficaz para quienes se duermen muy tarde aunque quieran acostarse antes. El [NCCIH](https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know) añade que también puede ayudar con el desfase horario de los viajes.
 
@@ -23,7 +23,7 @@ Te ayuda a dormirte antes y mejora el conjunto del descanso. En un [análisis de
 - Con un horario parecido cada noche, para que tu cuerpo reconozca la rutina.
 - Ya en casa: no conduzcas ni manejes maquinaria durante las 4 o 5 horas siguientes.
 
-## Con vitamina B6, no solo melatonina
+## Qué aporta la vitamina B6
 
 La [vitamina B6](https://medlineplus.gov/spanish/ency/article/002402.htm) ayuda a mantener la función normal del sistema nervioso. En Sleep Vitamins va junto a la melatonina en la misma gomita.
 
@@ -73,7 +73,8 @@ En [la ficha de Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins) ves el p
 - [NCCIH: uso adecuado de los suplementos dietéticos](https://www.nccih.nih.gov/health/espanol/uso-adecuado-de-los-suplementos-dieteticos)
 - [Fatemeh y colaboradores, J Neurol 2022: melatonina](https://pubmed.ncbi.nlm.nih.gov/33417003/)
 - [Cruz-Sanabria y colaboradores, J Pineal Res 2024: melatonina](https://pubmed.ncbi.nlm.nih.gov/38888087/)
+- [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.

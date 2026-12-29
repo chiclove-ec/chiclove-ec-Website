@@ -1,20 +1,20 @@
 # Vitaminas para la caída del cabello: cuáles importan y por qué
 
-> Tu cabello puede volver a crecer cuando el cuerpo recibe lo que le faltaba. Biotina, zinc y vitamina D son tres de los nombres que más se repiten en los estudios, y los tres están en una sola gomita.
+> La biotina y el zinc contribuyen al mantenimiento normal del cabello. Si notas más caída de la habitual, revisar la alimentación y consultar la causa son dos pasos útiles para elegir cómo cuidarte.
 
-## Lo que ha visto la ciencia
+## Qué sabemos de los ingredientes
 
-- **Zinc y biotina. Si faltan, el cabello lo nota.** Y puede volver a crecer cuando tu cuerpo recibe lo que le faltaba, explica la Academia Americana de Dermatología. [Academia Americana de Dermatología: causas de la caída](https://www.aad.org/public/diseases/hair-loss/causes/18-causes)
-- **23 estudios. Vitamina D y cabello, muy ligados.** Entre 3374 personas con caída del cabello, la falta de vitamina D fue bastante más frecuente que entre quienes no la tenían. [Chen y colaboradores, J Cosmet Dermatol 2024: vitamina D](https://pubmed.ncbi.nlm.nih.gov/38010941/)
-- **75 días. Cabello más denso.** Adultos con caída del cabello o problemas de piel ganaron más densidad y crecimiento con extracto de ashwagandha que con placebo. [Jillella y colaboradores, Phytother Res 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/41770039/)
+- **Zinc y biotina. Mantenimiento normal del cabello.** Ambos nutrientes contribuyen al mantenimiento normal del cabello. El zinc también contribuye al mantenimiento de las uñas. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **23 estudios. Vitamina D y salud capilar.** Entre 3374 personas con caída del cabello, la falta de vitamina D fue bastante más frecuente que entre quienes no la tenían. [Chen y colaboradores, J Cosmet Dermatol 2024: vitamina D](https://pubmed.ncbi.nlm.nih.gov/38010941/)
+- **75 días. Densidad del cabello.** Adultos con caída del cabello o problemas de piel ganaron más densidad y crecimiento con extracto de ashwagandha que con placebo. [Jillella y colaboradores, Phytother Res 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/41770039/)
 
-Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
 ## Los nutrientes que más importan
 
 La [Academia Americana de Dermatología](https://www.aad.org/public/diseases/hair-loss/causes/18-causes) señala cuatro: biotina, hierro, proteína y zinc. Si falta alguno, la caída se nota; al reponerlo, el cabello puede volver a crecer. La vitamina D también cuenta: en una [revisión de 23 estudios](https://pubmed.ncbi.nlm.nih.gov/38010941/), a quienes perdían cabello les faltaba con más frecuencia.
 
-Una [revisión sobre vitaminas y minerales](https://pubmed.ncbi.nlm.nih.gov/30547302/) recuerda que corregir una carencia es de lo poco que está en tus manos. Un análisis de sangre te dice si te falta algo.
+Una [revisión sobre vitaminas y minerales](https://pubmed.ncbi.nlm.nih.gov/30547302/) explica el papel de la nutrición en el ciclo del cabello. Un profesional puede orientarte sobre si necesitas análisis.
 
 ## Y si el estrés tiene la culpa
 
@@ -36,7 +36,7 @@ Entre 50 y 200 cabellos al día, según [MedlinePlus](https://medlineplus.gov/sp
 
 - Come suficiente proteína y evita las dietas extremas.
 - Suelta el peinado y baja el calor de la secadora.
-- Cubre tus nutrientes a diario, con la dosis de la etiqueta. Más cantidad no acelera nada: el exceso de vitamina A puede causar caída.
+- Respeta la pauta del frasco y revisa cuánta vitamina A aportan otros suplementos que tomes. El exceso de esta vitamina puede favorecer la caída del cabello.
 - Ten paciencia: el cabello crece despacio.
 
 ## Cuándo ir al dermatólogo
@@ -65,16 +65,17 @@ Suele desaparecer sola con los meses. Si das de lactar, pregunta a tu médico an
 Sí. Un estrés físico o emocional fuerte puede provocar una caída abundante semanas o meses después.
 
 **¿Las gomitas sirven para la calvicie hereditaria?**  
-Esa caída depende de la herencia, la edad y las hormonas, así que lo indicado es ver a un dermatólogo. Las gomitas aportan nutrientes, no la tratan.
+La biotina y el zinc ayudan a mantener el cabello en condiciones normales. La caída hereditaria requiere una valoración dermatológica para elegir un tratamiento adecuado.
 
 ## Fuentes
 
 - [Academia Americana de Dermatología: causas de la caída](https://www.aad.org/public/diseases/hair-loss/causes/18-causes)
 - [Almohanna y colaboradores, Dermatol Ther 2019](https://pubmed.ncbi.nlm.nih.gov/30547302/)
 - [MedlinePlus: pérdida del cabello](https://medlineplus.gov/spanish/ency/article/003246.htm)
+- [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
 - [Chen y colaboradores, J Cosmet Dermatol 2024: vitamina D](https://pubmed.ncbi.nlm.nih.gov/38010941/)
 - [Jillella y colaboradores, Phytother Res 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/41770039/)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.
