@@ -1,14 +1,14 @@
 # Libido femenina: por qué baja y qué se sabe de la damiana y la maca
 
-> Más deseo, más excitación y más satisfacción: es lo que midió en 8 semanas un ensayo con mujeres que tomaron ashwagandha. Junto a la maca y la damiana, es una de las tres plantas de nuestra fórmula para ellas.
+> El descanso, el estrés y los cambios hormonales pueden influir en el deseo sexual. Algunas investigaciones en mujeres adultas exploran el papel de la ashwagandha y la maca. La damiana tiene además una larga tradición de uso en América.
 
-## Lo que ha visto la ciencia
+## Qué sabemos de los ingredientes
 
-- **8 semanas. Más deseo y satisfacción.** De 80 mujeres con poco deseo, las que tomaron ashwagandha mejoraron más que las de placebo en deseo, excitación, orgasmo y satisfacción. [Ajgaonkar y colaboradores, Cureus 2022: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/36447681/)
-- **6 semanas. Mejor ánimo y vida íntima.** En un ensayo con 14 mujeres en la menopausia, con maca bajaron los puntajes de ansiedad, desánimo y dificultades sexuales. [Brooks y colaboradores, Menopause 2008: maca](https://pubmed.ncbi.nlm.nih.gov/18784609/)
-- **86 %. Mejoró su función sexual.** Fue el resultado de un estudio piloto con 29 mujeres en la posmenopausia que tomaron una fórmula con damiana y otras plantas. No hubo grupo de placebo. [Palacios y colaboradores, BMC Women's Health 2019: damiana](https://pubmed.ncbi.nlm.nih.gov/31039769/)
+- **8 semanas. Bienestar íntimo en mujeres.** De 80 mujeres con poco deseo, las que tomaron ashwagandha mejoraron más que las de placebo en deseo, excitación, orgasmo y satisfacción. [Ajgaonkar y colaboradores, Cureus 2022: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/36447681/)
+- **6 semanas. Maca durante la menopausia.** En un ensayo con 14 mujeres en la menopausia, con maca bajaron los puntajes de ansiedad, desánimo y dificultades sexuales. [Brooks y colaboradores, Menopause 2008: maca](https://pubmed.ncbi.nlm.nih.gov/18784609/)
+- **29 mujeres. Una mezcla con damiana.** En un estudio piloto sin placebo, el 86 % de las participantes en la posmenopausia informó mejoras con una mezcla de damiana y otras plantas. [Palacios y colaboradores, BMC Women's Health 2019: damiana](https://pubmed.ncbi.nlm.nih.gov/31039769/)
 
-Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
 ## Ashwagandha: deseo, excitación y satisfacción
 
@@ -16,9 +16,9 @@ En un [ensayo con 80 mujeres con poco deseo](https://pubmed.ncbi.nlm.nih.gov/364
 
 ## Maca y damiana
 
-Con [maca](https://chiclove-ec.com/maca-en-gomitas), 14 mujeres en la menopausia tuvieron, en [6 semanas](https://pubmed.ncbi.nlm.nih.gov/18784609/), mejores puntajes de ánimo y de vida íntima que con placebo. Una [revisión de cuatro ensayos](https://pmc.ncbi.nlm.nih.gov/articles/PMC2928177/) también recoge resultados positivos.
+Con [maca](https://chiclove-ec.com/maca-en-gomitas), 14 mujeres en la menopausia tuvieron, en [6 semanas](https://pubmed.ncbi.nlm.nih.gov/18784609/), mejores puntajes de ánimo y de vida íntima que con placebo. Una [revisión de cuatro ensayos](https://pubmed.ncbi.nlm.nih.gov/20691074/) también recoge resultados positivos.
 
-La damiana es un arbusto de América que se usa por tradición como tónico. En un [estudio piloto con 29 mujeres](https://pubmed.ncbi.nlm.nih.gov/31039769/), una fórmula con damiana y otras tres plantas mejoró el deseo a los 2 meses. No tenía grupo de placebo y no es la misma fórmula que la nuestra.
+La damiana es un arbusto americano de uso tradicional. En un [estudio piloto con 29 mujeres](https://pubmed.ncbi.nlm.nih.gov/31039769/) se registraron cambios favorables en el deseo con una mezcla de cuatro plantas que incluía damiana. El estudio se realizó sin grupo de placebo.
 
 ## Por qué puede bajar
 
@@ -54,7 +54,7 @@ Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra po
 La ashwagandha y la maca son las que tienen ensayos con mujeres y resultados favorables. Funcionan mejor como parte de un plan: descanso, menos estrés y tiempo en pareja.
 
 **¿Para qué sirve la damiana?**  
-Se usa tradicionalmente como tónico asociado al deseo. Los estudios en personas son muy pocos y siempre junto a otras plantas.
+La damiana se usa tradicionalmente como tónico. Los estudios disponibles en mujeres evaluaron combinaciones de plantas, por lo que los resultados corresponden a la mezcla.
 
 **¿Es normal perder el deseo sexual?**  
 Los cambios ocasionales son comunes. Si duran más de unos meses o te generan angustia, consúltalo.
@@ -67,11 +67,11 @@ Pregúntaselo a tu ginecólogo, que conoce tu caso y tu medicación.
 - [Dongre y colaboradores, Biomed Res Int 2015: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/26504795/)
 - [MedlinePlus: problemas sexuales en las mujeres](https://medlineplus.gov/spanish/sexualproblemsinwomen.html)
 - [Palacios y colaboradores, BMC Women's Health 2019: damiana](https://pubmed.ncbi.nlm.nih.gov/31039769/)
-- [Shin y colaboradores, BMC 2010: revisión sobre maca](https://pmc.ncbi.nlm.nih.gov/articles/PMC2928177/)
+- [Shin y colaboradores, BMC 2010: revisión sobre maca](https://pubmed.ncbi.nlm.nih.gov/20691074/)
 - [NCCIH: ashwagandha](https://www.nccih.nih.gov/health/ashwagandha)
 - [Ajgaonkar y colaboradores, Cureus 2022: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/36447681/)
 - [Brooks y colaboradores, Menopause 2008: maca](https://pubmed.ncbi.nlm.nih.gov/18784609/)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.

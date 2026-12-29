@@ -1,14 +1,14 @@
 # Opiniones de Chic&Love: qué mirar antes de comprar en Ecuador
 
-> Si buscaste «Chic and Love opiniones», haces bien: es lo que conviene mirar antes de comprar. Somos la tienda de la marca en Ecuador, así que no te vamos a dar nuestra propia nota. Te contamos dónde leer opiniones de otras personas y qué puedes comprobar por tu cuenta.
+> Somos la tienda de la marca en Ecuador. Para comparar experiencias, fíjate en qué fórmula probó cada persona, cómo describe el sabor y cómo fue la entrega. También puedes comprobar quién distribuye los productos y cómo se tramitan los pedidos.
 
-## Lo que ha visto la ciencia de sus ingredientes
+## Funciones y estudios de los ingredientes
 
-- **75 días. Cabello más denso.** Adultos con caída del cabello o problemas de piel ganaron más densidad y crecimiento con extracto de ashwagandha que con placebo. [Jillella y colaboradores, Phytother Res 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/41770039/)
-- **1721 personas. Piel más hidratada y elástica.** En 26 ensayos clínicos, el colágeno hidrolizado mejoró la hidratación y la elasticidad de la piel frente al placebo. [Pu y colaboradores, Nutrients 2023: colágeno](https://pubmed.ncbi.nlm.nih.gov/37432180/)
-- **12 semanas. Una digestión más cómoda.** De 80 personas con digestión pesada, las que tomaron extracto de jengibre mejoraron más que las de placebo en indigestión, reflujo y estreñimiento. [Baek y colaboradores, Food Funct 2025: jengibre](https://pubmed.ncbi.nlm.nih.gov/40878144/)
+- **Zinc y biotina. Mantenimiento normal del cabello.** Ambos nutrientes contribuyen al mantenimiento normal del cabello. El zinc también contribuye al mantenimiento de las uñas. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **Vitamina C. Formación de colágeno.** La vitamina C participa en la formación normal de colágeno, una proteína que da estructura a la piel. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **12 semanas. Jengibre y digestión.** De 80 personas con digestión pesada, las que tomaron extracto de jengibre mejoraron más que las de placebo en indigestión, reflujo y estreñimiento. [Baek y colaboradores, Food Funct 2025: jengibre](https://pubmed.ncbi.nlm.nih.gov/40878144/)
 
-Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
 ## Dónde leer opiniones de otras personas
 
@@ -22,10 +22,10 @@ Comparten las fórmulas, pero no el servicio. Aquí te atiende y te envía el pe
 
 ## Cómo saber si una opinión te sirve
 
-- Dice qué producto tomó la persona y durante cuánto tiempo. Con el cabello, las uñas y la piel, una semana no alcanza para opinar.
-- Cuenta algo concreto, como el sabor, la entrega o cómo le cayó, y no solo «buenísimo» o «no sirve».
+- Identifica la fórmula y explica durante cuánto tiempo la usó.
+- Describe detalles concretos sobre el sabor, el formato o la entrega.
 - Aclara si fue un regalo o una publicidad pagada.
-- Se parece a tu caso. Lo que funcionó para otra persona puede no notarse igual en ti.
+- Distingue las preferencias personales de los datos que puedes comprobar en la etiqueta.
 
 ## Lo que puedes comprobar de nosotros
 
@@ -40,7 +40,7 @@ Una opinión cuenta una experiencia; un ensayo compara a muchas personas. Mira q
 
 ## ¿Ya las probaste?
 
-Cuéntanos cómo te fue por [WhatsApp o Instagram](https://chiclove-ec.com/contact), también si algo no te gustó. Hoy esta web no publica reseñas de clientes, y preferimos decirlo a ponerte estrellas que no puedes comprobar.
+Puedes compartir tu experiencia por [WhatsApp o Instagram](https://chiclove-ec.com/contact). Hoy esta web no publica reseñas de clientes.
 
 ## En nuestra tienda
 
@@ -56,7 +56,7 @@ Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra po
 Es una marca de gomitas desarrollada en España. En Ecuador la distribuye Laboratorios Lira S.A., un laboratorio ecuatoriano fundado en 1977. Puedes comprobar su RUC y sus datos de contacto antes de pagar.
 
 **¿Las gomitas de Chic&Love funcionan?**  
-Depende del ingrediente, de tu punto de partida y de la constancia. Varios de sus activos tienen ensayos con resultados favorables, pero nadie puede garantizarte un resultado.
+Cada fórmula tiene un objetivo y una composición propios. Por ejemplo, el zinc contribuye al mantenimiento normal del cabello y las uñas. En las guías puedes consultar las fuentes de cada ingrediente.
 
 **¿Me van a cobrar una suscripción?**  
 No. En la tienda de Ecuador cada compra es única y la pagas por transferencia después de confirmar el pedido por WhatsApp.
@@ -69,10 +69,9 @@ En [nuestra tienda en línea](https://chiclove-ec.com/tienda), con envío a todo
 - [Trustpilot: opiniones sobre chiclove.com, la tienda de España](https://es.trustpilot.com/review/chiclove.com)
 - [Laboratorios Lira: Chic & Love](https://www.laboratorioslira.com/chic-and-love)
 - [NCCIH: uso adecuado de los suplementos dietéticos](https://www.nccih.nih.gov/health/espanol/uso-adecuado-de-los-suplementos-dieteticos)
-- [Jillella y colaboradores, Phytother Res 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/41770039/)
-- [Pu y colaboradores, Nutrients 2023: colágeno](https://pubmed.ncbi.nlm.nih.gov/37432180/)
+- [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
 - [Baek y colaboradores, Food Funct 2025: jengibre](https://pubmed.ncbi.nlm.nih.gov/40878144/)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.

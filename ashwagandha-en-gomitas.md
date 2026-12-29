@@ -1,29 +1,29 @@
 # Gomitas de ashwagandha: para qué sirven y cómo tomarlas
 
-> El estrés percibido bajó un 44 % en 60 días. Es lo que midió un ensayo clínico con extracto de ashwagandha, frente a un 5,5 % con placebo. Por eso esta raíz de la medicina ayurvédica interesa tanto a quienes viven a mil.
+> La ashwagandha es una raíz de uso tradicional en la India. Algunos ensayos en adultos han observado una reducción del estrés percibido con extractos específicos. La experiencia diaria y los niveles de cortisol se estudian por separado.
 
-## Lo que ha visto la ciencia
+## Qué sabemos de los ingredientes
 
-- **−44 %. El estrés percibido, casi a la mitad.** Eso bajó en 60 días con extracto de ashwagandha; con placebo, un 5,5 %. Participaron 64 adultos con estrés crónico. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
-- **−28 %. Menos cortisol, la hormona del estrés.** En un ensayo de 60 días con adultos con estrés crónico, eso bajó en la sangre con ashwagandha; con placebo, un 8 %. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
-- **400 personas. También se duerme mejor.** Cinco ensayos vieron una mejora pequeña pero clara del sueño, mayor en personas con insomnio y a partir de 8 semanas. [Cheah y colaboradores, PLoS One 2021: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/34559859/)
+- **64 adultos. Estrés percibido.** Tras 60 días, el puntaje de estrés percibido bajó un 44 % en el grupo que recibió extracto de ashwagandha y un 5,5 % con placebo. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
+- **60 días. Cortisol en sangre.** En adultos con estrés crónico, el cortisol bajó en promedio un 28 % con el extracto de ashwagandha estudiado y un 8 % con placebo. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
+- **400 personas. Calidad del descanso.** Cinco ensayos vieron una mejora pequeña pero clara del sueño, mayor en personas con insomnio y a partir de 8 semanas. [Cheah y colaboradores, PLoS One 2021: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/34559859/)
 
-Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
-## Menos estrés, y se nota en la sangre
+## Cómo se mide el estrés percibido
 
-En ese [ensayo con 64 adultos con estrés crónico](https://pubmed.ncbi.nlm.nih.gov/23439798/) bajó también el cortisol, la hormona del estrés: un 28 % con ashwagandha y un 8 % con placebo. Y no está solo: una [revisión de 9 ensayos con 558 personas](https://pubmed.ncbi.nlm.nih.gov/39348746/) encontró mejores puntajes de estrés y ansiedad.
+En un [ensayo con 64 adultos con estrés crónico](https://pubmed.ncbi.nlm.nih.gov/23439798/), los participantes valoraron su nivel de estrés en un cuestionario. Los puntajes bajaron en promedio un 44 % con el extracto estudiado y un 5,5 % con placebo. También se midió el cortisol en sangre.
 
 El [NCCIH](https://www.nccih.nih.gov/health/ashwagandha) indica que algunas preparaciones pueden ayudar con el estrés y el insomnio, y [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/953.html) la considera posiblemente eficaz para ambos. Cada ensayo usó su extracto, así que la respuesta varía de una persona a otra. Si te interesa el cortisol, sigue en [cortisol y estrés](https://chiclove-ec.com/cortisol-y-estres).
 
-## Descansas mejor y rindes mejor
+## Descanso y atención en los estudios
 
 Una [revisión de 5 ensayos con 400 personas](https://pubmed.ncbi.nlm.nih.gov/34559859/) vio una mejora pequeña pero clara del sueño, mayor en quienes tenían insomnio y a partir de 8 semanas. Y en un [ensayo con 120 adultos](https://pubmed.ncbi.nlm.nih.gov/39498904/) mejoraron la memoria, la atención, el ánimo y el vigor.
 
 ## Ashwagandha en mujeres y en hombres
 
 - En mujeres: en un [ensayo con 80 participantes con poco deseo](https://pubmed.ncbi.nlm.nih.gov/36447681/), mejoró la función sexual más que el placebo en 8 semanas. No es para el embarazo ni la lactancia.
-- En hombres: en un [ensayo con hombres de 40 a 70 años con sobrepeso](https://pubmed.ncbi.nlm.nih.gov/30854916/), la testosterona subió un 14,7 % más que con placebo, pero el cansancio, el vigor y el bienestar sexual no mejoraron más que con él.
+- Un [ensayo con hombres de 40 a 70 años](https://pubmed.ncbi.nlm.nih.gov/30854916/) registró cambios en algunos marcadores hormonales. El bienestar percibido se midió por separado y fue similar en ambos grupos.
 - En los dos, su uso con más estudios es el estrés.
 
 ## Con melisa y ginseng, mejor acompañada
@@ -53,10 +53,10 @@ Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra po
 ## Preguntas frecuentes
 
 **¿Para qué sirve la ashwagandha?**  
-Para llevar mejor las temporadas de estrés y descansar mejor, que son sus dos usos con más estudios.
+Algunos estudios con extractos de la raíz han observado mejoras en la percepción del estrés y en la calidad del sueño.
 
 **¿La ashwagandha quita la ansiedad?**  
-No es un tratamiento. Algunos estudios vieron mejores puntajes de ansiedad que con placebo, pero no reemplaza la ayuda profesional.
+Algunas investigaciones han observado cambios favorables en el estrés percibido. Si la ansiedad afecta tu día a día, busca orientación profesional.
 
 **¿Puedo tomarla de noche?**  
 Sí, siguiendo la etiqueta. A algunas personas les da sueño, así que no conduzcas después.
@@ -82,4 +82,4 @@ La tienes en gomitas en [la ficha de Anti-Stress](https://chiclove-ec.com/anti-s
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.

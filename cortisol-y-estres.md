@@ -1,20 +1,20 @@
 # Cortisol alto y estrés: qué es, cómo se mide y qué puedes hacer
 
-> El cortisol es la hormona del estrés, y se puede hacer mucho por ella. Dormir y moverte ayuda, y hay una planta con 23 ensayos clínicos detrás: con ashwagandha, el cortisol bajó más que con placebo.
+> El cortisol ayuda al cuerpo a responder a las exigencias del día. Su nivel varía de forma natural. Para cuidar tu rutina, empieza por el descanso y la actividad física. Los estudios con ashwagandha exploran tanto el estrés percibido como el cortisol.
 
-## Lo que ha visto la ciencia
+## Qué sabemos de los ingredientes
 
-- **−28 %. Menos cortisol, la hormona del estrés.** En un ensayo de 60 días con adultos con estrés crónico, eso bajó en la sangre con ashwagandha; con placebo, un 8 %. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
-- **1706 personas. El cortisol baja, ensayo tras ensayo.** Una revisión de 2026 reunió 23 ensayos y encontró menos cortisol con ashwagandha que con placebo. [Fornalik y colaboradores, Planta Medica 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/41740946/)
-- **1 hora. Más tranquilos bajo presión.** Una hora después de una sola toma de melisa, 18 voluntarios sanos se sintieron más calmados en una prueba de estrés que con placebo. [Kennedy y colaboradores, Psychosom Med 2004: melisa](https://pubmed.ncbi.nlm.nih.gov/15272110/)
+- **60 días. Cortisol en sangre.** En adultos con estrés crónico, el cortisol bajó en promedio un 28 % con el extracto de ashwagandha estudiado y un 8 % con placebo. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
+- **1706 personas. Cortisol y ashwagandha.** Una revisión de 2026 reunió 23 ensayos y encontró menos cortisol con ashwagandha que con placebo. [Fornalik y colaboradores, Planta Medica 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/41740946/)
+- **18 personas. Calma ante una tarea exigente.** Una hora después de una sola toma de melisa, 18 voluntarios sanos se sintieron más calmados en una prueba de estrés que con placebo. [Kennedy y colaboradores, Psychosom Med 2004: melisa](https://pubmed.ncbi.nlm.nih.gov/15272110/)
 
-Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
-## Ashwagandha: la más estudiada para el cortisol
+## Cómo se estudia la ashwagandha
 
 La [revisión de 2026 con 23 ensayos y 1706 personas](https://pubmed.ncbi.nlm.nih.gov/41740946/) encontró menos cortisol con ashwagandha que con placebo. En un [ensayo de 60 días](https://pubmed.ncbi.nlm.nih.gov/23439798/) bajó un 28 %, y el estrés percibido, un 44 %. [Otra revisión, de 2024](https://pubmed.ncbi.nlm.nih.gov/39348746/), vio mejores puntajes de estrés y ansiedad.
 
-Una [tercera, de 2025](https://pubmed.ncbi.nlm.nih.gov/40746175/), también midió menos cortisol, aunque sin un cambio claro en el estrés percibido. Cada ensayo usó su extracto y su dosis, así que el efecto varía.
+Una [revisión de 2025](https://pubmed.ncbi.nlm.nih.gov/40746175/) ayuda a entender la diferencia entre ambas medidas. Los cambios de cortisol y la sensación de estrés pueden seguir ritmos distintos. Cada equipo estudió un extracto y una dosis específicos.
 
 ## Qué es el cortisol
 
@@ -68,4 +68,4 @@ Ashwagandha, melisa y ginseng. Es un complemento alimenticio para adultos.
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.

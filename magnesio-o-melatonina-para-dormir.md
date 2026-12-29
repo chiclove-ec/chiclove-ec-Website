@@ -1,14 +1,14 @@
 # Magnesio o melatonina: ¿cuál elegir para dormir?
 
-> Si lo que te cuesta es dormirte, la respuesta corta es melatonina: tiene decenas de ensayos con miles de personas. El magnesio suena mucho, pero sobre el sueño se ha investigado bastante menos.
+> El magnesio es un mineral que participa en el funcionamiento del sistema nervioso. La melatonina es una hormona que señala la llegada de la noche. Si te interesa el tiempo que tardas en dormirte, los ensayos sobre melatonina estudian precisamente esa pregunta.
 
-## Por qué la melatonina va por delante
+## Estudios sobre la melatonina y el descanso
 
-- **2666 personas. Dormirse antes y rendir mejor de día.** En una revisión de 2022, la melatonina ayudó a personas con insomnio a dormirse antes y a tener menos sueño durante el día. [NCCIH: trastornos del sueño y enfoques complementarios](https://www.nccih.nih.gov/health/sleep-disorders-and-complementary-health-approaches)
-- **1683 personas. Dormirse antes y dormir más.** En 19 estudios con personas con problemas de sueño, la melatonina acortó unos 7 minutos el tiempo hasta dormirse y sumó unos 8 de sueño. [Ferracioli-Oda y colaboradores, PLoS One 2013: melatonina](https://pubmed.ncbi.nlm.nih.gov/23691095/)
-- **23 ensayos. Un sueño de mejor calidad.** Adultos con distintas condiciones de salud puntuaron mejor su sueño con melatonina que con placebo, también quienes tenían trastornos del sueño. [Fatemeh y colaboradores, J Neurol 2022: melatonina](https://pubmed.ncbi.nlm.nih.gov/33417003/)
+- **2666 personas. Descanso y somnolencia diurna.** En una revisión de 2022, la melatonina ayudó a personas con insomnio a dormirse antes y a tener menos sueño durante el día. [NCCIH: trastornos del sueño y enfoques complementarios](https://www.nccih.nih.gov/health/sleep-disorders-and-complementary-health-approaches)
+- **1683 personas. Tiempo para conciliar el sueño.** En 19 estudios con personas con problemas de sueño, la melatonina acortó unos 7 minutos el tiempo hasta dormirse y sumó unos 8 de sueño. [Ferracioli-Oda y colaboradores, PLoS One 2013: melatonina](https://pubmed.ncbi.nlm.nih.gov/23691095/)
+- **23 ensayos. Calidad del sueño percibida.** Adultos con distintas condiciones de salud puntuaron mejor su sueño con melatonina que con placebo, también quienes tenían trastornos del sueño. [Fatemeh y colaboradores, J Neurol 2022: melatonina](https://pubmed.ncbi.nlm.nih.gov/33417003/)
 
-Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
 ## La respuesta corta
 
@@ -63,7 +63,8 @@ Cuando dormir mal afecta tu día, dura semanas o viene con ronquidos fuertes y p
 - [Lopresti y colaboradores, J Diet Suppl 2026](https://pubmed.ncbi.nlm.nih.gov/42661485/)
 - [Ferracioli-Oda y colaboradores, PLoS One 2013: melatonina](https://pubmed.ncbi.nlm.nih.gov/23691095/)
 - [Fatemeh y colaboradores, J Neurol 2022: melatonina](https://pubmed.ncbi.nlm.nih.gov/33417003/)
+- [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.

@@ -42,11 +42,11 @@ En Ecuador esta fórmula se busca como: gomitas de vinagre de manzana, vinagre d
 
 ## Lo que ha visto la ciencia
 
-- **29 ensayos. Menos inflamación medida en la sangre.** Con jengibre bajaron la proteína C reactiva y otros dos marcadores de inflamación. El cambio fue más claro en personas con alguna condición de salud. [Rjabi y colaboradores, Inflammopharmacology 2025: jengibre](https://pubmed.ncbi.nlm.nih.gov/41123858/)
-- **12 semanas. Una digestión más cómoda.** De 80 personas con digestión pesada, las que tomaron extracto de jengibre mejoraron más que las de placebo en indigestión, reflujo y estreñimiento. [Baek y colaboradores, Food Funct 2025: jengibre](https://pubmed.ncbi.nlm.nih.gov/40878144/)
-- **Menos azúcar. La glucosa sube menos al comer.** Una revisión de ensayos clínicos vio que tomar vinagre con la comida reduce la subida de glucosa y de insulina. [Shishehbor y colaboradores, Diabetes Res Clin Pract 2017: vinagre](https://pubmed.ncbi.nlm.nih.gov/28292654/)
+- **12 semanas. Jengibre y digestión.** De 80 personas con digestión pesada, las que tomaron extracto de jengibre mejoraron más que las de placebo en indigestión, reflujo y estreñimiento. [Baek y colaboradores, Food Funct 2025: jengibre](https://pubmed.ncbi.nlm.nih.gov/40878144/)
+- **126 personas. Jengibre con alcachofa.** En personas con digestión pesada, cuatro semanas de jengibre con alcachofa redujeron la llenura, la hinchazón y las náuseas más que el placebo. [Giacosa y colaboradores, 2015: jengibre y alcachofa](https://pubmed.ncbi.nlm.nih.gov/25954317/)
+- **Vinagre. Respuesta después de comer.** En una revisión de ensayos se observó un menor aumento de glucosa e insulina en las comidas acompañadas de vinagre. [Shishehbor y colaboradores, Diabetes Res Clin Pract 2017: vinagre](https://pubmed.ncbi.nlm.nih.gov/28292654/)
 
-Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
 ## Cómo comprarlo
 
@@ -93,10 +93,10 @@ Sin gluten, sin lactosa y apto para veganos.
 Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](https://chiclove-ec.com/ingredientes.md).
 
 **¿Sirven para bajar de peso?**  
-Acompañan tu plan: el jengibre se ha estudiado por el hambre y el vinagre por la subida de azúcar después de comer. Por sí solas no adelgazan. Te contamos [qué esperar del vinagre de manzana y el peso](https://chiclove-ec.com/vinagre-de-manzana-para-bajar-de-peso).
+Estas gomitas acompañan tu alimentación. La saciedad y la respuesta después de las comidas se han estudiado con preparaciones específicas, sin establecer un efecto adelgazante de las gomitas. Consulta [qué esperar del vinagre de manzana y el peso](https://chiclove-ec.com/vinagre-de-manzana-para-bajar-de-peso).
 
 **¿Sirven para la inflamación?**  
-Llevan jengibre, que en 29 ensayos clínicos bajó marcadores de inflamación en la sangre, como la proteína C reactiva. Son un apoyo diario, no un tratamiento. Lo explicamos en [jengibre e inflamación](https://chiclove-ec.com/vinagre-de-manzana-en-gomitas).
+Algunos estudios con jengibre midieron cambios en marcadores de inflamación. Estos datos corresponden a los extractos estudiados. Consulta [jengibre e inflamación](https://chiclove-ec.com/vinagre-de-manzana-en-gomitas).
 
 **¿Es mejor tomarlas en ayunas?**  
 Puedes tomar 2 en ayunas o 1 después de la comida. Elige lo que te resulte más fácil de mantener. Más detalles en [vinagre de manzana en gomitas](https://chiclove-ec.com/vinagre-de-manzana-en-gomitas).

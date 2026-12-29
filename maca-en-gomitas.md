@@ -1,20 +1,20 @@
 # Gomitas de maca: para qué sirven en hombres y mujeres
 
-> Más deseo desde la semana 8: es lo que notaron los hombres sanos que tomaron maca en un ensayo clínico. En mujeres en la menopausia también mejoró la vida íntima. Esta raíz de los Andes lleva siglos con esa fama, y aquí tienes lo que se ha medido.
+> La maca es una raíz andina presente en las dos fórmulas de bienestar íntimo. Se ha estudiado en hombres adultos y en mujeres durante la menopausia. Las fórmulas se distinguen por las plantas y los nutrientes que acompañan a la maca.
 
-## Lo que ha visto la ciencia
+## Qué sabemos de los ingredientes
 
-- **Semana 8. Más deseo en hombres sanos.** Desde esa semana, los hombres que tomaron maca notaron más deseo sexual que los de placebo, en un ensayo de 12 semanas. [Gonzales y colaboradores, Andrologia 2002: maca](https://pubmed.ncbi.nlm.nih.gov/12472620/)
-- **6 semanas. Mejor ánimo y vida íntima.** En un ensayo con 14 mujeres en la menopausia, con maca bajaron los puntajes de ansiedad, desánimo y dificultades sexuales. [Brooks y colaboradores, Menopause 2008: maca](https://pubmed.ncbi.nlm.nih.gov/18784609/)
-- **60 hombres. Más excitación y energía.** En 6 semanas, un extracto de fenogreco con minerales mejoró la excitación y el orgasmo, y se sintieron con más energía. [Steels y colaboradores, Phytother Res 2011: fenogreco](https://pubmed.ncbi.nlm.nih.gov/21312304/)
+- **12 semanas. Maca en hombres adultos.** En un ensayo de 12 semanas, los hombres del grupo que tomó maca informaron más deseo que los del grupo de placebo desde la octava semana. [Gonzales y colaboradores, Andrologia 2002: maca](https://pubmed.ncbi.nlm.nih.gov/12472620/)
+- **6 semanas. Maca durante la menopausia.** En un ensayo con 14 mujeres en la menopausia, con maca bajaron los puntajes de ansiedad, desánimo y dificultades sexuales. [Brooks y colaboradores, Menopause 2008: maca](https://pubmed.ncbi.nlm.nih.gov/18784609/)
+- **60 hombres. Fenogreco con minerales.** En 6 semanas, un extracto de fenogreco con minerales mejoró la excitación y el orgasmo, y se sintieron con más energía. [Steels y colaboradores, Phytother Res 2011: fenogreco](https://pubmed.ncbi.nlm.nih.gov/21312304/)
 
-Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
 ## Maca: el deseo, medido
 
 En un [ensayo de 12 semanas con hombres sanos](https://pubmed.ncbi.nlm.nih.gov/12472620/), quienes tomaron maca notaron más deseo sexual que con placebo desde la semana 8, sin que cambiaran sus hormonas. En [14 mujeres en la menopausia](https://pubmed.ncbi.nlm.nih.gov/18784609/) bajaron, en 6 semanas, los puntajes de ansiedad, desánimo y dificultades sexuales.
 
-Una [revisión de cuatro ensayos](https://pmc.ncbi.nlm.nih.gov/articles/PMC2928177/) recoge resultados positivos en los dos. Son estudios pequeños y no todos coinciden, así que tómala como un apoyo y no como una garantía.
+Una [revisión de cuatro ensayos](https://pubmed.ncbi.nlm.nih.gov/20691074/) encontró señales favorables en algunos grupos. Las muestras fueron pequeñas y las respuestas variaron.
 
 ## Para él: maca con fenogreco, zinc y L-arginina
 
@@ -59,7 +59,7 @@ Para acompañar el deseo y la energía. En un ensayo con hombres sanos, la maca 
 Hay una fórmula para cada uno, Sexual Booster Men y Sexual Booster Women. No son intercambiables.
 
 **¿Cuánto tardan en notarse?**  
-No hay un plazo garantizado. En el ensayo con hombres sanos, la diferencia apareció a las 8 semanas.
+Cada persona tiene su propio ritmo. En uno de los estudios, los investigadores registraron cambios en el deseo a las ocho semanas con la preparación de maca que evaluaron.
 
 **¿Puedo combinarlas con medicamentos para la disfunción eréctil?**  
 Consulta antes, sobre todo si usas nitratos o medicación para la presión.
@@ -69,14 +69,15 @@ Consulta antes, sobre todo si usas nitratos o medicación para la presión.
 - [Palacios y colaboradores, BMC Women's Health 2019: damiana](https://pubmed.ncbi.nlm.nih.gov/31039769/)
 - [Ajgaonkar y colaboradores, Cureus 2022: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/36447681/)
 - [Gonzales y colaboradores, Andrologia 2002: maca](https://pubmed.ncbi.nlm.nih.gov/12472620/)
-- [Shin y colaboradores, BMC 2010: revisión sobre maca](https://pmc.ncbi.nlm.nih.gov/articles/PMC2928177/)
+- [Shin y colaboradores, BMC 2010: revisión sobre maca](https://pubmed.ncbi.nlm.nih.gov/20691074/)
 - [Steels y colaboradores, Phytother Res 2011: fenogreco](https://pubmed.ncbi.nlm.nih.gov/21312304/)
 - [MedlinePlus: maca](https://medlineplus.gov/spanish/druginfo/natural/555.html)
 - [NCCIH: fenogreco](https://www.nccih.nih.gov/health/fenugreek)
 - [MedlinePlus: L-arginina](https://medlineplus.gov/spanish/druginfo/natural/875.html)
 - [MedlinePlus: zinc en la dieta](https://medlineplus.gov/spanish/ency/article/002416.htm)
 - [Brooks y colaboradores, Menopause 2008: maca](https://pubmed.ncbi.nlm.nih.gov/18784609/)
+- [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.

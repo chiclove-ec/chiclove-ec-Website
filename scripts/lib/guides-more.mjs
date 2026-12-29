@@ -12,11 +12,11 @@ export const MORE_GUIDES = [
     title: "Toronjil o melisa: para qué sirve",
     h1: "Toronjil o melisa: para qué sirve y cómo tomarlo",
     linkText: "Guía: toronjil (melisa) para los nervios",
-    summary: "Más calma y mejor sueño: lo que se ha medido con la planta de las aguas aromáticas.",
+    summary: "Toronjil y melisa son la misma planta. Conoce sus usos y preparaciones.",
     description:
-      "Más calma y mejor sueño: qué se ha medido con el toronjil o melisa, cómo tomarlo en agua aromática o en gomitas y qué precauciones tener.",
+      "Conoce el toronjil o melisa, su uso tradicional en infusiones y los estudios que evaluaron extractos de la planta en adultos.",
     intro:
-      "La abuela tenía razón con el agua de toronjil. En los estudios, la melisa, que es la misma planta, dio más calma en una hora y mejor sueño que el placebo. Y ahora también viene en gomita.",
+      "En Ecuador es común llamar toronjil a la melisa. Sus hojas se usan en infusiones y sus extractos también se han estudiado en personas que buscan cuidar el descanso y manejar el estrés cotidiano.",
     products: ["anti-stress"],
     findings: ["melisaSueno", "melisaEstres", "melisaCalma"],
     offer: {
@@ -26,14 +26,14 @@ export const MORE_GUIDES = [
     actives: ["Melisa", "Ashwagandha", "Ginseng"],
     sections: [
       {
-        h: "Calma cuando la necesitas",
+        h: "Cómo se estudió la sensación de calma",
         p: [
-          "Es su fama de siempre, y los ensayos la acompañan. Una [revisión de ensayos clínicos](https://pubmed.ncbi.nlm.nih.gov/34449930/) encontró mejores puntajes de ansiedad y de ánimo con melisa que con placebo, sin efectos adversos graves. En [18 voluntarios sanos](https://pubmed.ncbi.nlm.nih.gov/15272110/), una sola toma bastó para sentirse más tranquilos bajo presión.",
-          "Son estudios pequeños y distintos entre sí, y sus autores piden confirmarlos con otros más grandes."
+          "Una [revisión de ensayos clínicos](https://pubmed.ncbi.nlm.nih.gov/34449930/) encontró cambios favorables en las puntuaciones de ánimo y ansiedad con melisa frente al placebo. En una prueba de estrés con [18 adultos](https://pubmed.ncbi.nlm.nih.gov/15272110/), los participantes describieron mayor calma con un extracto de la planta.",
+          "Los equipos trabajaron con grupos pequeños y distintas preparaciones de melisa. Al comparar los resultados conviene tener en cuenta el tipo de extracto."
         ]
       },
       {
-        h: "Y noches más tranquilas",
+        h: "Melisa y descanso nocturno",
         p: [
           "En un [ensayo con 30 personas](https://pubmed.ncbi.nlm.nih.gov/39683592/), el 87 % dijo dormir mejor con un extracto de melisa, frente al 30 % con placebo, y el sueño profundo aumentó cerca de un 15 %."
         ]
@@ -75,7 +75,7 @@ export const MORE_GUIDES = [
       }
     ],
     faq: [
-      ["¿El toronjil sirve para la ansiedad?", "Varios estudios vieron mejores puntajes de ansiedad que con placebo. Es un buen apoyo para los nervios del día a día, pero no es un tratamiento ni reemplaza la ayuda profesional."],
+      ["¿El toronjil sirve para la ansiedad?", "Algunos ensayos con extractos de melisa registraron una mayor sensación de calma. Si la ansiedad interfiere con tus actividades, busca ayuda profesional."],
       ["¿El toronjil da sueño?", "A algunas personas las relaja y puede sumarse al efecto de los sedantes. Prueba primero en casa y no conduzcas si notas sueño."],
       ["¿Puedo tomar toronjil todos los días?", "Como agua aromática es una costumbre muy extendida. En complementos, sigue la dosis de la etiqueta."],
       ["¿Las gomitas Anti-Stress llevan toronjil?", "Sí. En la etiqueta aparece como melisa, que es la misma planta."]
@@ -90,13 +90,13 @@ export const MORE_GUIDES = [
     slug: "ginseng-para-que-sirve",
     crumb: "Ginseng",
     title: "Ginseng: para qué sirve y cómo tomarlo",
-    h1: "Ginseng: para qué sirve y quién no debe tomarlo",
+    h1: "Ginseng coreano, energía y precauciones de uso",
     linkText: "Guía: ginseng para el cansancio",
-    summary: "Menos cansancio y mente despierta: qué se ha medido con la raíz coreana.",
+    summary: "Qué sabemos sobre el ginseng coreano y el cansancio cotidiano.",
     description:
-      "Menos cansancio: lo que vieron 19 ensayos con ginseng. Para qué sirve el ginseng coreano, cómo tomarlo y quién debe consultar antes.",
+      "Conoce el ginseng coreano, qué se ha observado en estudios sobre la fatiga y qué precauciones tener en cuenta al tomarlo.",
     intro:
-      "Menos cansancio y la mente más despierta: por eso se busca el ginseng coreano, y es justo lo que se ha estudiado. Esta raíz de la medicina asiática va bien en las semanas en que todo se junta.",
+      "El ginseng coreano, también llamado Panax ginseng, es una raíz de uso tradicional en Asia. Algunos estudios en adultos sugieren un efecto favorable y modesto sobre la fatiga general.",
     products: ["anti-stress"],
     findings: ["ginsengFatiga", "ginsengSanos", "ashwaMente"],
     offer: {
@@ -112,9 +112,9 @@ export const MORE_GUIDES = [
         ]
       },
       {
-        h: "Y para pensar más claro",
+        h: "Atención y tiempo de reacción",
         p: [
-          "[MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/1000.html) lo considera posiblemente eficaz para el pensamiento, el cálculo y el tiempo de reacción en personas sanas de mediana edad. En adultos jóvenes y en el rendimiento deportivo no se ha visto lo mismo."
+          "El [NCCIH](https://www.nccih.nih.gov/health/asian-ginseng) resume estudios en adultos de mediana edad en los que se observaron mejoras en algunas tareas de atención, cálculo y tiempo de reacción."
         ]
       },
       {
@@ -126,7 +126,7 @@ export const MORE_GUIDES = [
         ]
       },
       {
-        h: "Quién no debe tomarlo",
+        h: "Precauciones de uso",
         ul: [
           "No es para el embarazo, la lactancia ni los niños.",
           "Tampoco si tienes una enfermedad autoinmune, un trastorno de la coagulación, una condición sensible a los estrógenos o un trasplante.",
@@ -145,12 +145,13 @@ export const MORE_GUIDES = [
       }
     ],
     faq: [
-      ["¿El ginseng da energía?", "Ayuda un poco con el cansancio general, según 19 ensayos. No es un golpe inmediato como el café, sino un apoyo que se construye con los días."],
+      ["¿El ginseng da energía?", "Una revisión de 19 ensayos encontró un beneficio modesto para la fatiga general en algunos grupos. La respuesta puede variar con la preparación de ginseng utilizada."],
       ["¿El ginseng quita el sueño?", "Puede hacerlo, sobre todo en dosis altas o tomado tarde. La dificultad para dormir es su efecto secundario más común."],
       ["¿El ginseng y la ashwagandha se pueden tomar juntos?", "Van juntos en Anti-Stress. Si tomas medicación o tienes una condición médica, consulta antes."],
       ["¿Qué ginseng es el coreano?", "El Panax ginseng. El ginseng americano es otra planta, con otros estudios."]
     ],
     sources: [
+      ["NCCIH, ginseng asiático", "https://www.nccih.nih.gov/health/asian-ginseng"],
       ["Li y colaboradores, J Integr Complement Med 2023: ginseng y fatiga", "https://pubmed.ncbi.nlm.nih.gov/36730693/"],
       ["NCCIH: ginseng asiático", "https://www.nccih.nih.gov/health/asian-ginseng"],
       ["MedlinePlus: Panax ginseng", "https://medlineplus.gov/spanish/druginfo/natural/1000.html"],
@@ -163,13 +164,13 @@ export const MORE_GUIDES = [
     title: "¿Colágeno o biotina? Cuál elegir",
     h1: "¿Colágeno o biotina? Cuál elegir para piel, cabello y uñas",
     linkText: "Guía: colágeno o biotina, cuál elegir",
-    summary: "Uno mira más a la piel y la otra al cabello y las uñas. Así eliges.",
+    summary: "Compara los nutrientes que acompañan al colágeno y a la biotina.",
     description:
-      "El colágeno mira más a la piel; la biotina, al cabello y las uñas. Qué vieron los estudios, si van bien juntos y precio en Ecuador.",
+      "Compara las funciones de la biotina y el colágeno, la importancia del zinc para las uñas y las fórmulas disponibles en Ecuador.",
     intro:
-      "Colágeno para una piel más hidratada y elástica, biotina para uñas más firmes y un cabello bien nutrido. Las dos tienen estudios detrás, y puedes elegir una o llevarlas juntas.",
+      "La biotina contribuye al mantenimiento normal del cabello y la piel. El colágeno da estructura a la piel. Si quieres cuidar también las uñas, fíjate en el zinc. Estos tres ingredientes te ayudan a distinguir las fórmulas.",
     products: ["radiant-skin", "hair-nails-forte"],
-    findings: ["colagenoPiel", "biotinaUnas", "colagenoUnas"],
+    findings: ["vitaminaCPiel", "nutrientesCabello", "colagenoPiel"],
     offer: {
       "radiant-skin": "Para tu piel: colágeno, coenzima Q10, biotina y vitaminas C y E.",
       "hair-nails-forte": "Para tu cabello y tus uñas: biotina, zinc, vitamina D y ashwagandha."
@@ -180,7 +181,7 @@ export const MORE_GUIDES = [
       {
         h: "Colágeno: piel más hidratada y elástica",
         p: [
-          "Es la proteína que da estructura a la piel. En una [revisión de 26 ensayos con 1721 personas](https://pubmed.ncbi.nlm.nih.gov/37432180/) mejoró la hidratación y la elasticidad frente al placebo. Y también se nota en las manos: en [25 personas con uñas frágiles](https://pubmed.ncbi.nlm.nih.gov/28786550/) se rompieron un 42 % menos, en un estudio sin placebo. Más en [colágeno en gomitas](colageno-en-gomitas)."
+          "El colágeno da estructura a la piel. Una [revisión de 26 ensayos](https://pubmed.ncbi.nlm.nih.gov/37432180/) encontró cambios favorables en hidratación y elasticidad con algunas preparaciones de colágeno hidrolizado. Las dosis y las fórmulas estudiadas varían. Más en [colágeno en gomitas](colageno-en-gomitas)."
         ]
       },
       {
@@ -201,7 +202,7 @@ export const MORE_GUIDES = [
       },
       {
         h: "¿Se pueden tomar juntos?",
-        p: ["Sí, y Radiant Skin ya los lleva en la misma gomita. Si además tomas Hair & Nails Forte, que también tiene biotina, no sumes un tercer complemento con biotina."]
+        p: ["Radiant Skin combina colágeno y biotina. Si te interesa añadir otra fórmula, compara las etiquetas y consulta con un profesional para evitar duplicar ingredientes."]
       },
       {
         h: "Antes de tomarlos",
@@ -218,11 +219,12 @@ export const MORE_GUIDES = [
     ],
     faq: [
       ["¿Qué es mejor para el cabello, colágeno o biotina?", "La biotina, junto al zinc, es la que contribuye al mantenimiento normal del cabello. El colágeno se ha estudiado sobre todo en la piel."],
-      ["¿Qué es mejor para las arrugas?", "El colágeno tiene más estudios en la piel, sobre todo en hidratación y elasticidad. No borra las arrugas; acompáñalo con protector solar a diario."],
+      ["¿Qué es mejor para las arrugas?", "Los ensayos con colágeno se han centrado en la hidratación y la elasticidad. Para cuidar la piel, incluye protección solar en tu rutina diaria."],
       ["¿Puedo tomar colágeno y biotina el mismo día?", "Sí. Revisa las etiquetas para no repetir biotina en varios complementos."],
-      ["¿Cuánto tardan en notarse?", "No hay un plazo garantizado. En los estudios, la piel cambió a partir de 12 semanas de colágeno, y las uñas, tras unos 5 meses de biotina."]
+      ["¿Cuánto tardan en notarse?", "Cada estudio define cuándo evaluar la piel o las uñas. Esos tiempos corresponden a preparaciones concretas y la respuesta individual varía."]
     ],
     sources: [
+      ["Biotina y uñas frágiles, estudio de Floersheim", "https://pubmed.ncbi.nlm.nih.gov/2648686/"],
       ["Pu y colaboradores, Nutrients 2023: colágeno", "https://pubmed.ncbi.nlm.nih.gov/37432180/"],
       ["Patel y colaboradores, Skin Appendage Disord 2017: biotina", "https://pubmed.ncbi.nlm.nih.gov/28879195/"],
       ["MedlinePlus: biotina y ácido pantoténico", "https://medlineplus.gov/spanish/ency/article/002410.htm"],
@@ -235,13 +237,13 @@ export const MORE_GUIDES = [
     title: "Coenzima Q10 para la piel: beneficios",
     h1: "Coenzima Q10 para la piel: para qué sirve y cómo tomarla",
     linkText: "Guía: coenzima Q10 para la piel",
-    summary: "Suavidad y arrugas visibles: lo que se ha medido con este antioxidante.",
+    summary: "Qué función tiene la coenzima Q10 en las células de la piel.",
     description:
-      "Piel más suave y menos arrugas visibles en 12 semanas: lo que se midió con coenzima Q10, con qué combinarla y precio en Ecuador.",
+      "Qué es la coenzima Q10 y qué se ha observado en estudios sobre la textura de la piel. Descubre por qué se combina con vitaminas C y E.",
     intro:
-      "Piel más suave y menos arrugas visibles en 12 semanas: es lo que vio un ensayo clínico con coenzima Q10. Es un antioxidante que tu cuerpo ya fabrica, y con colágeno hace muy buena pareja.",
+      "La coenzima Q10 participa en la producción de energía de las células y actúa como antioxidante. En estudios pequeños con adultos se ha investigado también su relación con la textura de la piel.",
     products: ["radiant-skin"],
-    findings: ["coq10Piel", "coq10Colageno", "colagenoVitaminas"],
+    findings: ["coq10Piel", "coq10Colageno", "vitaminaCPiel"],
     offer: {
       "radiant-skin": "Coenzima Q10, colágeno, biotina y vitaminas C y E con sabor a frutos rojos."
     },
@@ -249,9 +251,9 @@ export const MORE_GUIDES = [
     actives: ["Coenzima Q10", "Colágeno", "Vitamina C", "Vitamina E"],
     sections: [
       {
-        h: "Más suavidad, menos arrugas visibles",
+        h: "Qué se midió en la piel",
         p: [
-          "En un [ensayo de 12 semanas con 33 personas](https://pubmed.ncbi.nlm.nih.gov/27548886/), quienes tomaron coenzima Q10 terminaron con la piel más suave y menos arrugas visibles que con placebo. La hidratación no cambió, y para eso está el colágeno. Es un estudio pequeño, con una forma soluble, así que orienta más que asegura."
+          "Un [ensayo de 12 semanas con 33 personas](https://pubmed.ncbi.nlm.nih.gov/27548886/) observó mejoras en la suavidad de la piel y en algunas líneas de expresión con la preparación de coenzima Q10 estudiada frente al placebo."
         ]
       },
       {
@@ -282,7 +284,7 @@ export const MORE_GUIDES = [
       {
         h: "Las dos juntas, en una gomita",
         p: [
-          "[Radiant Skin Vitamins](radiant-skin) combina coenzima Q10, colágeno, biotina y vitaminas C y E con sabor a frutos rojos. Todo tu cuidado de la piel en 2 gomitas después de comer. Su colágeno es bovino, así que no es vegana."
+          "[Radiant Skin Vitamins](radiant-skin) combina coenzima Q10, colágeno, biotina y vitaminas C y E en dos gomitas de frutos rojos que se toman después de la comida."
         ]
       }
     ],
@@ -306,13 +308,13 @@ export const MORE_GUIDES = [
     title: "Uñas quebradizas: causas y vitaminas",
     h1: "Uñas quebradizas: por qué pasa, cómo cuidarlas y qué vitaminas ayudan",
     linkText: "Guía: qué hacer con las uñas quebradizas",
-    summary: "Uñas más firmes con biotina, y los cuidados que la acompañan.",
+    summary: "El papel del zinc y los cuidados diarios para las uñas frágiles.",
     description:
-      "Por qué se rompen las uñas, qué cuidados ayudan y qué pasó con la biotina: 9 de cada 10 personas evaluadas las tuvieron más firmes.",
+      "Qué hace el zinc por las uñas, cómo protegerlas del agua y los detergentes y qué se ha observado en estudios con biotina.",
     intro:
-      "En un estudio con uñas frágiles, 9 de cada 10 personas evaluadas las tuvieron más firmes con biotina diaria. Si las tuyas se abren en capas o se rompen al primer golpe, aquí tienes por qué pasa y qué puedes hacer desde hoy.",
+      "El zinc contribuye al mantenimiento normal de las uñas. También puedes cuidarlas por fuera. Si se abren en capas o se rompen con facilidad, empieza por protegerlas del contacto prolongado con el agua y los detergentes.",
     products: ["hair-nails-forte"],
-    findings: ["biotinaUnas", "biotinaGrosor", "nutrientesCabello"],
+    findings: ["zincUnas", "biotinaUnas", "biotinaGrosor"],
     offer: {
       "hair-nails-forte": "Biotina y zinc para tus uñas y tu cabello, en 2 gomitas con sabor a arándanos."
     },
@@ -322,8 +324,8 @@ export const MORE_GUIDES = [
       {
         h: "Biotina: la vitamina de las uñas firmes",
         p: [
-          "Es la más estudiada para esto. Con biotina diaria, [41 de las 45 personas evaluadas](https://pubmed.ncbi.nlm.nih.gov/2648686/) tuvieron las uñas más firmes y duras tras unos 5 meses y medio. En [otra serie de 35 pacientes](https://pubmed.ncbi.nlm.nih.gov/8477615/) mejoraron 22, y un estudio suizo midió uñas un 25 % más gruesas.",
-          "Son estudios pequeños y sin grupo de placebo, con dosis más altas que las de la dieta. No aseguran que te funcione, pero animan a darle unos meses."
+          "En un estudio sobre biotina, [41 de las 45 personas evaluadas](https://pubmed.ncbi.nlm.nih.gov/2648686/) presentaron uñas más firmes. En [otra serie de 35 pacientes](https://pubmed.ncbi.nlm.nih.gov/8477615/) se registraron mejoras en 22 casos.",
+          "Los investigadores estudiaron a personas con uñas frágiles en grupos pequeños y sin placebo. La pauta de cada producto se consulta en su etiqueta."
         ]
       },
       {
@@ -368,10 +370,11 @@ export const MORE_GUIDES = [
     faq: [
       ["¿Qué vitamina falta cuando las uñas se rompen?", "Puede faltar biotina o hierro, pero muchas veces la causa es la humedad, el esmalte o la edad. Un análisis lo aclara."],
       ["¿Cuánto tarda en crecer una uña sana?", "Una uña de la mano tarda varios meses en renovarse por completo, así que cualquier cambio necesita paciencia."],
-      ["¿Las gomitas de biotina sirven para las uñas?", "La biotina es la vitamina más estudiada en uñas frágiles: en un estudio, 41 de las 45 personas evaluadas las tuvieron más firmes. El zinc contribuye además a su mantenimiento normal."],
-      ["¿Qué significan las manchas blancas?", "A menudo se deben a medicamentos o enfermedades. Si aparecen en muchas uñas o no se van, consúltalo."]
+      ["¿Las gomitas de biotina sirven para las uñas?", "Hair & Nails Forte combina biotina con zinc. El zinc ayuda a mantener las uñas en condiciones normales. La biotina también se ha estudiado en personas con uñas frágiles."],
+      ["¿Qué significan las manchas blancas?", "Una mancha aislada puede aparecer tras un golpe en la uña. Si las manchas se extienden, aparecen en varias uñas o persisten, consulta con un profesional."]
     ],
     sources: [
+      ["Cleveland Clinic, manchas blancas en las uñas", "https://my.clevelandclinic.org/health/symptoms/25243-white-spots-on-nails"],
       ["MedlinePlus: anomalías de la uña", "https://medlineplus.gov/spanish/ency/article/003247.htm"],
       ["Hochman y colaboradores, Cutis 1993: biotina y uñas", "https://pubmed.ncbi.nlm.nih.gov/8477615/"],
       ["Floersheim, Z Hautkr 1989: biotina y uñas", "https://pubmed.ncbi.nlm.nih.gov/2648686/"],
@@ -387,12 +390,12 @@ export const MORE_GUIDES = [
     linkText: "Guía: qué hacer con la hinchazón",
     summary: "Por qué te sientes inflado y qué se ha visto con el jengibre.",
     description:
-      "Por qué te hinchas después de comer, qué hábitos cambiar y qué se vio con jengibre y alcachofa: menos llenura e hinchazón en 4 semanas.",
+      "Qué hábitos favorecen una digestión cómoda y cómo estudiaron los investigadores la sensación de llenura con jengibre y alcachofa.",
     intro:
-      "El pantalón que aprieta después del almuerzo tiene arreglo. Comer más despacio ayuda, y el jengibre también tiene lo suyo: en ensayos clínicos redujo la llenura y la hinchazón más que el placebo.",
+      "Comer despacio y observar qué alimentos te sientan bien puede ayudarte a disfrutar más las comidas. El jengibre se ha estudiado tanto por el ritmo de la digestión como por la sensación de llenura.",
     products: ["vinagre-de-manzana"],
     findings: ["jengibreLlenura", "jengibreDigestion", "jengibreVaciado"],
-    findingsTitle: "Jengibre y digestión: lo que ha visto la ciencia",
+    findingsTitle: "Estudios sobre jengibre y digestión",
     offer: {
       "vinagre-de-manzana": "Jengibre y vinagre de manzana para después de comer, con sabor a manzana."
     },
@@ -400,10 +403,10 @@ export const MORE_GUIDES = [
     actives: ["Extracto de jengibre", "Vinagre de manzana"],
     sections: [
       {
-        h: "Jengibre: menos llenura, menos hinchazón",
+        h: "El jengibre después de las comidas",
         p: [
           "En un [ensayo con 126 personas con digestión pesada](https://pubmed.ncbi.nlm.nih.gov/25954317/), tomar jengibre con alcachofa antes de comer redujo la llenura, la hinchazón y las náuseas en 4 semanas. En [otro, de 12 semanas y 80 personas](https://pubmed.ncbi.nlm.nih.gov/40878144/), el extracto de jengibre mejoró la indigestión, el reflujo y el estreñimiento más que el placebo.",
-          "Parte de la explicación está en el ritmo: en [personas sanas](https://pubmed.ncbi.nlm.nih.gov/18403946/), el estómago se vació en la mitad de tiempo. No todos los estudios coinciden: en [uno con 11 personas](https://pubmed.ncbi.nlm.nih.gov/21218090/) el estómago también fue más rápido, pero las molestias no cambiaron."
+          "Un [estudio en personas sanas](https://pubmed.ncbi.nlm.nih.gov/18403946/) midió un vaciamiento gástrico más rápido con jengibre. El tiempo que tarda el estómago en vaciarse y la sensación de alivio se miden por separado."
         ]
       },
       {
@@ -430,7 +433,7 @@ export const MORE_GUIDES = [
       {
         h: "¿Y el vinagre de manzana?",
         p: [
-          "Se toma por tradición para acompañar la digestión, y lo mejor estudiado es otra cosa: que la glucosa suba menos después de comer. Para la hinchazón, el protagonista es el jengibre. Lo contamos todo en [vinagre de manzana en gomitas](vinagre-de-manzana-en-gomitas)."
+          "El vinagre de manzana aporta ácido acético. En las gomitas se combina con extracto de jengibre, que se ha estudiado por separado y con otras plantas. Conoce los ingredientes de [Vinagre de Manzana](vinagre-de-manzana-en-gomitas)."
         ]
       },
       {
@@ -449,9 +452,9 @@ export const MORE_GUIDES = [
       }
     ],
     faq: [
-      ["¿Qué tomar para la hinchazón de la barriga?", "El jengibre es el que tiene mejores estudios: redujo la llenura y la hinchazón más que el placebo. Súmale comer despacio, menos gas y una caminata corta."],
+      ["¿Qué tomar para la hinchazón de la barriga?", "Empieza por observar qué comidas te sientan mejor. Un estudio con jengibre y alcachofa encontró menos sensación de llenura en adultos con digestión pesada. Consulta si el malestar persiste."],
       ["¿Por qué me hincho después de comer?", "Lo más común es comer rápido o demasiado, las bebidas con gas o un alimento que no digieres bien, como la lactosa."],
-      ["¿El vinagre de manzana desinflama el abdomen?", "Con el vinagre solo no está demostrado. En nuestra fórmula va con jengibre, que sí se ha estudiado para la llenura y la hinchazón."],
+      ["¿El vinagre de manzana desinflama el abdomen?", "La fórmula combina vinagre y jengibre. En los estudios sobre la sensación de llenura se investigaron preparaciones de jengibre, en ocasiones junto con alcachofa. Esos resultados corresponden a las preparaciones estudiadas."],
       ["¿Estar hinchado es lo mismo que tener grasa?", "No. La hinchazón cambia a lo largo del día y suele bajar en horas; la grasa abdominal no."]
     ],
     sources: [
@@ -468,13 +471,13 @@ export const MORE_GUIDES = [
     title: "Fenogreco para hombres: para qué sirve",
     h1: "Fenogreco para hombres: para qué sirve y qué dicen los estudios",
     linkText: "Guía: fenogreco para hombres",
-    summary: "Deseo, testosterona y precauciones de una semilla muy buscada.",
+    summary: "Los estudios sobre fenogreco en hombres y las precauciones de uso.",
     description:
-      "Mejor función sexual en 12 semanas en un ensayo con 120 hombres. Para qué sirve el fenogreco, cómo tomarlo y precio en Ecuador.",
+      "Conoce el fenogreco, qué se ha investigado en hombres adultos y cómo se combina con maca, zinc y L-arginina en gomitas.",
     intro:
-      "Más deseo, más energía y relaciones más frecuentes: es lo que reportaron hombres sanos que tomaron extracto de fenogreco en dos ensayos clínicos. Por eso esta semilla está en nuestra fórmula para ellos, junto a la maca.",
+      "La semilla de fenogreco forma parte de la fórmula para hombres adultos. En estudios con extractos específicos, algunos participantes informaron cambios favorables en cuestionarios sobre deseo y bienestar íntimo.",
     products: ["sexual-booster-men"],
-    findings: ["fenogrecoSexual", "fenogrecoLibido", "macaHombres"],
+    findings: ["zincHombres", "fenogrecoSexual", "fenogrecoLibido"],
     offer: {
       "sexual-booster-men": "Fenogreco, maca, zinc y L-arginina en 2 gomitas con sabor a cereza."
     },
@@ -482,16 +485,16 @@ export const MORE_GUIDES = [
     actives: ["Fenogreco", "Maca", "Zinc", "L-arginina"],
     sections: [
       {
-        h: "Más deseo y mejor vida sexual",
+        h: "Cómo se evaluó el bienestar íntimo",
         p: [
           "En un [ensayo de 12 semanas con 120 hombres sanos de 43 a 70 años](https://pubmed.ncbi.nlm.nih.gov/26791805/), el extracto de fenogreco mejoró la función sexual y la frecuencia de las relaciones frente al placebo. En [otro, con 60 hombres de 25 a 52 años](https://pubmed.ncbi.nlm.nih.gov/21312304/), mejoraron la excitación y el orgasmo en 6 semanas, y se sintieron con más energía y bienestar.",
           "Los dos usaron el mismo extracto, el segundo con minerales, y falta repetirlos en grupos más grandes."
         ]
       },
       {
-        h: "¿Y la testosterona?",
+        h: "El papel del zinc y la testosterona",
         p: [
-          "En el ensayo con 120 hombres subió frente al placebo. Pero al juntar 13 estudios, una [revisión de 2026](https://pubmed.ncbi.nlm.nih.gov/42688439/) vio un cambio pequeño en la testosterona total y ninguno claro en la libre, con una certeza muy baja. Así que elígelo por el deseo y la energía, que es donde los resultados son más claros."
+          "El zinc contribuye al mantenimiento de niveles normales de testosterona. En el caso del fenogreco, una [revisión de 13 estudios](https://pubmed.ncbi.nlm.nih.gov/42688439/) señala que las variaciones hormonales observadas fueron pequeñas y la certeza de la evidencia es baja."
         ]
       },
       {
@@ -525,11 +528,12 @@ export const MORE_GUIDES = [
     ],
     faq: [
       ["¿Para qué sirve el fenogreco en el hombre?", "Para acompañar el deseo y la energía. Dos ensayos con hombres sanos vieron mejoras en la excitación y en la función sexual frente al placebo."],
-      ["¿El fenogreco aumenta la testosterona?", "Un ensayo la vio subir, pero la revisión más reciente solo encontró un cambio pequeño y con una certeza muy baja. Su punto fuerte es el deseo."],
-      ["¿Cuánto tarda en hacer efecto?", "No hay un plazo garantizado. Los ensayos midieron los cambios a las 6 y a las 12 semanas."],
+      ["¿El fenogreco aumenta la testosterona?", "Los estudios con fenogreco han observado cambios pequeños y variables. El zinc, otro ingrediente de la fórmula, contribuye a mantener niveles normales de testosterona."],
+      ["¿Cuánto tarda en hacer efecto?", "Los investigadores evaluaron a los participantes a las seis o doce semanas, según el estudio. La respuesta individual puede variar."],
       ["¿Las mujeres pueden tomar Sexual Booster Men?", "No, está pensado para hombres. El fenogreco no es seguro en el embarazo. Para ellas está Sexual Booster Women."]
     ],
     sources: [
+      ["Maca y deseo en hombres, estudio de Gonzales y colaboradores", "https://pubmed.ncbi.nlm.nih.gov/12472620/"],
       ["Steels y colaboradores, Phytother Res 2011: fenogreco", "https://pubmed.ncbi.nlm.nih.gov/21312304/"],
       ["Yang y colaboradores, Front Nutr 2026: fenogreco y testosterona", "https://pubmed.ncbi.nlm.nih.gov/42688439/"],
       ["NCCIH: fenogreco", "https://www.nccih.nih.gov/health/fenugreek"],
@@ -546,7 +550,7 @@ export const MORE_GUIDES = [
     description:
       "Por qué baja el deseo, qué hábitos ayudan y qué se vio con ashwagandha, maca y damiana, las tres plantas de nuestra gomita para ellas.",
     intro:
-      "Más deseo, más excitación y más satisfacción: es lo que midió en 8 semanas un ensayo con mujeres que tomaron ashwagandha. Junto a la maca y la damiana, es una de las tres plantas de nuestra fórmula para ellas.",
+      "El descanso, el estrés y los cambios hormonales pueden influir en el deseo sexual. Algunas investigaciones en mujeres adultas exploran el papel de la ashwagandha y la maca. La damiana tiene además una larga tradición de uso en América.",
     products: ["sexual-booster-women"],
     findings: ["ashwaMujer", "macaMujeres", "damianaFormula"],
     offer: {
@@ -564,8 +568,8 @@ export const MORE_GUIDES = [
       {
         h: "Maca y damiana",
         p: [
-          "Con [maca](maca-en-gomitas), 14 mujeres en la menopausia tuvieron, en [6 semanas](https://pubmed.ncbi.nlm.nih.gov/18784609/), mejores puntajes de ánimo y de vida íntima que con placebo. Una [revisión de cuatro ensayos](https://pmc.ncbi.nlm.nih.gov/articles/PMC2928177/) también recoge resultados positivos.",
-          "La damiana es un arbusto de América que se usa por tradición como tónico. En un [estudio piloto con 29 mujeres](https://pubmed.ncbi.nlm.nih.gov/31039769/), una fórmula con damiana y otras tres plantas mejoró el deseo a los 2 meses. No tenía grupo de placebo y no es la misma fórmula que la nuestra."
+          "Con [maca](maca-en-gomitas), 14 mujeres en la menopausia tuvieron, en [6 semanas](https://pubmed.ncbi.nlm.nih.gov/18784609/), mejores puntajes de ánimo y de vida íntima que con placebo. Una [revisión de cuatro ensayos](https://pubmed.ncbi.nlm.nih.gov/20691074/) también recoge resultados positivos.",
+          "La damiana es un arbusto americano de uso tradicional. En un [estudio piloto con 29 mujeres](https://pubmed.ncbi.nlm.nih.gov/31039769/) se registraron cambios favorables en el deseo con una mezcla de cuatro plantas que incluía damiana. El estudio se realizó sin grupo de placebo."
         ]
       },
       {
@@ -599,7 +603,7 @@ export const MORE_GUIDES = [
     ],
     faq: [
       ["¿Qué tomar para aumentar la libido femenina?", "La ashwagandha y la maca son las que tienen ensayos con mujeres y resultados favorables. Funcionan mejor como parte de un plan: descanso, menos estrés y tiempo en pareja."],
-      ["¿Para qué sirve la damiana?", "Se usa tradicionalmente como tónico asociado al deseo. Los estudios en personas son muy pocos y siempre junto a otras plantas."],
+      ["¿Para qué sirve la damiana?", "La damiana se usa tradicionalmente como tónico. Los estudios disponibles en mujeres evaluaron combinaciones de plantas, por lo que los resultados corresponden a la mezcla."],
       ["¿Es normal perder el deseo sexual?", "Los cambios ocasionales son comunes. Si duran más de unos meses o te generan angustia, consúltalo."],
       ["¿Puedo tomarlas con anticonceptivos?", "Pregúntaselo a tu ginecólogo, que conoce tu caso y tu medicación."]
     ],
@@ -607,7 +611,7 @@ export const MORE_GUIDES = [
       ["Dongre y colaboradores, Biomed Res Int 2015: ashwagandha", "https://pubmed.ncbi.nlm.nih.gov/26504795/"],
       ["MedlinePlus: problemas sexuales en las mujeres", "https://medlineplus.gov/spanish/sexualproblemsinwomen.html"],
       ["Palacios y colaboradores, BMC Women's Health 2019", "https://pubmed.ncbi.nlm.nih.gov/31039769/"],
-      ["Shin y colaboradores, BMC 2010: revisión sobre maca", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2928177/"],
+      ["Shin y colaboradores, BMC 2010: revisión sobre maca", "https://pubmed.ncbi.nlm.nih.gov/20691074/"],
       ["NCCIH: ashwagandha", "https://www.nccih.nih.gov/health/ashwagandha"]
     ]
   },
@@ -621,10 +625,10 @@ export const MORE_GUIDES = [
     description:
       "En ayunas, después de comer o antes de dormir: el horario de cada gomita, cuáles puedes combinar y qué ingredientes no repetir.",
     intro:
-      "60 días para el estrés, 12 semanas para la piel: en los estudios, los cambios se midieron después de semanas de toma diaria. La mejor hora es la que puedes repetir, y aquí tienes la de cada gomita.",
+      "Una forma sencilla de recordar tu gomita es asociarla a una actividad que ya haces. Según la fórmula, puede ser el desayuno, la comida o la hora de acostarte. Revisa siempre la pauta del frasco.",
     products: ["hair-nails-forte", "radiant-skin", "sleep-vitamins", "anti-stress"],
-    findings: ["ashwaEstres", "melatoninaMomento", "colagenoTiempo"],
-    findingsTitle: "La constancia tiene premio",
+    findings: ["melatoninaMomento", "ashwaEstres", "colagenoVitaminas"],
+    findingsTitle: "Cómo se estudian la pauta y la duración",
     offer: {
       "hair-nails-forte": "Después de comer: biotina, zinc y vitamina D para tu cabello y tus uñas.",
       "radiant-skin": "Después de comer: colágeno y coenzima Q10 para tu piel.",
@@ -638,7 +642,7 @@ export const MORE_GUIDES = [
         h: "Con comida o en ayunas",
         p: [
           "Las vitaminas A, D, E y K se absorben mejor cuando la comida lleva algo de grasa, explica [MedlinePlus](https://medlineplus.gov/spanish/ency/article/002399.htm). Por eso una fórmula con vitaminas A y D va bien después del almuerzo.",
-          "La vitamina C y las del grupo B se disuelven en agua y casi no se guardan, así que cuenta más tomarlas con regularidad que la hora exacta."
+          "La vitamina C y las vitaminas del grupo B son hidrosolubles. Para elegir un horario, revisa también los demás ingredientes de tu fórmula."
         ]
       },
       {
@@ -653,15 +657,15 @@ export const MORE_GUIDES = [
         ]
       },
       {
-        h: "Combinaciones que tienen sentido",
+        h: "Cómo elegir un horario",
         ul: [
-          "Cabello de día y descanso de noche: Hair & Nails Forte y Sleep Vitamins.",
-          "Piel de día y descanso de noche: Radiant Skin y Sleep Vitamins.",
-          "Cabello y piel: Hair & Nails Forte y Radiant Skin. Las dos llevan biotina, así que no sumes otra."
+          "Si prefieres el desayuno, consulta la pauta de las fórmulas de bienestar íntimo.",
+          "Si te resulta más fácil acordarte después de comer, revisa las pautas de cabello y piel.",
+          "Hair & Nails Forte y Radiant Skin comparten biotina. Antes de combinarlas, revisa las cantidades con un profesional."
         ]
       },
       {
-        h: "Lo que no conviene repetir",
+        h: "Ingredientes que comparten varias fórmulas",
         ul: [
           "Ashwagandha: está en Hair & Nails Forte, Anti-Stress y Sexual Booster Women. Elige una de las tres.",
           "Zinc: está en Hair & Nails Forte y Sexual Booster Men.",
@@ -685,7 +689,7 @@ export const MORE_GUIDES = [
     ],
     faq: [
       ["¿Es mejor tomar las vitaminas en la mañana o en la noche?", "La mayoría va bien de día y con comida. La melatonina es la excepción: se toma antes de dormir."],
-      ["¿Puedo tomar todas las gomitas el mismo día?", "No hace falta y repetirías ingredientes. Lo habitual es elegir una o dos según lo que más quieras cuidar."],
+      ["¿Puedo tomar todas las gomitas el mismo día?", "Elige una fórmula según tu objetivo. Si estás pensando en combinar varias, revisa las etiquetas con un profesional para evitar duplicar ingredientes."],
       ["¿Qué pasa si tomo más gomitas de la cuenta?", "No superes la dosis. Si alguien tomó muchas, sobre todo un niño, llama al 911 o ve a un centro de salud con el frasco."],
       ["¿Cuánto tiempo puedo tomarlas?", "Depende de la fórmula. Las de ashwagandha y ginseng son para temporadas. Si piensas tomar un complemento por muchos meses, coméntalo con tu médico."]
     ],
@@ -710,10 +714,10 @@ export const MORE_GUIDES = [
     description:
       "¿Buscas opiniones de Chic and Love? Dónde leerlas, cómo saber cuáles sirven y qué puedes comprobar de la tienda de Ecuador antes de pagar.",
     intro:
-      "Si buscaste «Chic and Love opiniones», haces bien: es lo que conviene mirar antes de comprar. Somos la tienda de la marca en Ecuador, así que no te vamos a dar nuestra propia nota. Te contamos dónde leer opiniones de otras personas y qué puedes comprobar por tu cuenta.",
+      "Somos la tienda de la marca en Ecuador. Para comparar experiencias, fíjate en qué fórmula probó cada persona, cómo describe el sabor y cómo fue la entrega. También puedes comprobar quién distribuye los productos y cómo se tramitan los pedidos.",
     products: ["hair-nails-forte", "radiant-skin", "vinagre-de-manzana"],
-    findingsTitle: "Lo que ha visto la ciencia de sus ingredientes",
-    findings: ["ashwaCabello", "colagenoPiel", "jengibreDigestion"],
+    findingsTitle: "Funciones y estudios de los ingredientes",
+    findings: ["nutrientesCabello", "vitaminaCPiel", "jengibreDigestion"],
     offer: {
       "hair-nails-forte": "Biotina, zinc, vitamina D y ashwagandha para el cabello y las uñas, con sabor a arándanos.",
       "radiant-skin": "Colágeno, coenzima Q10, biotina y vitaminas C y E para la piel, con sabor a frutos rojos.",
@@ -739,10 +743,10 @@ export const MORE_GUIDES = [
       {
         h: "Cómo saber si una opinión te sirve",
         ul: [
-          "Dice qué producto tomó la persona y durante cuánto tiempo. Con el cabello, las uñas y la piel, una semana no alcanza para opinar.",
-          "Cuenta algo concreto, como el sabor, la entrega o cómo le cayó, y no solo «buenísimo» o «no sirve».",
+          "Identifica la fórmula y explica durante cuánto tiempo la usó.",
+          "Describe detalles concretos sobre el sabor, el formato o la entrega.",
           "Aclara si fue un regalo o una publicidad pagada.",
-          "Se parece a tu caso. Lo que funcionó para otra persona puede no notarse igual en ti."
+          "Distingue las preferencias personales de los datos que puedes comprobar en la etiqueta."
         ]
       },
       {
@@ -763,13 +767,13 @@ export const MORE_GUIDES = [
       {
         h: "¿Ya las probaste?",
         p: [
-          "Cuéntanos cómo te fue por [WhatsApp o Instagram](contact), también si algo no te gustó. Hoy esta web no publica reseñas de clientes, y preferimos decirlo a ponerte estrellas que no puedes comprobar."
+          "Puedes compartir tu experiencia por [WhatsApp o Instagram](contact). Hoy esta web no publica reseñas de clientes."
         ]
       }
     ],
     faq: [
       ["¿Chic&Love es una marca confiable?", "Es una marca de gomitas desarrollada en España. En Ecuador la distribuye Laboratorios Lira S.A., un laboratorio ecuatoriano fundado en 1977. Puedes comprobar su RUC y sus datos de contacto antes de pagar."],
-      ["¿Las gomitas de Chic&Love funcionan?", "Depende del ingrediente, de tu punto de partida y de la constancia. Varios de sus activos tienen ensayos con resultados favorables, pero nadie puede garantizarte un resultado."],
+      ["¿Las gomitas de Chic&Love funcionan?", "Cada fórmula tiene un objetivo y una composición propios. Por ejemplo, el zinc contribuye al mantenimiento normal del cabello y las uñas. En las guías puedes consultar las fuentes de cada ingrediente."],
       ["¿Me van a cobrar una suscripción?", "No. En la tienda de Ecuador cada compra es única y la pagas por transferencia después de confirmar el pedido por WhatsApp."],
       ["¿Dónde comprar Chic&Love en Ecuador?", "En [nuestra tienda en línea](tienda), con envío a todo el país. También la venden algunas farmacias y tiendas; revisa que el frasco llegue sellado y mira su fecha de vencimiento."]
     ],
@@ -790,9 +794,9 @@ export const MORE_GUIDES = [
     description:
       "Para qué sirve la biotina en el cabello, las uñas y la piel, cuánta necesitas al día, cuánto tarda en notarse y qué avisar antes de un examen.",
     intro:
-      "La biotina, o vitamina B7, es la vitamina del cabello y las uñas. Donde mejor se ha visto su efecto es en las uñas frágiles y en quienes tienen poca biotina. Aquí tienes qué hace, cuánta necesitas y cuándo merece la pena.",
+      "La biotina o vitamina B7 contribuye al mantenimiento normal del cabello y de la piel. También ayuda al cuerpo a aprovechar los nutrientes de los alimentos. En una fórmula para uñas suele acompañarse de zinc.",
     products: ["hair-nails-forte", "radiant-skin"],
-    findings: ["biotinaUnas", "biotinaGrosor", "nutrientesCabello"],
+    findings: ["biotinaPiel", "nutrientesCabello", "biotinaUnas"],
     offer: {
       "hair-nails-forte": "Biotina con zinc, ácido fólico, ashwagandha y vitaminas A, B12 y D, para el cabello y las uñas.",
       "radiant-skin": "Biotina con colágeno, coenzima Q10 y vitaminas C y E, para la piel."
@@ -809,13 +813,13 @@ export const MORE_GUIDES = [
       {
         h: "Biotina para las uñas",
         p: [
-          "Es su uso con mejores resultados. En un estudio, [41 de las 45 personas evaluadas](https://pubmed.ncbi.nlm.nih.gov/2648686/) tuvieron las uñas más firmes tras unos meses de biotina diaria, y en otro [se hicieron un 25 % más gruesas](https://pubmed.ncbi.nlm.nih.gov/8477615/). Eran personas con uñas frágiles y no hubo grupo de placebo. Más ideas en [uñas quebradizas](unas-quebradizas)."
+          "En un [estudio con personas con uñas frágiles](https://pubmed.ncbi.nlm.nih.gov/2648686/), 41 de las 45 evaluadas presentaron uñas más firmes. El estudio se hizo sin grupo de placebo. Encuentra consejos prácticos en [uñas quebradizas](unas-quebradizas)."
         ]
       },
       {
         h: "Biotina para el cabello",
         p: [
-          "Si te falta biotina, el cabello se afina y puede caerse, y al recuperarla mejora. Una [revisión de 18 casos](https://pubmed.ncbi.nlm.nih.gov/28879195/) vio mejoría en todos, pero cada persona tenía un problema de base. En gente sana y sin carencia no hay pruebas suficientes de que haga crecer más el cabello.",
+          "La biotina contribuye al mantenimiento normal del cabello. Una [revisión de 18 casos](https://pubmed.ncbi.nlm.nih.gov/28879195/) describió mejoras en personas con una condición de base. Es importante identificar la causa de la caída para orientar el cuidado.",
           "Por eso conviene mirar el conjunto: el zinc, la vitamina D, el hierro, el estrés y las hormonas también cuentan. Lo repasamos en [vitaminas para la caída del cabello](vitaminas-para-la-caida-del-cabello)."
         ]
       },
@@ -824,8 +828,8 @@ export const MORE_GUIDES = [
         ul: [
           "Un adulto necesita unos 30 microgramos al día, y 35 durante la lactancia, contando la comida.",
           "Tómala a la misma hora, después de comer, y sigue la dosis de la etiqueta.",
-          "No sumes varios complementos con biotina: más cantidad no da más resultado.",
-          "Dale tiempo. En las uñas, los cambios se midieron tras unos 5 meses."
+          "Revisa la cantidad de biotina en la etiqueta para evitar duplicarla con otros complementos.",
+          "Sigue la pauta de tu fórmula y consulta si tienes preguntas sobre cuánto tiempo tomarla."
         ]
       },
       {
@@ -846,12 +850,13 @@ export const MORE_GUIDES = [
     ],
     faq: [
       ["¿Para qué sirve la biotina en las mujeres?", "Para lo mismo que en los hombres: contribuye al mantenimiento normal del cabello y la piel, y se ha estudiado en uñas frágiles. En la lactancia se necesita un poco más."],
-      ["¿Para qué sirve la biotina en los hombres?", "Contribuye al mantenimiento normal del cabello y la piel. No está demostrado que frene la calvicie hereditaria: si es tu caso, consulta con un dermatólogo."],
-      ["¿Cuánto tarda en hacer efecto la biotina?", "No hay un plazo garantizado. En los estudios con uñas frágiles, los cambios se evaluaron tras unos 5 meses de toma diaria."],
+      ["¿Para qué sirve la biotina en los hombres?", "Contribuye al mantenimiento normal del cabello y la piel. Si notas pérdida de cabello progresiva o tienes antecedentes de calvicie en la familia, un dermatólogo puede orientarte."],
+      ["¿Cuánto tarda en hacer efecto la biotina?", "La biotina cumple una función nutricional diaria. En estudios sobre uñas frágiles se hicieron evaluaciones a lo largo de varios meses. La respuesta varía según el punto de partida."],
       ["¿La biotina tiene efectos secundarios?", "Suele tolerarse bien. El punto que más cuidado pide es que puede alterar análisis de sangre, así que avisa siempre que la tomas."],
       ["¿Es mejor la biotina en gomitas o en pastillas?", "La vitamina es la misma. Elige la que te resulte más fácil de tomar todos los días y compara la dosis de cada etiqueta."]
     ],
     sources: [
+      ["Institutos Nacionales de Salud, ficha de la biotina", "https://ods.od.nih.gov/factsheets/Biotin-DatosEnEspanol/"],
       ["MedlinePlus: biotina", "https://medlineplus.gov/spanish/druginfo/natural/313.html"],
       ["Patel y colaboradores, Skin Appendage Disord 2017: biotina y cabello", "https://pubmed.ncbi.nlm.nih.gov/28879195/"],
       ["Dasgupta, Adv Clin Chem 2022: biotina y análisis de sangre", "https://pubmed.ncbi.nlm.nih.gov/35953126/"]
@@ -868,10 +873,10 @@ export const MORE_GUIDES = [
     description:
       "Ácido fólico, hierro, calcio, vitamina D y B12: qué necesita más una mujer a los 30, 40 y 50 años, y qué gomitas acompañan cada objetivo.",
     intro:
-      "No necesitas las mismas vitaminas a los 30 que a los 50. Cambian la regla, los huesos, el descanso y la piel. Esta guía resume qué nutrientes conviene cuidar en cada etapa y en qué puede sumar una gomita.",
+      "Las necesidades nutricionales cambian a lo largo de la vida. Tu alimentación, la menstruación y la etapa en la que te encuentras ayudan a decidir qué nutrientes cuidar y qué consultar antes de elegir un complemento.",
     products: ["hair-nails-forte", "radiant-skin", "sexual-booster-women"],
-    findingsTitle: "Lo que ha visto la ciencia de sus ingredientes",
-    findings: ["colagenoVitaminas", "ashwaMujer", "vitaminaDCabello"],
+    findingsTitle: "Funciones y estudios de los ingredientes",
+    findings: ["vitaminaCPiel", "ashwaMujer", "nutrientesCabello"],
     offer: {
       "hair-nails-forte": "Cabello y uñas: biotina, zinc, ácido fólico, ashwagandha y vitaminas A, B12 y D.",
       "radiant-skin": "Piel: colágeno, coenzima Q10, biotina y vitaminas C y E.",
@@ -909,9 +914,9 @@ export const MORE_GUIDES = [
         ]
       },
       {
-        h: "Lo que una gomita no hace",
+        h: "Cómo elegir una fórmula específica",
         p: [
-          "Nuestras fórmulas no llevan hierro ni calcio y no son un multivitamínico completo. Cada una mira a un objetivo: el cabello y las uñas, la piel o el deseo. La base sigue siendo la comida: verduras, frutas, legumbres, proteína y lácteos o sus alternativas."
+          "Cada fórmula de Chic&Love se centra en un objetivo. Puedes comparar los ingredientes para el cabello y las uñas, la piel o el bienestar íntimo. Si buscas hierro, calcio o un multivitamínico general, consulta qué opción cubre tus necesidades."
         ]
       },
       {
@@ -926,7 +931,7 @@ export const MORE_GUIDES = [
       {
         h: "Elige por objetivo",
         p: [
-          "[Hair & Nails Forte](hair-nails-forte) para el cabello y las uñas, [Radiant Skin Vitamins](radiant-skin) para la piel y [Sexual Booster Women](sexual-booster-women) para el deseo. Hair & Nails y Radiant Skin llevan biotina las dos, así que no agregues un tercer complemento que la tenga."
+          "Compara [Hair & Nails Forte](hair-nails-forte) para el cabello y las uñas, [Radiant Skin Vitamins](radiant-skin) para la piel y [Sexual Booster Women](sexual-booster-women) para el bienestar íntimo. Las dos primeras contienen biotina. Revisa las etiquetas antes de combinar complementos."
         ]
       }
     ],

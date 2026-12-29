@@ -1,14 +1,14 @@
 # Vitaminas para mujeres: qué mirar a los 30, a los 40 y a los 50
 
-> No necesitas las mismas vitaminas a los 30 que a los 50. Cambian la regla, los huesos, el descanso y la piel. Esta guía resume qué nutrientes conviene cuidar en cada etapa y en qué puede sumar una gomita.
+> Las necesidades nutricionales cambian a lo largo de la vida. Tu alimentación, la menstruación y la etapa en la que te encuentras ayudan a decidir qué nutrientes cuidar y qué consultar antes de elegir un complemento.
 
-## Lo que ha visto la ciencia de sus ingredientes
+## Funciones y estudios de los ingredientes
 
-- **72 mujeres. Mejor con vitaminas C y E y biotina.** Una bebida con colágeno, esas vitaminas y zinc mejoró en 12 semanas la hidratación, la elasticidad, la suavidad y la densidad de la piel. [Bolke y colaboradores, Nutrients 2019: colágeno con vitaminas](https://pubmed.ncbi.nlm.nih.gov/31627309/)
-- **8 semanas. Más deseo y satisfacción.** De 80 mujeres con poco deseo, las que tomaron ashwagandha mejoraron más que las de placebo en deseo, excitación, orgasmo y satisfacción. [Ajgaonkar y colaboradores, Cureus 2022: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/36447681/)
-- **23 estudios. Vitamina D y cabello, muy ligados.** Entre 3374 personas con caída del cabello, la falta de vitamina D fue bastante más frecuente que entre quienes no la tenían. [Chen y colaboradores, J Cosmet Dermatol 2024: vitamina D](https://pubmed.ncbi.nlm.nih.gov/38010941/)
+- **Vitamina C. Formación de colágeno.** La vitamina C participa en la formación normal de colágeno, una proteína que da estructura a la piel. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **8 semanas. Bienestar íntimo en mujeres.** De 80 mujeres con poco deseo, las que tomaron ashwagandha mejoraron más que las de placebo en deseo, excitación, orgasmo y satisfacción. [Ajgaonkar y colaboradores, Cureus 2022: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/36447681/)
+- **Zinc y biotina. Mantenimiento normal del cabello.** Ambos nutrientes contribuyen al mantenimiento normal del cabello. El zinc también contribuye al mantenimiento de las uñas. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
 
-Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
 ## De los 20 a los 39: ácido fólico y hierro
 
@@ -30,9 +30,9 @@ Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. 
 
 En un [ensayo con 80 mujeres con poco deseo](https://pubmed.ncbi.nlm.nih.gov/36447681/), la ashwagandha mejoró la función sexual más que el placebo en 8 semanas. Lee más en [libido femenina](https://chiclove-ec.com/libido-femenina). Si lo que te pesa es el estrés, sigue en [cortisol y estrés](https://chiclove-ec.com/cortisol-y-estres), y si es la noche, en [cómo dormir mejor](https://chiclove-ec.com/como-dormir-mejor).
 
-## Lo que una gomita no hace
+## Cómo elegir una fórmula específica
 
-Nuestras fórmulas no llevan hierro ni calcio y no son un multivitamínico completo. Cada una mira a un objetivo: el cabello y las uñas, la piel o el deseo. La base sigue siendo la comida: verduras, frutas, legumbres, proteína y lácteos o sus alternativas.
+Cada fórmula de Chic&Love se centra en un objetivo. Puedes comparar los ingredientes para el cabello y las uñas, la piel o el bienestar íntimo. Si buscas hierro, calcio o un multivitamínico general, consulta qué opción cubre tus necesidades.
 
 ## Antes de elegir
 
@@ -43,7 +43,7 @@ Nuestras fórmulas no llevan hierro ni calcio y no son un multivitamínico compl
 
 ## Elige por objetivo
 
-[Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) para el cabello y las uñas, [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin) para la piel y [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women) para el deseo. Hair & Nails y Radiant Skin llevan biotina las dos, así que no agregues un tercer complemento que la tenga.
+Compara [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) para el cabello y las uñas, [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin) para la piel y [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women) para el bienestar íntimo. Las dos primeras contienen biotina. Revisa las etiquetas antes de combinar complementos.
 
 ## En nuestra tienda
 
@@ -76,10 +76,9 @@ Las que responden a tu objetivo y puedes tomar con constancia. Compara la dosis,
 - [MedlinePlus: vitamina B12](https://medlineplus.gov/spanish/ency/article/002403.htm)
 - [Pu y colaboradores, Nutrients 2023: colágeno](https://pubmed.ncbi.nlm.nih.gov/37432180/)
 - [Oficina para la Salud de la Mujer de EE. UU.: vitaminas y minerales](https://womenshealth.gov/healthy-eating/how-eat-health/vitamins-and-minerals-women)
-- [Bolke y colaboradores, Nutrients 2019: colágeno con vitaminas](https://pubmed.ncbi.nlm.nih.gov/31627309/)
+- [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
 - [Ajgaonkar y colaboradores, Cureus 2022: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/36447681/)
-- [Chen y colaboradores, J Cosmet Dermatol 2024: vitamina D](https://pubmed.ncbi.nlm.nih.gov/38010941/)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.

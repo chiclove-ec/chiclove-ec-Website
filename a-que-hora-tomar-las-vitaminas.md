@@ -1,20 +1,20 @@
 # A qué hora tomar las vitaminas y cuáles puedes combinar
 
-> 60 días para el estrés, 12 semanas para la piel: en los estudios, los cambios se midieron después de semanas de toma diaria. La mejor hora es la que puedes repetir, y aquí tienes la de cada gomita.
+> Una forma sencilla de recordar tu gomita es asociarla a una actividad que ya haces. Según la fórmula, puede ser el desayuno, la comida o la hora de acostarte. Revisa siempre la pauta del frasco.
 
-## La constancia tiene premio
+## Cómo se estudian la pauta y la duración
 
-- **−44 %. El estrés percibido, casi a la mitad.** Eso bajó en 60 días con extracto de ashwagandha; con placebo, un 5,5 %. Participaron 64 adultos con estrés crónico. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
-- **26 ensayos. Tomarla con tiempo ayuda más.** Con más margen entre la melatonina y la hora de acostarse, las personas se durmieron antes que al dejarla para el último momento. [Cruz-Sanabria y colaboradores, J Pineal Res 2024: melatonina](https://pubmed.ncbi.nlm.nih.gov/38888087/)
-- **12 semanas. El tiempo que pide tu piel.** Una revisión de 2026 confirma que el colágeno mejora la hidratación, la elasticidad y la barrera de la piel. Sobre las arrugas aún faltan datos. [Batool y colaboradores, J Cosmet Dermatol 2026: colágeno](https://pubmed.ncbi.nlm.nih.gov/43047141/)
+- **26 ensayos. El horario de la toma.** Con más margen entre la melatonina y la hora de acostarse, las personas se durmieron antes que al dejarla para el último momento. [Cruz-Sanabria y colaboradores, J Pineal Res 2024: melatonina](https://pubmed.ncbi.nlm.nih.gov/38888087/)
+- **64 adultos. Estrés percibido.** Tras 60 días, el puntaje de estrés percibido bajó un 44 % en el grupo que recibió extracto de ashwagandha y un 5,5 % con placebo. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
+- **72 mujeres. Una bebida con varios nutrientes.** En un ensayo de 12 semanas, las participantes que tomaron una bebida con colágeno, vitaminas C y E, biotina y zinc mostraron mejoras en hidratación. [Bolke y colaboradores, Nutrients 2019: colágeno con vitaminas](https://pubmed.ncbi.nlm.nih.gov/31627309/)
 
-Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
 ## Con comida o en ayunas
 
 Las vitaminas A, D, E y K se absorben mejor cuando la comida lleva algo de grasa, explica [MedlinePlus](https://medlineplus.gov/spanish/ency/article/002399.htm). Por eso una fórmula con vitaminas A y D va bien después del almuerzo.
 
-La vitamina C y las del grupo B se disuelven en agua y casi no se guardan, así que cuenta más tomarlas con regularidad que la hora exacta.
+La vitamina C y las vitaminas del grupo B son hidrosolubles. Para elegir un horario, revisa también los demás ingredientes de tu fórmula.
 
 ## El horario de cada gomita
 
@@ -25,13 +25,13 @@ La vitamina C y las del grupo B se disuelven en agua y casi no se guardan, así 
 - [Anti-Stress](https://chiclove-ec.com/anti-stress): 2 al día en temporadas exigentes, mejor de día porque lleva ginseng.
 - [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): de 1 a 3 antes de dormir, según tu patrón de sueño.
 
-## Combinaciones que tienen sentido
+## Cómo elegir un horario
 
-- Cabello de día y descanso de noche: Hair & Nails Forte y Sleep Vitamins.
-- Piel de día y descanso de noche: Radiant Skin y Sleep Vitamins.
-- Cabello y piel: Hair & Nails Forte y Radiant Skin. Las dos llevan biotina, así que no sumes otra.
+- Si prefieres el desayuno, consulta la pauta de las fórmulas de bienestar íntimo.
+- Si te resulta más fácil acordarte después de comer, revisa las pautas de cabello y piel.
+- Hair & Nails Forte y Radiant Skin comparten biotina. Antes de combinarlas, revisa las cantidades con un profesional.
 
-## Lo que no conviene repetir
+## Ingredientes que comparten varias fórmulas
 
 - Ashwagandha: está en Hair & Nails Forte, Anti-Stress y Sexual Booster Women. Elige una de las tres.
 - Zinc: está en Hair & Nails Forte y Sexual Booster Men.
@@ -64,7 +64,7 @@ Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra po
 La mayoría va bien de día y con comida. La melatonina es la excepción: se toma antes de dormir.
 
 **¿Puedo tomar todas las gomitas el mismo día?**  
-No hace falta y repetirías ingredientes. Lo habitual es elegir una o dos según lo que más quieras cuidar.
+Elige una fórmula según tu objetivo. Si estás pensando en combinar varias, revisa las etiquetas con un profesional para evitar duplicar ingredientes.
 
 **¿Qué pasa si tomo más gomitas de la cuenta?**  
 No superes la dosis. Si alguien tomó muchas, sobre todo un niño, llama al 911 o ve a un centro de salud con el frasco.
@@ -78,10 +78,10 @@ Depende de la fórmula. Las de ashwagandha y ginseng son para temporadas. Si pie
 - [MedlinePlus: Panax ginseng](https://medlineplus.gov/spanish/druginfo/natural/1000.html)
 - [MedlinePlus: melatonina](https://medlineplus.gov/spanish/druginfo/natural/940.html)
 - [NCCIH: uso adecuado de los suplementos dietéticos](https://www.nccih.nih.gov/health/espanol/uso-adecuado-de-los-suplementos-dieteticos)
-- [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
 - [Cruz-Sanabria y colaboradores, J Pineal Res 2024: melatonina](https://pubmed.ncbi.nlm.nih.gov/38888087/)
-- [Batool y colaboradores, J Cosmet Dermatol 2026: colágeno](https://pubmed.ncbi.nlm.nih.gov/43047141/)
+- [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
+- [Bolke y colaboradores, Nutrients 2019: colágeno con vitaminas](https://pubmed.ncbi.nlm.nih.gov/31627309/)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.

@@ -1,22 +1,22 @@
 # Toronjil o melisa: para qué sirve y cómo tomarlo
 
-> La abuela tenía razón con el agua de toronjil. En los estudios, la melisa, que es la misma planta, dio más calma en una hora y mejor sueño que el placebo. Y ahora también viene en gomita.
+> En Ecuador es común llamar toronjil a la melisa. Sus hojas se usan en infusiones y sus extractos también se han estudiado en personas que buscan cuidar el descanso y manejar el estrés cotidiano.
 
-## Lo que ha visto la ciencia
+## Qué sabemos de los ingredientes
 
-- **87 %. Dijo dormir mejor.** Fue la respuesta de quienes tomaron extracto de melisa, frente al 30 % con placebo, en un ensayo con 30 personas. El sueño profundo aumentó. [Di Pierro y colaboradores, Nutrients 2024: melisa](https://pubmed.ncbi.nlm.nih.gov/39683592/)
-- **1 hora. Más tranquilos bajo presión.** Una hora después de una sola toma de melisa, 18 voluntarios sanos se sintieron más calmados en una prueba de estrés que con placebo. [Kennedy y colaboradores, Psychosom Med 2004: melisa](https://pubmed.ncbi.nlm.nih.gov/15272110/)
-- **Más calma. Mejores puntajes de ansiedad y ánimo.** Es lo que encontró con melisa, frente al placebo, una revisión de ensayos clínicos. No se vieron efectos adversos graves. [Ghazizadeh y colaboradores, Phytother Res 2021: melisa](https://pubmed.ncbi.nlm.nih.gov/34449930/)
+- **30 personas. Melisa y calidad del sueño.** En este ensayo, el 87 % de participantes con extracto de melisa informó que dormía mejor, frente al 30 % con placebo. [Di Pierro y colaboradores, Nutrients 2024: melisa](https://pubmed.ncbi.nlm.nih.gov/39683592/)
+- **18 personas. Calma ante una tarea exigente.** Una hora después de una sola toma de melisa, 18 voluntarios sanos se sintieron más calmados en una prueba de estrés que con placebo. [Kennedy y colaboradores, Psychosom Med 2004: melisa](https://pubmed.ncbi.nlm.nih.gov/15272110/)
+- **Melisa. Estado de ánimo.** Una revisión de ensayos encontró cambios favorables con extractos de melisa frente al placebo en cuestionarios de ansiedad y estado de ánimo. [Ghazizadeh y colaboradores, Phytother Res 2021: melisa](https://pubmed.ncbi.nlm.nih.gov/34449930/)
 
-Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
-## Calma cuando la necesitas
+## Cómo se estudió la sensación de calma
 
-Es su fama de siempre, y los ensayos la acompañan. Una [revisión de ensayos clínicos](https://pubmed.ncbi.nlm.nih.gov/34449930/) encontró mejores puntajes de ansiedad y de ánimo con melisa que con placebo, sin efectos adversos graves. En [18 voluntarios sanos](https://pubmed.ncbi.nlm.nih.gov/15272110/), una sola toma bastó para sentirse más tranquilos bajo presión.
+Una [revisión de ensayos clínicos](https://pubmed.ncbi.nlm.nih.gov/34449930/) encontró cambios favorables en las puntuaciones de ánimo y ansiedad con melisa frente al placebo. En una prueba de estrés con [18 adultos](https://pubmed.ncbi.nlm.nih.gov/15272110/), los participantes describieron mayor calma con un extracto de la planta.
 
-Son estudios pequeños y distintos entre sí, y sus autores piden confirmarlos con otros más grandes.
+Los equipos trabajaron con grupos pequeños y distintas preparaciones de melisa. Al comparar los resultados conviene tener en cuenta el tipo de extracto.
 
-## Y noches más tranquilas
+## Melisa y descanso nocturno
 
 En un [ensayo con 30 personas](https://pubmed.ncbi.nlm.nih.gov/39683592/), el 87 % dijo dormir mejor con un extracto de melisa, frente al 30 % con placebo, y el sueño profundo aumentó cerca de un 15 %.
 
@@ -56,7 +56,7 @@ Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra po
 ## Preguntas frecuentes
 
 **¿El toronjil sirve para la ansiedad?**  
-Varios estudios vieron mejores puntajes de ansiedad que con placebo. Es un buen apoyo para los nervios del día a día, pero no es un tratamiento ni reemplaza la ayuda profesional.
+Algunos ensayos con extractos de melisa registraron una mayor sensación de calma. Si la ansiedad interfiere con tus actividades, busca ayuda profesional.
 
 **¿El toronjil da sueño?**  
 A algunas personas las relaja y puede sumarse al efecto de los sedantes. Prueba primero en casa y no conduzcas si notas sueño.
@@ -77,4 +77,4 @@ Sí. En la etiqueta aparece como melisa, que es la misma planta.
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.

@@ -47,11 +47,11 @@ En Ecuador esta fórmula se busca como: gomitas para el cabello, gomitas de biot
 
 ## Lo que ha visto la ciencia
 
-- **75 días. Cabello más denso.** Adultos con caída del cabello o problemas de piel ganaron más densidad y crecimiento con extracto de ashwagandha que con placebo. [Jillella y colaboradores, Phytother Res 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/41770039/)
-- **9 de cada 10. Uñas más firmes y duras.** Con biotina diaria, mejoraron 41 de las 45 personas con uñas frágiles que se pudieron evaluar, tras unos 5 meses y medio. No hubo placebo. [Floersheim, Z Hautkr 1989: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/2648686/)
-- **23 estudios. Vitamina D y cabello, muy ligados.** Entre 3374 personas con caída del cabello, la falta de vitamina D fue bastante más frecuente que entre quienes no la tenían. [Chen y colaboradores, J Cosmet Dermatol 2024: vitamina D](https://pubmed.ncbi.nlm.nih.gov/38010941/)
+- **Zinc y biotina. Mantenimiento normal del cabello.** Ambos nutrientes contribuyen al mantenimiento normal del cabello. El zinc también contribuye al mantenimiento de las uñas. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **45 personas. Biotina y uñas frágiles.** Con biotina diaria, mejoraron 41 de las 45 personas con uñas frágiles que se pudieron evaluar, tras unos 5 meses y medio. No hubo placebo. [Floersheim, Z Hautkr 1989: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/2648686/)
+- **75 días. Densidad del cabello.** Adultos con caída del cabello o problemas de piel ganaron más densidad y crecimiento con extracto de ashwagandha que con placebo. [Jillella y colaboradores, Phytother Res 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/41770039/)
 
-Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
 ## Cómo comprarlo
 
@@ -103,10 +103,10 @@ Sin gluten, sin lactosa y apto para veganos.
 Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](https://chiclove-ec.com/ingredientes.md).
 
 **¿Sirven para la caída del cabello?**  
-Llevan biotina, zinc y vitamina D, nutrientes que el cabello nota cuando faltan, y ashwagandha, que en un ensayo de 75 días mejoró su densidad más que el placebo. La caída tiene muchas causas, así que mira también [vitaminas para la caída del cabello](https://chiclove-ec.com/vitaminas-para-la-caida-del-cabello).
+La biotina y el zinc contribuyen al mantenimiento normal del cabello. Si la caída es repentina o persistente, consulta con un dermatólogo. Lee [vitaminas para la caída del cabello](https://chiclove-ec.com/vitaminas-para-la-caida-del-cabello).
 
 **¿Sirven para las uñas quebradizas?**  
-Llevan biotina, la vitamina más estudiada en uñas frágiles: en un estudio sin placebo, 41 de las 45 personas evaluadas las tuvieron más firmes. El zinc contribuye a su mantenimiento normal. Mira también [qué cuidados ayudan a las uñas quebradizas](https://chiclove-ec.com/unas-quebradizas).
+El zinc contribuye al mantenimiento normal de las uñas. También se ha estudiado la biotina en personas con uñas frágiles. Consulta [qué cuidados ayudan a las uñas quebradizas](https://chiclove-ec.com/unas-quebradizas).
 
 **¿Qué diferencia hay entre biotina y colágeno?**  
 La biotina se asocia al cabello y las uñas, y el colágeno a la piel. Te ayudamos a elegir en [colágeno o biotina](https://chiclove-ec.com/colageno-o-biotina).

@@ -1,22 +1,22 @@
 # Gomitas para el cabello y las uñas: qué hacen la biotina y el zinc
 
-> Cabello más denso y uñas más firmes: eso es lo que han medido los estudios con varios de los activos de esta fórmula. Reúne biotina, zinc, vitamina D y ashwagandha en dos gomitas al día, para darle a tu cabello lo que necesita mientras crece.
+> La biotina y el zinc contribuyen al mantenimiento normal del cabello. El zinc también ayuda a mantener las uñas en condiciones normales. Hair & Nails Forte combina ambos con ácido fólico, vitaminas A, B12 y D y ashwagandha.
 
-## Lo que ha visto la ciencia
+## Qué sabemos de los ingredientes
 
-- **75 días. Cabello más denso.** Adultos con caída del cabello o problemas de piel ganaron más densidad y crecimiento con extracto de ashwagandha que con placebo. [Jillella y colaboradores, Phytother Res 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/41770039/)
-- **9 de cada 10. Uñas más firmes y duras.** Con biotina diaria, mejoraron 41 de las 45 personas con uñas frágiles que se pudieron evaluar, tras unos 5 meses y medio. No hubo placebo. [Floersheim, Z Hautkr 1989: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/2648686/)
-- **23 estudios. Vitamina D y cabello, muy ligados.** Entre 3374 personas con caída del cabello, la falta de vitamina D fue bastante más frecuente que entre quienes no la tenían. [Chen y colaboradores, J Cosmet Dermatol 2024: vitamina D](https://pubmed.ncbi.nlm.nih.gov/38010941/)
+- **Zinc y biotina. Mantenimiento normal del cabello.** Ambos nutrientes contribuyen al mantenimiento normal del cabello. El zinc también contribuye al mantenimiento de las uñas. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **45 personas. Biotina y uñas frágiles.** Con biotina diaria, mejoraron 41 de las 45 personas con uñas frágiles que se pudieron evaluar, tras unos 5 meses y medio. No hubo placebo. [Floersheim, Z Hautkr 1989: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/2648686/)
+- **75 días. Densidad del cabello.** Adultos con caída del cabello o problemas de piel ganaron más densidad y crecimiento con extracto de ashwagandha que con placebo. [Jillella y colaboradores, Phytother Res 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/41770039/)
 
-Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. No son una promesa sobre nuestras gomitas: cada persona responde distinto.
+La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
-## Biotina: uñas más firmes y cabello bien nutrido
+## El papel de la biotina
 
-En las uñas es donde más brilla: en un estudio con uñas frágiles, [41 de las 45 personas evaluadas](https://pubmed.ncbi.nlm.nih.gov/2648686/) las tuvieron más firmes y duras con biotina diaria. Y una [revisión de 18 casos](https://pubmed.ncbi.nlm.nih.gov/28879195/) con problemas de cabello o uñas vio mejoría en todos los que la tomaron.
+La biotina participa en el aprovechamiento de nutrientes y en el mantenimiento del cabello. También se ha estudiado en uñas frágiles. En un [estudio sin grupo de control](https://pubmed.ncbi.nlm.nih.gov/2648686/), 41 de las 45 personas evaluadas presentaron uñas más firmes.
 
-Eran personas con una carencia o con uñas quebradizas, y ahí es donde más se nota. La [Academia Americana de Dermatología](https://www.aad.org/public/diseases/hair-loss/causes/18-causes) lo explica así: si falta biotina, hierro, proteína o zinc, el cabello se cae, y puede volver a crecer cuando el cuerpo recibe lo que le faltaba. Si ya cubres tus niveles, te ayuda a mantenerlos.
+La [Academia Americana de Dermatología](https://www.aad.org/public/diseases/hair-loss/causes/18-causes) explica por qué conviene revisar la alimentación cuando se cae el cabello. Si hay una carencia, identificarla ayuda a elegir el cuidado adecuado.
 
-## Ashwagandha: el activo que sorprende
+## Qué se estudió con ashwagandha
 
 Se conoce por el estrés, pero en 2026 un [ensayo de 75 días](https://pubmed.ncbi.nlm.nih.gov/41770039/) la probó en personas con caída del cabello o problemas de piel. Con ashwagandha mejoraron la densidad y el crecimiento del cabello más que con placebo. Está en nuestra fórmula.
 
@@ -50,16 +50,17 @@ Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra po
 ## Preguntas frecuentes
 
 **¿En cuánto tiempo se nota la biotina en el cabello?**  
-No hay un plazo garantizado. En los estudios, los cambios en el cabello con ashwagandha se midieron a los 75 días, y los de las uñas con biotina, tras unos 5 meses. Dale constancia.
+La función de la biotina es contribuir al mantenimiento normal del cabello. El ciclo de crecimiento y las necesidades nutricionales varían en cada persona.
 
 **¿Las gomitas para cabello sirven también para las uñas?**  
-Sí están pensadas para las dos cosas: el cabello y las uñas comparten nutrientes como la biotina y el zinc.
+Sí. Hair & Nails Forte incluye zinc, que contribuye al mantenimiento normal de las uñas y del cabello.
 
 **¿Puedo tomarlas junto a otro multivitamínico?**  
 Revisa las etiquetas para no repetir activos, sobre todo zinc, ácido fólico y vitaminas A y D.
 
 ## Fuentes
 
+- [Vitamina D y salud capilar, revisión de estudios](https://pubmed.ncbi.nlm.nih.gov/38010941/)
 - [Floersheim, Z Hautkr 1989: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/2648686/)
 - [Academia Americana de Dermatología: causas de la caída](https://www.aad.org/public/diseases/hair-loss/causes/18-causes)
 - [Patel y colaboradores, Skin Appendage Disord 2017: biotina](https://pubmed.ncbi.nlm.nih.gov/28879195/)
@@ -68,9 +69,9 @@ Revisa las etiquetas para no repetir activos, sobre todo zinc, ácido fólico y 
 - [MedlinePlus: ácido fólico](https://medlineplus.gov/spanish/ency/article/002408.htm)
 - [MedlinePlus: vitamina A](https://medlineplus.gov/spanish/ency/article/002400.htm)
 - [FDA: biotina y pruebas de troponina](https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference)
+- [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
 - [Jillella y colaboradores, Phytother Res 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/41770039/)
-- [Chen y colaboradores, J Cosmet Dermatol 2024: vitamina D](https://pubmed.ncbi.nlm.nih.gov/38010941/)
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 24 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.
