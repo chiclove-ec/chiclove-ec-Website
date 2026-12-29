@@ -150,15 +150,7 @@
     "globalSite": "https://chiclove.com/",
     "manufacturing": "Las fórmulas se desarrollan en España junto a un fabricante europeo de complementos alimenticios; la marca matriz declara «Fabricado en España».",
     "story": "La fundadora creó la marca tras ser diagnosticada con alopecia androgénica y no encontrar una solución que la convenciera; de esa búsqueda nació Hair & Nails, la primera fórmula.",
-    "certificationsPublished": [
-      "NSF International",
-      "Organic",
-      "FDA Registered",
-      "IFS Food",
-      "GMP",
-      "BRCGS"
-    ],
-    "certificationsNote": "Son las certificaciones de calidad y seguridad alimentaria que la marca atribuye a sus fórmulas y a su fabricante. «FDA Registered» significa que el fabricante está registrado ante la FDA de Estados Unidos: la FDA no aprueba complementos alimenticios, y no debe presentarse como una aprobación.",
+    "certificationsPublished": [],
     "customersClaim": "Más de 1.200 clientes en Ecuador, según la marca."
   },
   "format": {
@@ -180,7 +172,7 @@
     "shortName": "Laboratorios Lira S.A.",
     "role": "Distribuidor oficial y exclusivo en Ecuador",
     "founded": 1977,
-    "credentials": "Laboratorios Lira es un laboratorio 100 % ecuatoriano fundado en 1977, con certificación en buenas prácticas de manufactura, almacenamiento y distribución (BPM, BPA y BPD), y es el distribuidor oficial y exclusivo de Chic&Love en Ecuador.",
+    "credentials": "Laboratorios Lira es un laboratorio 100 % ecuatoriano fundado en 1977. Es el distribuidor oficial y exclusivo de Chic&Love en Ecuador.",
     "taxId": {
       "type": "RUC",
       "value": "1790336352001"

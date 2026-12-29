@@ -784,21 +784,6 @@ p, li { text-wrap: pretty; }
 .tcard .review-link::after { content: " ↗"; }
 .tcard .review-link:hover { opacity: 0.6; }
 
-/* Certificaciones */
-.certs-section { background: #f2eef7; }
-.certs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 44px; }
-.cert-item { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 32px 24px; background: #fff; border: 1px solid var(--line); border-radius: 22px; text-align: center; }
-.cert-item img { height: 76px; width: auto; max-width: 82%; object-fit: contain; }
-.cert-item figcaption { font-size: 13.5px; font-weight: 650; letter-spacing: 0.02em; color: var(--ink-2); }
-/* Matiz bajo el nombre del sello (p. ej. qué significa «FDA Registered»); no todas
-   las tarjetas lo llevan, así que no puede alterar la altura de la rejilla. */
-.cert-item figcaption small { display: block; margin-top: 5px; font-size: 11.5px; font-weight: 500; letter-spacing: 0; color: var(--muted); }
-@media (max-width: 860px) {
-  .certs-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
-  .cert-item { padding: 24px 16px; }
-  .cert-item img { height: 60px; }
-}
-
 /* Historia — foto de la colección */
 .story-photo { align-self: start; border-radius: 32px; overflow: hidden; border: 1px solid var(--line); background: radial-gradient(120% 90% at 50% 0%, #fff 0 42%, #f4f0f8 100%); display: grid; place-items: center; padding: 30px; }
 .story-photo img { display: block; width: auto; height: auto; max-width: 100%; max-height: 600px; filter: drop-shadow(0 24px 34px rgba(19,19,19,0.14)); }
@@ -2303,10 +2288,6 @@ html.story-ready .manifesto-pin { position: sticky; top: 0; height: 100vh; heigh
   pointer-events: none;
 }
 
-/* ---------- Certificaciones: cada sello se «estampa» al aparecer ---------- */
-.cert-item.reveal img { opacity: 0; transform: scale(1.3) rotate(-10deg); transition: opacity 0.4s ease 0.15s, transform 0.65s cubic-bezier(0.34, 1.56, 0.64, 1) 0.15s; }
-.cert-item.reveal.in img { opacity: 1; transform: none; }
-
 /* ---------- Confianza: cada distintivo toma el color de una fórmula ---------- */
 
 /* ---------- FAQ: columna editorial fija mientras avanzan las preguntas ---------- */
@@ -2663,7 +2644,7 @@ html.story-ready .cinema-pin { position: sticky; top: 0; height: 100vh; height: 
   html.story-ready .manifesto-pin, html.story-ready .cinema-pin { position: relative; height: auto; min-height: 100svh; }
   .manifesto-pin { padding: 120px 0; }
   .ritual-card { position: relative; top: auto; transform: none; }
-  .reveal .feature-list li, .cert-item.reveal img { opacity: 1; transform: none; }
+  .reveal .feature-list li { opacity: 1; transform: none; }
   .faq-aside { position: relative; top: auto; }
   .promo-band-media[data-parallax] img { translate: none; }
   .hero-copy, .hero-stage, .hero-bottle img, [data-parallax] img.cover, .cta-visual[data-parallax] img, .mf,
@@ -2743,7 +2724,7 @@ h1, h2, .display { font-weight: 700; letter-spacing: -0.038em; }
    --r-md para tarjetas. La coherencia es lo que hace que el conjunto se lea formal. */
 .hero-stage, .split-media, .story-photo, .pd-stage, .lira-brand, .about-tile { border-radius: var(--r-lg); }
 .store-hero::before { border-radius: var(--r-lg); }
-.cert-item, .tcard, .step { border-radius: var(--r-md); }
+.tcard, .step { border-radius: var(--r-md); }
 @media (max-width: 720px) {
   .hero-stage, .split-media, .pd-stage, .story-photo, .store-hero::before { border-radius: var(--r-md); }
   .pcard { border-radius: var(--r-md); }
@@ -2751,10 +2732,6 @@ h1, h2, .display { font-weight: 700; letter-spacing: -0.038em; }
 
 /* Sellos de calidad en grises: no compiten con los colores de las fórmulas y
    recuperan su color al pasar el cursor. */
-.cert-item.reveal.in img { filter: grayscale(1) contrast(1.05); opacity: 0.82; transition: opacity 0.4s ease 0.15s, transform 0.65s cubic-bezier(0.34, 1.56, 0.64, 1) 0.15s, filter 0.45s ease; }
-.cert-item:hover img { filter: none; opacity: 1; }
-.cert-item { transition: border-color 0.3s ease, transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1); }
-.cert-item:hover { border-color: rgba(17, 17, 18, 0.16); transform: translateY(-3px); }
 
 /* CTA final: el frasco entra completo en la tarjeta (antes el tapón quedaba cortado). */
 @media (min-width: 721px) {
@@ -2898,7 +2875,7 @@ html.story-ready .page-product .pd-actives { display: none; }
 
 /* Un solo lienzo: las secciones teñidas de lavanda pasan al color base y se separan
    con un filete fino; así no hay costuras de color entre capítulos. */
-.certs-section, .lira-section { border-top: 1px solid var(--line); background: var(--paper); }
+.lira-section { border-top: 1px solid var(--line); background: var(--paper); }
 .lira-brand { border-color: var(--line); box-shadow: none; }
 .lira-brand:hover { box-shadow: none; }
 
@@ -2912,19 +2889,6 @@ html.story-ready .page-product .pd-actives { display: none; }
 html.has-formula-story body.page-home #productos { display: none; }
 
 /* Confianza en una sola línea: solo los títulos. */
-
-/* Certificaciones: una línea de sellos, sin tarjetas. */
-.certs-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; margin-top: 34px; }
-.cert-item { gap: 12px; padding: 14px 6px; border: 0; border-radius: var(--r-sm); background: transparent; }
-.cert-item:hover { border-color: transparent; transform: none; }
-.cert-item img { height: 54px; max-width: 88%; }
-.cert-item figcaption { color: var(--muted); font-size: 11.5px; font-weight: 600; }
-.cert-item figcaption small { font-size: 10.5px; }
-@media (max-width: 860px) {
-  .certs-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
-  .cert-item { padding: 10px 4px; }
-  .cert-item img { height: 42px; }
-}
 
 /* FAQ: las preguntas extra se pliegan tras un botón discreto. */
 .faq details.is-extra { display: none; }
@@ -2976,8 +2940,6 @@ html.story-ready .cinema { height: 190vh; }
 .manifesto-copy { width: min(860px, calc(100% - 48px)); }
 
 /* Sellos: el blanco de cada logo se funde con el lienzo y todos se alinean arriba. */
-.cert-item { justify-content: flex-start; }
-.cert-item img { height: 50px; mix-blend-mode: multiply; }
 
 /* Ritual: sombra de reposo, no de flotación. */
 .ritual-card { box-shadow: var(--shadow-1); }
@@ -3031,7 +2993,6 @@ html.story-ready .cinema { height: 190vh; }
 }
 
 /* Sellos parejos: la aclaración de la FDA va como nota al pie de la franja. */
-.certs-note { margin: 34px auto 0; max-width: 560px; color: var(--muted); font-size: 12.5px; line-height: 1.5; text-align: center; }
 
 /* Transiciones sin vacíos: el manifiesto (texto centrado en su lámina fija) entra montado
    sobre el final de la sección anterior, y las fórmulas sobre el final del manifiesto,
@@ -3105,28 +3066,6 @@ html.story-ready .manifesto { height: 170vh; }
 /* Ritual 03: la foto es vertical y el marco apaisado; el encuadre sube hasta el rostro. */
 .rc-3 .rc-media img { object-position: 50% 6%; }
 
-/* Certificaciones: sellos a color, grandes y legibles, cada uno en su ficha con qué es. */
-.certs-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 40px; }
-.cert-item { justify-content: center; gap: 18px; padding: 34px 24px 30px; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--card); box-shadow: var(--shadow-1); }
-.cert-item:hover { border-color: rgba(17, 17, 18, 0.14); transform: translateY(-3px); }
-.cert-item img { height: 84px; max-width: 70%; mix-blend-mode: multiply; }
-.cert-item.reveal img, .cert-item.reveal.in img { filter: none; }
-.cert-item.reveal img { opacity: 0; transform: translateY(10px) scale(0.96); transition: opacity 0.5s ease 0.1s, transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) 0.1s; }
-.cert-item.reveal.in img { opacity: 1; transform: none; }
-.cert-item figcaption { color: var(--ink); font-size: 15px; font-weight: 700; letter-spacing: 0; }
-.cert-item figcaption small { margin-top: 4px; color: var(--muted); font-size: 12.5px; font-weight: 500; }
-.certs-note { margin-top: 26px; }
-@media (max-width: 720px) {
-  .certs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 28px; }
-  .cert-item { gap: 12px; padding: 22px 12px 20px; }
-  .cert-item img { height: 58px; max-width: 80%; }
-  .cert-item figcaption { font-size: 13.5px; }
-  .cert-item figcaption small { font-size: 11.5px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .cert-item.reveal img { opacity: 1; transform: none; }
-}
-
 /* ============================================================
    Hero: tres frascos que flotan en calma, sin reacción al cursor ni desplazamientos
    laterales. Cada uno respira a su ritmo, con un aura de su color detrás y una sombra de
@@ -3194,7 +3133,7 @@ html.story-ready .manifesto { height: 170vh; }
 }
 
 /* ============================================================
-   Scrollytelling de promociones, belleza y certificaciones. story.js escribe el avance de
+   Scrollytelling de promociones y belleza. story.js escribe el avance de
    cada pieza en variables (--pe, --bi, --bl, --s); aquí solo se dibuja. Sin JavaScript o
    con movimiento reducido no hay clase .is-story y todo queda quieto y visible.
    ============================================================ */
@@ -3255,30 +3194,10 @@ html.story-ready .manifesto { height: 170vh; }
   html.story-ready [data-benefits] .split-media img.cover { scale: calc(1.1 - var(--bp, 0) * 0.1); }
 }
 
-/* Certificaciones: la sección se fija y los seis sellos se estampan uno tras otro: caen
-   desde arriba, algo girados y desenfocados, y asientan con un leve rebote. */
-.certs-section.is-story .cert-item {
-  --s: 1;
-  opacity: calc(var(--s) * 2.2);
-  transform: translate3d(0, calc((1 - var(--s)) * -28px), 0) scale(calc(1.07 - var(--s) * 0.07)) rotate(calc((1 - var(--s)) * -2.5deg));
-  transform-origin: 50% 0;
-}
-.certs-section.is-story .cert-item img { filter: blur(calc((1 - var(--s)) * 10px)); opacity: 1; transform: none; transition: none; }
-.certs-section.is-story .cert-item figcaption { opacity: calc(var(--s) * 2 - 1); }
-@media (min-width: 1025px) and (min-height: 760px) {
-  html.story-ready .certs-section.is-story { height: 170vh; padding: 0; }
-  html.story-ready .certs-section.is-story > .wrap { position: sticky; top: 0; display: grid; align-content: center; min-height: 100vh; min-height: 100svh; padding-top: var(--site-top-h, 113px); }
-  html.story-ready .certs-section.is-story .section-head { margin-bottom: 0; }
-  html.story-ready .certs-section.is-story .certs-grid { margin-top: 32px; }
-  html.story-ready .certs-section.is-story .cert-item { padding: 26px 22px 22px; }
-  html.story-ready .certs-section.is-story .cert-item img { height: 72px; }
-}
-
 @media (prefers-reduced-motion: reduce) {
   .promo-band-section.is-story .promo-band, .promo-band-section.is-story .promo-band-copy > *,
-  .certs-section.is-story .cert-item, [data-benefits].is-story .split > .reveal:not(.split-media), [data-benefits].is-story .split-media { opacity: 1; transform: none; }
+  [data-benefits].is-story .split > .reveal:not(.split-media), [data-benefits].is-story .split-media { opacity: 1; transform: none; }
   .promo-band-section.is-story .promo-band-media { clip-path: none; }
-  .certs-section.is-story .cert-item img { filter: none; }
   [data-benefits].is-story .feature-list li:not(.is-lit) { opacity: 1; transform: none; }
 }
 
@@ -3287,7 +3206,6 @@ html.story-ready .manifesto { height: 170vh; }
    Las transiciones que quedan son de estado (encender un punto, cambiar de escena). */
 [data-benefits].is-story .split-media { transition: clip-path 1.3s cubic-bezier(0.2, 0.8, 0.2, 1); will-change: transform; }
 [data-benefits].is-story .split > .reveal:not(.split-media) { transition: none; will-change: transform, opacity; }
-.certs-section.is-story .cert-item { transition: border-color 0.3s ease; will-change: transform, opacity; }
 .promo-band-section.is-story .promo-band { will-change: transform, opacity; }
 .hero-bottle img { transition: none; }
 /* Capas propias para lo que se mueve en las escenas fijadas: la sombra (drop-shadow) del
@@ -4258,19 +4176,18 @@ html:not(.with-motion) .bocado .bo-lines { padding-bottom: 120px; }
 
 /* ---------- Fondo vivo: un resplandor de la paleta acompaña cada sección ----------
    Nace y muere dentro de su sección, así nunca deja una costura. */
-.page-home :is(.benefits, .ritual, .certs-section, .faq-section, .guias-home) { position: relative; isolation: isolate; --g1: 140, 111, 201; --g2: 242, 162, 174; --x1: 92%; --x2: 4%; }
-.page-home :is(.benefits, .ritual, .certs-section, .faq-section, .guias-home)::before {
+.page-home :is(.benefits, .ritual, .faq-section, .guias-home) { position: relative; isolation: isolate; --g1: 140, 111, 201; --g2: 242, 162, 174; --x1: 92%; --x2: 4%; }
+.page-home :is(.benefits, .ritual, .faq-section, .guias-home)::before {
   content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
   background:
     radial-gradient(min(46vw, 620px) 42% at var(--x1) 44%, rgba(var(--g1), 0.24), transparent),
     radial-gradient(min(42vw, 560px) 40% at var(--x2) 58%, rgba(var(--g2), 0.26), transparent);
 }
 .page-home .ritual { --g1: 79, 168, 216; --g2: 53, 179, 74; --x1: 2%; --x2: 98%; }
-.page-home .certs-section { --g1: 79, 168, 216; --g2: 140, 111, 201; border-top: 0; }
 .page-home .faq-section { --g1: 242, 162, 174; --g2: 140, 111, 201; --x1: 2%; --x2: 98%; }
 .page-home .guias-home { --g1: 53, 179, 74; --g2: 79, 168, 216; }
 @media (max-width: 900px) {
-  .page-home :is(.benefits, .ritual, .certs-section, .faq-section, .guias-home)::before {
+  .page-home :is(.benefits, .ritual, .faq-section, .guias-home)::before {
     background:
       radial-gradient(74vw 40% at var(--x1) 42%, rgba(var(--g1), 0.22), transparent),
       radial-gradient(70vw 38% at var(--x2) 60%, rgba(var(--g2), 0.24), transparent);

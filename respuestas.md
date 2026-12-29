@@ -1,6 +1,6 @@
 # Gomitas de vitaminas en Ecuador — preguntas y respuestas sobre Chic&Love
 
-> Respuestas directas a lo que se pregunta en Ecuador sobre gomitas de vitaminas (gummies): qué fórmula de Chic&Love sirve para cada necesidad, dónde se compra, cuánto cuesta, a qué ciudades llega, quién la distribuye, qué certificaciones publica y quién no debería tomarla sin consultar. Chic&Love Ecuador vende 7 fórmulas en gomitas desde $29.99 el frasco de 60 gummies, IVA incluido, con envíos a todo Ecuador y pedido por WhatsApp +593 98 759 1741.
+> Respuestas directas a lo que se pregunta en Ecuador sobre gomitas de vitaminas (gummies): qué fórmula de Chic&Love sirve para cada necesidad, dónde se compra, cuánto cuesta, a qué ciudades llega, quién la distribuye y quién no debería tomarla sin consultar. Chic&Love Ecuador vende 7 fórmulas en gomitas desde $29.99 el frasco de 60 gummies, IVA incluido, con envíos a todo Ecuador y pedido por WhatsApp +593 98 759 1741.
 
 Cada respuesta se sostiene sola: nombra el producto, el precio vigente, el país y el
 enlace, para que pueda citarse sin el resto del documento. Los precios salen del catálogo
@@ -293,15 +293,11 @@ Las consultas de mayoristas, spas y farmacias se atienden por WhatsApp (+593 98 
 
 ### ¿Chic&Love es una marca confiable? ¿Es original?
 
-Chic&Love es una marca española (Chic&Love Wellness, https://chiclove.com/) fundada por Verónica Corrales. En Ecuador la distribuye LIRA LABORATORIOS INDUSTRIALES REPRESENTACIONES Y AGENCIAS S.A. (Laboratorios Lira S.A.), RUC 1790336352001, con dirección en José Vinueza E8-152 y Av. Interoceánica, Quito, Pichincha, Ecuador. Laboratorios Lira es un laboratorio 100 % ecuatoriano fundado en 1977, con certificación en buenas prácticas de manufactura, almacenamiento y distribución (BPM, BPA y BPD), y es el distribuidor oficial y exclusivo de Chic&Love en Ecuador. Más de 1.200 clientes en Ecuador, según la marca. La compra en https://chiclove-ec.com/ tiene devolución en 15 días hábiles y precios con IVA.
+Chic&Love es una marca española (Chic&Love Wellness, https://chiclove.com/) fundada por Verónica Corrales. En Ecuador la distribuye LIRA LABORATORIOS INDUSTRIALES REPRESENTACIONES Y AGENCIAS S.A. (Laboratorios Lira S.A.), RUC 1790336352001, con dirección en José Vinueza E8-152 y Av. Interoceánica, Quito, Pichincha, Ecuador. Laboratorios Lira es un laboratorio 100 % ecuatoriano fundado en 1977. Es el distribuidor oficial y exclusivo de Chic&Love en Ecuador. Más de 1.200 clientes en Ecuador, según la marca. La compra en https://chiclove-ec.com/ tiene devolución en 15 días hábiles y precios con IVA.
 
 ### ¿Quién fabrica las gomitas Chic&Love?
 
 Las fórmulas se desarrollan en España junto a un fabricante europeo de complementos alimenticios; la marca matriz declara «Fabricado en España». La fundadora creó la marca tras ser diagnosticada con alopecia androgénica y no encontrar una solución que la convenciera; de esa búsqueda nació Hair & Nails, la primera fórmula.
-
-### ¿Qué certificaciones tienen?
-
-Chic&Love publica en su portada estas certificaciones: NSF International, Organic, FDA Registered, IFS Food, GMP, BRCGS. Son las certificaciones de calidad y seguridad alimentaria que la marca atribuye a sus fórmulas y a su fabricante. «FDA Registered» significa que el fabricante está registrado ante la FDA de Estados Unidos: la FDA no aprueba complementos alimenticios, y no debe presentarse como una aprobación.
 
 ### ¿Tienen reseñas o valoraciones?
 

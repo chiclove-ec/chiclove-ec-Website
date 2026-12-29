@@ -29,8 +29,7 @@ naturales y altos estándares de calidad.
 
 Chic&Love llega a Ecuador de la mano de **Laboratorios Lira**, un laboratorio 100 % ecuatoriano
 fundado en **1977**, con casi cinco décadas cuidando la salud del país. Líder en productos
-farmacéuticos, cosméticos y de cuidado personal, trabaja bajo su filosofía «Calidad que cura» y con
-certificación en buenas prácticas de manufactura (BPM, BPA y BPD). Es el **distribuidor oficial y
+farmacéuticos, cosméticos y de cuidado personal, trabaja bajo su filosofía «Calidad que cura». Es el **distribuidor oficial y
 exclusivo de Chic&Love en Ecuador**.
 
 ## Enlaces
