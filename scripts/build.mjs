@@ -156,7 +156,6 @@ const publicFiles = [
   "assets/img/gomita-sexual-m-240.webp",
   "assets/img/gomita-antistress.webp",
   "assets/img/gomita-antistress-240.webp",
-  "assets/img/gomita-sol.webp",
   "assets/img/blueberries.webp",
   "assets/img/lira.webp",
   "assets/img/bottle-acv.webp",

@@ -27,9 +27,11 @@
 }
 @media (max-width: 720px) { :root { --site-top-h: 98px; } }
 
-/* frame-guard.js solo revela la interfaz cuando es la ventana superior. */
-html:not(.top-level) body > * { visibility: hidden; }
-html:not(.top-level) .no-script-notice {
+/* La portada se puede leer sin scripts. Las cabeceras HTTP bloquean los marcos. */
+html.framed body { display: none; }
+html:not(.top-level) body:not(.page-home) > * { visibility: hidden; }
+html:not(.top-level) .page-home .reveal { opacity: 1; transform: none; }
+html:not(.top-level) body:not(.page-home) .no-script-notice {
   visibility: visible;
   position: fixed;
   inset: 0;
@@ -4056,36 +4058,28 @@ main :is(.section-head, .split, .faq-aside, .cta-copy, .cta-banner, .about-hero 
 .doc-facts dd { font-size: 15px; overflow-wrap: anywhere; }
 
 /* ---------- Un día en gomitas ---------- */
-.dia { position: relative; color: var(--ink); }
-.dia-pin { position: relative; overflow: clip; padding: 100px 24px; }
-.dia-cielo { position: absolute; inset: 0; }
-.dia-cielo-1 { background: linear-gradient(var(--paper), #fbe6da 40%, #fbe6da 75%, var(--paper)); }
-.dia-cielo-2 { background: linear-gradient(var(--paper), #fbf0cf 40%, #fbf0cf 75%, var(--paper)); opacity: var(--noon, 0); }
-.dia-cielo-3 { background: linear-gradient(var(--paper), #f6dfe6 40%, #ece2f8 75%, var(--paper)); opacity: var(--dusk, 0); }
-.dia-cielo-4 { background: linear-gradient(#1a1826, #232a48); opacity: var(--night, 0); }
-.dia-title.eyebrow { position: relative; z-index: 3; display: flex; justify-content: center; }
-.dia.is-noche .dia-title { color: #fff; }
-.dia-astro { display: none; }
-.dia-momentos { position: relative; display: grid; gap: 70px; margin: 40px 0 0; padding: 0; list-style: none; }
-.dia-momento { text-align: center; }
-.dia-momento h3 { font-size: clamp(46px, 7.4vw, 112px); font-weight: 700; line-height: 0.95; letter-spacing: -0.05em; }
-.dia-momento ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px 56px; margin: 34px 0 0; padding: 0; list-style: none; }
-.dia-momento a { display: grid; justify-items: center; max-width: 260px; font-size: 15.5px; line-height: 1.45; }
-.dia-momento a img { width: 128px; height: 128px; transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1); }
-.dia-momento a:hover img { transform: rotate(-12deg) scale(1.1); }
-.dia-momento strong { margin: 8px 0 5px; font-family: var(--font-display); font-size: 20px; letter-spacing: -0.02em; line-height: 1.1; }
-.dia.is-live { height: calc(var(--momentos, 5) * 50vh + 100vh); }
-.dia.is-live .dia-pin { border-radius: 0 0 var(--r-lg) var(--r-lg); position: sticky; top: 0; height: 100vh; height: 100svh; padding: 0; transition: color 0.4s; }
-.dia.is-noche .dia-pin { color: #fff; }
-.dia.is-live .dia-title { position: absolute; inset: calc(var(--site-top-h, 113px) + 22px) 0 auto; }
-.dia.is-live .dia-astro { display: block; }
-.dia-sol, .dia-luna { position: absolute; left: 50%; top: 20%; width: min(40svh, 56vw); height: auto; }
-.dia-sol { top: 18.5%; width: min(21svh, 44vw); opacity: var(--sun-o, 0.92); transform: translate(calc(-50% + var(--sun-x, 0) * 46vw), calc(var(--sun-y, 0) * 90svh)) rotate(calc(var(--sun-x, 0) * 90deg)); }
-.dia-luna { transform: translate(calc(-50% + 34vw), calc((1 - var(--moon, 0)) * -70svh - 9svh)) rotate(calc((1 - var(--moon, 0)) * -70deg)); }
-.dia.is-live .dia-momentos { position: absolute; inset: 0; margin: 0; }
-.dia.is-live .dia-momento { position: absolute; inset: var(--site-top-h, 113px) 24px 0; display: grid; align-content: center; visibility: hidden; opacity: 0; transform: translate3d(0, 60px, 0); transition: opacity 0.16s, transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0s 0.16s; }
-.dia.is-live .dia-momento.is-past { transform: translate3d(0, -60px, 0); }
-.dia.is-live .dia-momento.is-on { visibility: visible; opacity: 1; transform: none; transition: opacity 0.35s 0.16s, transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) 0.1s, visibility 0s 0.16s; }
+.dia { padding-block: clamp(56px, 8vw, 112px); color: var(--ink); }
+.dia-title { font-size: clamp(34px, 5vw, 66px); letter-spacing: -0.045em; line-height: 1.08; }
+.dia > p { margin-top: 12px; }
+.dia-momentos, .dia-momento ul { list-style: none; padding: 0; }
+.dia-momentos { margin: 36px 0 0; border-bottom: 1px solid var(--line); }
+.dia-momento { display: grid; grid-template-columns: 27% 1fr; gap: 20px; align-items: center; padding-block: 20px; border-top: 1px solid var(--line); }
+.dia-momento h3 { font-size: clamp(20px, 2.1vw, 28px); line-height: 1.15; letter-spacing: -0.025em; }
+.dia-momento ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin: 0; }
+.dia-momento a { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; align-content: center; font-size: 15px; line-height: 1.4; }
+.dia-momento img { grid-row: span 2; width: clamp(56px, 5vw, 76px); height: auto; align-self: center; }
+.dia-momento strong { font-family: var(--font-display); font-size: 18px; letter-spacing: -0.02em; line-height: 1.2; }
+.dia-momento a:is(:hover, :focus-visible) strong { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 940px) {
+  .dia-momento { grid-template-columns: 1fr 2fr; }
+  .dia-momento ul { grid-template-columns: 1fr; }
+}
+@media (max-width: 620px) {
+  .dia-momento { grid-template-columns: 1fr; gap: 16px; padding-block: 24px; }
+  .dia-momento h3 { font-size: 23px; }
+  .dia-momento strong { font-size: 16px; }
+  .dia-momento a { font-size: 14px; }
+}
 
 @media (max-width: 900px) {
   .bo-title { padding-top: 18px; }
@@ -4113,12 +4107,6 @@ main :is(.section-head, .split, .faq-aside, .cta-copy, .cta-banner, .about-hero 
   .fs-gummy { right: 8%; bottom: 0; width: min(34%, 20svh); }
   .fs-orbit li:nth-child(2) { top: 30%; bottom: auto; }
   .pcard .pcard-img::after, .page-store .pcard .pcard-img::after, .page-product .pcard .pcard-img::after { right: 2px; bottom: 0; width: 56px; height: 56px; }
-  .dia-momento h3 { font-size: min(13.6vw, 92px); }
-  .dia-momento ul { flex-wrap: nowrap; gap: 14px 18px; margin-top: 24px; }
-  .dia-momento a { flex: 1; font-size: 14px; }
-  .dia-momento a img { width: 100px; height: 100px; }
-  .dia-momento strong { font-size: 18px; }
-  .dia.is-live { height: calc(var(--momentos, 5) * 46vh + 100vh); }
 }
 
 @media (max-width: 360px) {

@@ -46,11 +46,11 @@
   <link rel="icon" href="favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <script src="js/frame-guard.js?v=20261229-4"></script>
-  <link rel="stylesheet" href="css/styles.css?v=20261229-4">
+  <script src="js/frame-guard.js?v=20261229-6"></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261229-6">
 </head>
 <body class="page-home">
-  <noscript><p class="no-script-notice">Activa JavaScript para usar la tienda Chic&amp;Love Ecuador.</p></noscript>
+  <noscript><p class="wrap">Para usar el carrito, activa JavaScript. También puedes <a href="contact">pedir por WhatsApp</a>.</p></noscript>
 
   <div class="site-top">
   <div class="topbar" role="region" aria-label="Envío y ofertas"><span data-free-shipping-banner>Envío gratis desde $49.99</span><span data-vat-note>IVA incluido</span><span class="topbar-offer" data-catalog-offer>Packs x2 por $49.99 y x3 por $74.99.</span></div>
@@ -261,51 +261,44 @@
       </div>
     </section>
 
-    <!-- ============ UN DÍA EN GOMITAS (el cielo avanza de la mañana a la noche con el scroll). Las dosis
-         son las de CL_PRODUCTS.dose: tests/identidad.test.mjs falla si dejan de coincidir ============ -->
-    <section class="dia" id="dia" data-chapter="Tu día" data-dia aria-labelledby="dia-title">
-      <div class="dia-pin">
-        <div class="dia-cielo dia-cielo-1" aria-hidden="true"></div>
-        <div class="dia-cielo dia-cielo-2" aria-hidden="true"></div>
-        <div class="dia-cielo dia-cielo-3" aria-hidden="true"></div>
-        <div class="dia-cielo dia-cielo-4" aria-hidden="true"></div>
-        <h2 class="dia-title eyebrow" id="dia-title">Un día en gomitas</h2>
-        <div class="dia-astro" aria-hidden="true"><img class="dia-sol" src="assets/img/gomita-sol.webp" alt="" width="720" height="720" loading="lazy" decoding="async"><img class="dia-luna" src="assets/img/gomita-sleep.webp" alt="" width="720" height="720" loading="lazy" decoding="async"></div>
-        <ol class="dia-momentos">
-          <li class="dia-momento">
-            <h3>En ayunas</h3>
-            <ul>
-              <li><a href="vinagre-de-manzana"><img src="assets/img/gomita-acv-240.webp" alt="" width="240" height="240" loading="lazy" decoding="async"><strong>Vinagre de Manzana</strong><span data-dose="vinagre-de-manzana">2 gummies en ayunas, o 1 gummy después de la comida.</span></a></li>
-            </ul>
-          </li>
-          <li class="dia-momento">
-            <h3>Después del desayuno</h3>
-            <ul>
-              <li><a href="sexual-booster-women"><img src="assets/img/gomita-sexual-w-240.webp" alt="" width="240" height="240" loading="lazy" decoding="async"><strong>Sexual Booster Women</strong><span data-dose="sexual-booster-women">2 gummies al día después del desayuno.</span></a></li>
-              <li><a href="sexual-booster-men"><img src="assets/img/gomita-sexual-m-240.webp" alt="" width="240" height="240" loading="lazy" decoding="async"><strong>Sexual Booster Men</strong><span data-dose="sexual-booster-men">2 gummies al día después del desayuno.</span></a></li>
-            </ul>
-          </li>
-          <li class="dia-momento">
-            <h3>Después de la comida</h3>
-            <ul>
-              <li><a href="hair-nails-forte"><img src="assets/img/gomita-hair-nails-240.webp" alt="" width="240" height="240" loading="lazy" decoding="async"><strong>Hair &amp; Nails Forte</strong><span data-dose="hair-nails-forte">2 gummies al día después de la comida.</span></a></li>
-              <li><a href="radiant-skin"><img src="assets/img/gomita-radiant-skin-240.webp" alt="" width="240" height="240" loading="lazy" decoding="async"><strong>Radiant Skin Vitamins</strong><span data-dose="radiant-skin">2 gummies al día después de la comida.</span></a></li>
-            </ul>
-          </li>
-          <li class="dia-momento">
-            <h3>Cuando el día exige</h3>
-            <ul>
-              <li><a href="anti-stress"><img src="assets/img/gomita-antistress-240.webp" alt="" width="240" height="240" loading="lazy" decoding="async"><strong>Anti-Stress Gummies</strong><span data-dose="anti-stress">2 gummies al día durante periodos de mucha exigencia.</span></a></li>
-            </ul>
-          </li>
-          <li class="dia-momento">
-            <h3>Antes de dormir</h3>
-            <ul>
-              <li><a href="sleep-vitamins"><img src="assets/img/gomita-sleep-240.webp" alt="" width="240" height="240" loading="lazy" decoding="async"><strong>Sleep Vitamins</strong><span data-dose="sleep-vitamins">1–3 gummies al día antes de dormir según tu patrón de sueño.</span></a></li>
-            </ul>
-          </li>
-        </ol>
-      </div>
+    <!-- Horarios y pautas del catálogo, disponibles desde el HTML inicial. -->
+    <section class="dia wrap" id="dia" data-chapter="Tu día" data-dia aria-labelledby="dia-title">
+      <h2 class="dia-title" id="dia-title">Un día en gomitas</h2>
+      <p>Busca tu fórmula y consulta cuándo tomarla.</p>
+      <ol class="dia-momentos">
+        <li class="dia-momento">
+          <h3>En ayunas</h3>
+          <ul>
+            <li><a href="vinagre-de-manzana"><img src="assets/img/gomita-acv-240.webp" alt="" width="240" height="240" decoding="async"><strong>Vinagre de Manzana</strong><span data-dose="vinagre-de-manzana">2 gummies en ayunas, o 1 gummy después de la comida.</span></a></li>
+          </ul>
+        </li>
+        <li class="dia-momento">
+          <h3>Después del desayuno</h3>
+          <ul>
+            <li><a href="sexual-booster-women"><img src="assets/img/gomita-sexual-w-240.webp" alt="" width="240" height="240" decoding="async"><strong>Sexual Booster Women</strong><span data-dose="sexual-booster-women">2 gummies al día después del desayuno.</span></a></li>
+            <li><a href="sexual-booster-men"><img src="assets/img/gomita-sexual-m-240.webp" alt="" width="240" height="240" decoding="async"><strong>Sexual Booster Men</strong><span data-dose="sexual-booster-men">2 gummies al día después del desayuno.</span></a></li>
+          </ul>
+        </li>
+        <li class="dia-momento">
+          <h3>Después de la comida</h3>
+          <ul>
+            <li><a href="hair-nails-forte"><img src="assets/img/gomita-hair-nails-240.webp" alt="" width="240" height="240" decoding="async"><strong>Hair &amp; Nails Forte</strong><span data-dose="hair-nails-forte">2 gummies al día después de la comida.</span></a></li>
+            <li><a href="radiant-skin"><img src="assets/img/gomita-radiant-skin-240.webp" alt="" width="240" height="240" decoding="async"><strong>Radiant Skin Vitamins</strong><span data-dose="radiant-skin">2 gummies al día después de la comida.</span></a></li>
+          </ul>
+        </li>
+        <li class="dia-momento">
+          <h3>Cuando el día exige</h3>
+          <ul>
+            <li><a href="anti-stress"><img src="assets/img/gomita-antistress-240.webp" alt="" width="240" height="240" decoding="async"><strong>Anti-Stress Gummies</strong><span data-dose="anti-stress">2 gummies al día durante periodos de mucha exigencia.</span></a></li>
+          </ul>
+        </li>
+        <li class="dia-momento">
+          <h3>Antes de dormir</h3>
+          <ul>
+            <li><a href="sleep-vitamins"><img src="assets/img/gomita-sleep-240.webp" alt="" width="240" height="240" decoding="async"><strong>Sleep Vitamins</strong><span data-dose="sleep-vitamins">1–3 gummies al día antes de dormir según tu patrón de sueño.</span></a></li>
+          </ul>
+        </li>
+      </ol>
     </section>
 
     <!-- ============ COMUNIDAD (la foto se abre a pantalla completa con el scroll) ============ -->
@@ -523,10 +516,10 @@
     </div>
   </footer>
 
-  <script src="js/products.js?v=20261229-4"></script>
-  <script src="js/analytics.js?v=20261229-4"></script>
-  <script src="js/main.js?v=20261229-4"></script>
-  <script src="js/gomita.js?v=20261229-4"></script>
-  <script src="js/story.js?v=20261229-4"></script>
+  <script src="js/products.js?v=20261229-6"></script>
+  <script src="js/analytics.js?v=20261229-6"></script>
+  <script src="js/main.js?v=20261229-6"></script>
+  <script src="js/gomita.js?v=20261229-6"></script>
+  <script src="js/story.js?v=20261229-6"></script>
 </body>
 </html>

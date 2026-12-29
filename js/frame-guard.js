@@ -9,4 +9,6 @@ if (window.self === window.top) {
   if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     document.documentElement.classList.add("with-motion");
   }
+} else {
+  document.documentElement.classList.add("framed");
 }

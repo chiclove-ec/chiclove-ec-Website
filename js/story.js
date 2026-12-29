@@ -262,36 +262,6 @@
     addScrubber(section, function (rect) { render(pinnedProgress(rect)); });
   }
 
-  function initDia() {
-    var section = document.querySelector("[data-dia]");
-    if (!section) return;
-    var moments = Array.from(section.querySelectorAll(".dia-momento"));
-    var current = -1;
-    section.classList.add("is-live");
-    section.style.setProperty("--momentos", moments.length);
-    var render = chase(function (p) {
-      var sun = span(p, 0, 0.78);
-      section.style.setProperty("--noon", span(p, 0.12, 0.42).toFixed(4));
-      section.style.setProperty("--dusk", span(p, 0.5, 0.66).toFixed(4));
-      section.style.setProperty("--night", span(p, 0.77, 0.83).toFixed(4));
-      section.style.setProperty("--sun-x", (sun * 2 - 1).toFixed(4));
-      // Sale por la izquierda, cruza por encima del titular y se pone por la derecha: nunca tapa el texto.
-      section.style.setProperty("--sun-y", (Math.pow(1 - span(p, 0, 0.2), 2) * 0.6 + Math.pow(span(p, 0.66, 0.82), 2)).toFixed(4));
-      section.style.setProperty("--sun-o", (0.92 * (1 - span(p, 0.65, 0.75))).toFixed(3));
-      section.style.setProperty("--moon", ease(span(p, 0.77, 0.92)).toFixed(4));
-      section.classList.toggle("is-noche", p > 0.8);
-      var index = Math.min(moments.length - 1, Math.floor(p * moments.length));
-      if (index === current) return;
-      current = index;
-      moments.forEach(function (moment, i) {
-        moment.classList.toggle("is-on", i === index);
-        moment.classList.toggle("is-past", i < index);
-        moment.inert = i !== index;
-      });
-    }, 0.5);
-    addScrubber(section, function (rect) { render(pinnedProgress(rect)); });
-  }
-
   /* ---------- hero: los frascos se separan y la portada se aleja (sin reacción al cursor) ---------- */
   function initHero() {
     var hero = document.querySelector("[data-hero-scrub]");
@@ -1175,7 +1145,6 @@
       headlines = initHeadlineReveal();
       initHero();
       initBocado();
-      initDia();
       initManifesto();
       initParallax();
       initStack();
