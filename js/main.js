@@ -311,20 +311,18 @@ function whatsappItemLine(it) {
   return line;
 }
 
-/* El mensaje es el pedido, no un formulario: nombre, dirección y demás se piden en la
-   conversación, cuando la tienda ya ha respondido. WhatsApp deja el cursor al final,
-   así que el único dato que se pide va en la última línea. Sin emojis (regla 9). */
+/* El pedido se puede enviar tal cual. Los datos de entrega se coordinan en el chat. */
 function whatsappOrderMessage(items) {
   var orderTotal = cartTotal(items);
   var freeShipping = orderTotal >= CL_FREE_SHIPPING;
-  return ["Hola Chic&Love, quiero hacer este pedido:", ""]
+  return ["¡Hola! Quisiera hacer este pedido.", ""]
     .concat(items.map(whatsappItemLine))
     .concat([
       "",
       "*Total: " + clMoney(orderTotal) + "*" + (freeShipping ? " con envío gratis" : " más envío") + ", " + CL_VAT_NOTE,
       freeShipping
-        ? "¿Me confirman disponibilidad? Mi ciudad es:"
-        : "¿Me confirman disponibilidad y el costo de envío? Mi ciudad es:"
+        ? "¿Me confirman si está disponible y cuándo llegaría?"
+        : "¿Me confirman la disponibilidad y cuánto costaría el envío?"
     ])
     .join("\n");
 }
@@ -1290,7 +1288,7 @@ function initBusinessData() {
     el.textContent = catalogOffer;
   });
 
-  var whatsappContactMessage = "Hola Chic&Love, soy ... y quiero más información sobre las gummies.";
+  var whatsappContactMessage = "¡Hola! Me gustaría saber más sobre las gummies de Chic&Love.";
   // El plan B del carrito lleva el pedido y lo pinta renderCart, no el texto de contacto.
   document.querySelectorAll("[data-whatsapp-link]:not([data-whatsapp-order])").forEach(function (link) {
     var url = clWhatsAppUrl(link.getAttribute("data-whatsapp-text") || whatsappContactMessage);

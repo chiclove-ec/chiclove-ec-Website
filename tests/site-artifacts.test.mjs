@@ -74,6 +74,7 @@ test("los enlaces de WhatsApp e Instagram funcionan sin JavaScript y dicen lo mi
       if (!whatsapp && !instagram) continue;
       count += 1;
       const text = attributes.match(/\sdata-whatsapp-text="([^"]*)"/)?.[1];
+      if (whatsapp) assert.doesNotMatch(text ?? defaultMessage, /soy\s|\.{3}|…|__|:$/i, page);
       const expected = whatsapp
         ? catalog.clWhatsAppUrl(text === undefined ? defaultMessage : decode(text))
         : catalog.clInstagramUrl();
