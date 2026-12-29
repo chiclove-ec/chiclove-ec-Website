@@ -1743,66 +1743,6 @@ p, li { text-wrap: pretty; }
   .store-hero .section-head h1 { font-size: clamp(38px, 12vw, 52px); }
 }
 
-/* ---------- consentimiento de analítica ---------- */
-.cl-consent-banner {
-  position: fixed;
-  z-index: 1000;
-  left: 50%;
-  bottom: 36px;
-  transform: translateX(-50%);
-  width: min(580px, calc(100vw - 40px));
-  padding: 19px 22px 18px;
-  border: 1px solid var(--line);
-  border-radius: 24px;
-  background: rgba(255, 253, 251, 0.96);
-  box-shadow: 0 14px 42px rgba(29, 25, 38, 0.15);
-  backdrop-filter: blur(16px);
-  transition: bottom 0.32s cubic-bezier(0.2, 0.8, 0.2, 1);
-}
-/* El aviso nunca tapa una acción de compra. Con el carrito o el menú abiertos se
-   aparta y vuelve al cerrarlos; mientras nadie decide no se carga ningún proveedor,
-   así que no cambia nada de lo que se mide. */
-body.ui-locked .cl-consent-banner { display: none; }
-/* Mientras está abierto, el final de la página (pie y datos legales) se puede leer
-   por encima de él. */
-body:has(> .cl-consent-banner) .footer { padding-bottom: 230px; }
-.cl-consent-banner strong { display: block; text-align: center; font-size: 15px; font-weight: 700; letter-spacing: 0.01em; color: var(--ink-2); }
-.cl-consent-banner p { max-width: 470px; margin: 7px auto 0; text-align: center; color: var(--muted); font-size: 12.5px; line-height: 1.5; }
-.cl-consent-banner p a { color: var(--ink-2); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
-.cl-consent-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 9px; margin-top: 14px; }
-.cl-consent-actions .btn {
-  min-width: 142px;
-  min-height: 38px;
-  padding: 9px 14px;
-  border-radius: 999px;
-  font-size: 12px;
-  transition: transform 0.58s cubic-bezier(0.22, 0.61, 0.36, 1),
-    box-shadow 0.58s cubic-bezier(0.22, 0.61, 0.36, 1),
-    border-color 0.58s ease, background-color 0.58s ease;
-}
-.cl-consent-actions .btn-primary:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 12px 26px -18px rgba(17, 17, 18, 0.5);
-}
-.cl-consent-actions .btn-ghost:hover {
-  transform: translateY(-1px);
-  border-color: var(--ink);
-  background: rgba(17, 17, 18, 0.025);
-}
-.cl-consent-actions .btn-primary::after { transition-duration: 1.3s; opacity: 0.72; }
-@media (max-width: 480px) {
-  .cl-consent-banner { left: 12px; bottom: 20px; transform: none; width: calc(100vw - 24px); padding: 17px 16px 16px; }
-  .cl-consent-banner p { font-size: 12px; }
-  .cl-consent-actions { gap: 8px; }
-  .cl-consent-actions .btn { flex: 1 1 calc(50% - 4px); min-width: 0; width: auto; padding-inline: 8px; }
-  .cl-consent-actions .btn:last-child { flex-basis: 100%; }
-  body:has(> .cl-consent-banner) .footer { padding-bottom: 290px; }
-}
-/* En las fichas móviles, el aviso sube por encima de la barra fija «Añadir». */
-@media (max-width: 720px) {
-  body.pd-sticky-on .cl-consent-banner { bottom: calc(max(10px, env(safe-area-inset-bottom, 0px)) + 78px); }
-}
-
 /* Capa móvil compacta: prioriza producto, reduce repetición y mantiene aire visual. */
 @media (max-width: 720px) {
   :root { --header-h: 68px; }
@@ -3615,91 +3555,45 @@ img { -webkit-user-drag: none; }
 h1, h2, h3 { font-kerning: normal; font-feature-settings: "kern" 1; }
 
 /* ---------- Aviso de privacidad: nota compacta ---------- */
-@keyframes cl-note-in { from { opacity: 0; translate: 0 18px; scale: 0.98; } to { opacity: 1; translate: 0 0; scale: 1; } }
 .cl-consent-banner {
-  left: 24px;
-  right: auto;
-  bottom: 24px;
-  transform: none;
-  width: min(452px, calc(100vw - 48px));
-  padding: 16px 16px 14px 18px;
-  border-radius: var(--r-md);
-  border-color: rgba(19, 19, 19, 0.07);
-  background: rgba(255, 253, 251, 0.9);
-  box-shadow: var(--shadow-2), 0 1px 0 rgba(255, 255, 255, 0.8) inset;
-  backdrop-filter: blur(20px) saturate(1.4);
-  -webkit-backdrop-filter: blur(20px) saturate(1.4);
-  animation: cl-note-in 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) 0.6s both;
-}
-.cl-consent-banner strong {
-  display: flex;
+  position: fixed;
+  z-index: 1000;
+  inset: auto 16px max(12px, env(safe-area-inset-bottom));
+  margin-inline: auto;
+  max-width: 1024px;
+  max-height: calc(100dvh - 110px);
+  overflow: auto;
+  display: grid;
+  grid-template-columns: 1fr auto;
   align-items: center;
-  gap: 9px;
-  text-align: left;
-  font-family: var(--font-display);
-  font-size: 15px;
-  letter-spacing: -0.01em;
+  column-gap: 24px;
+  padding: 16px 22px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--card);
+  box-shadow: var(--shadow-2);
+  font-size: 13px;
+  line-height: 1.45;
   color: var(--ink);
 }
-.cl-consent-banner strong::before {
-  content: "";
-  flex: none;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--grad-dopamine);
-  background-size: 400% 100%;
-  box-shadow: 0 0 0 4px rgba(140, 111, 201, 0.12);
+.cl-consent-banner strong { font: 600 16px var(--font-display); }
+.cl-consent-banner p { margin: 4px 0; }
+.cl-consent-banner a { text-decoration: underline; text-underline-offset: 2px; }
+.cl-consent-banner label { display: flex; align-items: center; gap: 8px; min-height: 32px; cursor: pointer; }
+.cl-consent-banner input { flex: none; width: 18px; height: 18px; accent-color: var(--ink); }
+.cl-consent-actions { grid-column: 2; grid-row: 1 / 4; display: flex; gap: 8px; }
+.cl-consent-actions .btn { flex: 1; padding: 10px 18px; min-height: 44px; font-size: 14px; }
+.footer [data-privacy-settings] { font: inherit; color: inherit; }
+.footer [data-privacy-settings]:hover { color: white; }
+body.ui-locked .cl-consent-banner { display: none; }
+body:has(> .cl-consent-banner) .footer { padding-bottom: 180px; }
+@media (max-width: 760px) {
+  .cl-consent-banner { display: block; left: 10px; right: 10px; padding: 14px 16px; }
+  .cl-consent-actions { margin-top: 10px; }
+  .cl-consent-actions .btn { padding-inline: 8px; }
+  body:has(> .cl-consent-banner) .footer { padding-bottom: 300px; }
+  body.pd-sticky-on .cl-consent-banner { bottom: calc(max(10px, env(safe-area-inset-bottom)) + 78px); }
 }
-.cl-consent-banner p { max-width: none; margin: 8px 0 0; text-align: left; font-size: 12.5px; line-height: 1.55; }
-.cl-consent-actions {
-  display: grid;
-  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr) minmax(0, 1.3fr);
-  gap: 7px;
-  margin-top: 12px;
-}
-.cl-consent-actions .btn { min-width: 0; min-height: 44px; padding: 10px 10px; font-size: 12.5px; }
-@media (max-width: 480px) {
-  .cl-consent-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .cl-consent-actions .btn:last-child { grid-column: 1 / -1; }
-  .cl-consent-banner {
-    left: 10px;
-    right: 10px;
-    bottom: max(10px, env(safe-area-inset-bottom, 0px));
-    width: auto;
-    padding: 15px 15px 13px;
-    border-radius: var(--r-md);
-  }
-  .cl-consent-banner strong { font-size: 14.5px; }
-  .cl-consent-banner p { margin-top: 6px; font-size: 11.75px; line-height: 1.5; }
-  .cl-consent-actions { margin-top: 12px; gap: 7px; }
-  .cl-consent-actions .btn { flex: initial; min-height: 44px; padding-block: 9px; font-size: 12.5px; }
-  .cl-consent-actions .btn:last-child { flex-basis: auto; }
-  body:has(> .cl-consent-banner) .footer { padding-bottom: 260px; }
-}
-/* Escritorio: una barra fina al pie (texto a la izquierda, decisiones a la derecha). Así
-   no tapa el titular ni los botones del hero, ni «Añadir» en las escenas de fórmulas. */
-@media (min-width: 900px) {
-  .cl-consent-banner {
-    left: 16px;
-    right: 16px;
-    bottom: 12px;
-    width: min(1140px, calc(100vw - 32px));
-    margin-inline: auto;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-areas: "title actions" "text actions";
-    column-gap: 28px;
-    align-items: center;
-    padding: 10px 10px 10px 24px;
-    border-radius: var(--r-lg);
-  }
-  .cl-consent-banner strong { grid-area: title; font-size: 14.5px; line-height: 1.3; }
-  .cl-consent-banner p { grid-area: text; margin-top: 2px; font-size: 12px; line-height: 1.45; }
-  .cl-consent-actions { grid-area: actions; display: flex; margin-top: 0; gap: 7px; }
-  .cl-consent-actions .btn { padding-inline: 18px; }
-}
-@media (prefers-reduced-motion: reduce) { .cl-consent-banner { animation: none; } }
 
 /* ---------- Menú móvil editorial ---------- */
 .mobile-menu {
@@ -4309,8 +4203,6 @@ main :is(.section-head, .split, .faq-aside, .cta-copy, .cta-banner, .about-hero 
   .dia.is-live { height: calc(var(--momentos, 5) * 46vh + 100vh); }
 }
 
-/* El aviso de privacidad se aparta mientras se ven botones de compra en la portada. */
-body.is-buying .cl-consent-banner:not(:focus-within) { visibility: hidden; opacity: 0; pointer-events: none; }
 @media (max-width: 360px) {
   .bo-title .eyebrow { font-size: 9px; letter-spacing: 0.08em; white-space: nowrap; }
   .bo-base .hero-ctas { gap: 8px; }
