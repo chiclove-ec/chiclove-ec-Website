@@ -327,11 +327,16 @@ function whatsappOrderMessage(items) {
     .join("\n");
 }
 
-function checkoutWhatsApp() {
+function checkoutWhatsApp(event) {
   var items = cartLoad();
-  if (!items.length) { toast("Tu carrito está vacío"); return; }
+  if (!items.length) {
+    if (event) event.preventDefault();
+    toast("Tu carrito está vacío");
+    return;
+  }
   var url = clWhatsAppUrl(whatsappOrderMessage(items));
   if (!url) {
+    if (event) event.preventDefault();
     toast("No se pudo abrir WhatsApp. Escríbenos desde el enlace de contacto.");
     return;
   }
@@ -339,16 +344,19 @@ function checkoutWhatsApp() {
   // abrir WhatsApp: desde ya, el carrito ofrece reabrirlo con un enlace real o copiar
   // el pedido.
   showCheckoutFallback(url);
-  // La página vacía permite detectar bloqueos y quitar opener antes de navegar.
-  var checkoutWindow = window.open("about:blank", "_blank");
+  // Conserva la acción nativa del enlace si el navegador bloquea la ventana.
+  // Volvemos a calcular el pedido por si cambió en otra pestaña.
+  if (event) event.currentTarget.href = url;
+  var checkoutWindow;
+  try { checkoutWindow = window.open("about:blank", "_blank"); } catch (error) { /* Sigue el enlace. */ }
   if (checkoutWindow) {
-    checkoutWindow.opener = null;
     try {
+      checkoutWindow.opener = null;
       checkoutWindow.location.replace(url);
+      if (event) event.preventDefault();
     } catch (error) {
       checkoutWindow.close();
       if (window.clAnalytics) window.clAnalytics.track("checkout_error", { error_type: "navigation_failed" });
-      toast("No se pudo abrir WhatsApp. Usa «Abrir de nuevo» o copia tu pedido.");
       return;
     }
     if (window.clAnalytics) window.clAnalytics.track("begin_checkout", {
@@ -366,7 +374,6 @@ function checkoutWhatsApp() {
     });
   } else {
     if (window.clAnalytics) window.clAnalytics.track("checkout_error", { error_type: "popup_blocked" });
-    toast("Tu navegador no abrió WhatsApp. Usa «Abrir de nuevo» o copia tu pedido.");
   }
 }
 
@@ -409,7 +416,11 @@ function copyWithSelection(text) {
 
 function copyOrderMessage() {
   var items = cartLoad();
-  if (!items.length) { toast("Tu carrito está vacío"); return; }
+  if (!items.length) {
+    if (event) event.preventDefault();
+    toast("Tu carrito está vacío");
+    return;
+  }
   var text = whatsappOrderMessage(items);
   var number = clWhatsAppDisplay();
   var copyButton = document.getElementById("cart-copy-order");
@@ -471,6 +482,7 @@ function buildCartChrome() {
   var cartItems = makeEl("div", "cart-items");
   cartItems.id = "cart-items";
   var foot = makeEl("div", "cart-foot");
+  foot.id = "cart-foot";
   var total = makeEl("div", "cart-total");
   var totalLabel = makeEl("span", "", "Total");
   totalLabel.appendChild(makeEl("small", "cart-total-vat", CL_VAT_NOTE));
@@ -489,25 +501,22 @@ function buildCartChrome() {
   shippingProgress.setAttribute("aria-label", "Progreso para obtener envío gratis");
   shipping.append(shippingText, shippingProgress);
   foot.appendChild(shipping);
-  // Qué pasa al pulsar: quien abre el carrito no sabe que todavía no se paga.
-  var steps = makeEl("div", "cart-steps");
-  steps.appendChild(makeEl("p", "cart-steps-title", "Así sigue tu pedido"));
-  var stepList = makeEl("ol");
-  var shippingStep = makeEl("li", "", cartShippingStep(0));
-  shippingStep.id = "cart-step-shipping";
-  stepList.append(
-    makeEl("li", "", "Se abre WhatsApp con tu pedido ya escrito. Solo envíalo."),
-    shippingStep,
-    makeEl("li", "", "Pagas por transferencia solo cuando confirmemos tu pedido.")
-  );
-  steps.appendChild(stepList);
-  foot.appendChild(steps);
-  var checkout = makeEl("button", "btn btn-wa btn-wide");
-  checkout.type = "button";
+  var checkout = makeEl("a", "btn btn-wa btn-wide");
   checkout.id = "cart-checkout";
+  checkout.rel = "noreferrer";
+  checkout.setAttribute("data-whatsapp-link", "");
+  checkout.setAttribute("data-whatsapp-order", "");
+  checkout.setAttribute("data-analytics-context", "cart_checkout");
+  checkout.setAttribute("aria-describedby", "cart-next");
   checkout.appendChild(makeSvg(WHATSAPP_ICON_PATH));
-  checkout.appendChild(document.createTextNode("Enviar pedido por WhatsApp"));
+  checkout.appendChild(document.createTextNode("Continuar en WhatsApp"));
   foot.appendChild(checkout);
+  var steps = makeEl("div", "cart-steps");
+  steps.id = "cart-next";
+  var shippingStep = makeEl("span", "", cartShippingStep(0));
+  shippingStep.id = "cart-step-shipping";
+  steps.append("Revisa y envía el mensaje en el chat. ", shippingStep, " Pagas después por transferencia.");
+  foot.appendChild(steps);
 
   var fallback = makeEl("div", "cart-fallback");
   fallback.id = "cart-fallback";
@@ -694,10 +703,19 @@ function renderCart() {
   if (shippingProgress) shippingProgress.value = Math.min(total, CL_FREE_SHIPPING);
   var shippingStep = document.getElementById("cart-step-shipping");
   if (shippingStep) shippingStep.textContent = cartShippingStep(total);
-  // El plan B siempre lleva el pedido tal como está ahora; sin pedido, desaparece.
+  var foot = document.getElementById("cart-foot");
+  if (foot) foot.hidden = !items.length;
+  var checkout = document.getElementById("cart-checkout");
+  var orderUrl = items.length ? clWhatsAppUrl(whatsappOrderMessage(items)) : "";
+  if (checkout) {
+    if (orderUrl) checkout.href = orderUrl;
+    else checkout.removeAttribute("href");
+  }
   var fallbackLink = document.getElementById("cart-fallback-link");
-  if (!items.length) hideCheckoutFallback();
-  else if (fallbackLink && fallbackLink.getAttribute("href")) fallbackLink.href = clWhatsAppUrl(whatsappOrderMessage(items));
+  if (!orderUrl) {
+    hideCheckoutFallback();
+    if (fallbackLink) fallbackLink.removeAttribute("href");
+  } else if (fallbackLink && fallbackLink.getAttribute("href")) fallbackLink.href = orderUrl;
   if (shippingText) {
     if (total >= CL_FREE_SHIPPING) shippingText.textContent = "Tu pedido incluye envío gratis";
     else if (total > 0) shippingText.textContent = "Te faltan " + clMoney(CL_FREE_SHIPPING - total) + " para el envío gratis";

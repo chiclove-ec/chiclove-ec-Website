@@ -136,8 +136,8 @@ test("el mensaje nunca pide datos personales ni lleva emojis (regla 9)", () => {
 
 /* ---------- el botón y lo que pasa después ---------- */
 
-test("el botón dice «Enviar pedido» en el carrito y en todos los textos publicados", () => {
-  assert.match(mainSource, /"Enviar pedido por WhatsApp"/);
+test("el botón dice «Continuar en WhatsApp» en el carrito y en todos los textos publicados", () => {
+  assert.match(mainSource, /"Continuar en WhatsApp"/);
   const sources = [...loadPublicFiles()].filter((file) => /\.(html|md|txt|json|js)$/.test(file));
   sources.push(
     "README.md",
@@ -152,9 +152,9 @@ test("el botón dice «Enviar pedido» en el carrito y en todos los textos publi
 });
 
 test("el carrito explica los tres pasos con frases claras y sin «·»", () => {
-  assert.match(mainSource, /"Así sigue tu pedido"/);
-  assert.match(mainSource, /"Se abre WhatsApp con tu pedido ya escrito\. Solo envíalo\."/);
-  assert.match(mainSource, /"Pagas por transferencia solo cuando confirmemos tu pedido\."/);
+  assert.match(mainSource, /Revisa y envía el mensaje en el chat/);
+  assert.match(mainSource, /Pagas después por transferencia/);
+  assert.match(mainSource, /var checkout = makeEl\("a", "btn btn-wa btn-wide"\)/);
   assert.doesNotMatch(mainSource, /no tiene costo|no se cobra/, "no debe sonar a envío gratis");
   assert.doesNotMatch(mainSource, /Antes de confirmar podrás revisar el total de tu compra\./);
   assert.ok(!mainSource.includes("·"), "main.js no usa «·» en ningún texto");
@@ -200,7 +200,11 @@ test("tras pulsar el botón, el carrito ofrece reabrir el chat con el pedido", (
       elements,
       open: () => (opened ? popup : null)
     });
-    context.checkoutWhatsApp();
+    const link = {};
+    let prevented = false;
+    context.checkoutWhatsApp({ currentTarget: link, preventDefault() { prevented = true; } });
+    assert.equal(prevented, opened, "si se bloquea la ventana se sigue el enlace directamente");
+    assert.equal(link.href, elements["cart-fallback-link"].href);
     assert.equal(elements["cart-fallback"].hidden, false, opened ? "WhatsApp abierto" : "ventana bloqueada");
     const url = new URL(elements["cart-fallback-link"].href);
     assert.equal(url.hostname, "wa.me");

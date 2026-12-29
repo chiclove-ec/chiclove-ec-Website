@@ -55,8 +55,8 @@ Son resultados de estudios con cada ingrediente, en sus propias dosis y formas. 
 
 ## Cómo comprarlo
 
-Tu carrito se prepara directamente en tu navegador. Cuando pulsas «Enviar pedido»,
-continúas en WhatsApp con el detalle de tu compra listo para enviar. Allí confirmamos
+Tu carrito se prepara directamente en tu navegador. Al pulsar «Continuar en WhatsApp»
+verás el detalle de tu compra listo para enviar. Allí confirmamos
 disponibilidad, dirección de entrega y datos para la transferencia. La web no procesa pagos
 con tarjeta. Los precios publicados incluyen IVA y son los vigentes en la tienda. Antes de
 confirmar tu pedido podrás revisar el total de tu compra. Ver [/contact.md](https://chiclove-ec.com/contact.md).

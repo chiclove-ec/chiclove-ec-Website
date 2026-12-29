@@ -87,7 +87,7 @@ test("scroll registra umbrales una vez y nunca antes del consentimiento", () => 
 
 test("WhatsApp mide el pedido abierto y el bloqueo con estados distintos", () => {
   const main=readFileSync(new URL("../js/main.js",import.meta.url),"utf8");
-  const start=main.indexOf("function checkoutWhatsApp()");
+  const start=main.indexOf("function checkoutWhatsApp(");
   const func=main.slice(start,main.indexOf("\n}\n",start)+3);
   for (const blocked of [false,true]) {
     const events=[]; const popup={ opener: {}, location: { replace(url) { this.url=url; } }, close() {} };
