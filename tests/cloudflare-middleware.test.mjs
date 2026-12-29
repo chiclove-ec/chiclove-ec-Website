@@ -120,3 +120,10 @@ test("las previews se pueden revisar pero no se indexan; el dominio oficial sigu
     assert.equal(production.headers.get("x-robots-tag"), null);
   }
 });
+
+test("el proxy no puede insertar medición automática en el HTML", async () => {
+  for (const path of ["/", "/tienda", "/vinagre-de-manzana", "/no-existe"]) {
+    const response = await call(path, "text/html", { nextStatus: path === "/no-existe" ? 404 : 200 });
+    assert.match(response.headers.get("cache-control"), /\bno-transform\b/);
+  }
+});

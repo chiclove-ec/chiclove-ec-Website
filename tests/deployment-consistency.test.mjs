@@ -88,11 +88,11 @@ function cspFromPage(page) {
   return match[1].trim();
 }
 
-test("la CSP es la misma en _headers, vercel.json y todas las páginas", () => {
+test("la CSP por meta reproduce las directivas que admite el navegador", () => {
   const reference = cspFromHeadersFile();
   assert.equal(cspFromVercel(), reference, "vercel.json se desvió de _headers");
   for (const page of htmlPages) {
-    assert.equal(cspFromPage(page), reference, `${page} se desvió de _headers`);
+    assert.equal(cspFromPage(page), reference.replace(" frame-ancestors 'none';", ""), `${page} se desvió de _headers`);
   }
 });
 
@@ -166,8 +166,9 @@ test("HSTS y Permissions-Policy cumplen directivas completas de protección", ()
   assert.match(headersFile, /Strict-Transport-Security: max-age=31536000; includeSubDomains; preload/);
   assert.equal(vercelHsts, "max-age=31536000; includeSubDomains; preload");
 
-  assert.match(headersFile, /interest-cohort=\(\)/);
-  assert.match(vercelPerms, /interest-cohort=\(\)/);
+  assert.equal(headersFile.match(/Permissions-Policy: (.+)/)[1], vercelPerms);
+  assert.match(vercelPerms, /camera=\(\).*geolocation=\(\).*microphone=\(\)/);
+  assert.doesNotMatch(vercelPerms, /interest-cohort|browsing-topics/);
 });
 
 test("el guard anti-frame se carga en todas las páginas, que es lo único que hay en Pages", () => {
