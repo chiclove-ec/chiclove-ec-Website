@@ -248,7 +248,7 @@ petición, así que sigue siendo correcto en cualquier dominio o preview.
 
 ## Cómo funciona la compra
 
-No hay backend: el carrito vive en `localStorage` y "Enviar pedido" abre
+No hay backend: el carrito vive en `localStorage` y "Continuar en WhatsApp" abre
 WhatsApp con el pedido ya redactado (productos, cantidades y total).
 Para cambiar el número, edita `CL_WHATSAPP` en `js/products.js`.
 
