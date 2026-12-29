@@ -71,12 +71,12 @@ test("el mensaje lleva el pedido, el total y una sola pregunta, sin formulario d
   assert.equal(
     message([{ id: "anti-stress", variant: "uno", qty: 1 }]),
     [
-      "Hola Chic&Love, quiero hacer este pedido:",
+      "¡Hola! Quisiera hacer este pedido.",
       "",
       "1 frasco de *Anti-Stress Gummies*: $23.99 (promo −20%)",
       "",
       "*Total: $23.99* más envío, IVA incluido",
-      "¿Me confirman disponibilidad y el costo de envío? Mi ciudad es:"
+      "¿Me confirman la disponibilidad y cuánto costaría el envío?"
     ].join("\n")
   );
 });
@@ -88,13 +88,13 @@ test("con varios productos y envío gratis, cada línea dice cantidad, precio vi
       { id: "radiant-skin", variant: "uno", qty: 1 }
     ]),
     [
-      "Hola Chic&Love, quiero hacer este pedido:",
+      "¡Hola! Quisiera hacer este pedido.",
       "",
       "2 frascos de *Anti-Stress Gummies*: $47.98 (promo −20%)",
       "1 frasco de *Radiant Skin Vitamins*: $23.99 (promo −20%)",
       "",
       "*Total: $71.97* con envío gratis, IVA incluido",
-      "¿Me confirman disponibilidad? Mi ciudad es:"
+      "¿Me confirman si está disponible y cuándo llegaría?"
     ].join("\n")
   );
 });
@@ -106,13 +106,13 @@ test("sin promo, los packs y el descuento por cantidad se nombran tal cual se co
       { id: "sleep-vitamins", variant: "uno", qty: 2 }
     ], JANUARY),
     [
-      "Hola Chic&Love, quiero hacer este pedido:",
+      "¡Hola! Quisiera hacer este pedido.",
       "",
       "1 pack de 3 frascos de *Hair & Nails Forte*: $74.99",
       "2 frascos de *Sleep Vitamins*: $49.99 (descuento por pack)",
       "",
       "*Total: $124.98* con envío gratis, IVA incluido",
-      "¿Me confirman disponibilidad? Mi ciudad es:"
+      "¿Me confirman si está disponible y cuándo llegaría?"
     ].join("\n")
   );
 });
@@ -128,7 +128,7 @@ test("el mensaje nunca pide datos personales ni lleva emojis (regla 9)", () => {
       assert.doesNotMatch(text, /nombre:|tel[eé]fono|c[eé]dula|ruc|e-?mail|correo|direcci[oó]n|datos de entrega/i);
       assert.doesNotMatch(text, /\p{Extended_Pictographic}/u, "WhatsApp convierte los emojis de la URL en U+FFFD");
       assert.doesNotMatch(text, /\n\n\n/, "sin saltos dobles que alarguen el cuadro de texto");
-      assert.match(text, /Mi ciudad es:$/, "el único dato que se pide va al final, donde queda el cursor");
+      assert.match(text, /[?]$/, "la pregunta se puede enviar sin rellenar datos");
       assert.ok(!text.includes("·"), "sin separadores «·»: frases normales");
     }
   }
