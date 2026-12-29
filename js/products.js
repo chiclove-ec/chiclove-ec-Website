@@ -641,6 +641,25 @@ function clActiveInfo(name) {
   return info;
 }
 
+// La tienda inicial y la vista filtrada usan el mismo encuadre y el mismo texto.
+function clCardContent(product, page) {
+  if (page === "store" && product.id === "radiant-skin") {
+    return {
+      title: product.name + " con colágeno",
+      benefit: "La vitamina C contribuye a la formación normal de colágeno.",
+      image: product.hero, imageSmall: product.heroSmall, width: 1080, height: 1350,
+      alt: "Frasco de Radiant Skin Vitamins y gummies de frutos rojos en forma de corazón"
+    };
+  }
+  var store = page === "store" || page === "product";
+  return {
+    title: product.name, benefit: product.tagline, alt: product.name,
+    image: store ? product.store : product.splash,
+    imageSmall: store ? product.storeSmall : product.splashSmall,
+    width: store ? 900 : product.splashWidth, height: store ? 1361 : 1600
+  };
+}
+
 function clFindProduct(id) {
   return CL_PRODUCTS.find(function (p) { return p.id === id; }) || null;
 }

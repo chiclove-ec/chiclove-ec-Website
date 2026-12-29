@@ -4212,3 +4212,8 @@ html:not(.with-motion) .bocado .bo-lines { padding-bottom: 120px; }
   .guide-buy img { width: 64px; }
   .guide-buy .btn { grid-column: 1 / -1; width: 100%; }
 }
+
+/* La foto de Radiant Skin ya incluye las gomitas y la etiqueta. */
+.page-store .pcard[data-product-id="radiant-skin"] .pcard-img::after { content: none; }
+.page-store .pcard[data-product-id="radiant-skin"] .pcard-img img { object-position: center bottom; }
+.page-store .pcard[data-product-id="radiant-skin"] .ptagline { display: block; color: var(--ink-2); line-height: 1.4; }

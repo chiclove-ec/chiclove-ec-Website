@@ -115,3 +115,15 @@ test("llms.txt y agents.md enlazan el perfil ai.txt", () => {
     assert.ok(read(file).includes(BASE + "ai.txt"), `${file} no enlaza ai.txt`);
   }
 });
+
+test("Radiant Skin presenta el frasco, el colágeno y la función de la vitamina C en la tienda", () => {
+  const product = catalog.CL_PRODUCTS.find(p => p.id === "radiant-skin");
+  const card = initialCards("tienda.html").find(html => html.includes('data-product-id="radiant-skin"'));
+  const content = catalog.clCardContent(product, "store");
+  assert.ok(card.includes(product.heroSmall));
+  assert.ok(card.includes(content.title));
+  assert.ok(card.includes(content.benefit));
+  assert.match(content.benefit, /vitamina C contribuye .*colágeno/);
+  assert.match(content.title, /Radiant Skin Vitamins con colágeno/);
+  assert.equal(catalog.clCardContent(product, "home").image, product.splash);
+});
