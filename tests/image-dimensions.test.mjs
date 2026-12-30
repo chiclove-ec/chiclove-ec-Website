@@ -15,10 +15,6 @@ const pages = readdirSync(projectRoot).filter((file) => file.endsWith(".html"));
 const attr = (tag, name) => (tag.match(new RegExp("\\s" + name + '="([^"]*)"')) || [])[1];
 // Ruta del archivo en el repositorio: sin la barra inicial; null si es de otro sitio.
 const localFile = (src) => (!src || /^[a-z]+:/i.test(src) ? null : src.replace(/^\//, "").split(/[?#]/)[0]);
-// Tarjetas de la tienda: la caja la fija el CSS (aspect-ratio 900 / 988 y
-// object-fit: cover en .page-store/.page-product .pcard-img), no estos atributos,
-// y su alto lo escribe también js/main.js. Quedan fuera de la proporción.
-const cssSizedBox = (src) => /^assets\/img\/store-/.test(src);
 
 test("width y height de cada imagen WebP tienen la proporción del archivo", () => {
   const wrong = [];
@@ -27,7 +23,7 @@ test("width y height de cada imagen WebP tienen la proporción del archivo", () 
       const src = localFile(attr(tag, "src"));
       const width = Number(attr(tag, "width"));
       const height = Number(attr(tag, "height"));
-      if (!src || !src.endsWith(".webp") || !width || !height || cssSizedBox(src)) continue;
+      if (!src || !src.endsWith(".webp") || !width || !height) continue;
       const real = webpSize(src);
       if (Math.abs(width / height - real.width / real.height) > 0.005) {
         wrong.push(page + ": " + src + " declara " + width + "x" + height + ", el archivo mide " + real.width + "x" + real.height);

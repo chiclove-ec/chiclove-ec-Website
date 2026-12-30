@@ -37,12 +37,14 @@ test("el recorrido del día repite la dosis del catálogo, palabra por palabra",
   }
 });
 
-test("las tarjetas muestran la gomita de cada fórmula sin ocultarla por producto", () => {
+test("las tarjetas muestran cada gomita en la misma esquina inferior derecha", () => {
   const css = read("css/styles.css");
-  const rules = css.match(/\.pcard-img::after\s*\{[^}]*\}/g) ?? [];
+  const rules = css.match(/[^{}]*\.pcard-img::after\s*\{[^}]*\}/g) ?? [];
   assert.ok(rules.some(rule => /content:\s*""/.test(rule) && rule.includes("var(--gomita)")), "falta la gomita en las tarjetas");
+  assert.ok(rules.some(rule => rule.includes(".page-store") && /right:\s*\d/.test(rule) && /bottom:\s*\d/.test(rule)));
   for (const rule of rules) {
     assert.doesNotMatch(rule, /content:\s*(?:none|normal)|display:\s*none/);
+    assert.doesNotMatch(rule, /\[data-product-id=/, "la posición de la gomita debe ser común a todas las fórmulas");
   }
   for (const p of CL_PRODUCTS) {
     assert.ok(css.includes(`[data-product-id="${p.id}"] { --gomita: url("../${p.gummy.imageSmall}")`), p.id + " no tiene su gomita en las tarjetas");
