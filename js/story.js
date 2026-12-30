@@ -1084,6 +1084,63 @@
   }
 
   /* ---------- cine: la foto de comunidad se abre a pantalla completa ---------- */
+  // En el recorrido diario los enlaces y las pautas ya están en el HTML.
+  // El escenario reutiliza las imágenes del selector, sin duplicar los enlaces.
+  function initDay() {
+    var day = document.querySelector("[data-dia]");
+    if (!day || typeof clFindProduct !== "function") return;
+    var moments = Array.from(day.querySelectorAll(".dia-momento"));
+    var stage = makeEl("div", "dia-stage");
+    stage.setAttribute("aria-hidden", "true");
+    var shots = moments.map(function (row) {
+      var shot = makeEl("div", "dia-shot");
+      row.querySelectorAll("[data-dose]").forEach(function (dose) {
+        var product = clFindProduct(dose.dataset.dose);
+        if (!product) return;
+        var photo = makeEl("img");
+        photo.alt = "";
+        photo.loading = "lazy";
+        photo.decoding = "async";
+        photo.width = 640;
+        photo.height = Math.round(1600 * 640 / product.splashWidth);
+        photo.src = product.splashSmall;
+        shot.appendChild(photo);
+      });
+      stage.appendChild(shot);
+      return shot;
+    });
+    day.querySelector(".dia-lead").appendChild(stage);
+    var current = -1;
+    function select(index) {
+      if (current === index) return;
+      current = index;
+      shots.forEach(function (shot, i) {
+        shot.classList.toggle("is-current", i === index);
+        moments[i].classList.toggle("is-current", i === index);
+      });
+      day.dataset.moment = index;
+    }
+    select(0);
+    day.addEventListener("focusin", function (event) {
+      var index = moments.indexOf(event.target.closest(".dia-momento"));
+      if (index !== -1) select(index);
+    });
+    addScrubber(day, function (rect, positions) {
+      var nearest = 0;
+      positions.forEach(function (d, i) {
+        if (Math.abs(d) < Math.abs(positions[nearest])) nearest = i;
+      });
+      select(nearest);
+      setVar(stage, "--travel", clamp(positions[nearest] / viewportH, -0.55, 0.55));
+    }, function () {
+      var center = viewportH * (window.innerWidth < 760 ? 0.60 : 0.53);
+      return moments.map(function (row) {
+        var box = row.getBoundingClientRect();
+        return box.top + box.height / 2 - center;
+      });
+    });
+  }
+
   function initCinema() {
     var section = document.querySelector("[data-cinema]");
     if (!section) return;
@@ -1162,6 +1219,7 @@
       initGallery();
       initSplitStory();
       initPromoStory();
+      initDay();
       initCinema();
     } else {
       document.querySelectorAll("[data-words]").forEach(function (text) { text.classList.add("is-lit"); });
