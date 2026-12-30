@@ -35,7 +35,7 @@ export function renderProductCard(product, { page = "home", headingLevel = 3, ba
 
   // Sin href: lo escribe fillContactLinks (gen-jsonld) desde data-whatsapp-text.
   const action = inStock
-    ? '<a class="add-btn" href="' + escapeHtml(url) + '" aria-label="Ver ' + escapeHtml(product.name) + '">Ver producto</a>'
+    ? '<a class="add-btn" href="' + escapeHtml(url) + '" aria-label="Ver producto, ' + escapeHtml(product.name) + '">Ver producto</a>'
     : '<a class="add-btn" data-whatsapp-link data-whatsapp-text="' + escapeHtml(catalog.clRestockMessage(product)) +
       '" data-analytics-context="restock" aria-label="Avísame por WhatsApp cuando vuelva ' + escapeHtml(product.name) + '">Avísame</a>';
 

@@ -297,6 +297,8 @@
     updateSticky();
   }
 
+  document.body.classList.add("pd-ready");
+
   // Relacionados: excluir el producto actual y re-renderizar
   var related = document.getElementById("related-grid");
   if (related) {

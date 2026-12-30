@@ -504,6 +504,8 @@
 
     section.hidden = false;
     document.documentElement.classList.add("has-formula-story");
+    var finder = document.querySelector("[data-find-formula]");
+    if (finder) finder.href = "#elige";
     // Las escenas comparten posición. Con carga nativa diferida el navegador
     // prepara los siete frascos al acercarse a la sección, también desde #elige.
     section.style.setProperty("--fs-count", total);

@@ -27,23 +27,19 @@
 }
 @media (max-width: 720px) { :root { --site-top-h: 98px; } }
 
-/* La portada se puede leer sin scripts. Las cabeceras HTTP bloquean los marcos. */
+/* La CSP y X-Frame-Options impiden el enmarcado. El documento estático
+   sigue siendo legible cuando el navegador no ejecuta scripts. */
 html.framed body { display: none; }
-html:not(.top-level) body:not(.page-home) > * { visibility: hidden; }
-html:not(.top-level) .page-home .reveal { opacity: 1; transform: none; }
-html:not(.top-level) body:not(.page-home) .no-script-notice {
-  visibility: visible;
-  position: fixed;
-  inset: 0;
-  z-index: 1000;
-  display: grid;
-  place-content: center;
-  padding: 32px;
-  background: var(--paper);
-  color: var(--ink);
-  text-align: center;
-  font: 600 18px/1.5 var(--font-body);
+html:not(.top-level) :is(.reveal, .faq.reveal details, .reveal .feature-list li) {
+  opacity: 1; transform: none; clip-path: none;
 }
+html:not(.top-level) :is(#burger, #cart-open, .chips, .pd-sticky) { display: none; }
+.no-script-notice { padding-block: 12px; font-size: 15px; }
+.no-script-notice a { text-decoration: underline; }
+.page-product:not(.pd-ready) :is(.pd-buy, .pd-next, .pd-buy-label, .pd-variants, .pd-promo) { display: none; }
+.pd-ready .pd-direct { display: none; }
+.pd-direct { margin-top: 18px; }
+.pd-direct a { margin-top: 10px; }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
