@@ -122,6 +122,11 @@ que toda página debe pedirlos con el token vigente y el token debe cambiar con 
 nuevo, la prueba falla. `npm run bump-assets` sube el token en todas las páginas y anota las
 huellas en un solo paso.
 
+Mientras un despliegue se propaga, un nodo de Cloudflare con la versión anterior puede recibir ya
+la URL con el token nuevo. El middleware responde `no-store` a todo `/css/*` y `/js/*` pedido con
+un token que no sea el de su propio despliegue, para que el archivo viejo no quede guardado un año
+bajo el token nuevo.
+
 `tests/site-origin.test.mjs` cuida el dominio: que `site.config.json` sea válido, que el
 código no lo incruste, que nada publicado nombre un dominio ajeno, que la reescritura mueva
 tanto `https://dominio` como el host suelto **sin** tocar las URLs del repositorio en GitHub,

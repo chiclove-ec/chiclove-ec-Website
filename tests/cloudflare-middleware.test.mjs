@@ -1,6 +1,7 @@
 // La función de Cloudflare Pages solo usa APIs web (Request/Response/Headers), así que se
 // puede ejercitar en Node con un `env.ASSETS` y un `next()` simulados.
 import { strict as assert } from "node:assert";
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
 
 import { createPagesMiddleware } from "../scripts/lib/cloudflare-middleware.mjs";
@@ -126,4 +127,25 @@ test("el proxy no puede insertar medición automática en el HTML", async () => 
     const response = await call(path, "text/html", { nextStatus: path === "/no-existe" ? 404 : 200 });
     assert.match(response.headers.get("cache-control"), /\bno-transform\b/);
   }
+});
+
+test("un CSS o JS pedido con el token de otro despliegue no se guarda en caché", async () => {
+  const immutable = "public, max-age=31536000, immutable";
+  const middleware = createPagesMiddleware({ ...config, assetToken: "20261230-8" });
+  const cacheOf = async (path) => (await middleware({
+    request: new Request(config.canonicalOrigin + path),
+    env: { ASSETS: assets },
+    next: async () => new Response("", { headers: { "content-type": "text/javascript", "cache-control": immutable } })
+  })).headers.get("cache-control");
+  assert.equal(await cacheOf("/js/story.js?v=20261230-8"), immutable);
+  assert.equal(await cacheOf("/js/story.js?v=20261230-9"), "no-store", "nodo viejo, token nuevo");
+  assert.equal(await cacheOf("/css/styles.css?v=20261230-7"), "no-store", "nodo nuevo, token viejo");
+  assert.equal(await cacheOf("/js/story.js"), "no-store", "sin token");
+  assert.equal(await cacheOf("/assets/img/logo.webp"), immutable, "las imágenes no llevan token");
+});
+
+test("la función publicada recibe el token de asset-version.json", () => {
+  const entry = readFileSync(new URL("../functions/_middleware.js", import.meta.url), "utf8");
+  assert.match(entry, /import assetVersion from "\.\.\/asset-version\.json"/);
+  assert.match(entry, /assetToken: assetVersion\.token/);
 });
