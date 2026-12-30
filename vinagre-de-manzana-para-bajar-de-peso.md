@@ -1,24 +1,24 @@
 # ¿Sirve el vinagre de manzana para bajar de peso?
 
-> No hay evidencia sólida de que el vinagre de manzana produzca una pérdida de peso significativa. Sentir menos hambre después de una comida y perder peso de forma sostenida son resultados distintos.
+> El jengibre y el vinagre de manzana se han estudiado por dos cosas que importan cuando te cuidas: el hambre y la glucosa después de comer. Por sí solos no adelgazan, porque el peso lo mueven la comida y la actividad. Para acompañar ese plan, una gomita con sabor a manzana es fácil de mantener.
 
-## Qué midieron los investigadores
+## Lo que se ha visto al comer
 
-- **10 personas. Saciedad tras el desayuno.** En un estudio piloto, 10 hombres con sobrepeso tuvieron menos hambre cuando acompañaron el desayuno con una bebida caliente de jengibre. [Mansour y colaboradores, Metabolism 2012: jengibre](https://pubmed.ncbi.nlm.nih.gov/22538118/)
-- **Vinagre. Respuesta después de comer.** En una revisión de ensayos se observó un menor aumento de glucosa e insulina en las comidas acompañadas de vinagre. [Shishehbor y colaboradores, Diabetes Res Clin Pract 2017: vinagre](https://pubmed.ncbi.nlm.nih.gov/28292654/)
+- **10 personas. Menos hambre tras el desayuno.** En un estudio piloto, 10 hombres con sobrepeso tuvieron menos hambre cuando acompañaron el desayuno con una bebida caliente de jengibre. [Mansour y colaboradores, Metabolism 2012: jengibre](https://pubmed.ncbi.nlm.nih.gov/22538118/)
+- **Vinagre. La glucosa sube menos al comer.** En una revisión de ensayos se observó un menor aumento de glucosa e insulina en las comidas acompañadas de vinagre. [Shishehbor y colaboradores, Diabetes Res Clin Pract 2017: vinagre](https://pubmed.ncbi.nlm.nih.gov/28292654/)
 - **9 estudios. Vinagre de manzana y colesterol.** Una revisión encontró una reducción promedio del colesterol total con vinagre de manzana. La magnitud del cambio varió según la población estudiada. [Hadi y colaboradores, BMC Complement Med Ther 2021: vinagre de manzana](https://pubmed.ncbi.nlm.nih.gov/34187442/)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
-
-## ¿Hay una forma de tomar vinagre para adelgazar?
-
-Según [Mayo Clinic](https://www.mayoclinic.org/healthy-lifestyle/weight-loss/expert-answers/apple-cider-vinegar-for-weight-loss/faq-20058394), los estudios disponibles son pequeños o tienen limitaciones. No hay una cantidad ni un horario con eficacia demostrada para perder peso. Tampoco se puede traducir una cantidad de vinagre líquido a una cantidad de gomitas.
 
 ## Saciedad y respuesta a las comidas
 
 En un [estudio piloto con diez hombres](https://pubmed.ncbi.nlm.nih.gov/22538118/), los participantes sintieron menos hambre al acompañar el desayuno con una bebida de jengibre. Una [revisión de ensayos](https://pubmed.ncbi.nlm.nih.gov/28292654/) estudió la respuesta de la glucosa al tomar vinagre con las comidas.
 
 Los estudios evaluaron bebidas y comidas concretas. Para fijar un objetivo de peso saludable, ten en cuenta tu alimentación, tu actividad y tus necesidades personales.
+
+## ¿Hay una forma de tomar vinagre para adelgazar?
+
+Según [Mayo Clinic](https://www.mayoclinic.org/healthy-lifestyle/weight-loss/expert-answers/apple-cider-vinegar-for-weight-loss/faq-20058394), los estudios disponibles son pequeños o tienen limitaciones. No hay una cantidad ni un horario con eficacia demostrada para perder peso. Tampoco se puede traducir una cantidad de vinagre líquido a una cantidad de gomitas.
 
 ## Un plan realista, paso a paso
 
@@ -72,4 +72,4 @@ Elige una de las pautas del frasco y asóciala a un momento del día que recuerd
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 30 de diciembre de 2026.

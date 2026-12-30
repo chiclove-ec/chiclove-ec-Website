@@ -42,9 +42,9 @@ En Ecuador esta fórmula se busca como: gomitas de melatonina, melatonina en gom
 
 ## Lo que ha visto la ciencia
 
-- **1683 personas. Tiempo para conciliar el sueño.** En 19 estudios con personas con problemas de sueño, la melatonina acortó unos 7 minutos el tiempo hasta dormirse y sumó unos 8 de sueño. [Ferracioli-Oda y colaboradores, PLoS One 2013: melatonina](https://pubmed.ncbi.nlm.nih.gov/23691095/)
-- **23 ensayos. Calidad del sueño percibida.** Adultos con distintas condiciones de salud puntuaron mejor su sueño con melatonina que con placebo, también quienes tenían trastornos del sueño. [Fatemeh y colaboradores, J Neurol 2022: melatonina](https://pubmed.ncbi.nlm.nih.gov/33417003/)
-- **26 ensayos. El horario de la toma.** Con más margen entre la melatonina y la hora de acostarse, las personas se durmieron antes que al dejarla para el último momento. [Cruz-Sanabria y colaboradores, J Pineal Res 2024: melatonina](https://pubmed.ncbi.nlm.nih.gov/38888087/)
+- **1683 personas. Dormirse antes y dormir más.** En 19 estudios con personas con problemas de sueño, la melatonina acortó unos 7 minutos el tiempo hasta dormirse y sumó unos 8 de sueño. [Ferracioli-Oda y colaboradores, PLoS One 2013: melatonina](https://pubmed.ncbi.nlm.nih.gov/23691095/)
+- **23 ensayos. Un sueño de mejor calidad.** Adultos con distintas condiciones de salud puntuaron mejor su sueño con melatonina que con placebo, también quienes tenían trastornos del sueño. [Fatemeh y colaboradores, J Neurol 2022: melatonina](https://pubmed.ncbi.nlm.nih.gov/33417003/)
+- **26 ensayos. Tomarla con tiempo ayuda más.** Con más margen entre la melatonina y la hora de acostarse, las personas se durmieron antes que al dejarla para el último momento. [Cruz-Sanabria y colaboradores, J Pineal Res 2024: melatonina](https://pubmed.ncbi.nlm.nih.gov/38888087/)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 

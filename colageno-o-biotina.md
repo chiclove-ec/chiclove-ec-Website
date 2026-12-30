@@ -2,11 +2,11 @@
 
 > Si buscas colágeno más biotina en una sola gomita, Radiant Skin Vitamins combina ambos para el cuidado de la piel. Hair & Nails Forte reúne biotina y zinc para el cabello y las uñas. Las dos fórmulas contienen biotina.
 
-## Qué sabemos de los ingredientes
+## Lo que ha visto la ciencia
 
-- **Vitamina C. Formación de colágeno.** La vitamina C participa en la formación normal de colágeno, una proteína que da estructura a la piel. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
-- **Zinc y biotina. Mantenimiento normal del cabello.** Ambos nutrientes contribuyen al mantenimiento normal del cabello. El zinc también contribuye al mantenimiento de las uñas. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
-- **1721 personas. Hidratación y elasticidad.** Una revisión de 26 ensayos con colágeno hidrolizado observó mejoras promedio en estas dos medidas. Los resultados varían según el diseño del estudio. [Pu y colaboradores, Nutrients 2023: colágeno](https://pubmed.ncbi.nlm.nih.gov/37432180/)
+- **Vitamina C. Tu piel forma su colágeno con ella.** La vitamina C participa en la formación normal de colágeno, una proteína que da estructura a la piel. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **Zinc y biotina. Ayudan a mantener tu cabello.** Ambos nutrientes contribuyen al mantenimiento normal del cabello. El zinc también contribuye al mantenimiento de las uñas. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **1721 personas. Piel más hidratada y elástica.** Una revisión de 26 ensayos con colágeno hidrolizado observó mejoras promedio en estas dos medidas. Los resultados varían según el diseño del estudio. [Pu y colaboradores, Nutrients 2023: colágeno](https://pubmed.ncbi.nlm.nih.gov/37432180/)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
@@ -75,4 +75,4 @@ Cada estudio define cuándo evaluar la piel o las uñas. Esos tiempos correspond
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 30 de diciembre de 2026.

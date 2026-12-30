@@ -43,9 +43,9 @@ En Ecuador esta fórmula se busca como: gomitas para la libido femenina, maca pa
 
 ## Lo que ha visto la ciencia
 
-- **8 semanas. Bienestar íntimo en mujeres.** De 80 mujeres con poco deseo, las que tomaron ashwagandha mejoraron más que las de placebo en deseo, excitación, orgasmo y satisfacción. [Ajgaonkar y colaboradores, Cureus 2022: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/36447681/)
-- **6 semanas. Maca durante la menopausia.** En un ensayo con 14 mujeres en la menopausia, con maca bajaron los puntajes de ansiedad, desánimo y dificultades sexuales. [Brooks y colaboradores, Menopause 2008: maca](https://pubmed.ncbi.nlm.nih.gov/18784609/)
-- **29 mujeres. Una mezcla con damiana.** En un estudio piloto sin placebo, el 86 % de las participantes en la posmenopausia informó mejoras con una mezcla de damiana y otras plantas. [Palacios y colaboradores, BMC Women's Health 2019: damiana](https://pubmed.ncbi.nlm.nih.gov/31039769/)
+- **8 semanas. Más deseo y satisfacción.** De 80 mujeres con poco deseo, las que tomaron ashwagandha mejoraron más que las de placebo en deseo, excitación, orgasmo y satisfacción. [Ajgaonkar y colaboradores, Cureus 2022: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/36447681/)
+- **6 semanas. Mejor ánimo y vida íntima.** En un ensayo con 14 mujeres en la menopausia, con maca bajaron los puntajes de ansiedad, desánimo y dificultades sexuales. [Brooks y colaboradores, Menopause 2008: maca](https://pubmed.ncbi.nlm.nih.gov/18784609/)
+- **29 mujeres. Una mezcla con damiana que ayudó.** En un estudio piloto sin placebo, el 86 % de las participantes en la posmenopausia informó mejoras con una mezcla de damiana y otras plantas. [Palacios y colaboradores, BMC Women's Health 2019: damiana](https://pubmed.ncbi.nlm.nih.gov/31039769/)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 

@@ -1,12 +1,12 @@
 # Libido femenina: por qué baja y qué se sabe de la damiana y la maca
 
-> El descanso, el estrés y los cambios hormonales pueden influir en el deseo sexual. Algunas investigaciones en mujeres adultas exploran el papel de la ashwagandha y la maca. La damiana tiene además una larga tradición de uso en América.
+> El deseo cambia con el cansancio, el estrés y las hormonas, y se puede cuidar. En un ensayo con 80 mujeres con poco deseo, la ashwagandha lo mejoró más que el placebo. Nuestra gomita para ella la reúne con maca y con damiana, de larga tradición en América.
 
-## Qué sabemos de los ingredientes
+## Lo que ha visto la ciencia
 
-- **8 semanas. Bienestar íntimo en mujeres.** De 80 mujeres con poco deseo, las que tomaron ashwagandha mejoraron más que las de placebo en deseo, excitación, orgasmo y satisfacción. [Ajgaonkar y colaboradores, Cureus 2022: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/36447681/)
-- **6 semanas. Maca durante la menopausia.** En un ensayo con 14 mujeres en la menopausia, con maca bajaron los puntajes de ansiedad, desánimo y dificultades sexuales. [Brooks y colaboradores, Menopause 2008: maca](https://pubmed.ncbi.nlm.nih.gov/18784609/)
-- **29 mujeres. Una mezcla con damiana.** En un estudio piloto sin placebo, el 86 % de las participantes en la posmenopausia informó mejoras con una mezcla de damiana y otras plantas. [Palacios y colaboradores, BMC Women's Health 2019: damiana](https://pubmed.ncbi.nlm.nih.gov/31039769/)
+- **8 semanas. Más deseo y satisfacción.** De 80 mujeres con poco deseo, las que tomaron ashwagandha mejoraron más que las de placebo en deseo, excitación, orgasmo y satisfacción. [Ajgaonkar y colaboradores, Cureus 2022: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/36447681/)
+- **6 semanas. Mejor ánimo y vida íntima.** En un ensayo con 14 mujeres en la menopausia, con maca bajaron los puntajes de ansiedad, desánimo y dificultades sexuales. [Brooks y colaboradores, Menopause 2008: maca](https://pubmed.ncbi.nlm.nih.gov/18784609/)
+- **29 mujeres. Una mezcla con damiana que ayudó.** En un estudio piloto sin placebo, el 86 % de las participantes en la posmenopausia informó mejoras con una mezcla de damiana y otras plantas. [Palacios y colaboradores, BMC Women's Health 2019: damiana](https://pubmed.ncbi.nlm.nih.gov/31039769/)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
@@ -76,4 +76,4 @@ Pregúntaselo a tu ginecólogo, que conoce tu caso y tu medicación.
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 30 de diciembre de 2026.

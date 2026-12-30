@@ -241,3 +241,17 @@ test("las lecturas relacionadas conservan el tema y los enlaces de compra funcio
     }
   }
 });
+
+/* El dueño pidió que las guías abran con lo que aporta el ingrediente. Los límites se quedan,
+   dentro del texto y en las preguntas; lo que no vuelve es empezar por «no hay evidencia». */
+test("cada guía abre por el beneficio y no por lo que no está demostrado", () => {
+  for (const guide of GUIDES) {
+    for (const text of [guide.summary, guide.description, guide.intro.split(". ")[0]]) {
+      assert.doesNotMatch(text, /no (?:hay|existe) evidencia|poca evidencia|no demuestran?|sin evidencia/i, guide.slug + ": " + text);
+    }
+  }
+  const vinegar = GUIDES.find((guide) => guide.slug === "vinagre-de-manzana-en-gomitas");
+  assert.match(vinegar.findings[0].title, /inflamación/);
+  assert.match(read("vinagre-de-manzana-para-bajar-de-peso.md"), /[Pp]or sí solos no adelgazan/);
+  assert.match(read("vinagre-de-manzana-en-gomitas.md"), /El vinagre por sí solo no tiene ese respaldo/);
+});

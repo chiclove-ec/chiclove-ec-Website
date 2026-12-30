@@ -44,9 +44,9 @@ En Ecuador esta fórmula se busca como: gomitas para la libido masculina, maca p
 
 ## Lo que ha visto la ciencia
 
-- **Zinc. Función del zinc.** El zinc contribuye al mantenimiento de niveles normales de testosterona en la sangre. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
-- **120 hombres. Función sexual en hombres adultos.** Hombres sanos de 43 a 70 años que tomaron extracto de fenogreco reportaron relaciones más frecuentes y mejor función sexual que con placebo. [Rao y colaboradores, Aging Male 2016: fenogreco](https://pubmed.ncbi.nlm.nih.gov/26791805/)
-- **12 semanas. Maca en hombres adultos.** En un ensayo de 12 semanas, los hombres del grupo que tomó maca informaron más deseo que los del grupo de placebo desde la octava semana. [Gonzales y colaboradores, Andrologia 2002: maca](https://pubmed.ncbi.nlm.nih.gov/12472620/)
+- **Zinc. Testosterona en niveles normales.** El zinc contribuye al mantenimiento de niveles normales de testosterona en la sangre. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **120 hombres. Una vida sexual más activa.** Hombres sanos de 43 a 70 años que tomaron extracto de fenogreco reportaron relaciones más frecuentes y mejor función sexual que con placebo. [Rao y colaboradores, Aging Male 2016: fenogreco](https://pubmed.ncbi.nlm.nih.gov/26791805/)
+- **12 semanas. Más deseo en hombres sanos.** En un ensayo de 12 semanas, los hombres del grupo que tomó maca informaron más deseo que los del grupo de placebo desde la octava semana. [Gonzales y colaboradores, Andrologia 2002: maca](https://pubmed.ncbi.nlm.nih.gov/12472620/)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 

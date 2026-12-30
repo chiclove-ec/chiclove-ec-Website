@@ -1,12 +1,12 @@
 # Uñas quebradizas: por qué pasa, cómo cuidarlas y qué vitaminas ayudan
 
-> El zinc contribuye al mantenimiento normal de las uñas. También puedes cuidarlas por fuera. Si se abren en capas o se rompen con facilidad, empieza por protegerlas del contacto prolongado con el agua y los detergentes.
+> Unas uñas firmes se cuidan por dentro y por fuera. Por dentro, el zinc ayuda a mantenerlas y la biotina se ha estudiado justo en uñas frágiles: en un estudio sin placebo, 41 de 45 personas las tuvieron más firmes. Por fuera, protégelas del agua y los detergentes.
 
-## Qué sabemos de los ingredientes
+## Lo que ha visto la ciencia
 
-- **Zinc. Cuidado de las uñas.** El zinc participa en la síntesis normal de proteínas y contribuye al mantenimiento de las uñas en condiciones normales. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
-- **45 personas. Biotina y uñas frágiles.** Con biotina diaria, mejoraron 41 de las 45 personas con uñas frágiles que se pudieron evaluar, tras unos 5 meses y medio. No hubo placebo. [Floersheim, Z Hautkr 1989: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/2648686/)
-- **35 personas. Seguimiento de uñas frágiles.** En una serie sin placebo, 22 personas con uñas frágiles informaron mejoras mientras tomaban biotina. [Hochman y colaboradores, Cutis 1993: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/8477615/)
+- **Zinc. Uñas bien cuidadas.** El zinc participa en la síntesis normal de proteínas y contribuye al mantenimiento de las uñas en condiciones normales. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **45 personas. Uñas más firmes.** Con biotina diaria, mejoraron 41 de las 45 personas con uñas frágiles que se pudieron evaluar, tras unos 5 meses y medio. No hubo placebo. [Floersheim, Z Hautkr 1989: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/2648686/)
+- **35 personas. Uñas frágiles que mejoraron.** En una serie sin placebo, 22 personas con uñas frágiles informaron mejoras mientras tomaban biotina. [Hochman y colaboradores, Cutis 1993: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/8477615/)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
@@ -81,4 +81,4 @@ Una mancha aislada puede aparecer tras un golpe en la uña. Si las manchas se ex
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 30 de diciembre de 2026.

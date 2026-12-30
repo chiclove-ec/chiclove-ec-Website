@@ -1,12 +1,12 @@
 # Toronjil o melisa: para qué sirve y cómo tomarlo
 
-> En Ecuador es común llamar toronjil a la melisa. Sus hojas se usan en infusiones y sus extractos también se han estudiado en personas que buscan cuidar el descanso y manejar el estrés cotidiano.
+> El toronjil de las aguas aromáticas de siempre es la melisa. Sus extractos se han probado en ensayos pequeños, y quienes los tomaron se sintieron más calmados y durmieron mejor que con placebo. En Anti-Stress va junto a la ashwagandha y el ginseng, con sabor a naranja.
 
-## Qué sabemos de los ingredientes
+## Lo que ha visto la ciencia
 
-- **30 personas. Melisa y calidad del sueño.** En este ensayo, el 87 % de participantes con extracto de melisa informó que dormía mejor, frente al 30 % con placebo. [Di Pierro y colaboradores, Nutrients 2024: melisa](https://pubmed.ncbi.nlm.nih.gov/39683592/)
-- **18 personas. Calma ante una tarea exigente.** Una hora después de una sola toma de melisa, 18 voluntarios sanos se sintieron más calmados en una prueba de estrés que con placebo. [Kennedy y colaboradores, Psychosom Med 2004: melisa](https://pubmed.ncbi.nlm.nih.gov/15272110/)
-- **Melisa. Estado de ánimo.** Una revisión de ensayos encontró cambios favorables con extractos de melisa frente al placebo en cuestionarios de ansiedad y estado de ánimo. [Ghazizadeh y colaboradores, Phytother Res 2021: melisa](https://pubmed.ncbi.nlm.nih.gov/34449930/)
+- **87 %. Dijo dormir mejor.** Fue la respuesta de quienes tomaron extracto de melisa, frente al 30 % con placebo, en un ensayo con 30 personas. [Di Pierro y colaboradores, Nutrients 2024: melisa](https://pubmed.ncbi.nlm.nih.gov/39683592/)
+- **18 personas. Más tranquilos bajo presión.** Una hora después de una sola toma de melisa, 18 voluntarios sanos se sintieron más calmados en una prueba de estrés que con placebo. [Kennedy y colaboradores, Psychosom Med 2004: melisa](https://pubmed.ncbi.nlm.nih.gov/15272110/)
+- **Melisa. Mejor ánimo y más calma.** Una revisión de ensayos encontró cambios favorables con extractos de melisa frente al placebo en cuestionarios de ansiedad y estado de ánimo. [Ghazizadeh y colaboradores, Phytother Res 2021: melisa](https://pubmed.ncbi.nlm.nih.gov/34449930/)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
@@ -79,4 +79,4 @@ Sí. En la etiqueta aparece como melisa, que es la misma planta.
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 30 de diciembre de 2026.

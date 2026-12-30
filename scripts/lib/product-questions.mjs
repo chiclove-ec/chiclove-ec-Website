@@ -15,8 +15,8 @@ export const PRODUCT_QUESTIONS = Object.freeze({
     ["¿Puedo tomarlas junto a Hair & Nails Forte?", ["Las dos contienen biotina. Antes de combinarlas, revisa las cantidades con un profesional. Compara los ingredientes en ", guide("colageno-o-biotina", "colágeno o biotina"), "."]]
   ],
   "vinagre-de-manzana": [
-    ["¿Sirven para bajar de peso?", ["Estas gomitas acompañan tu alimentación. La saciedad y la respuesta después de las comidas se han estudiado con preparaciones específicas, sin establecer un efecto adelgazante de las gomitas. Consulta ", guide("vinagre-de-manzana-para-bajar-de-peso", "qué esperar del vinagre de manzana y el peso"), "."]],
-    ["¿Sirven para la inflamación?", ["Algunos estudios con jengibre midieron cambios en marcadores de inflamación. Estos datos corresponden a los extractos estudiados. Consulta ", guide("vinagre-de-manzana-en-gomitas", "jengibre e inflamación"), "."]],
+    ["¿Sirven para bajar de peso?", ["Por sí solas no adelgazan. Acompañan un plan con buena alimentación y movimiento, y su jengibre y su vinagre se han estudiado por el hambre y la glucosa después de comer. Mira ", guide("vinagre-de-manzana-para-bajar-de-peso", "qué esperar del vinagre de manzana y el peso"), "."]],
+    ["¿Sirven para la inflamación?", ["Llevan jengibre, y con sus extractos bajaron los marcadores de inflamación en una revisión de 29 ensayos. Es un apoyo para tu rutina y no reemplaza un tratamiento. Mira ", guide("vinagre-de-manzana-en-gomitas", "jengibre e inflamación"), "."]],
     ["¿Es mejor tomarlas en ayunas?", ["Puedes tomar 2 en ayunas o 1 después de la comida. Elige lo que te resulte más fácil de mantener. Más detalles en ", guide("vinagre-de-manzana-en-gomitas", "vinagre de manzana en gomitas"), "."]],
     ["¿Ayudan con la hinchazón?", ["Llevan jengibre, que en un ensayo con 126 personas, junto con alcachofa, redujo la llenura y la hinchazón más que el placebo. Mira ", guide("hinchazon-abdominal", "qué puedes hacer con la hinchazón"), "."]]
   ],

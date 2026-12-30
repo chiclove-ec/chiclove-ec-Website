@@ -17,15 +17,15 @@ import { findingsByKey, NUTRIENT_SOURCE } from "./guide-findings.mjs";
 import { MORE_GUIDES } from "./guides-more.mjs";
 
 export const GUIDES_PUBLISHED = "2026-12-22";
-const REVIEWED = "2026-12-29";
-const REVIEWED_LABEL = "29 de diciembre de 2026";
+const REVIEWED = "2026-12-30";
+const REVIEWED_LABEL = "30 de diciembre de 2026";
 
 export const GUIDES_HUB = Object.freeze({
   slug: "guias",
   title: "Guías de vitaminas en gomitas",
   h1: "Guías de gomitas de vitaminas",
   description:
-    "Guías sobre los ingredientes de las gomitas de Chic&Love. Consulta estudios, compara fórmulas y encuentra una pauta que encaje en tu rutina.",
+    "Qué gomita va contigo y por qué: guías con estudios sobre digestión, sueño, cabello, piel, estrés y deseo. Compara y compra en Ecuador.",
   intro:
     "Qué aporta cada ingrediente, cómo tomarlo y qué fórmula va contigo. Explicado con palabras sencillas y con sus fuentes a la vista."
 });
@@ -44,7 +44,7 @@ const base = (guide) => {
   }
   for (const id of guide.products) if (!guide.offer[id]) throw new Error(guide.slug + ": sin frase de compra para " + id);
   return Object.freeze({
-    findingsTitle: "Qué sabemos de los ingredientes", published: GUIDES_PUBLISHED, reviewed: REVIEWED, reviewedLabel: REVIEWED_LABEL,
+    findingsTitle: "Lo que ha visto la ciencia", published: GUIDES_PUBLISHED, reviewed: REVIEWED, reviewedLabel: REVIEWED_LABEL,
     ...guide, findings, sources: [...sources.values()]
   });
 };
@@ -60,15 +60,15 @@ export const GUIDES = Object.freeze([
     title: "Gomitas para dormir con melatonina",
     h1: "¿Para qué sirven las gomitas de melatonina para adultos?",
     linkText: "Guía: cómo tomar las gomitas de melatonina",
-    summary: "Cómo participa la melatonina en tu rutina de descanso.",
+    summary: "Dormirte antes y descansar mejor: qué se ha medido y cómo tomarlas.",
     description:
-      "Gomitas para dormir en adultos. Revisa cuándo se toman, qué aporta la vitamina B6 y qué precauciones tener con la melatonina.",
+      "Dormirte antes y descansar mejor: lo que se midió con melatonina en 1683 personas, cuándo tomar tus gomitas y su precio en Ecuador.",
     intro:
-      "La melatonina ayuda a regular el horario del sueño. Puede acortar un poco el tiempo que tardas en dormirte. En Sleep Vitamins se combina con vitamina B6. La etiqueta indica tomarla antes de acostarse y está dirigida a adultos.",
+      "Dormirte antes y sentir que duermes mejor: eso es lo que más se ha estudiado de la melatonina, la hormona con la que tu cuerpo reconoce la noche. Sleep Vitamins la une a la vitamina B6 en una gomita de fresa para adultos, que se toma antes de acostarte.",
     products: ["sleep-vitamins"],
     findings: ["melatoninaAntes", "melatoninaCalidad", "melatoninaMomento"],
     offer: {
-      "sleep-vitamins": "Melatonina y vitamina B6 en una gomita de fresa para tu rutina de noche."
+      "sleep-vitamins": "Melatonina y vitamina B6 con sabor a fresa, para que apagar la luz sea lo último que hagas."
     },
     keywords: ["gomitas para dormir", "gomitas de melatonina", "melatonina para qué sirve", "gomitas para dormir adultos", "melatonina efectos secundarios", "cómo tomar melatonina"],
     actives: ["Melatonina", "Vitamina B6"],
@@ -133,24 +133,24 @@ export const GUIDES = Object.freeze([
     title: "Gomitas de vinagre de manzana y sus usos",
     h1: "¿Para qué sirven las gomitas de vinagre de manzana?",
     linkText: "Guía: para qué sirve el vinagre de manzana en gomitas",
-    summary: "Vinagre de manzana y jengibre en una gomita de sabor suave.",
+    summary: "Jengibre y vinagre de manzana: qué se ha visto con la digestión y la inflamación.",
     description:
-      "Las gomitas de vinagre de manzana llevan jengibre. Compara las dos pautas de la etiqueta y revisa qué se sabe sobre digestión y peso.",
+      "Con jengibre bajaron los marcadores de inflamación en 29 ensayos. Qué aporta junto al vinagre de manzana, cómo tomar las gomitas y precio en Ecuador.",
     intro:
-      "Estas gomitas combinan vinagre de manzana y jengibre para acompañar tu rutina digestiva. Su ventaja es la porción lista para tomar, sin medir vinagre líquido. Los estudios con vinagre o extractos de jengibre no demuestran que estas gomitas adelgacen.",
+      "El jengibre y el vinagre de manzana son dos clásicos para después de comer. Con extractos de jengibre se han medido digestiones más cómodas y menos marcadores de inflamación, y con vinagre la glucosa subió menos tras la comida. Aquí van juntos, con sabor a manzana y sin el trago ácido.",
     products: ["vinagre-de-manzana"],
-    findings: ["jengibreDigestion", "jengibreLlenura", "vinagreGlucosa"],
+    findings: ["jengibreInflamacion", "jengibreDigestion", "vinagreGlucosa"],
     offer: {
-      "vinagre-de-manzana": "Vinagre de manzana y extracto de jengibre en una gomita con sabor a manzana."
+      "vinagre-de-manzana": "Jengibre y vinagre de manzana cada día, con sabor a manzana y sin el trago ácido."
     },
     keywords: ["gomitas de vinagre de manzana", "vinagre de manzana para qué sirve", "gomitas ACV", "vinagre de manzana con jengibre", "jengibre para la inflamación", "vinagre de manzana para desinflamar", "vinagre de manzana efectos secundarios"],
     actives: ["Vinagre de manzana", "Extracto de jengibre"],
     sections: [
       {
-        h: "Qué se ha medido con jengibre",
+        h: "Jengibre e inflamación: lo que se ha medido",
         p: [
           "Cuando hay inflamación, tu hígado produce [proteína C reactiva](https://medlineplus.gov/spanish/pruebas-de-laboratorio/prueba-de-proteina-c-reactiva-pcr/), y por eso los médicos la miden en la sangre. Una [revisión de 2025 con 29 ensayos](https://pubmed.ncbi.nlm.nih.gov/41123858/) vio que con jengibre baja esa proteína y también otros dos marcadores, el TNF-α y la IL-6. Además mejoró la capacidad antioxidante.",
-          "[Otra revisión de 16 ensayos](https://pubmed.ncbi.nlm.nih.gov/32763761/) encontró cambios en dos de esos marcadores. Los análisis de sangre y la sensación de hinchazón después de comer son medidas distintas."
+          "[Otra revisión de 16 ensayos](https://pubmed.ncbi.nlm.nih.gov/32763761/) también vio bajar dos de esos marcadores. Los análisis de sangre y la sensación de hinchazón después de comer son medidas distintas."
         ]
       },
       {
@@ -196,9 +196,9 @@ export const GUIDES = Object.freeze([
       }
     ],
     faq: [
-      ["¿Para qué sirven las gomitas de vinagre de manzana?", "Son una forma masticable de consumir vinagre y jengibre. Los estudios sobre digestión que citamos evaluaron preparaciones específicas de jengibre. Sus resultados no se pueden atribuir directamente a estas gomitas."],
-      ["¿El vinagre de manzana desinflama?", "Los estudios de esta guía se centran en el jengibre y en marcadores de inflamación. Para la hinchazón después de comer, también conviene revisar la porción y el ritmo de las comidas."],
-      ["¿Las gomitas de vinagre de manzana adelgazan?", "Las gomitas pueden acompañar una alimentación variada y una rutina activa. La investigación sobre el vinagre y la saciedad no permite atribuirles una pérdida de peso."],
+      ["¿Para qué sirven las gomitas de vinagre de manzana?", "Para sumar jengibre y vinagre de manzana a tu rutina digestiva. El jengibre es el que más se ha estudiado: con sus extractos hubo menos pesadez y menos marcadores de inflamación. Cada estudio usó su propia dosis, así que la respuesta puede variar."],
+      ["¿El vinagre de manzana desinflama?", "En esta fórmula, lo estudiado para la inflamación es el jengibre: sus marcadores bajaron en una revisión de 29 ensayos. El vinagre por sí solo no tiene ese respaldo. Es un apoyo para tu rutina y no reemplaza un tratamiento."],
+      ["¿Las gomitas de vinagre de manzana adelgazan?", "Por sí solas no. Pueden acompañar una alimentación variada y una rutina activa, que es lo que mueve el peso."],
       ["¿Puedo tomarlas si tengo diabetes?", "Consulta primero: el vinagre puede interactuar con la insulina y los antidiabéticos."],
       ["¿Qué ventaja tienen frente al vinagre líquido?", "Combinan vinagre y extracto de jengibre en una porción con sabor a manzana que puedes llevar contigo."]
     ],
@@ -219,11 +219,11 @@ export const GUIDES = Object.freeze([
     title: "Gomitas para el cabello y las uñas",
     h1: "Gomitas de biotina para el cabello y las uñas",
     linkText: "Guía: biotina y zinc para cabello y uñas",
-    summary: "Cómo contribuyen la biotina y el zinc al cuidado diario del cabello.",
+    summary: "Biotina, zinc, vitamina D y ashwagandha: qué hacen por tu cabello y tus uñas.",
     description:
-      "¿Qué aporta una gomita de biotina? Revisa para qué sirve el zinc, cómo se toma Hair & Nails Forte y cuándo consultar por caída del cabello.",
+      "Biotina y zinc para mantener tu cabello y tus uñas, y lo que se vio con ashwagandha. Cómo tomar las gomitas y cuánto cuestan en Ecuador.",
     intro:
-      "La biotina y el zinc ayudan a mantener el cabello en condiciones normales. El zinc también contribuye al cuidado de las uñas. Hay poca evidencia de que tomar biotina extra acelere el crecimiento del pelo en personas sin deficiencia.",
+      "Tu cabello y tus uñas se cuidan también desde dentro, y la biotina y el zinc ayudan a mantenerlos. Hair & Nails Forte los reúne con vitamina D, ashwagandha y otros tres activos en dos gomitas de arándanos al día. Si ya cubres tu biotina, hay poca evidencia de que tomar más acelere el crecimiento.",
     products: ["hair-nails-forte"],
     findings: ["nutrientesCabello", "biotinaUnas", "ashwaCabello"],
     offer: {
@@ -301,13 +301,13 @@ export const GUIDES = Object.freeze([
     title: "Gomitas de colágeno para la piel",
     h1: "Colágeno en gomitas: qué aporta a tu piel",
     linkText: "Guía: qué aporta el colágeno a la piel",
-    summary: "Cómo participa la vitamina C en la formación de colágeno.",
+    summary: "Hidratación, elasticidad y por qué el colágeno va con vitamina C.",
     description:
-      "Conoce los estudios sobre colágeno para la piel, sus límites y qué papel tienen la vitamina C y la biotina en las gomitas Radiant Skin.",
+      "Piel más hidratada y elástica: lo que vieron 26 ensayos con colágeno, por qué va con vitamina C y precio de las gomitas en Ecuador.",
     intro:
-      "El colágeno es una proteína que da estructura a la piel. La vitamina C participa en su formación normal y la biotina contribuye al mantenimiento de la piel. Radiant Skin reúne estos ingredientes en gomitas de frutos rojos.",
+      "El colágeno es la proteína que da estructura a tu piel. En una revisión de 26 ensayos, quienes tomaron colágeno hidrolizado tuvieron, en promedio, la piel más hidratada y elástica que con placebo. Radiant Skin lo une a la vitamina C, que tu cuerpo necesita para formar el suyo, en gomitas de frutos rojos.",
     products: ["radiant-skin"],
-    findings: ["vitaminaCPiel", "colagenoPiel", "colagenoVitaminas"],
+    findings: ["colagenoPiel", "vitaminaCPiel", "colagenoVitaminas"],
     offer: {
       "radiant-skin": "Colágeno, coenzima Q10, biotina y vitaminas C y E en 2 gomitas con sabor a frutos rojos."
     },
@@ -359,7 +359,7 @@ export const GUIDES = Object.freeze([
       }
     ],
     faq: [
-      ["¿Para qué sirve el colágeno en gomitas?", "El colágeno es una proteína estructural de la piel. En Radiant Skin se combina con vitamina C, que participa en la formación normal de colágeno."],
+      ["¿Para qué sirve el colágeno en gomitas?", "Para cuidar la piel desde dentro. En los ensayos con colágeno hidrolizado, la piel quedó en promedio más hidratada y elástica. En Radiant Skin va con vitamina C, que participa en la formación normal de colágeno."],
       ["¿Qué se ha estudiado sobre el colágeno y la piel?", "Algunos ensayos con colágeno hidrolizado observaron mejoras en la hidratación y la elasticidad. Los resultados varían según la preparación y la calidad del estudio."],
       ["¿Cuánto tiempo hay que tomar colágeno?", "Los estudios siguieron a los participantes durante varias semanas o meses. La duración de un ensayo indica cuándo se hicieron las mediciones. Para tomar Radiant Skin, sigue la pauta del frasco."],
       ["¿El colágeno en gomitas es vegano?", "No, el de Radiant Skin es de origen bovino."],
@@ -381,11 +381,11 @@ export const GUIDES = Object.freeze([
     title: "Gomitas de ashwagandha: para qué sirven",
     h1: "Gomitas de ashwagandha: para qué sirven y cómo tomarlas",
     linkText: "Guía: ashwagandha para el estrés y el descanso",
-    summary: "Qué se ha estudiado sobre la ashwagandha, el estrés y el descanso.",
+    summary: "Menos estrés percibido y mejor descanso: lo que se ha medido.",
     description:
-      "¿Para qué sirven las gomitas de ashwagandha? Consulta los estudios sobre estrés, las precauciones para la tiroides y qué contiene Anti-Stress.",
+      "Estrés, cortisol y descanso: qué se midió con ashwagandha, cómo tomar las gomitas, quién debe consultar antes y su precio en Ecuador.",
     intro:
-      "Algunos extractos de ashwagandha se han estudiado para el estrés cotidiano en adultos. Las gomitas Anti-Stress también llevan melisa y ginseng. Conviene revisar la fórmula completa, especialmente si tomas medicación o tienes una enfermedad tiroidea.",
+      "La ashwagandha es la raíz a la que muchos acuden en las temporadas que no dan tregua. En un ensayo con 64 adultos con estrés crónico, el estrés percibido bajó un 44 % con su extracto y un 5,5 % con placebo. Anti-Stress la combina con melisa y ginseng. Si tienes una enfermedad de la tiroides o tomas medicación, consulta antes.",
     products: ["anti-stress"],
     findings: ["ashwaEstres", "ashwaCortisol", "ashwaSueno"],
     offer: {
@@ -439,7 +439,7 @@ export const GUIDES = Object.freeze([
       }
     ],
     faq: [
-      ["¿Para qué sirve la ashwagandha?", "Algunos estudios con extractos de la raíz han observado mejoras en la percepción del estrés y en la calidad del sueño."],
+      ["¿Para qué sirve la ashwagandha?", "Para llevar mejor las temporadas de estrés y descansar mejor, que son los dos usos que más se han estudiado con extractos de la raíz."],
       ["¿Qué gomitas de Chic&Love contienen ashwagandha?", "Además de [Anti-Stress](anti-stress), la incluyen [Hair & Nails Forte](hair-nails-forte) y [Sexual Booster Women](sexual-booster-women). Tienen objetivos e ingredientes distintos. Consulta a un profesional antes de combinar productos que repiten este activo."],
       ["¿La ashwagandha quita la ansiedad?", "Algunas investigaciones han observado cambios favorables en el estrés percibido. Si la ansiedad afecta tu día a día, busca orientación profesional."],
       ["¿Puedo tomarla de noche?", "Sí, siguiendo la etiqueta. A algunas personas les da sueño, así que no conduzcas después."],
@@ -464,11 +464,11 @@ export const GUIDES = Object.freeze([
     title: "Gomitas de maca: para qué sirven",
     h1: "Gomitas de maca: para qué sirven en hombres y mujeres",
     linkText: "Guía: maca para hombres y mujeres",
-    summary: "Cómo se estudia la raíz andina y qué ingredientes la acompañan.",
+    summary: "La raíz andina del deseo y la energía, y las plantas que la acompañan.",
     description:
-      "Qué se ha investigado sobre la maca y el bienestar íntimo, cómo se distinguen las fórmulas de Chic&Love para adultos y qué precauciones revisar.",
+      "Qué se ha visto con la maca en el deseo de hombres y mujeres, en qué se diferencian las dos fórmulas, cómo tomarlas y precio en Ecuador.",
     intro:
-      "La maca es una raíz andina presente en las dos fórmulas de bienestar íntimo. Se ha estudiado en hombres adultos y en mujeres durante la menopausia. Las fórmulas se distinguen por las plantas y los nutrientes que acompañan a la maca.",
+      "La maca es la raíz andina con fama de despertar el deseo, y hay ensayos que van en esa línea: hombres sanos que la tomaron sintieron más deseo que con placebo, y en mujeres en la menopausia mejoró la vida íntima. Son estudios pequeños. En Chic&Love la encuentras en dos fórmulas, una para ella y otra para él.",
     products: ["sexual-booster-women", "sexual-booster-men"],
     findings: ["macaHombres", "macaMujeres", "fenogrecoLibido"],
     offer: {
@@ -549,13 +549,13 @@ export const GUIDES = Object.freeze([
     description:
       "Cabello, piel, sueño, digestión, estrés o deseo: qué gomita va con cada objetivo, qué mirar en la etiqueta y dónde comprarla en Ecuador.",
     intro:
-      "Para elegir una fórmula, empieza por el ingrediente que te interesa. El zinc contribuye al mantenimiento de las uñas y el cabello. La vitamina C participa en la formación de colágeno. Compara también el sabor, la pauta y los ingredientes que ya tomas.",
+      "Cabello y uñas, piel, descanso, digestión, calma o deseo: elige por lo que quieres cuidar y tendrás tu fórmula. Aquí ves qué aporta cada ingrediente, a qué sabe, cuánto dura el frasco y qué mirar en la etiqueta.",
     products: ["hair-nails-forte", "sleep-vitamins", "vinagre-de-manzana"],
     findings: ["nutrientesCabello", "melatoninaAntes", "vitaminaCPiel"],
     findingsTitle: "Funciones y estudios de los ingredientes",
     offer: {
       "hair-nails-forte": "Biotina, zinc, vitamina D y ashwagandha para tu cabello y tus uñas.",
-      "sleep-vitamins": "Melatonina y vitamina B6 para acompañar tu rutina de descanso.",
+      "sleep-vitamins": "Melatonina y vitamina B6 para ayudarte a dormirte antes.",
       "vinagre-de-manzana": "Jengibre y vinagre de manzana, sin el trago ácido."
     },
     keywords: ["vitaminas en gomitas", "gomitas de vitaminas Ecuador", "gomitas para adultos", "suplementos alimenticios ARCSA", "gummies de vitaminas"],
@@ -628,11 +628,11 @@ export const GUIDES = Object.freeze([
     title: "Cortisol alto y estrés: qué hacer",
     h1: "Cortisol alto y estrés: qué es, cómo se mide y qué puedes hacer",
     linkText: "Guía: cortisol, estrés y ashwagandha",
-    summary: "El ritmo natural del cortisol y los hábitos que favorecen el descanso.",
+    summary: "La hormona del estrés: qué hábitos ayudan y qué se midió con la ashwagandha.",
     description:
-      "Conoce el papel del cortisol en el día a día, los hábitos que ayudan a manejar el estrés y los estudios sobre extractos de ashwagandha.",
+      "Qué es el cortisol, qué hábitos ayudan con el estrés y qué vieron 23 ensayos con ashwagandha: menos cortisol que con placebo.",
     intro:
-      "El cortisol ayuda al cuerpo a responder a las exigencias del día. Su nivel varía de forma natural. Para cuidar tu rutina, empieza por el descanso y la actividad física. Los estudios con ashwagandha exploran tanto el estrés percibido como el cortisol.",
+      "El cortisol te ayuda a responder cuando el día aprieta. Para bajar el ritmo después, lo primero es dormir bien y moverte. A eso puedes sumar ashwagandha: una revisión de 23 ensayos encontró menos cortisol con ella que con placebo.",
     products: ["anti-stress"],
     findings: ["ashwaCortisol", "ashwaCortisolRevision", "melisaEstres"],
     offer: {
@@ -701,12 +701,12 @@ export const GUIDES = Object.freeze([
     description:
       "En qué se diferencian el magnesio y la melatonina, qué dicen los estudios de cada uno y cuál elegir si te cuesta dormirte.",
     intro:
-      "El magnesio es un mineral que participa en el funcionamiento del sistema nervioso. La melatonina es una hormona que señala la llegada de la noche. Si te interesa el tiempo que tardas en dormirte, los ensayos sobre melatonina estudian precisamente esa pregunta.",
+      "Si lo que te cuesta es dormirte, empieza por la melatonina: es la que tiene más estudios para eso. El magnesio es un mineral que tu sistema nervioso necesita, pero sobre el sueño se ha investigado bastante menos. Aquí ves qué hace cada uno y cuál va contigo.",
     products: ["sleep-vitamins"],
     findings: ["melatoninaDia", "melatoninaAntes", "melatoninaCalidad"],
     findingsTitle: "Estudios sobre la melatonina y el descanso",
     offer: {
-      "sleep-vitamins": "Melatonina y vitamina B6 con sabor a fresa para la noche."
+      "sleep-vitamins": "Melatonina y vitamina B6 con sabor a fresa, para ayudarte a dormirte antes."
     },
     keywords: ["magnesio para dormir", "magnesio o melatonina", "melatonina para dormir", "gomitas para dormir", "suplementos para el sueño"],
     actives: ["Melatonina", "Vitamina B6"],
@@ -767,7 +767,7 @@ export const GUIDES = Object.freeze([
     description:
       "Horario, luz, café, siestas y qué hacer si te despiertas a media noche. Una rutina sencilla para dormir mejor y cómo sumar la melatonina.",
     intro:
-      "Una hora regular para levantarte y menos luz al final de la tarde ayudan a organizar el descanso. La melatonina forma parte de ese ritmo natural. Aquí tienes ideas para preparar el dormitorio y adaptar tu rutina a tus horarios.",
+      "Dormir bien cambia el día siguiente, y casi todo se prepara antes de acostarte: una hora fija para levantarte, menos luz al final del día y el café lejos de la noche. La melatonina suma otra señal, la de que ya puedes parar. Empieza hoy por lo que te resulte más fácil.",
     products: ["sleep-vitamins"],
     findings: ["melatoninaAntes", "melatoninaDia", "melatoninaMomento"],
     findingsTitle: "Estudios sobre melatonina y sueño",
@@ -833,11 +833,11 @@ export const GUIDES = Object.freeze([
     title: "Vitaminas para la caída del cabello",
     h1: "Vitaminas para la caída del cabello: cuáles importan y por qué",
     linkText: "Guía: vitaminas y caída del cabello",
-    summary: "Qué nutrientes contribuyen al mantenimiento normal del cabello.",
+    summary: "Biotina, zinc y vitamina D: los nutrientes que tu cabello necesita.",
     description:
       "Biotina, zinc y vitamina D: qué vitaminas importan en la caída del cabello, sus causas más comunes, qué puedes hacer y cuándo ir al médico.",
     intro:
-      "La biotina y el zinc contribuyen al mantenimiento normal del cabello. Si notas más caída de la habitual, revisar la alimentación y consultar la causa son dos pasos útiles para elegir cómo cuidarte.",
+      "La biotina y el zinc ayudan a mantener tu cabello, y a las personas con caída les falta vitamina D con más frecuencia que al resto. Hair & Nails Forte lleva los tres en la misma gomita. Si se te cae más de lo habitual, busca también la causa: aquí tienes las más comunes.",
     products: ["hair-nails-forte"],
     findings: ["nutrientesCabello", "vitaminaDCabello", "ashwaCabello"],
     offer: {
@@ -911,30 +911,30 @@ export const GUIDES = Object.freeze([
     title: "¿El vinagre de manzana adelgaza?",
     h1: "¿Sirve el vinagre de manzana para bajar de peso?",
     linkText: "Qué se sabe sobre el vinagre de manzana y el peso",
-    summary: "Qué midieron los estudios sobre apetito y cómo organizar tus comidas.",
+    summary: "Hambre, glucosa y un plan sencillo que puedes sostener.",
     description:
-      "La evidencia no demuestra una pérdida de peso significativa con vinagre de manzana. Qué se estudió en bebidas y qué esperar de las gomitas.",
+      "Qué puedes esperar del vinagre de manzana y el jengibre sobre el hambre y la glucosa, y cómo sumarlos a un plan realista para cuidar tu peso.",
     intro:
-      "No hay evidencia sólida de que el vinagre de manzana produzca una pérdida de peso significativa. Sentir menos hambre después de una comida y perder peso de forma sostenida son resultados distintos.",
+      "El jengibre y el vinagre de manzana se han estudiado por dos cosas que importan cuando te cuidas: el hambre y la glucosa después de comer. Por sí solos no adelgazan, porque el peso lo mueven la comida y la actividad. Para acompañar ese plan, una gomita con sabor a manzana es fácil de mantener.",
     products: ["vinagre-de-manzana"],
     findings: ["jengibreHambre", "vinagreGlucosa", "vinagreColesterol"],
-    findingsTitle: "Qué midieron los investigadores",
+    findingsTitle: "Lo que se ha visto al comer",
     offer: {
-      "vinagre-de-manzana": "Gomitas de manzana con jengibre para la rutina digestiva."
+      "vinagre-de-manzana": "Jengibre y vinagre de manzana para acompañar tus comidas, con sabor a manzana."
     },
     keywords: ["vinagre de manzana para bajar de peso", "gomitas para bajar de peso", "vinagre de manzana adelgaza", "gomitas ACV", "vinagre de manzana en ayunas"],
     actives: ["Vinagre de manzana", "Extracto de jengibre"],
     sections: [
-      {
-        h: "¿Hay una forma de tomar vinagre para adelgazar?",
-        p: ["Según [Mayo Clinic](https://www.mayoclinic.org/healthy-lifestyle/weight-loss/expert-answers/apple-cider-vinegar-for-weight-loss/faq-20058394), los estudios disponibles son pequeños o tienen limitaciones. No hay una cantidad ni un horario con eficacia demostrada para perder peso. Tampoco se puede traducir una cantidad de vinagre líquido a una cantidad de gomitas."]
-      },
       {
         h: "Saciedad y respuesta a las comidas",
         p: [
           "En un [estudio piloto con diez hombres](https://pubmed.ncbi.nlm.nih.gov/22538118/), los participantes sintieron menos hambre al acompañar el desayuno con una bebida de jengibre. Una [revisión de ensayos](https://pubmed.ncbi.nlm.nih.gov/28292654/) estudió la respuesta de la glucosa al tomar vinagre con las comidas.",
           "Los estudios evaluaron bebidas y comidas concretas. Para fijar un objetivo de peso saludable, ten en cuenta tu alimentación, tu actividad y tus necesidades personales."
         ]
+      },
+      {
+        h: "¿Hay una forma de tomar vinagre para adelgazar?",
+        p: ["Según [Mayo Clinic](https://www.mayoclinic.org/healthy-lifestyle/weight-loss/expert-answers/apple-cider-vinegar-for-weight-loss/faq-20058394), los estudios disponibles son pequeños o tienen limitaciones. No hay una cantidad ni un horario con eficacia demostrada para perder peso. Tampoco se puede traducir una cantidad de vinagre líquido a una cantidad de gomitas."]
       },
       {
         h: "Un plan realista, paso a paso",

@@ -1,12 +1,12 @@
 # Gomitas de maca: para qué sirven en hombres y mujeres
 
-> La maca es una raíz andina presente en las dos fórmulas de bienestar íntimo. Se ha estudiado en hombres adultos y en mujeres durante la menopausia. Las fórmulas se distinguen por las plantas y los nutrientes que acompañan a la maca.
+> La maca es la raíz andina con fama de despertar el deseo, y hay ensayos que van en esa línea: hombres sanos que la tomaron sintieron más deseo que con placebo, y en mujeres en la menopausia mejoró la vida íntima. Son estudios pequeños. En Chic&Love la encuentras en dos fórmulas, una para ella y otra para él.
 
-## Qué sabemos de los ingredientes
+## Lo que ha visto la ciencia
 
-- **12 semanas. Maca en hombres adultos.** En un ensayo de 12 semanas, los hombres del grupo que tomó maca informaron más deseo que los del grupo de placebo desde la octava semana. [Gonzales y colaboradores, Andrologia 2002: maca](https://pubmed.ncbi.nlm.nih.gov/12472620/)
-- **6 semanas. Maca durante la menopausia.** En un ensayo con 14 mujeres en la menopausia, con maca bajaron los puntajes de ansiedad, desánimo y dificultades sexuales. [Brooks y colaboradores, Menopause 2008: maca](https://pubmed.ncbi.nlm.nih.gov/18784609/)
-- **60 hombres. Fenogreco con minerales.** En 6 semanas, un extracto de fenogreco con minerales mejoró la excitación y el orgasmo, y se sintieron con más energía. [Steels y colaboradores, Phytother Res 2011: fenogreco](https://pubmed.ncbi.nlm.nih.gov/21312304/)
+- **12 semanas. Más deseo en hombres sanos.** En un ensayo de 12 semanas, los hombres del grupo que tomó maca informaron más deseo que los del grupo de placebo desde la octava semana. [Gonzales y colaboradores, Andrologia 2002: maca](https://pubmed.ncbi.nlm.nih.gov/12472620/)
+- **6 semanas. Mejor ánimo y vida íntima.** En un ensayo con 14 mujeres en la menopausia, con maca bajaron los puntajes de ansiedad, desánimo y dificultades sexuales. [Brooks y colaboradores, Menopause 2008: maca](https://pubmed.ncbi.nlm.nih.gov/18784609/)
+- **60 hombres. Más excitación y energía.** En 6 semanas, un extracto de fenogreco con minerales mejoró la excitación y el orgasmo, y se sintieron con más energía. [Steels y colaboradores, Phytother Res 2011: fenogreco](https://pubmed.ncbi.nlm.nih.gov/21312304/)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
@@ -82,4 +82,4 @@ Consulta antes, sobre todo si usas nitratos o medicación para la presión.
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 30 de diciembre de 2026.

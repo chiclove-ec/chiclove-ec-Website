@@ -12,11 +12,11 @@ export const MORE_GUIDES = [
     title: "Toronjil o melisa: para qué sirve",
     h1: "Toronjil o melisa: para qué sirve y cómo tomarlo",
     linkText: "Guía: toronjil (melisa) para los nervios",
-    summary: "Toronjil y melisa son la misma planta. Conoce sus usos y preparaciones.",
+    summary: "Más calma y mejor descanso: lo que se ha medido con la planta de las aguas aromáticas.",
     description:
-      "Conoce el toronjil o melisa, su uso tradicional en infusiones y los estudios que evaluaron extractos de la planta en adultos.",
+      "Más calma y mejor descanso: qué se midió con el toronjil o melisa, cómo tomarlo y qué precauciones conviene tener.",
     intro:
-      "En Ecuador es común llamar toronjil a la melisa. Sus hojas se usan en infusiones y sus extractos también se han estudiado en personas que buscan cuidar el descanso y manejar el estrés cotidiano.",
+      "El toronjil de las aguas aromáticas de siempre es la melisa. Sus extractos se han probado en ensayos pequeños, y quienes los tomaron se sintieron más calmados y durmieron mejor que con placebo. En Anti-Stress va junto a la ashwagandha y el ginseng, con sabor a naranja.",
     products: ["anti-stress"],
     findings: ["melisaSueno", "melisaEstres", "melisaCalma"],
     offer: {
@@ -92,11 +92,11 @@ export const MORE_GUIDES = [
     title: "Ginseng: para qué sirve y cómo tomarlo",
     h1: "¿Para qué sirve el ginseng coreano?",
     linkText: "Guía: ginseng para el cansancio",
-    summary: "Qué sabemos sobre el ginseng coreano y el cansancio cotidiano.",
+    summary: "La raíz coreana de la energía: qué se ha visto con el cansancio.",
     description:
-      "Qué se sabe del ginseng para el cansancio en mujeres y hombres, cuál es su relación con el sueño y qué precauciones conviene revisar.",
+      "Menos cansancio general: lo que vieron 19 ensayos con ginseng, cómo tomarlo, su relación con el sueño y qué precauciones conviene revisar.",
     intro:
-      "El ginseng coreano, también llamado Panax ginseng, es una raíz de uso tradicional en Asia. Algunos estudios en adultos sugieren un efecto favorable y modesto sobre la fatiga general.",
+      "El ginseng coreano, también llamado Panax ginseng, es la raíz que en Asia se toma por tradición para tener energía. Al reunir 19 ensayos, se vio un efecto modesto pero favorable sobre el cansancio general. Anti-Stress lo combina con ashwagandha y melisa para tus semanas más intensas.",
     products: ["anti-stress"],
     findings: ["ginsengFatiga", "ginsengSanos", "ashwaMente"],
     offer: {
@@ -165,7 +165,7 @@ export const MORE_GUIDES = [
     title: "Colágeno y biotina para piel y cabello",
     h1: "¿Colágeno con biotina o biotina con zinc?",
     linkText: "Guía: colágeno o biotina, cuál elegir",
-    summary: "Compara los nutrientes que acompañan al colágeno y a la biotina.",
+    summary: "Colágeno para la piel, biotina y zinc para el cabello y las uñas: cuál va contigo.",
     description:
       "Compara las gomitas de colágeno más biotina de Radiant Skin con Hair & Nails Forte. Revisa ingredientes, origen del colágeno y uso de cada fórmula.",
     intro:
@@ -238,11 +238,11 @@ export const MORE_GUIDES = [
     title: "Coenzima Q10 para la piel: beneficios",
     h1: "Coenzima Q10 para la piel: para qué sirve y cómo tomarla",
     linkText: "Guía: coenzima Q10 para la piel",
-    summary: "Qué función tiene la coenzima Q10 en las células de la piel.",
+    summary: "Qué se ha visto en la piel con este antioxidante que tu cuerpo ya produce.",
     description:
-      "Qué es la coenzima Q10 y qué se ha observado en estudios sobre la textura de la piel. Descubre por qué se combina con vitaminas C y E.",
+      "Piel más suave y menos arrugas visibles que con placebo: qué se vio con la coenzima Q10, cómo tomarla y por qué va con vitaminas C y E.",
     intro:
-      "La coenzima Q10 participa en la producción de energía de las células y actúa como antioxidante. En estudios pequeños con adultos se ha investigado también su relación con la textura de la piel.",
+      "La coenzima Q10 ayuda a tus células a producir energía y actúa como antioxidante. En un ensayo pequeño, quienes la tomaron tuvieron la piel más suave y menos arrugas que con placebo. Radiant Skin la reúne con colágeno, biotina y vitaminas C y E, con sabor a frutos rojos.",
     products: ["radiant-skin"],
     findings: ["coq10Piel", "coq10Colageno", "vitaminaCPiel"],
     offer: {
@@ -309,11 +309,11 @@ export const MORE_GUIDES = [
     title: "Uñas quebradizas: causas y vitaminas",
     h1: "Uñas quebradizas: por qué pasa, cómo cuidarlas y qué vitaminas ayudan",
     linkText: "Guía: qué hacer con las uñas quebradizas",
-    summary: "El papel del zinc y los cuidados diarios para las uñas frágiles.",
+    summary: "Qué hacen el zinc y la biotina, y los cuidados diarios que ayudan.",
     description:
-      "Qué hace el zinc por las uñas, cómo protegerlas del agua y los detergentes y qué se ha observado en estudios con biotina.",
+      "Uñas más firmes: qué hacen el zinc y la biotina, cómo protegerlas del agua y los detergentes, y qué gomitas las cuidan en Ecuador.",
     intro:
-      "El zinc contribuye al mantenimiento normal de las uñas. También puedes cuidarlas por fuera. Si se abren en capas o se rompen con facilidad, empieza por protegerlas del contacto prolongado con el agua y los detergentes.",
+      "Unas uñas firmes se cuidan por dentro y por fuera. Por dentro, el zinc ayuda a mantenerlas y la biotina se ha estudiado justo en uñas frágiles: en un estudio sin placebo, 41 de 45 personas las tuvieron más firmes. Por fuera, protégelas del agua y los detergentes.",
     products: ["hair-nails-forte"],
     findings: ["zincUnas", "biotinaUnas", "biotinaGrosor"],
     offer: {
@@ -391,9 +391,9 @@ export const MORE_GUIDES = [
     linkText: "Guía: qué hacer con la hinchazón",
     summary: "Por qué te sientes inflado y qué se ha visto con el jengibre.",
     description:
-      "Qué hábitos favorecen una digestión cómoda y cómo estudiaron los investigadores la sensación de llenura con jengibre y alcachofa.",
+      "Menos llenura e hinchazón: qué se midió con jengibre y alcachofa, por qué te sientes inflado y qué hábitos ayudan después de comer.",
     intro:
-      "Comer despacio y observar qué alimentos te sientan bien puede ayudarte a disfrutar más las comidas. El jengibre se ha estudiado tanto por el ritmo de la digestión como por la sensación de llenura.",
+      "Levantarte ligero de la mesa empieza por cosas sencillas: comer despacio y reconocer qué alimentos te hinchan. El jengibre también suma: en personas con digestión pesada, junto con alcachofa, redujo la llenura y la hinchazón más que el placebo.",
     products: ["vinagre-de-manzana"],
     findings: ["jengibreLlenura", "jengibreDigestion", "jengibreVaciado"],
     findingsTitle: "Estudios sobre jengibre y digestión",
@@ -472,11 +472,11 @@ export const MORE_GUIDES = [
     title: "Fenogreco para hombres: para qué sirve",
     h1: "Fenogreco para hombres: para qué sirve y qué dicen los estudios",
     linkText: "Guía: fenogreco para hombres",
-    summary: "Los estudios sobre fenogreco en hombres y las precauciones de uso.",
+    summary: "La semilla que acompaña a la maca en la fórmula para él: qué se ha visto.",
     description:
-      "Conoce el fenogreco, qué se ha investigado en hombres adultos y cómo se combina con maca, zinc y L-arginina en gomitas.",
+      "Deseo y vida íntima: qué se vio con el fenogreco en 120 hombres sanos y cómo se combina con maca, zinc y L-arginina en gomitas.",
     intro:
-      "La semilla de fenogreco forma parte de la fórmula para hombres adultos. En estudios con extractos específicos, algunos participantes informaron cambios favorables en cuestionarios sobre deseo y bienestar íntimo.",
+      "El fenogreco es la semilla que distingue a la fórmula para él. En un ensayo con 120 hombres sanos de 43 a 70 años, quienes tomaron su extracto contaron una vida sexual más activa que con placebo. En Sexual Booster Men va con maca, zinc y L-arginina.",
     products: ["sexual-booster-men"],
     findings: ["zincHombres", "fenogrecoSexual", "fenogrecoLibido"],
     offer: {
@@ -551,7 +551,7 @@ export const MORE_GUIDES = [
     description:
       "Por qué baja el deseo, qué hábitos ayudan y qué se vio con ashwagandha, maca y damiana, las tres plantas de nuestra gomita para ellas.",
     intro:
-      "El descanso, el estrés y los cambios hormonales pueden influir en el deseo sexual. Algunas investigaciones en mujeres adultas exploran el papel de la ashwagandha y la maca. La damiana tiene además una larga tradición de uso en América.",
+      "El deseo cambia con el cansancio, el estrés y las hormonas, y se puede cuidar. En un ensayo con 80 mujeres con poco deseo, la ashwagandha lo mejoró más que el placebo. Nuestra gomita para ella la reúne con maca y con damiana, de larga tradición en América.",
     products: ["sexual-booster-women"],
     findings: ["ashwaMujer", "macaMujeres", "damianaFormula"],
     offer: {
@@ -793,9 +793,9 @@ export const MORE_GUIDES = [
     linkText: "Guía: biotina, para qué sirve",
     summary: "Qué hace por tus uñas y tu cabello, cuánto se necesita al día y qué avisar antes de un examen.",
     description:
-      "Aprende a leer la porción de biotina o vitamina B7 en gomitas, qué indica la etiqueta de cada fórmula y por qué debes avisar antes de un análisis.",
+      "Cabello, piel y uñas: para qué sirve la biotina o vitamina B7, cómo tomarla en gomitas y por qué avisar antes de un análisis de sangre.",
     intro:
-      "La biotina o vitamina B7 ayuda a aprovechar los nutrientes de los alimentos. Para saber cómo se toma en gomitas, revisa la porción de tu fórmula. Avisa al laboratorio si tomas biotina porque puede alterar algunos análisis de sangre.",
+      "La biotina o vitamina B7 ayuda a mantener el cabello y la piel, y se ha estudiado en uñas frágiles. En gomitas es fácil de recordar: basta seguir la porción de tu fórmula. Avisa al laboratorio de que la tomas, porque puede alterar algunos análisis de sangre.",
     products: ["hair-nails-forte", "radiant-skin"],
     findings: ["biotinaPiel", "nutrientesCabello", "biotinaUnas"],
     offer: {
@@ -874,7 +874,7 @@ export const MORE_GUIDES = [
     description:
       "Ácido fólico, hierro, calcio, vitamina D y B12: qué necesita más una mujer a los 30, 40 y 50 años, y qué gomitas acompañan cada objetivo.",
     intro:
-      "Las necesidades nutricionales cambian a lo largo de la vida. Tu alimentación, la menstruación y la etapa en la que te encuentras ayudan a decidir qué nutrientes cuidar y qué consultar antes de elegir un complemento.",
+      "A los 30, a los 40 y a los 50 tu cuerpo pide cosas distintas. Aquí tienes qué nutrientes cuidar en cada etapa, cómo encontrarlos en la comida y qué gomita te acompaña si lo que buscas es cuidar el cabello, la piel o el deseo.",
     products: ["hair-nails-forte", "radiant-skin", "sexual-booster-women"],
     findingsTitle: "Funciones y estudios de los ingredientes",
     findings: ["vitaminaCPiel", "ashwaMujer", "nutrientesCabello"],

@@ -1,12 +1,12 @@
 # Hinchazón abdominal: por qué pasa y qué puedes hacer
 
-> Comer despacio y observar qué alimentos te sientan bien puede ayudarte a disfrutar más las comidas. El jengibre se ha estudiado tanto por el ritmo de la digestión como por la sensación de llenura.
+> Levantarte ligero de la mesa empieza por cosas sencillas: comer despacio y reconocer qué alimentos te hinchan. El jengibre también suma: en personas con digestión pesada, junto con alcachofa, redujo la llenura y la hinchazón más que el placebo.
 
 ## Estudios sobre jengibre y digestión
 
-- **126 personas. Jengibre con alcachofa.** En personas con digestión pesada, cuatro semanas de jengibre con alcachofa redujeron la llenura, la hinchazón y las náuseas más que el placebo. [Giacosa y colaboradores, 2015: jengibre y alcachofa](https://pubmed.ncbi.nlm.nih.gov/25954317/)
-- **12 semanas. Jengibre y digestión.** De 80 personas con digestión pesada, las que tomaron extracto de jengibre mejoraron más que las de placebo en indigestión, reflujo y estreñimiento. [Baek y colaboradores, Food Funct 2025: jengibre](https://pubmed.ncbi.nlm.nih.gov/40878144/)
-- **13 minutos. Tiempo de vaciamiento gástrico.** Eso tardó en vaciarse a la mitad con jengibre, frente a 27 con placebo, en 24 personas sanas. Se midió el ritmo, no las molestias. [Wu y colaboradores, Eur J Gastroenterol Hepatol 2008: jengibre](https://pubmed.ncbi.nlm.nih.gov/18403946/)
+- **126 personas. Menos llenura e hinchazón.** En personas con digestión pesada, cuatro semanas de jengibre con alcachofa redujeron la llenura, la hinchazón y las náuseas más que el placebo. [Giacosa y colaboradores, 2015: jengibre y alcachofa](https://pubmed.ncbi.nlm.nih.gov/25954317/)
+- **12 semanas. Una digestión más cómoda.** De 80 personas con digestión pesada, las que tomaron extracto de jengibre mejoraron más que las de placebo en indigestión, reflujo y estreñimiento. [Baek y colaboradores, Food Funct 2025: jengibre](https://pubmed.ncbi.nlm.nih.gov/40878144/)
+- **13 minutos. El estómago avanza más rápido.** Eso tardó en vaciarse a la mitad con jengibre, frente a 27 con placebo, en 24 personas sanas. Se midió el ritmo, no las molestias. [Wu y colaboradores, Eur J Gastroenterol Hepatol 2008: jengibre](https://pubmed.ncbi.nlm.nih.gov/18403946/)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
@@ -85,4 +85,4 @@ No. La hinchazón cambia a lo largo del día y suele bajar en horas; la grasa ab
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 30 de diciembre de 2026.

@@ -4,9 +4,9 @@
 
 ## Cómo se estudian la pauta y la duración
 
-- **26 ensayos. El horario de la toma.** Con más margen entre la melatonina y la hora de acostarse, las personas se durmieron antes que al dejarla para el último momento. [Cruz-Sanabria y colaboradores, J Pineal Res 2024: melatonina](https://pubmed.ncbi.nlm.nih.gov/38888087/)
-- **64 adultos. Estrés percibido.** Tras 60 días, el puntaje de estrés percibido bajó un 44 % en el grupo que recibió extracto de ashwagandha y un 5,5 % con placebo. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
-- **72 mujeres. Una bebida con varios nutrientes.** En un ensayo de 12 semanas, las participantes que tomaron una bebida con colágeno, vitaminas C y E, biotina y zinc mostraron mejoras en hidratación. [Bolke y colaboradores, Nutrients 2019: colágeno con vitaminas](https://pubmed.ncbi.nlm.nih.gov/31627309/)
+- **26 ensayos. Tomarla con tiempo ayuda más.** Con más margen entre la melatonina y la hora de acostarse, las personas se durmieron antes que al dejarla para el último momento. [Cruz-Sanabria y colaboradores, J Pineal Res 2024: melatonina](https://pubmed.ncbi.nlm.nih.gov/38888087/)
+- **−44 %. El estrés percibido, mucho más bajo.** Eso bajó en 60 días con extracto de ashwagandha; con placebo, un 5,5 %. Participaron 64 adultos con estrés crónico. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
+- **72 mujeres. Colágeno con vitaminas C y E.** En un ensayo de 12 semanas, las participantes que tomaron una bebida con colágeno, vitaminas C y E, biotina y zinc mostraron mejoras en hidratación. [Bolke y colaboradores, Nutrients 2019: colágeno con vitaminas](https://pubmed.ncbi.nlm.nih.gov/31627309/)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
@@ -86,4 +86,4 @@ Depende de la fórmula. Las de ashwagandha y ginseng son para temporadas. Si pie
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 30 de diciembre de 2026.

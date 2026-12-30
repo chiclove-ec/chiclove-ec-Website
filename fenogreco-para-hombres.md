@@ -1,12 +1,12 @@
 # Fenogreco para hombres: para qué sirve y qué dicen los estudios
 
-> La semilla de fenogreco forma parte de la fórmula para hombres adultos. En estudios con extractos específicos, algunos participantes informaron cambios favorables en cuestionarios sobre deseo y bienestar íntimo.
+> El fenogreco es la semilla que distingue a la fórmula para él. En un ensayo con 120 hombres sanos de 43 a 70 años, quienes tomaron su extracto contaron una vida sexual más activa que con placebo. En Sexual Booster Men va con maca, zinc y L-arginina.
 
-## Qué sabemos de los ingredientes
+## Lo que ha visto la ciencia
 
-- **Zinc. Función del zinc.** El zinc contribuye al mantenimiento de niveles normales de testosterona en la sangre. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
-- **120 hombres. Función sexual en hombres adultos.** Hombres sanos de 43 a 70 años que tomaron extracto de fenogreco reportaron relaciones más frecuentes y mejor función sexual que con placebo. [Rao y colaboradores, Aging Male 2016: fenogreco](https://pubmed.ncbi.nlm.nih.gov/26791805/)
-- **60 hombres. Fenogreco con minerales.** En 6 semanas, un extracto de fenogreco con minerales mejoró la excitación y el orgasmo, y se sintieron con más energía. [Steels y colaboradores, Phytother Res 2011: fenogreco](https://pubmed.ncbi.nlm.nih.gov/21312304/)
+- **Zinc. Testosterona en niveles normales.** El zinc contribuye al mantenimiento de niveles normales de testosterona en la sangre. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **120 hombres. Una vida sexual más activa.** Hombres sanos de 43 a 70 años que tomaron extracto de fenogreco reportaron relaciones más frecuentes y mejor función sexual que con placebo. [Rao y colaboradores, Aging Male 2016: fenogreco](https://pubmed.ncbi.nlm.nih.gov/26791805/)
+- **60 hombres. Más excitación y energía.** En 6 semanas, un extracto de fenogreco con minerales mejoró la excitación y el orgasmo, y se sintieron con más energía. [Steels y colaboradores, Phytother Res 2011: fenogreco](https://pubmed.ncbi.nlm.nih.gov/21312304/)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
@@ -76,4 +76,4 @@ No, está pensado para hombres. El fenogreco no es seguro en el embarazo. Para e
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 30 de diciembre de 2026.
