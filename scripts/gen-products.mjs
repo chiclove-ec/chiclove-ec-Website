@@ -1700,6 +1700,15 @@ for (const p of catalog.CL_PRODUCTS) {
     "$1" + (!inStock ? "Agotado por ahora" : singleVariant ? "Tu presentación" : "Elige tu presentación") + "$2"
   );
 
+  // La ficha estática conserva precio y pedido si no arranca el selector.
+  if (inStock) {
+    const request = "¡Hola! Quisiera pedir un frasco de " + p.name + ". ¿Me confirman la disponibilidad y el envío?";
+    const direct = '<div class="pd-direct"><p>Un frasco de ' + catalog.CL_SERVINGS + ' gummies por <strong>' +
+      esc(clMoney(clSinglePrice(p))) + '</strong> con IVA.</p><a class="btn btn-primary" data-whatsapp-link data-whatsapp-text="' +
+      esc(request) + '">Pedir por WhatsApp</a></div>';
+    html = html.replace('<p class="pd-buy-label">', () => direct + '\n          <p class="pd-buy-label">');
+  }
+
   // Agotado: la compra se cambia por el aviso por WhatsApp, igual que applyStock() en
   // product-page.js. El href lo escribe fillContactLinks desde data-whatsapp-text.
   if (!inStock) {
