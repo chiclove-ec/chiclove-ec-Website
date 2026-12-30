@@ -43,8 +43,8 @@
   <link rel="icon" href="favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <script src="js/frame-guard.js?v=20261230-7"></script>
-  <link rel="stylesheet" href="css/styles.css?v=20261230-7">
+  <script src="js/frame-guard.js?v=20261230-8"></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261230-8">
 </head>
 <body class="page-store">
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -112,7 +112,15 @@
             <a class="text-link" href="#precios">Comparar precios y duración</a>
           </div>
         </div>
-        <div class="chips" data-chips role="group" aria-label="Filtrar por objetivo"></div>
+        <div class="chips" data-chips role="group" aria-label="Filtrar por objetivo">
+          <button class="chip on" type="button" data-analytics-filter="todos" aria-pressed="true">Todos</button>
+          <button class="chip" type="button" data-analytics-filter="cabello" aria-pressed="false">Cabello y uñas</button>
+          <button class="chip" type="button" data-analytics-filter="piel" aria-pressed="false">Piel</button>
+          <button class="chip" type="button" data-analytics-filter="digestion" aria-pressed="false">Digestión</button>
+          <button class="chip" type="button" data-analytics-filter="sueno" aria-pressed="false">Sueño</button>
+          <button class="chip" type="button" data-analytics-filter="energia" aria-pressed="false">Energía íntima</button>
+          <button class="chip" type="button" data-analytics-filter="calma" aria-pressed="false">Calma</button>
+        </div>
         <!-- Promoción vigente: la renderiza main.js y se oculta sola al terminar.
              Va tras los chips para quedar por debajo del panel decorativo del hero,
              que tiene altura fija y se solapaba con la banda según el ancho. -->
@@ -251,9 +259,9 @@
     </div>
   </footer>
 
-  <script src="js/products.js?v=20261230-7"></script>
-  <script src="js/analytics.js?v=20261230-7"></script>
-  <script src="js/main.js?v=20261230-7"></script>
-  <script src="js/story.js?v=20261230-7"></script>
+  <script src="js/products.js?v=20261230-8"></script>
+  <script src="js/analytics.js?v=20261230-8"></script>
+  <script src="js/main.js?v=20261230-8"></script>
+  <script src="js/story.js?v=20261230-8"></script>
 </body>
 </html>

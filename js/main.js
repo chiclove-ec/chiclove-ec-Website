@@ -1063,12 +1063,9 @@ function initChips() {
   var bar = document.querySelector("[data-chips]");
   var grid = document.querySelector("[data-products-grid]");
   if (!bar || !grid) return;
-  CL_GOALS.forEach(function (g, i) {
-    var b = document.createElement("button");
-    b.className = "chip" + (i === 0 ? " on" : "");
-    b.textContent = g.label;
-    b.setAttribute("data-analytics-filter", g.id);
-    b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
+  // Los botones ya vienen en el HTML (npm run gen): si los creara este script, la rejilla
+  // bajaría al aparecer la barra.
+  bar.querySelectorAll(".chip").forEach(function (b) {
     b.addEventListener("click", function () {
       bar.querySelectorAll(".chip").forEach(function (c) {
         c.classList.remove("on");
@@ -1076,11 +1073,10 @@ function initChips() {
       });
       b.classList.add("on");
       b.setAttribute("aria-pressed", "true");
-      grid.setAttribute("data-filter", g.id);
+      grid.setAttribute("data-filter", b.getAttribute("data-analytics-filter"));
       renderGrids();
       renderPromoBand();
     });
-    bar.appendChild(b);
   });
 }
 

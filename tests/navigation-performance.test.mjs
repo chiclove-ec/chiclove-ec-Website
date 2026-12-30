@@ -1,5 +1,6 @@
 import { strict as assert } from "node:assert";
 import { readFileSync } from "node:fs";
+import { loadCatalog } from "../scripts/lib/catalog.mjs";
 import { resolve } from "node:path";
 import { test } from "node:test";
 import { runInNewContext } from "node:vm";
@@ -97,4 +98,13 @@ test("la portada no fuerza siete descargas de frascos al inicio", () => {
   const formulas = story.slice(story.indexOf("function sceneFor"), story.indexOf("function currentProduct"));
   assert.match(formulas, /image\.loading = "lazy";\s*image\.src = product\.splashSmall/);
   assert.doesNotMatch(formulas, /\.loading = "eager"/);
+});
+
+test("los filtros de la tienda ya vienen en el HTML y la rejilla no baja al cargar", () => {
+  const store = readFileSync(new URL("../tienda.html", import.meta.url), "utf8");
+  const bar = store.match(/<div class="chips" data-chips [^>]*>([\s\S]*?)<\/div>/)[1];
+  const chips = [...bar.matchAll(/data-analytics-filter="([^"]+)" aria-pressed="(true|false)">([^<]+)</g)]
+    .map(([, id, pressed, label]) => [id, pressed, label]);
+  assert.deepEqual(chips, Array.from(loadCatalog().CL_GOALS, (goal, i) => [goal.id, String(i === 0), goal.label]));
+  assert.doesNotMatch(mainSource, /bar\.appendChild/);
 });
