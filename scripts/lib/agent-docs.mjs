@@ -522,7 +522,7 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
       ),
       ...qa(
         "¿Se pueden combinar varias fórmulas?",
-        "Sí, muchas se combinan repartidas en el día. Combinaciones habituales:",
+        "Depende de los ingredientes. Compara las etiquetas y consulta con un profesional de la salud antes de combinarlas. Ejemplos para comparar:",
         "",
         ...ROUTINES.map((r) =>
           "- **" + r.name + ":** " + r.products.map((id) => byId(id).name).join(" + ") + ". " + r.note

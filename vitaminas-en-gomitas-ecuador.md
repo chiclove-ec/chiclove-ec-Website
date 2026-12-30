@@ -45,9 +45,9 @@ Compara las siete fórmulas de Chic&Love Ecuador en [la tienda](https://chiclove
 
 ## En nuestra tienda
 
-- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Cabello más fuerte. Uñas de acero. $29.99 el frasco, IVA incluido.
-- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Duerme profundo. Despierta increíble. $29.99 el frasco, IVA incluido.
-- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Digestión ligera. $29.99 el frasco, IVA incluido.
+- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
+- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Melatonina y vitamina B6 para la noche. $29.99 el frasco, IVA incluido.
+- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Vinagre y jengibre con sabor a manzana. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 

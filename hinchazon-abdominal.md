@@ -52,7 +52,7 @@ Consulta si tomas anticoagulantes, diuréticos, digoxina o medicación para la d
 
 ## En nuestra tienda
 
-- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Digestión ligera. $29.99 el frasco, IVA incluido.
+- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Vinagre y jengibre con sabor a manzana. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 

@@ -188,7 +188,7 @@ Para mujeres adultas: Sexual Booster Women. Para hombres adultos: Sexual Booster
 
 - **Para quién es:** Mujeres adultas que notan menos deseo o energía, a menudo ligado al estrés o al cansancio, y buscan un apoyo con extractos botánicos.
 - **Para quién no es, o cuándo consultar antes:** No se recomienda en embarazo ni lactancia, ni sin consultar en caso de enfermedad tiroidea o condiciones sensibles a las hormonas. Un cambio brusco o persistente del deseo o del ciclo merece consulta ginecológica.
-- **Beneficios que declara la marca:** La maca se usa tradicionalmente como apoyo de la libido. La damiana se usa tradicionalmente como tónico. Con ashwagandha, planta de uso tradicional en periodos de estrés. Maca y damiana: ingredientes activos 100% naturales.
+- **Beneficios que declara la marca:** La maca se usa tradicionalmente como apoyo de la libido. La damiana se usa tradicionalmente como tónico. Con ashwagandha, planta de uso tradicional en periodos de estrés. Sabor a cereza en un formato masticable.
 - **Precauciones de sus activos:** Maca: Sin datos suficientes de seguridad en embarazo y lactancia. Consultar antes en caso de condiciones sensibles a las hormonas. Damiana: No se recomienda en embarazo ni lactancia. Puede bajar la glucosa: consultar si se toma medicación para la diabetes. Ashwagandha: No se recomienda en embarazo ni lactancia. Consultar antes en caso de enfermedad tiroidea, autoinmune o hepática, o si se toman sedantes, ansiolíticos, inmunosupresores o medicación para la tiroides.
 - **También se busca como:** gomitas para la libido femenina, maca para mujeres, vitaminas para el deseo sexual femenino, gomitas de maca, damiana, energía íntima mujer, gomitas para la mujer, adaptógenos para mujeres, cómo aumentar la libido femenina, damiana para qué sirve, vitaminas para la mujer.
 - **Ficha:** [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women) ([markdown](https://chiclove-ec.com/sexual-booster-women.md))
@@ -199,7 +199,7 @@ Para mujeres adultas: Sexual Booster Women. Para hombres adultos: Sexual Booster
 
 - **Para quién es:** Hombres adultos que buscan apoyo para la libido, la energía y la fertilidad, con maca, fenogreco, zinc y L-arginina.
 - **Para quién no es, o cuándo consultar antes:** Quien toma medicamentos para la presión arterial, nitratos, medicamentos para la disfunción eréctil o antidiabéticos debe consultar antes. La disfunción eréctil persistente merece valoración médica, porque puede señalar un problema cardiovascular.
-- **Beneficios que declara la marca:** La maca se usa tradicionalmente como apoyo de la libido. El zinc contribuye a la fertilidad y la reproducción normales. Maca, fenogreco, zinc y L-arginina en una sola fórmula. Ingredientes activos 100% naturales.
+- **Beneficios que declara la marca:** La maca se usa tradicionalmente como apoyo de la libido. El zinc contribuye a la fertilidad y la reproducción normales. Maca, fenogreco, zinc y L-arginina en una sola fórmula. Gummies masticables con sabor a cereza.
 - **Precauciones de sus activos:** Maca: Sin datos suficientes de seguridad en embarazo y lactancia. Consultar antes en caso de condiciones sensibles a las hormonas. Fenogreco: No se recomienda en embarazo. Puede bajar la glucosa y potenciar anticoagulantes; consultar si se toman. Posible alergia cruzada en personas alérgicas al maní o a los garbanzos. Zinc: No sumar varios complementos con zinc durante periodos largos sin indicación profesional. L-arginina: Consultar antes si se toman medicamentos para la presión arterial, nitratos o medicamentos para la disfunción eréctil, o si hay antecedentes de herpes.
 - **También se busca como:** gomitas para la libido masculina, maca para hombres, vitaminas para la fertilidad masculina, gomitas de maca para hombre, L-arginina, rendimiento sexual natural, gomitas para el hombre, fenogreco para hombres, fenogreco para qué sirve, vitaminas para el hombre, maca y fenogreco.
 - **Ficha:** [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) ([markdown](https://chiclove-ec.com/sexual-booster-men.md))
@@ -349,7 +349,7 @@ No. Las 7 fórmulas de Chic&Love Ecuador son para personas adultas.
 
 ### ¿Se pueden combinar varias fórmulas?
 
-Sí, muchas se combinan repartidas en el día. Combinaciones habituales:
+Depende de los ingredientes. Compara las etiquetas y consulta con un profesional de la salud antes de combinarlas. Ejemplos para comparar:
 
 - **Rutina belleza 24 h:** Hair & Nails Forte + Sleep Vitamins. Hair & Nails Forte durante el día y Sleep Vitamins por la noche; es el ejemplo de combinación que da la propia marca.
 - **Piel y descanso:** Radiant Skin Vitamins + Sleep Vitamins. Radiant Skin Vitamins con una comida y Sleep Vitamins antes de dormir.
