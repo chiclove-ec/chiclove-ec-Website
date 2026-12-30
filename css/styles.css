@@ -3058,7 +3058,7 @@ html.story-ready .cinema { height: 190vh; }
   .page-store .products-grid > .pcard:only-child { grid-template-columns: minmax(0, 1fr); gap: 14px; max-width: 420px; }
   .page-store .pcard:only-child .pcard-img { aspect-ratio: 1.35; }
   .page-store .pcard:only-child .pcard-img img { object-fit: cover; object-position: 50% 68%; }
-  .page-store .pcard:not(:only-child):not([data-product-id="radiant-skin"]) .pcard-rating { display: block; order: 1; font-size: 13px; line-height: 1.4; }
+  .page-store .pcard:not(:only-child) .pcard-rating { display: block; order: 1; font-size: 13px; line-height: 1.4; }
   .page-store .pcard .pcard-foot { order: 2; }
   .page-store .chip { padding-inline: 11px; }
   .page-store .pcard:only-child .pcard-pack-prices { display: flex; }
@@ -4457,13 +4457,3 @@ main :is(.section-head, .split, .faq-aside, .cta-copy, .cta-banner, .about-hero 
   .guide-buy img { width: 64px; }
   .guide-buy .btn { grid-column: 1 / -1; width: 100%; }
 }
-
-/* El frasco de Radiant Skin ocupa la derecha. El corazón cabe a la izquierda incluso en dos columnas. */
-.page-store .pcard[data-product-id="radiant-skin"] .pcard-img::after {
-  inset: auto auto 0 3%;
-  max-width: 34%;
-  height: auto;
-  aspect-ratio: 1;
-}
-.page-store .pcard[data-product-id="radiant-skin"] .pcard-img img { object-position: center bottom; }
-.page-store .pcard[data-product-id="radiant-skin"] .ptagline { display: block; color: var(--ink-2); line-height: 1.4; }
