@@ -101,9 +101,18 @@
     return shader;
   }
 
+  // Sin tarjeta gráfica el navegador calcula cada píxel con el procesador: el primer cuadro
+  // congela la página más de un segundo. Ahí es mejor la imagen fija. El nombre se mira aquí
+  // mismo y no sale del navegador.
+  function isSoftware(gl) {
+    var info = gl.getExtension("WEBGL_debug_renderer_info");
+    var name = String(gl.getParameter(info ? info.UNMASKED_RENDERER_WEBGL : gl.RENDERER));
+    return /swiftshader|llvmpipe|softpipe|software|basic render/i.test(name);
+  }
+
   function create(canvas) {
     var gl = canvas.getContext("webgl", { alpha: true, premultipliedAlpha: true, antialias: false, powerPreference: "low-power" });
-    if (!gl) return null;
+    if (!gl || isSoftware(gl)) return null;
     var highp = gl.getShaderPrecisionFormat(gl.FRAGMENT_SHADER, gl.HIGH_FLOAT);
     if (!highp || !highp.precision) return null;
     var uniforms;

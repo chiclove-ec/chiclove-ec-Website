@@ -111,7 +111,8 @@ estas reglas:
   preguntas, guías) sin que el dueño lo pida.
 - `CLGomita.create(canvas)` la dibuja en WebGL. Hay **un solo lienzo**, que `story.js` mueve entre el hueco
   `[data-goma-slot]` de la portada y los `.fs-gummy` de cada escena; baja de resolución si el equipo va lento
-  y se detiene fuera de pantalla. Sin WebGL, o con «reducir movimiento», quedan las imágenes `gomita-*.webp`.
+  y se detiene fuera de pantalla. Sin WebGL, sin tarjeta gráfica (`isSoftware` en `js/gomita.js`) o con
+  «reducir movimiento», quedan las imágenes `gomita-*.webp`.
 - Una fórmula nueva necesita su `gummy` en `js/products.js` (forma, color y dos imágenes) y su línea
   `--gomita` en `css/styles.css`; lo vigila `tests/identidad.test.mjs`.
 

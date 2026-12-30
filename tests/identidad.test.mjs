@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import vm from "node:vm";
 import { loadCatalog } from "../scripts/lib/catalog.mjs";
 
 /* Los colores de siempre más las gomitas: lo que el dueño pidió conservar en diciembre de 2026. */
@@ -65,5 +66,29 @@ test("sin documentos de respaldo no se publican sellos ni enlaces a ellos", () =
     ...CL_PRODUCTS.map(product => product.id + ".html")];
   for (const file of files) {
     assert.doesNotMatch(read(file), /#certificaciones|cert-\w+\.webp|FDA Registered|NSF International|BRCGS|IFS Food|BPM, BPA/i, file);
+  }
+});
+
+/* Sin tarjeta gráfica, el primer cuadro de la gomita congelaba la portada más de un segundo. */
+test("sin tarjeta gráfica queda la gomita fija y no se dibuja en 3D", () => {
+  const create = (renderer) => {
+    const window = {};
+    vm.runInNewContext(read("js/gomita.js"), { window });
+    const answers = {
+      getExtension: { UNMASKED_RENDERER_WEBGL: 1 },
+      getParameter: renderer,
+      getShaderPrecisionFormat: { precision: 23 },
+      getProgramParameter: true
+    };
+    const gl = new Proxy({}, { get: (_, name) => () => answers[name] ?? 0 });
+    return window.CLGomita.create({ getContext: () => gl, addEventListener() {} });
+  };
+  for (const name of [
+    "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero)))",
+    "llvmpipe (LLVM 15.0.7, 256 bits)",
+    "ANGLE (Microsoft, Microsoft Basic Render Driver Direct3D11)"
+  ]) assert.equal(create(name), null, name);
+  for (const name of ["Apple GPU", "ANGLE (Qualcomm, Adreno (TM) 618, OpenGL ES 3.2)", "Mali-G57 MC2", "ANGLE (Intel, Intel(R) UHD Graphics 620)"]) {
+    assert.ok(create(name), name);
   }
 });
