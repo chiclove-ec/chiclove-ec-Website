@@ -4272,6 +4272,7 @@ main :is(.section-head, .split, .faq-aside, .cta-copy, .cta-banner, .about-hero 
   position: sticky;
   top: calc(var(--site-top-h) + 18px);
   background: var(--day-paper);
+  border-radius: var(--r-md);
   padding: clamp(20px, 3vw, 48px);
   transition: background-color .65s, color .5s;
   z-index: 2;
@@ -4454,3 +4455,13 @@ main :is(.section-head, .split, .faq-aside, .cta-copy, .cta-banner, .about-hero 
   .guide-buy img { width: 64px; }
   .guide-buy .btn { grid-column: 1 / -1; width: 100%; }
 }
+
+/* Lectura: al hacer scroll las tarjetas se asientan y el frasco o la gomita gira (initReading).
+   Sin JavaScript o con «reducir movimiento» no existe .is-reading y todo queda en su sitio. */
+.is-reading > li { transform: translate3d(0, calc((1 - var(--in, 1)) * 56px), 0) rotate(calc((1 - var(--in, 1)) * 2.4deg)); transform-origin: 0 100%; }
+.is-reading > li:nth-child(even) { transform: translate3d(0, calc((1 - var(--in, 1)) * 56px), 0) rotate(calc((1 - var(--in, 1)) * -2.4deg)); transform-origin: 100% 100%; }
+.is-reading.guide-buy img { rotate: calc((var(--pass, 0.5) - 0.5) * 34deg); }
+.is-reading.guide-cards a::before, .page-store .doc .is-reading > li[data-product-id]::before { rotate: calc((var(--pass, 0.5) - 0.5) * 110deg); }
+
+/* Enlaces dentro de una frase: fluyen con el texto, sin abrir huecos entre líneas. */
+.feature-list p .text-link { display: inline; min-height: 0; padding-bottom: 1px; font-size: inherit; white-space: normal; }

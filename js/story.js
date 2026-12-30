@@ -857,7 +857,8 @@
   function initHeadlineReveal() {
     var heads = Array.from(document.querySelectorAll(
       "main .section-head h2, main .section-head h1, main .split h2, main .faq-aside h2, " +
-      "main .cta-copy h2, main .cta-banner > h2, main .about-hero h1"
+      "main .cta-copy h2, main .cta-banner > h2, main .about-hero h1, " +
+      ".page-guide .doc h2, .page-store .doc h2"
     ));
     heads.forEach(function (head) {
       var index = 0;
@@ -961,6 +962,29 @@
     document.querySelectorAll("[data-parallax]").forEach(function (frame) {
       addScrubber(frame, function (rect) {
         setVar(frame, "--pp", passProgress(rect) * 2 - 1);
+      });
+    });
+  }
+
+  /* ---------- lectura: en guías, hallazgos y «Cómo elegir» se mueve el propio contenido.
+     Las tarjetas se asientan al entrar (--in) y el frasco o la gomita gira al pasar (--pass).
+     La posición sale de la lista y de offsetTop, que no cambian con la inclinación. ---------- */
+  function initReading() {
+    document.querySelectorAll(
+      ".findings, .guide-buy, .page-guide .guide-cards, .page-store [aria-labelledby='store-guide-title'] .doc ul"
+    ).forEach(function (list) {
+      var items = Array.from(list.children);
+      list.classList.add("is-reading");
+      addScrubber(list, function (rect, tops) {
+        items.forEach(function (item, i) {
+          var top = rect.top + tops[i].top + tops[i].left * 0.12;
+          setVar(item, "--in", clamp((viewportH * 0.98 - top) / (viewportH * 0.34), 0, 1));
+          setVar(item, "--pass", clamp((viewportH - top) / (viewportH + tops[i].height), 0, 1));
+        });
+      }, function () {
+        return items.map(function (item) {
+          return { top: item.offsetTop - list.offsetTop, left: item.offsetLeft - list.offsetLeft, height: item.offsetHeight };
+        });
       });
     });
   }
@@ -1213,6 +1237,7 @@
       initParallax();
       initStack();
       initBenefits();
+      initReading();
       initGallery();
       initSplitStory();
       initPromoStory();
