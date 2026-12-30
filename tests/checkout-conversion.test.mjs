@@ -303,3 +303,21 @@ test("«Añadir al carrito» no se recorta en el móvil: etiqueta corta y nunca 
   assert.match(css, /\.pd-add-short \{ display: none; \}/);
   assert.match(css, /@media \(max-width: 459px\) \{[^}]*\.pd-add-long \{ display: none; \}[^}]*\.pd-add-short \{ display: inline; \}/);
 });
+
+test("el carrito conserva la compra en esta página si el navegador bloquea el almacenamiento", () => {
+  for (const blockRead of [true, false]) {
+    const { context } = storefront();
+    const denied = () => { throw new Error("Almacenamiento bloqueado"); };
+    if (blockRead) context.localStorage.getItem = denied;
+    context.localStorage.setItem = denied;
+    const order = [{ id: "vinagre-de-manzana", variant: "uno", qty: 2 }];
+    context.cartSave(order);
+    const cart = context.cartLoad();
+    assert.equal(cart.length, 1);
+    assert.match(context.whatsappOrderMessage(cart), /2 frascos de \*Vinagre de Manzana\*/);
+    cart[0].qty = 7;
+    assert.equal(context.cartLoad()[0].qty, 2);
+    context.cartSave([]);
+    assert.equal(context.cartLoad().length, 0);
+  }
+});
