@@ -130,7 +130,7 @@ test("cada guía tiene un solo tema, recibe enlaces de otras cuatro y no repite 
 test("los enlaces internos de guías y fichas llevan a páginas publicadas", () => {
   const published = loadPublicFiles();
   for (const page of [...slugs, ...catalog.CL_PRODUCTS.map((product) => product.id)]) {
-    const main = read(page + ".html").split("<main>")[1].split("</main>")[0];
+    const main = read(page + ".html").split(/<main\b[^>]*>/)[1].split("</main>")[0];
     for (const [, href] of main.matchAll(/href="([a-z0-9-]+)"/g)) assert.ok(published.has(href + ".html"), page + " enlaza " + href);
   }
 });
@@ -194,7 +194,7 @@ test("cómo se ven las guías en Google: título, descripción y foto", () => {
 });
 
 test("cada guía enlaza sus fórmulas, y el índice y la guía general, las siete", () => {
-  const links = (slug, id) => read(slug + ".html").match(/<main>[\s\S]*<\/main>/)[0].split('href="' + id + '"').length - 1;
+  const links = (slug, id) => read(slug + ".html").match(/<main\b[^>]*>[\s\S]*<\/main>/)[0].split('href="' + id + '"').length - 1;
   const all = catalog.CL_PRODUCTS.map((product) => product.id);
   for (const guide of GUIDES) {
     for (const id of guide.products) assert.ok(links(guide.slug, id) >= 4, guide.slug + ": poco enlazada con " + id);

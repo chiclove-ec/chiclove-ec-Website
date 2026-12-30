@@ -1779,7 +1779,7 @@ function sitemapXml() {
 
 // Las guías van antes que la portada y el índice completo, que las enlazan e incluyen.
 const aboutHtml = readFileSync(resolve(root, "about.html"), "utf8");
-const chrome = [aboutHtml.slice(0, aboutHtml.indexOf("<main>")), aboutHtml.slice(aboutHtml.indexOf("</main>") + "</main>".length).trimStart()];
+const chrome = [aboutHtml.slice(0, aboutHtml.indexOf("<main ")), aboutHtml.slice(aboutHtml.indexOf("</main>") + "</main>".length).trimStart()];
 const guidePages = createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, pagePath, chrome, shareImage: SHARE_IMAGES.wide.path });
 for (const file of guidePages.files()) {
   writeFileSync(resolve(root, file.name + ".html"), file.html);

@@ -1022,7 +1022,7 @@ function renderGuideBuy() {
     if (!link || !clInStock(product)) return;
     var button = makeEl("button", link.className, "Añadir al carrito");
     button.type = "button";
-    button.setAttribute("aria-label", "Añadir " + product.name + " al carrito");
+    button.setAttribute("aria-label", "Añadir al carrito, " + product.name);
     button.addEventListener("click", function () { cartAdd(product.id, "uno", 1); });
     link.replaceWith(button);
   });
