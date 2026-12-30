@@ -600,3 +600,14 @@ test("el volcado completo incluye la guía y el glosario", () => {
     assert.ok(bundle.includes(heading), `llms-full.txt no trae el contenido de ${file}`);
   }
 });
+
+test("el botón de «1 frasco» dice lo que dura según la pauta de cada fórmula", () => {
+  for (const product of catalog.CL_PRODUCTS) {
+    const { min, max } = catalog.clBottleDuration(product);
+    const label = catalog.clBottleLabel(product);
+    assert.match(label, min === max ? /^60 gummies para (1 mes|\d+ días)$/ : new RegExp(`^60 gummies, de ${min} a ${max} días$`));
+    const html = read(product.id + ".html");
+    const oneBottle = html.match(/<span class="v-name">1 frasco[\s\S]*?<span class="v-sub">([^<]*)</)[1];
+    if (!oneBottle.startsWith("Antes ")) assert.equal(oneBottle, label, product.id);
+  }
+});

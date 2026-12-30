@@ -109,7 +109,7 @@
     var savePack2 = originalPack2 - product.pricePack;
     var savePack3 = originalPack3 - product.pricePack3;
     variants = [
-      { key: "uno", name: "1 frasco", sub: promo ? "Antes " + clMoney(product.price) + ", ahorras " + clMoney(saveSingle) : "60 gummies para 1 mes", price: singlePrice, badge: promo ? "−" + clPromoPercent(product) + "%" : "" }
+      { key: "uno", name: "1 frasco", sub: promo ? "Antes " + clMoney(product.price) + ", ahorras " + clMoney(saveSingle) : clBottleLabel(product), price: singlePrice, badge: promo ? "−" + clPromoPercent(product) + "%" : "" }
     ];
     // Durante una promo de solo frasco los packs no se ofrecen: costarían más que
     // comprar la misma cantidad de frascos sueltos al precio promocional.
