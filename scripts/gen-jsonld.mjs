@@ -49,15 +49,30 @@ function fillContactPlaceholders(html) {
   return fillContactLinks(result, catalog);
 }
 
-// Reemplaza el bloque ld+json cuyo @type coincide, o lo inserta antes del favicon.
-function upsertJsonLd(html, type, data) {
-  const block = '<script type="application/ld+json">' + JSON.stringify(data) + "</script>";
-  const existing = new RegExp(
-    '<script type="application/ld\\+json">\\{[^<]*"@type":"' + type + '"[^<]*</script>'
+function jsonLdBlock(data) {
+  return '<script type="application/ld+json">' + JSON.stringify(data).replaceAll("<", "\\u003c") + "</script>";
+}
+
+// Comparar el tipo raíz, sin confundirlo con el de una entidad anidada.
+// Al regenerar, retirar también las copias antiguas del mismo bloque.
+function upsertJsonLd(html, data) {
+  const block = jsonLdBlock(data);
+  let found = false;
+  const updated = html.replace(
+    /^( *)<script type="application\/ld\+json">([\s\S]*?)<\/script>(\r?\n)?/gm,
+    (original, indent, json, newline) => {
+      if (JSON.parse(json)["@type"] !== data["@type"]) return original;
+      if (found) return "";
+      found = true;
+      return indent + block + (newline ?? "");
+    }
   );
-  if (existing.test(html)) return html.replace(existing, block);
-  const anchor = '  <link rel="icon" href="favicon.ico" sizes="48x48">';
-  return html.replace(anchor, "  " + block + "\n" + anchor);
+  if (found) return updated;
+  const anchor = data["@type"] === "WebSite"
+    ? '  <script type="application/ld+json">'
+    : '  <link rel="icon" href="favicon.ico" sizes="48x48">';
+  if (!html.includes(anchor)) throw new Error("No se pudo insertar " + data["@type"]);
+  return html.replace(anchor, () => "  " + block + "\n" + anchor);
 }
 
 /* ---------- FAQPage: se lee el FAQ visible de la portada ---------- */
@@ -102,7 +117,21 @@ indexHtml = indexHtml.replace(
   (_, head) => head + clFreeShippingLabel()
 );
 
-indexHtml = upsertJsonLd(indexHtml, "FAQPage", {
+// El nombre y la URL pertenecen al sitio. Se publican en un bloque propio
+// que las demás entidades referencian por @id, sin depender del catálogo.
+indexHtml = upsertJsonLd(indexHtml, {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": BASE + "#website",
+  name: SITE_NAME,
+  alternateName: [...REGIONAL_ALIASES],
+  url: BASE,
+  inLanguage: "es-EC",
+  publisher: { "@id": BASE + "#organization" },
+  dateModified: CONTENT_MODIFIED
+});
+
+indexHtml = upsertJsonLd(indexHtml, {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "@id": BASE + "#faq",
@@ -123,7 +152,7 @@ const listItems = () =>
     url: BASE + pagePath(product.id + ".html")
   }));
 
-// En la portada el ItemList vive dentro del @graph con Organization y WebSite.
+// En la portada el ItemList vive dentro del @graph con Organization.
 const graphMatch = /<script type="application\/ld\+json">(\{"@context":"https:\/\/schema\.org","@graph":\[\{"@type":\["Organization"[\s\S]*?)<\/script>/.exec(
   indexHtml
 );
@@ -142,16 +171,12 @@ delete itemList.about;
 delete itemList.dateModified;
 
 const organization = graph["@graph"].find((node) => [].concat(node["@type"]).includes("Organization"));
-const website = graph["@graph"].find((node) => node["@type"] === "WebSite");
-if (!organization || !website) throw new Error("El grafo de la portada no declara Organization y WebSite");
+if (!organization) throw new Error("El grafo de la portada no declara Organization");
 organization.name = SITE_NAME;
-// Una sola identidad ecuatoriana; no proponer el nombre de la tienda española. «Chic&Love» y
-// «Chic & Love» a secas son el nombre que Google ya da a chiclove.com: declararlos aquí funde
-// esta tienda con la marca global, cuya web es otra, y Google responde mostrando el dominio.
+// Las alternativas de la tienda mantienen el país para distinguirla de la marca global.
 organization.alternateName = [...REGIONAL_ALIASES];
 organization.image = BASE + SHARE_IMAGES.square.path;
 organization.sameAs = BRAND_PROFILES;
-website.alternateName = [...REGIONAL_ALIASES];
 organization.hasShippingService = shippingPolicy({ base: BASE, freeShipping: catalog.CL_FREE_SHIPPING });
 organization.hasMerchantReturnPolicy = returnPolicy({ base: BASE, returnDays: catalog.CL_LEGAL.returnDays });
 organization.hasOfferCatalog = {
@@ -242,17 +267,12 @@ for (const node of machineNodes) {
   if (index === -1) graph["@graph"].push(node);
   else graph["@graph"][index] = node;
 }
-website.dateModified = CONTENT_MODIFIED;
-website.name = SITE_NAME;
-indexHtml = indexHtml.replace(
-  graphMatch[0],
-  '<script type="application/ld+json">' + JSON.stringify(graph) + "</script>"
-);
+indexHtml = indexHtml.replace(graphMatch[0], () => jsonLdBlock(graph));
 
 writeFileSync(indexPath, indexHtml);
 
 const storePath = resolve(root, "tienda.html");
-const storeHtml = upsertJsonLd(readFileSync(storePath, "utf8"), "CollectionPage", {
+const storeHtml = upsertJsonLd(readFileSync(storePath, "utf8"), {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "@id": BASE + pagePath("tienda.html"),
@@ -281,7 +301,7 @@ const editorialPages = {
 for (const [file, page] of Object.entries(editorialPages)) {
   const path = resolve(root, file);
   const html = readFileSync(path, "utf8");
-  writeFileSync(path, upsertJsonLd(html, page.type, {
+  writeFileSync(path, upsertJsonLd(html, {
     "@context": "https://schema.org",
     "@type": page.type,
     "@id": page.id,
@@ -349,7 +369,6 @@ for (const file of allIndexablePages) {
     for (const node of nodes) {
       const types = [].concat(node["@type"]);
       if (types.includes("Organization")) node.name = SITE_NAME;
-      if (types.includes("WebSite")) node.name = SITE_NAME;
       if (types.some((type) => ["WebPage", "AboutPage", "ContactPage", "CollectionPage"].includes(type)) && typeof node.name === "string") {
         node.name = node.name.replaceAll("Chic & Love Ecuador", SITE_NAME).replaceAll("Chic&Love Ecuador", SITE_NAME);
       }
@@ -371,12 +390,8 @@ for (const file of allIndexablePages) {
         node.publisher = { "@id": BASE + "#organization" };
         if (hasBreadcrumb) node.breadcrumb = { "@id": BASE + pagePath(file) + "#breadcrumb" };
       }
-      if (types.includes("WebSite")) {
-        node.dateModified = CONTENT_MODIFIED;
-        node.publisher = { "@id": BASE + "#organization" };
-      }
     }
-    return '<script type="application/ld+json">' + JSON.stringify(data) + "</script>";
+    return jsonLdBlock(data);
   });
   const [head, body] = rewritten.split(/(?=<\/head>)/i);
   writeFileSync(path, head.replaceAll("Chic &amp; Love Ecuador", SITE_NAME_HTML)
