@@ -290,18 +290,23 @@ redirección habitual de las URLs `.html`.
 
 `site.config.json → brandName` declara **Chic&Love Ecuador**. `npm run gen` lo publica
 en `WebSite.name`, `Organization.name`, los títulos, `og:site_name` y el catálogo.
-La portada usa la misma escritura en su contenido visible. Las alternativas de
+La portada publica un único bloque `WebSite` antes del catálogo. La página y las
+preguntas frecuentes lo referencian por `@id`. Las alternativas de
 `WebSite.alternateName` conservan «Ecuador» para identificar esta tienda regional.
 
-Después de publicar, `npm run audit:search` comprueba las 14 URLs del sitemap como
-Googlebot, sus canónicas y metadatos, robots.txt, la verificación, los 404, los gemelos
-markdown y las redirecciones. Solo realiza peticiones públicas de lectura; no consulta
-Search Console ni demuestra que una URL esté indexada.
+Después de publicar, `npm run audit:search` comprueba todas las URL del sitemap con
+el agente de usuario de Googlebot, sus canónicas y metadatos, robots.txt, la verificación,
+los 404, los gemelos markdown y las redirecciones. Solo realiza peticiones públicas de
+lectura. Para ver la copia que Google procesó, abre **Inspección de URLs → Ver página
+rastreada** en Search Console y busca `WebSite` en el HTML.
 
 El nombre situado sobre la dirección en Google es el **nombre del sitio**, distinto
 del título azul de cada página. [Google lo elige automáticamente](https://developers.google.com/search/docs/appearance/site-names)
 y Search Console no tiene un campo para cambiarlo. Tras publicar, inspecciona la
-portada en vivo y solicita su indexación. El procesamiento puede tardar días o semanas.
+portada en vivo y solicita su indexación una vez. El procesamiento puede tardar días o semanas.
+Revisa también **Enlaces → Texto de enlace más frecuente** para identificar referencias
+externas con nombres distintos. Confirma el resultado en la Búsqueda de Google leyendo
+el nombre junto al icono de la portada.
 Las exclusiones «Página con redirección» de HTTP, www y `.html` son esperadas si su
 destino es la URL canónica. Una página «Rastreada: actualmente sin indexar» necesita
 revisión individual; no se arregla retirándola ni solicitándola repetidamente.

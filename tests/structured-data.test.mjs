@@ -76,8 +76,9 @@ test("cada ficha precarga solamente su hero responsive", () => {
 
 test("el FAQPage de la portada coincide con las preguntas visibles", () => {
   const html = read("index.html");
-  const faq = byType("index.html", "FAQPage");
-  assert.ok(faq, "falta el FAQPage");
+  const faqs = nodesOfType("index.html", new Set(["FAQPage"]));
+  assert.equal(faqs.length, 1, "solo debe publicarse la versión actual del FAQ");
+  const [faq] = faqs;
 
   const visible = [
     ...html.matchAll(

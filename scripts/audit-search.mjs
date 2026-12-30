@@ -1,7 +1,7 @@
 // Auditoría pública de solo lectura. Ejecutar DESPUÉS de publicar; no consulta
 // Search Console ni confirma que Google haya elegido un nombre o indexado una URL.
 import { strict as assert } from "node:assert";
-import { loadSiteConfig } from "./lib/site-config.mjs";
+import { REGIONAL_ALIASES, loadSiteConfig } from "./lib/site-config.mjs";
 import { PRODUCT_PATHS, VERIFICATION_FILES } from "./lib/search-routes.mjs";
 import { auditedSitemapLocations } from "./lib/search-sitemap-audit.mjs";
 
@@ -22,9 +22,10 @@ async function check(label, action) {
     results.push({ check: label, ok: false, error: error.message });
   }
 }
-const nodes = (html) => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
-  .flatMap(([, raw]) => { const data = JSON.parse(raw); return data["@graph"] ?? [data]; });
-const ofType = (html, type) => nodes(html).filter((node) => [].concat(node["@type"]).includes(type));
+const blocks = (html) => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+  .map(([, raw]) => JSON.parse(raw));
+const ofType = (data, type) => data.flatMap((block) => block["@graph"] ?? [block])
+  .filter((node) => [].concat(node["@type"]).includes(type));
 const noBlockingHeader = (response) => assert.doesNotMatch(response.headers.get("x-robots-tag") ?? "", /noindex|none/i);
 const encodedBrand = brandName.replaceAll("&", "&amp;");
 let locations = [];
@@ -64,15 +65,26 @@ for (let index = 0; index < locations.length; index += 3) {
       const heading = html.match(/<h1>([^<]*)<span class="accent-word">([^<]*)<\/span><\/h1>/);
       assert.ok(heading, "falta el encabezado principal de la portada");
       assert.equal(heading[1] + heading[2], encodedBrand);
-      const websites = ofType(html, "WebSite");
+      const data = blocks(html);
+      const websites = ofType(data, "WebSite");
       assert.equal(websites.length, 1);
-      assert.equal(websites[0].name, brandName);
-      assert.equal(websites[0].url, origin + "/");
-      assert.ok(websites[0].alternateName.every((name) => name.endsWith(" Ecuador")));
-      assert.equal(ofType(html, "Organization")[0].name, brandName);
+      const [site] = websites;
+      assert.equal(data[0], site, "WebSite debe publicarse por separado antes del catálogo");
+      assert.equal(site.name, brandName);
+      assert.equal(site.url, url);
+      assert.equal(site["@id"], url + "#website");
+      assert.deepEqual(site.alternateName, REGIONAL_ALIASES);
+      const [org] = ofType(data, "Organization");
+      assert.equal(org.name, brandName);
+      assert.equal(site.publisher["@id"], org["@id"]);
+      const [page] = ofType(data, "WebPage");
+      assert.equal(page.isPartOf["@id"], site["@id"]);
+      assert.equal(page.name, brandName);
+      assert.ok(page.description.includes(brandName), "la descripción debe nombrar la tienda completa");
+      assert.equal(ofType(data, "FAQPage").length, 1, "se esperaba un único FAQ de portada");
     }
     if (Object.values(PRODUCT_PATHS).includes(new URL(url).pathname)) {
-      assert.equal(ofType(html, "Product").length, 1);
+      assert.equal(ofType(blocks(html), "Product").length, 1);
     }
   })));
 }

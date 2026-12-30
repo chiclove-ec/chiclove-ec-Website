@@ -5,6 +5,7 @@ import { test } from "node:test";
 
 import { loadCatalog, projectRoot } from "../scripts/lib/catalog.mjs";
 import { loadSiteConfig } from "../scripts/lib/site-config.mjs";
+import { plainText } from "../scripts/lib/plain-text.mjs";
 
 const SEARCH_NAME = "Chic&Love Ecuador";
 const SHORT_BRAND_ALIAS = /\bchic\s*(?:(?:&|and|y)\s*)?love\s+ec\b/i;
@@ -45,6 +46,21 @@ test("la identidad SEO usa exactamente Chic&Love Ecuador", () => {
   assert.doesNotMatch(organization.alternateName.join(" "), SHORT_BRAND_ALIAS);
 });
 
+test("la portada identifica el sitio antes del catálogo con un único WebSite autónomo", () => {
+  const head = read("index.html").split("</head>")[0];
+  const first = head.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+  assert.ok(first, "falta la identidad en el head estático");
+  const site = JSON.parse(first[1]);
+  assert.equal(site["@context"], "https://schema.org");
+  assert.equal(site["@type"], "WebSite");
+  assert.equal(site.name, SEARCH_NAME);
+  const page = nodesOfType("index.html", "WebPage")[0];
+  assert.equal(page.isPartOf["@id"], site["@id"]);
+  assert.equal(page.name, site.name);
+  assert.equal(page.url, site.url);
+  assert.ok(page.description.includes(site.name));
+});
+
 test("Google recibe un solo WebSite canónico y alternativas de la tienda ecuatoriana", () => {
   const websites = nodesOfType("index.html", "WebSite");
   assert.equal(websites.length, 1, "no crear un segundo WebSite para indicar el nombre");
@@ -59,8 +75,10 @@ test("Google recibe un solo WebSite canónico y alternativas de la tienda ecuato
   const body = read("index.html").split("</head>")[1];
   assert.match(body, /<p class="manifesto-sign">Chic&amp;Love Ecuador<\/p>/);
   assert.match(body, /alt="Chic&amp;Love Ecuador"/);
-  assert.match(body, /<summary>¿Chic y Love es la misma tienda que Chic&amp;Love Ecuador\?<\/summary>/);
-  assert.match(body, /«Chic y Love Ecuador», «Chic and Love», «ChicLove» o «Chic Love EC»/);
+  assert.match(body, /<summary>¿Cómo sé que estoy en la tienda oficial de Chic&amp;Love Ecuador\?<\/summary>/);
+  assert.doesNotMatch(plainText(body), SHORT_BRAND_ALIAS);
+  assert.doesNotMatch(read("index.md"), SHORT_BRAND_ALIAS);
+  assert.doesNotMatch(JSON.stringify(nodesOfType("index.html", "FAQPage")), SHORT_BRAND_ALIAS);
 });
 
 test("todas las páginas publican el nombre oficial en Open Graph y Organization", () => {
@@ -76,9 +94,7 @@ test("todas las páginas publican el nombre oficial en Open Graph y Organization
 });
 
 test("la tienda no se presenta con el nombre de la marca global", () => {
-  // «Chic&Love» y «Chic & Love» a secas son el nombre que Google da a chiclove.com. Si la
-  // Organization los declara, Google funde la tienda con esa entidad y, como su web es otra,
-  // muestra el dominio en vez de Chic&Love Ecuador como nombre del sitio.
+  // Diferenciar la tienda de la marca global, cuya web es otra.
   const GLOBAL_BRAND = /^chic\s*(?:&|and|y)?\s*love$/i;
   // Recorre también los nodos anidados: about.html publica la Organization como mainEntity.
   const organizations = (value) =>

@@ -309,14 +309,13 @@ function homeMarkdown() {
   return [
     "# " + SITE_NAME + " — vitaminas en gummies",
     "",
-    "> Tienda oficial de Chic&Love en Ecuador: siete fórmulas de complementos alimenticios en",
+    "> " + SITE_NAME + " es la tienda oficial de la marca en el país. Ofrece siete fórmulas en",
     "> formato gummy para cabello y uñas, piel, digestión, sueño, energía íntima y calma. Desde " +
       clMoney(cheapest) + " el frasco de 60 gummies, pedidos por WhatsApp (" +
       catalog.clWhatsAppDisplay() + ") y envíos a todo el país.",
     "",
     "Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.",
-    "Si buscaste Chic y Love, Chic y Love Ecuador o Chic Love EC, esta es la tienda oficial",
-    "de Chic&Love en Ecuador. [Ver otras formas de búsqueda](" + BASE + "respuestas.md#" +
+    "[Ver otras formas de búsqueda de la marca](" + BASE + "respuestas.md#" +
       anchorFor(agentDocs.brandQuestion) + ").",
     "Las fórmulas se desarrollan en España con activos naturales (biotina, colágeno, coenzima Q10,",
     "melatonina, maca, ashwagandha, vinagre de manzana) y se distribuyen en Ecuador a través de",

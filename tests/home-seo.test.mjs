@@ -13,11 +13,11 @@ test("la portada identifica claramente la tienda de vitaminas y sus productos", 
   assert.match(html, /<title>Chic&amp;Love Ecuador — Gomitas de vitaminas y complementos<\/title>/);
   assert.match(
     html,
-    /<meta name="description" content="Tienda oficial de Chic&amp;Love en Ecuador\. Gomitas de vitaminas y complementos[^"]+">/
+    /<meta name="description" content="Tienda oficial de Chic&amp;Love Ecuador\. Gomitas de vitaminas y complementos[^"]+">/
   );
   assert.match(
     html,
-    /<meta property="og:description" content="Complementos alimenticios en formato gummy para cabello, piel, sueño, digestión, energía y calma\. Compra en la tienda oficial de Ecuador\.\">/
+    /<meta property="og:description" content="Complementos alimenticios en formato gummy para cabello, piel, sueño, digestión, energía y calma\. Compra en la tienda oficial de Chic&amp;Love Ecuador\.">/
   );
   assert.match(
     html,
