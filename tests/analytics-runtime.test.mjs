@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import vm from "node:vm";
 import { loadSiteConfig } from "../scripts/lib/site-config.mjs";
+import { GUIDES } from "../scripts/lib/guides.mjs";
 
 const source = readFileSync(new URL("../js/analytics.js", import.meta.url), "utf8");
 const origin = loadSiteConfig().canonicalOrigin;
@@ -287,4 +288,20 @@ test("el aviso nombra las cookies, enlaza la política y no carga nada antes de 
   assert.deepEqual(actions.children.map((el)=>el.textContent),["Rechazar","Aceptar"]);
   assert.equal(b.document.head.children.length,0,"ningún script externo antes de elegir");
   assert.match(readFileSync(new URL("../privacy.html", import.meta.url),"utf8"),/<h3 id="cookies">Cookies<\/h3>/);
+});
+
+test("las guías tienen su propia categoría sin enviar el tema consultado ni generar falsos 404", () => {
+  for (const path of ["/guias", ...GUIDES.map((g) => "/" + g.slug), "/colageno-en-gomitas.html"]) {
+    const b = browser("granted", path);
+    const config = b.window.dataLayer.find((e) => e[0] === "config")[2];
+    const view = b.events().find((e) => e[1] === "page_view")[2];
+    assert.equal(config.page_location, origin + "/guias", path);
+    assert.equal(view.page_location, config.page_location);
+    assert.equal(view.page_type, "guide");
+    assert.equal(view.page_title, "Guías de Chic&Love Ecuador");
+    assert.equal(config.page_title, view.page_title);
+  }
+  const missing = browser("granted", "/guias/nombre-privado").events().find((e) => e[1] === "page_view")[2];
+  assert.equal(missing.page_type, "not_found");
+  assert.equal(missing.page_path, "/404");
 });

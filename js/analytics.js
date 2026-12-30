@@ -38,15 +38,31 @@
     return /^[a-z0-9][a-z0-9_. -]{0,99}$/i.test(value || "") ? value : "";
   }
 
+  // Solo rutas públicas comprobadas frente al catálogo de guías en la suite.
+  // Sus lecturas comparten una ruta y un título, sin indicar el tema de salud.
+  var guidePaths = new Set([
+    "/a-que-hora-tomar-las-vitaminas", "/ashwagandha-en-gomitas", "/biotina-para-que-sirve",
+    "/coenzima-q10-para-la-piel", "/colageno-en-gomitas", "/colageno-o-biotina",
+    "/como-dormir-mejor", "/cortisol-y-estres", "/fenogreco-para-hombres",
+    "/ginseng-para-que-sirve", "/gomitas-para-cabello-y-unas", "/guias",
+    "/hinchazon-abdominal", "/libido-femenina", "/maca-en-gomitas",
+    "/magnesio-o-melatonina-para-dormir", "/melatonina-en-gomitas", "/opiniones-chic-and-love",
+    "/toronjil-para-los-nervios", "/unas-quebradizas", "/vinagre-de-manzana-en-gomitas",
+    "/vinagre-de-manzana-para-bajar-de-peso", "/vitaminas-en-gomitas-ecuador", "/vitaminas-para-la-caida-del-cabello",
+    "/vitaminas-para-mujeres"
+  ]);
+
   function safePath(path) {
     path = (path || "/").replace(/\.html$/, "").replace(/\/$/, "") || "/";
     if (path === "/index") return "/";
+    if (guidePaths.has(path)) return "/guias";
     return /^\/(?:tienda|about|contact|privacy|terms|nosotros|producto|hair-nails-forte|radiant-skin|vinagre-de-manzana|sleep-vitamins|sexual-booster-women|sexual-booster-men|anti-stress)?$/.test(path) ? path : "/404";
   }
 
   function pageContext() {
     var path = safePath(window.location.pathname);
     return { page_path: path, page_type: path === "/" ? "home" : path === "/tienda" ? "catalog" :
+      path === "/guias" ? "guide" :
       /hair-nails|radiant-skin|vinagre|sleep-vitamins|sexual-booster|anti-stress|producto/.test(path) ? "product" : path === "/404" ? "not_found" : "information" };
   }
 
@@ -57,8 +73,12 @@
     } catch (e) { return ""; }
   }
 
+  function pageTitle() {
+    return pageContext().page_type === "guide" ? "Guías de Chic&Love Ecuador" : document.title;
+  }
+
   function googleDefaults() {
-    var params = { page_location: window.location.origin + pageContext().page_path, page_referrer: cleanReferrer() };
+    var params = { page_title: pageTitle(), page_location: window.location.origin + pageContext().page_path, page_referrer: cleanReferrer() };
     if (state.campaignConsent !== "granted") return params;
     var query = new URLSearchParams(window.location.search);
     var campaigns = { utm_source: "campaign_source", utm_medium: "campaign_medium", utm_campaign: "campaign_name",
@@ -201,7 +221,7 @@
   function pageView() {
     if (state.pageViewSent || state.consent !== "granted") return;
     var sent = send("page_view", {
-      page_title: document.title,
+      page_title: pageTitle(),
       page_path: pageContext().page_path,
       page_location: window.location.origin + pageContext().page_path,
       page_referrer: cleanReferrer()
