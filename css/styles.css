@@ -2975,17 +2975,79 @@ html.story-ready .cinema { height: 190vh; }
 
 /* Tienda: la cabecera es como la de Nosotros y Contacto, centrada y sin panel de color;
    los filtros se centran debajo y, al fijarse, tapan del todo lo que pasa por detrás. */
-.store-hero { padding-top: clamp(56px, 8vw, 104px); }
+/* Colección. Los objetivos quedan a la vista y el resultado único utiliza
+   todo el ancho disponible para enseñar el frasco y sus presentaciones. */
+.store-hero { padding-top: clamp(28px, 4vw, 64px); }
 .store-hero::before { content: none; }
-.store-hero .section-head { margin-inline: auto; margin-bottom: clamp(32px, 4vw, 48px); text-align: center; }
-.store-hero .section-head h1 { max-width: 760px; margin-inline: auto; font-size: clamp(38px, 5.4vw, 64px); }
-.store-hero .section-head p { max-width: 540px; margin-inline: auto; }
-.page-store .chips { margin-inline: auto; background: rgba(247, 244, 239, 0.94); }
-@media (max-width: 720px) {
-  .page-store .chips { margin-inline: -16px; }
+.store-hero .section-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
+  align-items: end;
+  gap: 32px;
+  max-width: none;
+  margin: 0 0 24px;
+  text-align: left;
 }
-
-/* Sellos parejos: la aclaración de la FDA va como nota al pie de la franja. */
+.store-hero .section-head h1 {
+  font-size: clamp(34px, 4.2vw, 60px);
+  line-height: 1;
+  max-width: 23ch;
+  color: #411323;
+}
+.store-hero .section-head p { margin: 0; max-width: 36ch; color: var(--ink-2); }
+.page-store .chips {
+  margin: 0 0 22px;
+  width: 100%;
+  max-width: none;
+  border: 0;
+  border-block: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: none;
+  padding: 8px 0;
+  top: var(--site-top-h);
+  background: var(--paper);
+  gap: 4px;
+  overflow: visible;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  animation: none;
+}
+.page-store .chip { flex: auto; padding-inline: clamp(8px, 1.2vw, 17px); }
+.page-store .chip.on { background: #411323; border-color: #411323; }
+.page-store .products-grid > .pcard:only-child {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 800px;
+  justify-self: center;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(16px, 3.5vw, 42px);
+}
+.page-store .pcard:only-child .pcard-img { margin: 0; height: auto; aspect-ratio: 4 / 5; }
+.page-store .pcard:only-child .pcard-body { min-width: 0; }
+.page-store .pcard:only-child .pcard-rating, .page-store .pcard:only-child .ptagline { display: block; }
+.page-store .pcard:only-child h2 { font-size: clamp(22px, 3vw, 36px); }
+@media (max-width: 900px) {
+  .store-hero .section-head { grid-template-columns: 1fr; gap: 12px; margin-bottom: 18px; }
+  .store-hero .section-head h1 { max-width: 26ch; font-size: clamp(27px, 6.8vw, 40px); }
+  .page-store .store-hero .section-head h1 + p { margin-top: 0; max-width: 56ch; font-size: 15px; line-height: 1.4; }
+  .page-store .chips { margin-bottom: 16px; gap: 2px; }
+  .page-store .chip { font-size: 13px; min-height: 42px; padding: 7px 8px; }
+}
+@media (max-width: 600px) {
+  .page-store .products-grid > .pcard:only-child { grid-template-columns: minmax(0, 1fr); gap: 14px; max-width: 420px; }
+  .page-store .pcard:only-child .pcard-img { aspect-ratio: 1.35; }
+  .page-store .pcard:only-child .pcard-img img { object-fit: cover; object-position: 50% 68%; }
+  .page-store .pcard:not(:only-child):not([data-product-id="radiant-skin"]) .pcard-rating { display: block; order: 1; font-size: 13px; line-height: 1.4; }
+  .page-store .pcard .pcard-foot { order: 2; }
+  .page-store .chip { padding-inline: 11px; }
+  .page-store .pcard:only-child .pcard-pack-prices { display: flex; }
+}
+@media (max-width: 360px) {
+  .page-store .chip { font-size: 12px; padding-inline: 5px; }
+}
+@media (max-height: 510px) { .page-store .chips { position: static; } }
 
 /* Transiciones sin vacíos: el manifiesto (texto centrado en su lámina fija) entra montado
    sobre el final de la sección anterior, y las fórmulas sobre el final del manifiesto,
@@ -3405,26 +3467,26 @@ html.story-ready .about-philosophy[data-benefits] .split-media img.cover { scale
    ============================================================ */
 @keyframes cl-head-out { from { opacity: 1; translate: 0 0; } to { opacity: 0; translate: 0 70px; } }
 @keyframes cl-plane-up { from { opacity: 0; transform: perspective(1400px) translate3d(0, 90px, 0) rotateX(16deg) scale(0.92); } to { opacity: 1; transform: none; } }
-@keyframes cl-tile-up { from { opacity: 0; translate: 0 56px; scale: 0.95; } to { opacity: 1; translate: 0 0; scale: 1; } }
+@keyframes cl-tile-up { from { opacity: 1; translate: 0 24px; scale: 0.98; } to { opacity: 1; translate: 0 0; scale: 1; } }
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
     .page-store .store-hero .section-head { animation: cl-head-out linear both; animation-timeline: view(); animation-range: exit -20% exit 55%; }
     .page-store [data-promo-band] .promo-band { transform-origin: 50% 100%; animation: cl-plane-up linear both; animation-timeline: view(); animation-range: entry 0% cover 32%; }
-    .page-store [data-products-grid] .pcard { animation: cl-tile-up linear both; animation-timeline: view(); animation-range: entry 0% entry 85%; }
+    .page-store [data-products-grid] .pcard { animation: cl-tile-up linear both; animation-timeline: view(); animation-range: entry 0% entry 34%; }
     .page-store [data-products-grid] .pcard.reveal { opacity: 1; transform: none; transition: box-shadow 0.35s, border-color 0.35s; }
   }
 }
 @media (prefers-reduced-motion: no-preference) and (min-width: 1025px) {
   @supports (animation-timeline: view()) {
     /* Siete fórmulas: fila de 4 (centrales 2 y 3) y fila de 3 centrada (central 6). */
-    .page-store [data-products-grid] .pcard { animation-range: entry 0% entry 85%; }
-    .page-store [data-products-grid].is-seven .pcard:is(:nth-child(1), :nth-child(4), :nth-child(5), :nth-child(7)) { animation-range: entry 12% entry 97%; }
-    .page-store [data-products-grid]:not(.is-seven) .pcard:is(:nth-child(4n+1), :nth-child(4n)) { animation-range: entry 12% entry 97%; }
+    .page-store [data-products-grid] .pcard { animation-range: entry 0% entry 34%; }
+    .page-store [data-products-grid].is-seven .pcard:is(:nth-child(1), :nth-child(4), :nth-child(5), :nth-child(7)) { animation-range: entry 5% entry 40%; }
+    .page-store [data-products-grid]:not(.is-seven) .pcard:is(:nth-child(4n+1), :nth-child(4n)) { animation-range: entry 5% entry 40%; }
   }
 }
 @media (prefers-reduced-motion: no-preference) and (max-width: 1024px) {
   @supports (animation-timeline: view()) {
-    .page-store [data-products-grid] .pcard { animation-range: entry 0% entry 85%; }
+    .page-store [data-products-grid] .pcard { animation-range: entry 0% entry 34%; }
   }
 }
 
@@ -3918,7 +3980,7 @@ html.story-ready .manifesto-copy { transform: translate3d(0, calc((1 - var(--me,
   .fs-orbit li:nth-child(2) { right: calc(50% - 270px); }
 }
 @media (max-width: 720px) {
-  .page-store .products-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; width: calc(50% - 6px); justify-self: center; }
+  .page-store .products-grid > :last-child:nth-child(odd):not(:only-child) { grid-column: 1 / -1; width: calc(50% - 6px); justify-self: center; }
 }
 
 /* En el teléfono, el encuadre de Comunidad entra casi a todo el ancho: recortado un 26 % por
