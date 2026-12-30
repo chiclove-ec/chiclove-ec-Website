@@ -2144,9 +2144,15 @@ html.story-ready .manifesto-pin { position: sticky; top: 0; height: 100vh; heigh
   transition: color 0.25s;
 }
 .fs-dot:hover { color: var(--ink); }
-.fs-dot-mark { flex: none; width: 10px; height: 10px; border-radius: 999px; background: var(--a); opacity: 0.34; transition: width 0.4s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.3s; }
-.fs-dot[aria-current] { color: var(--ink); }
-.fs-dot[aria-current] .fs-dot-mark { width: 28px; opacity: 1; }
+.fs-dot-mark {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  background: var(--gomita) center / contain no-repeat;
+  transition: transform .35s cubic-bezier(.2,.75,.23,1);
+}
+.fs-dot[aria-current] { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+.fs-dot[aria-current] .fs-dot-mark { transform: rotate(-10deg) scale(1.17); }
 .fs-scenes { position: relative; min-height: 0; }
 .fs-scene {
   position: absolute;
@@ -2505,7 +2511,9 @@ html.story-ready .cinema-pin { position: sticky; top: 0; height: 100vh; height: 
   .fs-rail { flex-direction: row; justify-content: center; align-self: start; gap: 0; }
   .fs-dot { justify-content: center; width: 44px; min-height: 36px; padding: 0; }
   .fs-dot-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
-  .fs-dot[aria-current] .fs-dot-mark { width: 24px; }
+  .fs-rail li { min-width: 0; }
+  .fs-rail .fs-dot { width: min(44px, (100vw - 32px) / 7); }
+  .fs-dot[aria-current] { background-color: white; }
 }
 
 @media (max-width: 900px) {
@@ -4123,6 +4131,37 @@ html:not(.with-motion) .bo-lines { display: none; }
   .with-motion .bocado .bo-pin { position: relative; top: auto; height: auto; min-height: 0; padding-bottom: 110px; }
   .with-motion .bocado .bo-intro { transform: none; opacity: 1; }
   .with-motion .bocado .bo-lines { display: none; }
+}
+
+/* El panel fijo ya reserva la cabecera. Compensamos el scroll-padding
+   global al llegar desde un enlace para que los botones queden a la vista. */
+.formula-story:not(.is-static) { scroll-margin-top: calc(-40px - var(--header-h)); }
+body:has(> .cl-consent-banner) .formula-story:not(.is-static) .fs-pin {
+  padding-bottom: var(--consent-space, 174px);
+}
+@media (max-width: 900px), (max-height: 790px) {
+  body:has(> .cl-consent-banner) .formula-story:not(.is-static) .fs-pin {
+    padding-top: calc(var(--site-top-h) + 8px);
+    gap: 6px 20px;
+  }
+  body:has(> .cl-consent-banner) .formula-story .fs-for,
+  body:has(> .cl-consent-banner) .formula-story .fs-orbit { display: none; }
+  body:has(> .cl-consent-banner) .formula-story .fs-buy { margin-top: 8px; padding-top: 8px; gap: 8px; }
+}
+@media (max-height: 730px) and (max-width: 900px) {
+  body:has(> .cl-consent-banner) .formula-story:not(.is-static) :is(.fs-head, .fs-packs, .fs-tagline, .fs-word, .fs-gummy) { display: none; }
+  body:has(> .cl-consent-banner) .formula-story:not(.is-static) .fs-pin { grid-template-rows: auto minmax(0,1fr); }
+  body:has(> .cl-consent-banner) .formula-story .fs-name { margin-top: 5px; font-size: clamp(20px,5vw,26px); }
+  body:has(> .cl-consent-banner) .formula-story .fs-price strong { font-size: 20px; }
+}
+@media (max-height: 620px) and (max-width: 900px) {
+  body:has(> .cl-consent-banner) .formula-story:not(.is-static) .fs-visual { display: none; }
+  body:has(> .cl-consent-banner) .formula-story:not(.is-static) .fs-scene { grid-template-rows: 1fr; align-items: center; }
+}
+@media (min-width: 901px) and (max-height: 760px) {
+  body:has(> .cl-consent-banner) .formula-story .fs-name { font-size: 32px; margin-top: 6px; }
+  body:has(> .cl-consent-banner) .formula-story .fs-tagline { font-size: 17px; }
+  body:has(> .cl-consent-banner) .fs-dot { min-height: 34px; padding-block: 2px; }
 }
 
 /* ---------- La gomita de cada fórmula, junto a su frasco ---------- */
