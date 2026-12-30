@@ -444,14 +444,14 @@
     if (clInStock(product)) {
       add = makeEl("button", "btn btn-primary fs-add", "Añadir al carrito");
       add.type = "button";
-      add.setAttribute("aria-label", "Añadir " + product.name + " al carrito");
+      add.setAttribute("aria-label", "Añadir al carrito, " + product.name);
       add.addEventListener("click", function () { cartAdd(product.id, "uno", 1); });
     } else {
       add = restockLink(product, "btn btn-primary fs-add", "Avísame");
     }
     var more = makeEl("a", "btn btn-ghost fs-more-link", "Ver ficha");
     more.href = url;
-    more.setAttribute("aria-label", "Ver la ficha de " + product.name);
+    more.setAttribute("aria-label", "Ver ficha de " + product.name);
     more.setAttribute("data-analytics-item", product.id);
     more.setAttribute("data-analytics-item-name", product.name);
     more.setAttribute("data-analytics-item-category", product.goalLabel);
@@ -495,7 +495,7 @@
       button.setAttribute("data-product-id", product.id);
       button.appendChild(makeEl("span", "fs-dot-mark"));
       button.appendChild(makeEl("span", "fs-dot-label", railLabel(product)));
-      button.setAttribute("aria-label", "Ver " + product.name);
+      button.setAttribute("aria-label", railLabel(product) + ", ver " + product.name);
       button.addEventListener("click", function () { goTo(index); });
       item.appendChild(button);
       rail.appendChild(item);
@@ -634,7 +634,7 @@
       source.href = info.wikipedia;
       source.target = "_blank";
       source.rel = "noopener noreferrer";
-      source.setAttribute("aria-label", "Saber más sobre " + name + " en Wikipedia (se abre en otra pestaña)");
+      source.setAttribute("aria-label", "Saber más en Wikipedia sobre " + name + " (se abre en otra pestaña)");
       panel.appendChild(source);
     }
     return panel;

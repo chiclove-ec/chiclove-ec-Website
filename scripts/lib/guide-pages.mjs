@@ -34,7 +34,7 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
 
   const [beforeMain, afterMain] = chrome;
   const csp = beforeMain.match(/<meta http-equiv="Content-Security-Policy"[^>]*>/)[0];
-  const bodyStart = beforeMain.slice(beforeMain.indexOf("<body"), beforeMain.indexOf("<main>"))
+  const bodyStart = beforeMain.slice(beforeMain.indexOf("<body"))
     .replace(/<body class="[^"]*">/, '<body class="page-about page-guide">')
     .replace(/ aria-current="page"/g, "")
     .replace(/<a href="guias">Guías<\/a>/g, '<a href="guias" aria-current="page">Guías</a>');
@@ -87,7 +87,7 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
       '  <script src="js/frame-guard.js?v=' + token + '"></script>',
       '  <link rel="stylesheet" href="css/styles.css?v=' + token + '">',
       "</head>",
-      bodyStart + "<main>",
+      bodyStart + '<main id="contenido" tabindex="-1">',
       main,
       "  " + footer
     ].join("\n");
