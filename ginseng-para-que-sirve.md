@@ -1,12 +1,12 @@
 # ¿Para qué sirve el ginseng coreano?
 
-> El ginseng coreano, también llamado Panax ginseng, es una raíz de uso tradicional en Asia. Algunos estudios en adultos sugieren un efecto favorable y modesto sobre la fatiga general.
+> El ginseng coreano, también llamado Panax ginseng, es la raíz que en Asia se toma por tradición para tener energía. Al reunir 19 ensayos, se vio un efecto modesto pero favorable sobre el cansancio general. Anti-Stress lo combina con ashwagandha y melisa para tus semanas más intensas.
 
-## Qué sabemos de los ingredientes
+## Lo que ha visto la ciencia
 
-- **19 ensayos. Fatiga general y ginseng.** Al reunirlos, el ginseng mostró un efecto pequeño pero favorable sobre el cansancio que no viene de una enfermedad. [Li y colaboradores, J Integr Complement Med 2023: ginseng](https://pubmed.ncbi.nlm.nih.gov/36730693/)
-- **4 semanas. Fatiga en adultos sanos.** De 52 personas, las que tomaron un extracto de ginseng bajaron más su cansancio que las de placebo en una de las dos escalas usadas. [Lee y colaboradores, J Altern Complement Med 2016: ginseng](https://pubmed.ncbi.nlm.nih.gov/27754709/)
-- **120 adultos. Ánimo y atención.** Con 8 semanas de ashwagandha, la compañera del ginseng en nuestra fórmula, mejoraron la memoria, la atención y el ánimo más que con placebo. [Kale y colaboradores, J Psychoactive Drugs 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/39498904/)
+- **19 ensayos. Menos cansancio general.** Al reunirlos, el ginseng mostró un efecto pequeño pero favorable sobre el cansancio que no viene de una enfermedad. [Li y colaboradores, J Integr Complement Med 2023: ginseng](https://pubmed.ncbi.nlm.nih.gov/36730693/)
+- **4 semanas. Menos fatiga en adultos sanos.** De 52 personas, las que tomaron un extracto de ginseng bajaron más su cansancio que las de placebo en una de las dos escalas usadas. [Lee y colaboradores, J Altern Complement Med 2016: ginseng](https://pubmed.ncbi.nlm.nih.gov/27754709/)
+- **120 adultos. Mejor ánimo, memoria y atención.** Con 8 semanas de ashwagandha, la compañera del ginseng en nuestra fórmula, mejoraron la memoria, la atención y el ánimo más que con placebo. [Kale y colaboradores, J Psychoactive Drugs 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/39498904/)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
@@ -74,4 +74,4 @@ El Panax ginseng. El ginseng americano es otra planta, con otros estudios.
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 30 de diciembre de 2026.

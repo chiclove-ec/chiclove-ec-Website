@@ -1,12 +1,12 @@
 # Vitaminas para mujeres: qué mirar a los 30, a los 40 y a los 50
 
-> Las necesidades nutricionales cambian a lo largo de la vida. Tu alimentación, la menstruación y la etapa en la que te encuentras ayudan a decidir qué nutrientes cuidar y qué consultar antes de elegir un complemento.
+> A los 30, a los 40 y a los 50 tu cuerpo pide cosas distintas. Aquí tienes qué nutrientes cuidar en cada etapa, cómo encontrarlos en la comida y qué gomita te acompaña si lo que buscas es cuidar el cabello, la piel o el deseo.
 
 ## Funciones y estudios de los ingredientes
 
-- **Vitamina C. Formación de colágeno.** La vitamina C participa en la formación normal de colágeno, una proteína que da estructura a la piel. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
-- **8 semanas. Bienestar íntimo en mujeres.** De 80 mujeres con poco deseo, las que tomaron ashwagandha mejoraron más que las de placebo en deseo, excitación, orgasmo y satisfacción. [Ajgaonkar y colaboradores, Cureus 2022: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/36447681/)
-- **Zinc y biotina. Mantenimiento normal del cabello.** Ambos nutrientes contribuyen al mantenimiento normal del cabello. El zinc también contribuye al mantenimiento de las uñas. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **Vitamina C. Tu piel forma su colágeno con ella.** La vitamina C participa en la formación normal de colágeno, una proteína que da estructura a la piel. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **8 semanas. Más deseo y satisfacción.** De 80 mujeres con poco deseo, las que tomaron ashwagandha mejoraron más que las de placebo en deseo, excitación, orgasmo y satisfacción. [Ajgaonkar y colaboradores, Cureus 2022: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/36447681/)
+- **Zinc y biotina. Ayudan a mantener tu cabello.** Ambos nutrientes contribuyen al mantenimiento normal del cabello. El zinc también contribuye al mantenimiento de las uñas. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
@@ -83,4 +83,4 @@ Las que responden a tu objetivo y puedes tomar con constancia. Compara la dosis,
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 30 de diciembre de 2026.

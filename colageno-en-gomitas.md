@@ -1,12 +1,12 @@
 # Colágeno en gomitas: qué aporta a tu piel
 
-> El colágeno es una proteína que da estructura a la piel. La vitamina C participa en su formación normal y la biotina contribuye al mantenimiento de la piel. Radiant Skin reúne estos ingredientes en gomitas de frutos rojos.
+> El colágeno es la proteína que da estructura a tu piel. En una revisión de 26 ensayos, quienes tomaron colágeno hidrolizado tuvieron, en promedio, la piel más hidratada y elástica que con placebo. Radiant Skin lo une a la vitamina C, que tu cuerpo necesita para formar el suyo, en gomitas de frutos rojos.
 
-## Qué sabemos de los ingredientes
+## Lo que ha visto la ciencia
 
-- **Vitamina C. Formación de colágeno.** La vitamina C participa en la formación normal de colágeno, una proteína que da estructura a la piel. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
-- **1721 personas. Hidratación y elasticidad.** Una revisión de 26 ensayos con colágeno hidrolizado observó mejoras promedio en estas dos medidas. Los resultados varían según el diseño del estudio. [Pu y colaboradores, Nutrients 2023: colágeno](https://pubmed.ncbi.nlm.nih.gov/37432180/)
-- **72 mujeres. Una bebida con varios nutrientes.** En un ensayo de 12 semanas, las participantes que tomaron una bebida con colágeno, vitaminas C y E, biotina y zinc mostraron mejoras en hidratación. [Bolke y colaboradores, Nutrients 2019: colágeno con vitaminas](https://pubmed.ncbi.nlm.nih.gov/31627309/)
+- **1721 personas. Piel más hidratada y elástica.** Una revisión de 26 ensayos con colágeno hidrolizado observó mejoras promedio en estas dos medidas. Los resultados varían según el diseño del estudio. [Pu y colaboradores, Nutrients 2023: colágeno](https://pubmed.ncbi.nlm.nih.gov/37432180/)
+- **Vitamina C. Tu piel forma su colágeno con ella.** La vitamina C participa en la formación normal de colágeno, una proteína que da estructura a la piel. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **72 mujeres. Colágeno con vitaminas C y E.** En un ensayo de 12 semanas, las participantes que tomaron una bebida con colágeno, vitaminas C y E, biotina y zinc mostraron mejoras en hidratación. [Bolke y colaboradores, Nutrients 2019: colágeno con vitaminas](https://pubmed.ncbi.nlm.nih.gov/31627309/)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
@@ -55,7 +55,7 @@ Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra po
 ## Preguntas frecuentes
 
 **¿Para qué sirve el colágeno en gomitas?**  
-El colágeno es una proteína estructural de la piel. En Radiant Skin se combina con vitamina C, que participa en la formación normal de colágeno.
+Para cuidar la piel desde dentro. En los ensayos con colágeno hidrolizado, la piel quedó en promedio más hidratada y elástica. En Radiant Skin va con vitamina C, que participa en la formación normal de colágeno.
 
 **¿Qué se ha estudiado sobre el colágeno y la piel?**  
 Algunos ensayos con colágeno hidrolizado observaron mejoras en la hidratación y la elasticidad. Los resultados varían según la preparación y la calidad del estudio.
@@ -83,4 +83,4 @@ Radiant Skin ya lleva biotina, así que no necesitas sumar otro complemento con 
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 30 de diciembre de 2026.

@@ -1,12 +1,12 @@
 # Coenzima Q10 para la piel: para qué sirve y cómo tomarla
 
-> La coenzima Q10 participa en la producción de energía de las células y actúa como antioxidante. En estudios pequeños con adultos se ha investigado también su relación con la textura de la piel.
+> La coenzima Q10 ayuda a tus células a producir energía y actúa como antioxidante. En un ensayo pequeño, quienes la tomaron tuvieron la piel más suave y menos arrugas que con placebo. Radiant Skin la reúne con colágeno, biotina y vitaminas C y E, con sabor a frutos rojos.
 
-## Qué sabemos de los ingredientes
+## Lo que ha visto la ciencia
 
-- **12 semanas. Textura de la piel y coenzima Q10.** En un ensayo con 33 personas, quienes tomaron coenzima Q10 tuvieron la piel más suave y menos arrugas que con placebo. [Žmitek y colaboradores, BioFactors 2017: coenzima Q10](https://pubmed.ncbi.nlm.nih.gov/27548886/)
-- **34 mujeres. Coenzima Q10 con colágeno.** De 40 a 65 años, mejoraron la densidad de la dermis, la suavidad y las arrugas del contorno de los ojos al tomar las dos cosas juntas. [Žmitek y colaboradores, Nutrients 2020: coenzima Q10 y colágeno](https://pubmed.ncbi.nlm.nih.gov/32120787/)
-- **Vitamina C. Formación de colágeno.** La vitamina C participa en la formación normal de colágeno, una proteína que da estructura a la piel. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **12 semanas. Piel más suave, menos arrugas.** En un ensayo con 33 personas, quienes tomaron coenzima Q10 tuvieron la piel más suave y menos arrugas que con placebo. [Žmitek y colaboradores, BioFactors 2017: coenzima Q10](https://pubmed.ncbi.nlm.nih.gov/27548886/)
+- **34 mujeres. Con colágeno, una piel más densa.** De 40 a 65 años, mejoraron la densidad de la dermis, la suavidad y las arrugas del contorno de los ojos al tomar las dos cosas juntas. [Žmitek y colaboradores, Nutrients 2020: coenzima Q10 y colágeno](https://pubmed.ncbi.nlm.nih.gov/32120787/)
+- **Vitamina C. Tu piel forma su colágeno con ella.** La vitamina C participa en la formación normal de colágeno, una proteína que da estructura a la piel. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
@@ -72,4 +72,4 @@ Puede causar insomnio leve en algunas personas. Por eso es mejor tomarla de día
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 30 de diciembre de 2026.

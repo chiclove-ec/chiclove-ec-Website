@@ -1,12 +1,12 @@
 # Vitaminas en gomitas en Ecuador: cómo elegir la tuya
 
-> Para elegir una fórmula, empieza por el ingrediente que te interesa. El zinc contribuye al mantenimiento de las uñas y el cabello. La vitamina C participa en la formación de colágeno. Compara también el sabor, la pauta y los ingredientes que ya tomas.
+> Cabello y uñas, piel, descanso, digestión, calma o deseo: elige por lo que quieres cuidar y tendrás tu fórmula. Aquí ves qué aporta cada ingrediente, a qué sabe, cuánto dura el frasco y qué mirar en la etiqueta.
 
 ## Funciones y estudios de los ingredientes
 
-- **Zinc y biotina. Mantenimiento normal del cabello.** Ambos nutrientes contribuyen al mantenimiento normal del cabello. El zinc también contribuye al mantenimiento de las uñas. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
-- **1683 personas. Tiempo para conciliar el sueño.** En 19 estudios con personas con problemas de sueño, la melatonina acortó unos 7 minutos el tiempo hasta dormirse y sumó unos 8 de sueño. [Ferracioli-Oda y colaboradores, PLoS One 2013: melatonina](https://pubmed.ncbi.nlm.nih.gov/23691095/)
-- **Vitamina C. Formación de colágeno.** La vitamina C participa en la formación normal de colágeno, una proteína que da estructura a la piel. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **Zinc y biotina. Ayudan a mantener tu cabello.** Ambos nutrientes contribuyen al mantenimiento normal del cabello. El zinc también contribuye al mantenimiento de las uñas. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **1683 personas. Dormirse antes y dormir más.** En 19 estudios con personas con problemas de sueño, la melatonina acortó unos 7 minutos el tiempo hasta dormirse y sumó unos 8 de sueño. [Ferracioli-Oda y colaboradores, PLoS One 2013: melatonina](https://pubmed.ncbi.nlm.nih.gov/23691095/)
+- **Vitamina C. Tu piel forma su colágeno con ella.** La vitamina C participa en la formación normal de colágeno, una proteína que da estructura a la piel. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
@@ -79,4 +79,4 @@ Las que indique la etiqueta de tu producto.
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 30 de diciembre de 2026.

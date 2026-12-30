@@ -1,12 +1,12 @@
 # ¿Para qué sirve la biotina y cómo se toma?
 
-> La biotina o vitamina B7 ayuda a aprovechar los nutrientes de los alimentos. Para saber cómo se toma en gomitas, revisa la porción de tu fórmula. Avisa al laboratorio si tomas biotina porque puede alterar algunos análisis de sangre.
+> La biotina o vitamina B7 ayuda a mantener el cabello y la piel, y se ha estudiado en uñas frágiles. En gomitas es fácil de recordar: basta seguir la porción de tu fórmula. Avisa al laboratorio de que la tomas, porque puede alterar algunos análisis de sangre.
 
-## Qué sabemos de los ingredientes
+## Lo que ha visto la ciencia
 
-- **Biotina. Cuidado de la piel.** La biotina es una vitamina del grupo B que contribuye al mantenimiento de la piel y del cabello en condiciones normales. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
-- **Zinc y biotina. Mantenimiento normal del cabello.** Ambos nutrientes contribuyen al mantenimiento normal del cabello. El zinc también contribuye al mantenimiento de las uñas. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
-- **45 personas. Biotina y uñas frágiles.** Con biotina diaria, mejoraron 41 de las 45 personas con uñas frágiles que se pudieron evaluar, tras unos 5 meses y medio. No hubo placebo. [Floersheim, Z Hautkr 1989: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/2648686/)
+- **Biotina. Una vitamina para tu piel.** La biotina es una vitamina del grupo B que contribuye al mantenimiento de la piel y del cabello en condiciones normales. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **Zinc y biotina. Ayudan a mantener tu cabello.** Ambos nutrientes contribuyen al mantenimiento normal del cabello. El zinc también contribuye al mantenimiento de las uñas. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **45 personas. Uñas más firmes.** Con biotina diaria, mejoraron 41 de las 45 personas con uñas frágiles que se pudieron evaluar, tras unos 5 meses y medio. No hubo placebo. [Floersheim, Z Hautkr 1989: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/2648686/)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
@@ -80,4 +80,4 @@ La vitamina es la misma. Elige la que te resulte más fácil de tomar todos los 
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 30 de diciembre de 2026.

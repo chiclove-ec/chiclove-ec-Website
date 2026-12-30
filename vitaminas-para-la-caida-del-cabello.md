@@ -1,12 +1,12 @@
 # Vitaminas para la caída del cabello: cuáles importan y por qué
 
-> La biotina y el zinc contribuyen al mantenimiento normal del cabello. Si notas más caída de la habitual, revisar la alimentación y consultar la causa son dos pasos útiles para elegir cómo cuidarte.
+> La biotina y el zinc ayudan a mantener tu cabello, y a las personas con caída les falta vitamina D con más frecuencia que al resto. Hair & Nails Forte lleva los tres en la misma gomita. Si se te cae más de lo habitual, busca también la causa: aquí tienes las más comunes.
 
-## Qué sabemos de los ingredientes
+## Lo que ha visto la ciencia
 
-- **Zinc y biotina. Mantenimiento normal del cabello.** Ambos nutrientes contribuyen al mantenimiento normal del cabello. El zinc también contribuye al mantenimiento de las uñas. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
-- **23 estudios. Vitamina D y salud capilar.** Entre 3374 personas con caída del cabello, la falta de vitamina D fue bastante más frecuente que entre quienes no la tenían. [Chen y colaboradores, J Cosmet Dermatol 2024: vitamina D](https://pubmed.ncbi.nlm.nih.gov/38010941/)
-- **75 días. Densidad del cabello.** Adultos con caída del cabello o problemas de piel ganaron más densidad y crecimiento con extracto de ashwagandha que con placebo. [Jillella y colaboradores, Phytother Res 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/41770039/)
+- **Zinc y biotina. Ayudan a mantener tu cabello.** Ambos nutrientes contribuyen al mantenimiento normal del cabello. El zinc también contribuye al mantenimiento de las uñas. [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
+- **23 estudios. Vitamina D y cabello, muy ligados.** Entre 3374 personas con caída del cabello, la falta de vitamina D fue bastante más frecuente que entre quienes no la tenían. [Chen y colaboradores, J Cosmet Dermatol 2024: vitamina D](https://pubmed.ncbi.nlm.nih.gov/38010941/)
+- **75 días. Cabello más denso.** Adultos con caída del cabello o problemas de piel ganaron más densidad y crecimiento con extracto de ashwagandha que con placebo. [Jillella y colaboradores, Phytother Res 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/41770039/)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
@@ -80,4 +80,4 @@ La biotina y el zinc ayudan a mantener el cabello en condiciones normales. La ca
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 30 de diciembre de 2026.

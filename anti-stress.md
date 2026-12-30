@@ -43,9 +43,9 @@ En Ecuador esta fórmula se busca como: gomitas de ashwagandha, ashwagandha en g
 
 ## Lo que ha visto la ciencia
 
-- **64 adultos. Estrés percibido.** Tras 60 días, el puntaje de estrés percibido bajó un 44 % en el grupo que recibió extracto de ashwagandha y un 5,5 % con placebo. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
-- **60 días. Cortisol en sangre.** En adultos con estrés crónico, el cortisol bajó en promedio un 28 % con el extracto de ashwagandha estudiado y un 8 % con placebo. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
-- **30 personas. Melisa y calidad del sueño.** En este ensayo, el 87 % de participantes con extracto de melisa informó que dormía mejor, frente al 30 % con placebo. [Di Pierro y colaboradores, Nutrients 2024: melisa](https://pubmed.ncbi.nlm.nih.gov/39683592/)
+- **−44 %. El estrés percibido, mucho más bajo.** Eso bajó en 60 días con extracto de ashwagandha; con placebo, un 5,5 %. Participaron 64 adultos con estrés crónico. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
+- **−28 %. Menos cortisol, la hormona del estrés.** En un ensayo de 60 días con adultos con estrés crónico, eso bajó en la sangre con ashwagandha; con placebo, un 8 %. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
+- **87 %. Dijo dormir mejor.** Fue la respuesta de quienes tomaron extracto de melisa, frente al 30 % con placebo, en un ensayo con 30 personas. [Di Pierro y colaboradores, Nutrients 2024: melisa](https://pubmed.ncbi.nlm.nih.gov/39683592/)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 

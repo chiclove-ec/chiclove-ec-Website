@@ -1,12 +1,12 @@
 # Gomitas de ashwagandha: para qué sirven y cómo tomarlas
 
-> Algunos extractos de ashwagandha se han estudiado para el estrés cotidiano en adultos. Las gomitas Anti-Stress también llevan melisa y ginseng. Conviene revisar la fórmula completa, especialmente si tomas medicación o tienes una enfermedad tiroidea.
+> La ashwagandha es la raíz a la que muchos acuden en las temporadas que no dan tregua. En un ensayo con 64 adultos con estrés crónico, el estrés percibido bajó un 44 % con su extracto y un 5,5 % con placebo. Anti-Stress la combina con melisa y ginseng. Si tienes una enfermedad de la tiroides o tomas medicación, consulta antes.
 
-## Qué sabemos de los ingredientes
+## Lo que ha visto la ciencia
 
-- **64 adultos. Estrés percibido.** Tras 60 días, el puntaje de estrés percibido bajó un 44 % en el grupo que recibió extracto de ashwagandha y un 5,5 % con placebo. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
-- **60 días. Cortisol en sangre.** En adultos con estrés crónico, el cortisol bajó en promedio un 28 % con el extracto de ashwagandha estudiado y un 8 % con placebo. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
-- **400 personas. Calidad del descanso.** Cinco ensayos vieron una mejora pequeña pero clara del sueño, mayor en personas con insomnio y a partir de 8 semanas. [Cheah y colaboradores, PLoS One 2021: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/34559859/)
+- **−44 %. El estrés percibido, mucho más bajo.** Eso bajó en 60 días con extracto de ashwagandha; con placebo, un 5,5 %. Participaron 64 adultos con estrés crónico. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
+- **−28 %. Menos cortisol, la hormona del estrés.** En un ensayo de 60 días con adultos con estrés crónico, eso bajó en la sangre con ashwagandha; con placebo, un 8 %. [Chandrasekhar y colaboradores, Indian J Psychol Med 2012: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/23439798/)
+- **400 personas. También se duerme mejor.** Cinco ensayos vieron una mejora pequeña pero clara del sueño, mayor en personas con insomnio y a partir de 8 semanas. [Cheah y colaboradores, PLoS One 2021: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/34559859/)
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
@@ -55,7 +55,7 @@ Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra po
 ## Preguntas frecuentes
 
 **¿Para qué sirve la ashwagandha?**  
-Algunos estudios con extractos de la raíz han observado mejoras en la percepción del estrés y en la calidad del sueño.
+Para llevar mejor las temporadas de estrés y descansar mejor, que son los dos usos que más se han estudiado con extractos de la raíz.
 
 **¿Qué gomitas de Chic&Love contienen ashwagandha?**  
 Además de [Anti-Stress](https://chiclove-ec.com/anti-stress), la incluyen [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) y [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women). Tienen objetivos e ingredientes distintos. Consulta a un profesional antes de combinar productos que repiten este activo.
@@ -87,4 +87,4 @@ La tienes en gomitas en [la ficha de Anti-Stress](https://chiclove-ec.com/anti-s
 
 ---
 
-Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 29 de diciembre de 2026.
+Información general, no es consejo médico. Los complementos alimenticios no tratan ni previenen enfermedades. Publicada por Chic&Love Ecuador. Última revisión: 30 de diciembre de 2026.
