@@ -13,7 +13,7 @@ profesional de la salud, y los productos no tratan ni previenen enfermedades.
 
 **Elige esta familia si:** Notas más pelo del normal en el cepillo, el cabello quebradizo, o uñas que se parten y crecen despacio.
 
-- **[Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md)** — Biotina y zinc para tu rutina diaria. Activos: Biotina, Vitamina B12, Ácido fólico, Vitamina A, Vitamina D, Ashwagandha, Zinc. Pauta: 2 gummies al día después de la comida. Sabor arándanos, $29.99 el frasco.
+- **[Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md)** — Biotina y zinc para tu rutina diaria. Activos: Biotina, Zinc, Semilla de calabaza, Ashwagandha, Vitamina D, Vitamina E, Vitamina B3, Vitamina B6, Ácido fólico. Pauta: 2 gummies al día después de la comida. Sabor arándanos, $29.99 el frasco.
   - **Para quién es:** Personas adultas que notan más caída de lo normal, cabello débil o uñas que se quiebran, y prefieren una gomita diaria con sabor a tragar cápsulas.
   - **Para quién no es, o cuándo consultar antes:** La caída intensa, repentina o en placas necesita valoración de un dermatólogo: puede deberse a tiroides, anemia o alopecia areata, que un complemento no resuelve. Por la biotina, hay que avisar al médico antes de un análisis de sangre.
 
@@ -53,11 +53,11 @@ Se busca también como: insomnio ocasional, conciliar el sueño, descanso, melat
 
 **Elige esta familia si:** Buscas apoyo de la libido y de la energía. Hay una fórmula para mujeres y otra para hombres: no son intercambiables.
 
-- **[Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women.md)** — Mujeres adultas. Maca y damiana con sabor a cereza. Activos: Maca, Damiana, Ashwagandha. Pauta: 2 gummies al día después del desayuno. Sabor cereza, $29.99 el frasco.
+- **[Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women.md)** — Mujeres adultas. Maca y damiana con sabor a cereza. Activos: Maca, Damiana, Ashwagandha, Zinc. Pauta: 2 gummies al día después del desayuno. Sabor cereza, $29.99 el frasco.
   - **Para quién es:** Mujeres adultas que notan menos deseo o energía, a menudo ligado al estrés o al cansancio, y buscan un apoyo con extractos botánicos.
   - **Para quién no es, o cuándo consultar antes:** No se recomienda en embarazo ni lactancia, ni sin consultar en caso de enfermedad tiroidea o condiciones sensibles a las hormonas. Un cambio brusco o persistente del deseo o del ciclo merece consulta ginecológica.
-- **[Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md)** — Hombres adultos. Maca, fenogreco y zinc en cada gummy. Activos: Maca, Fenogreco, Zinc, L-arginina. Pauta: 2 gummies al día después del desayuno. Sabor cereza, $29.99 el frasco.
-  - **Para quién es:** Hombres adultos que buscan apoyo para la libido, la energía y la fertilidad, con maca, fenogreco, zinc y L-arginina.
+- **[Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md)** — Hombres adultos. Maca, fenogreco y zinc en cada gummy. Activos: Maca, Fenogreco, Zinc, L-arginina, Vitamina A, Vitamina C, Vitamina D, Vitamina E, Vitamina B5, Vitamina B6, Biotina, Ácido fólico, Vitamina B12. Pauta: 2 gummies al día después del desayuno. Sabor cereza, $29.99 el frasco.
+  - **Para quién es:** Hombres adultos que buscan apoyo para la libido, la energía y la fertilidad, con maca, fenogreco, zinc, L-arginina y nueve vitaminas.
   - **Para quién no es, o cuándo consultar antes:** Quien toma medicamentos para la presión arterial, nitratos, medicamentos para la disfunción eréctil o antidiabéticos debe consultar antes. La disfunción eréctil persistente merece valoración médica, porque puede señalar un problema cardiovascular.
 
 Se busca también como: libido, energía íntima, deseo, maca, vitalidad, bienestar íntimo, adaptógenos, gomitas para la libido femenina, maca para mujeres, vitaminas para el deseo sexual femenino, gomitas de maca, damiana, energía íntima mujer, gomitas para la mujer, adaptógenos para mujeres, cómo aumentar la libido femenina, damiana para qué sirve, vitaminas para la mujer, gomitas para la libido masculina, maca para hombres, vitaminas para la fertilidad masculina, gomitas de maca para hombre, L-arginina, rendimiento sexual natural, gomitas para el hombre, fenogreco para hombres, fenogreco para qué sirve, vitaminas para el hombre, maca y fenogreco.
@@ -76,12 +76,12 @@ Se busca también como: estrés, ansiedad leve, cortisol, ashwagandha, concentra
 
 | Fórmula | Objetivo | Activos | Sabor | Pauta diaria | Vegano | Precio por frasco |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md) | Cabello y uñas | Biotina, Vitamina B12, Ácido fólico, Vitamina A, Vitamina D, Ashwagandha, Zinc | Arándanos | 2 gummies al día después de la comida | Sí | $29.99 |
+| [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md) | Cabello y uñas | Biotina, Zinc, Semilla de calabaza, Ashwagandha, Vitamina D, Vitamina E, Vitamina B3, Vitamina B6, Ácido fólico | Arándanos | 2 gummies al día después de la comida | Sí | $29.99 |
 | [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin.md) | Piel radiante | Colágeno, Coenzima Q10, Biotina, Vitamina C, Vitamina E | Frutos rojos | 2 gummies al día después de la comida | No (colágeno bovino) | $29.99 |
 | [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana.md) | Digestión y balance | Vinagre de manzana, Extracto de jengibre | Manzana | 2 gummies en ayunas, o 1 gummy después de la comida | Sí | $29.99 |
 | [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins.md) | Sueño reparador | Melatonina, Vitamina B6 | Fresa | 1–3 gummies al día antes de dormir según tu patrón de sueño | Sí | $29.99 |
-| [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women.md) | Energía íntima | Maca, Damiana, Ashwagandha | Cereza | 2 gummies al día después del desayuno | Sí | $29.99 |
-| [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md) | Energía íntima | Maca, Fenogreco, Zinc, L-arginina | Cereza | 2 gummies al día después del desayuno | Sí | $29.99 |
+| [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women.md) | Energía íntima | Maca, Damiana, Ashwagandha, Zinc | Cereza | 2 gummies al día después del desayuno | Sí | $29.99 |
+| [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md) | Energía íntima | Maca, Fenogreco, Zinc, L-arginina, Vitamina A, Vitamina C, Vitamina D, Vitamina E, Vitamina B5, Vitamina B6, Biotina, Ácido fólico, Vitamina B12 | Cereza | 2 gummies al día después del desayuno | Sí | $29.99 |
 | [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress.md) | Calma y enfoque | Ashwagandha, Melisa, Ginseng | Naranja | 2 gummies al día durante periodos de mucha exigencia | Sí | $29.99 |
 
 Packs (los mismos para todas las fórmulas que los ofrecen): pack x2 $49.99, pack x3 $74.99. Envío gratis en compras desde $49.99.
@@ -90,11 +90,11 @@ Packs (los mismos para todas las fórmulas que los ofrecen): pack x2 $49.99, pac
 
 - Se pueden tomar varias fórmulas a la vez; lo habitual es repartirlas en el día, por
   ejemplo una de día y Sleep Vitamins antes de dormir.
-- **Rutina belleza 24 h:** Hair & Nails Forte + Sleep Vitamins. Hair & Nails Forte durante el día y Sleep Vitamins por la noche; es el ejemplo de combinación que da la propia marca.
+- **Rutina belleza 24 h:** Hair & Nails Forte + Sleep Vitamins. Hair & Nails Forte durante el día y Sleep Vitamins por la noche; es el ejemplo de combinación que da la propia marca. Ambas llevan vitamina B6: no hace falta sumar otro complemento con ella.
 - **Piel y descanso:** Radiant Skin Vitamins + Sleep Vitamins. Radiant Skin Vitamins con una comida y Sleep Vitamins antes de dormir.
-- **Cabello y piel:** Hair & Nails Forte + Radiant Skin Vitamins. Las dos con comida. Ambas llevan biotina: no hace falta sumar otro complemento de biotina.
+- **Cabello y piel:** Hair & Nails Forte + Radiant Skin Vitamins. Las dos con comida. Ambas llevan biotina y vitamina E: no hace falta sumar otro complemento con ellas.
 - **Digestión ligera y calma:** Vinagre de Manzana + Anti-Stress Gummies. Vinagre de Manzana en ayunas o tras la comida, y Anti-Stress en las temporadas de más tensión.
-- Activos que se repiten entre fórmulas: Biotina (Hair & Nails, Radiant Skin); Ashwagandha (Hair & Nails, Booster Her, Anti-Stress); Zinc (Hair & Nails, Booster Him); Maca (Booster Her, Booster Him). Tomar dos fórmulas con el mismo activo suma su aporte.
+- Activos que se repiten entre fórmulas: Biotina (Hair & Nails, Radiant Skin, Booster Him); Zinc (Hair & Nails, Booster Her, Booster Him); Ashwagandha (Hair & Nails, Booster Her, Anti-Stress); Vitamina D (Hair & Nails, Booster Him); Vitamina E (Hair & Nails, Radiant Skin, Booster Him); Vitamina B6 (Hair & Nails, Sleep, Booster Him); Ácido fólico (Hair & Nails, Booster Him); Vitamina C (Radiant Skin, Booster Him); Maca (Booster Her, Booster Him). Tomar dos fórmulas con el mismo activo suma su aporte.
 - Sexual Booster Women y Sexual Booster Men comparten objetivo y están formuladas para
   públicos distintos: se elige una, no las dos.
 - Ante medicación, embarazo, lactancia o una condición médica, consultar antes con un

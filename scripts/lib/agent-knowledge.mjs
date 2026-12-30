@@ -222,6 +222,11 @@ export const ACTIVE_CAUTIONS = Object.freeze({
     "La biotina puede alterar el resultado de algunos análisis de sangre (por ejemplo, " +
     "hormonas tiroideas o troponina). Conviene avisar al médico y al laboratorio antes de " +
     "hacerse análisis.",
+  "Vitamina B3":
+    "En dosis altas puede enrojecer la piel, subir la glucosa y afectar al hígado; no superar " +
+    "la dosis indicada.",
+  "Vitamina B5": "Bien tolerada en las cantidades de un complemento; no superar la dosis indicada.",
+  "Semilla de calabaza": "Evitar en caso de alergia a la calabaza o a sus semillas.",
   "Vitamina B12": "Bien tolerada en las cantidades de un complemento; no superar la dosis indicada.",
   "Ácido fólico":
     "En embarazo o planificación de embarazo, la dosis de ácido fólico debe indicarla un " +
@@ -274,6 +279,9 @@ export const ACTIVE_CAUTIONS = Object.freeze({
 /* Nombre en inglés de cada activo, para /en.md. Toda clave debe existir en CL_ACTIVES. */
 export const ACTIVE_NAMES_EN = Object.freeze({
   "Biotina": "Biotin",
+  "Vitamina B3": "Vitamin B3 (niacin)",
+  "Vitamina B5": "Vitamin B5 (pantothenic acid)",
+  "Semilla de calabaza": "Pumpkin seed extract",
   "Vitamina B12": "Vitamin B12",
   "Ácido fólico": "Folic acid",
   "Vitamina A": "Vitamin A",
@@ -326,8 +334,8 @@ export const PRODUCT_NOTES = Object.freeze({
       "deberse a tiroides, anemia o alopecia areata, que un complemento no resuelve. Por la " +
       "biotina, hay que avisar al médico antes de un análisis de sangre.",
     standout:
-      "Es la fórmula con la que nació la marca. Reúne siete activos en una sola gummy: " +
-      "biotina, vitamina B12, ácido fólico, vitaminas A y D, zinc y ashwagandha.",
+      "Es la fórmula con la que nació la marca. Reúne nueve activos en una sola gummy: " +
+      "biotina, zinc, semilla de calabaza, ashwagandha, ácido fólico y vitaminas D, E, B3 y B6.",
     en: Object.freeze({
       goal: "hair and nails",
       flavor: "blueberry",
@@ -455,13 +463,13 @@ export const PRODUCT_NOTES = Object.freeze({
       "tiroidea o condiciones sensibles a las hormonas. Un cambio brusco o persistente del " +
       "deseo o del ciclo merece consulta ginecológica.",
     standout:
-      "Está formulada para la mujer, con maca, damiana y ashwagandha; su equivalente " +
+      "Está formulada para la mujer, con maca, damiana, ashwagandha y zinc; su equivalente " +
       "masculino es Sexual Booster Men, y no son intercambiables.",
     en: Object.freeze({
       goal: "intimate energy (women)",
       flavor: "cherry",
       dose: "2 gummies a day after breakfast.",
-      summary: "Maca, damiana and ashwagandha for women's libido and energy. Adult women only."
+      summary: "Maca, damiana, ashwagandha and zinc for women's libido and energy. Adult women only."
     })
   }),
   "sexual-booster-men": Object.freeze({
@@ -480,7 +488,7 @@ export const PRODUCT_NOTES = Object.freeze({
     ],
     idealFor:
       "Hombres adultos que buscan apoyo para la libido, la energía y la fertilidad, con " +
-      "maca, fenogreco, zinc y L-arginina.",
+      "maca, fenogreco, zinc, L-arginina y nueve vitaminas.",
     notFor:
       "Quien toma medicamentos para la presión arterial, nitratos, medicamentos para la " +
       "disfunción eréctil o antidiabéticos debe consultar antes. La disfunción eréctil " +
@@ -492,7 +500,7 @@ export const PRODUCT_NOTES = Object.freeze({
       goal: "intimate energy (men)",
       flavor: "cherry",
       dose: "2 gummies a day after breakfast.",
-      summary: "Maca, fenugreek, zinc and L-arginine for men's libido, performance and fertility. Adult men only."
+      summary: "Maca, fenugreek, zinc, L-arginine and nine vitamins for men's libido, performance and fertility. Adult men only."
     })
   }),
   "anti-stress": Object.freeze({
@@ -539,7 +547,7 @@ export const ROUTINES = Object.freeze([
   Object.freeze({
     name: "Rutina belleza 24 h",
     products: ["hair-nails-forte", "sleep-vitamins"],
-    note: "Hair & Nails Forte durante el día y Sleep Vitamins por la noche; es el ejemplo de combinación que da la propia marca."
+    note: "Hair & Nails Forte durante el día y Sleep Vitamins por la noche; es el ejemplo de combinación que da la propia marca. Ambas llevan vitamina B6: no hace falta sumar otro complemento con ella."
   }),
   Object.freeze({
     name: "Piel y descanso",
@@ -549,7 +557,7 @@ export const ROUTINES = Object.freeze([
   Object.freeze({
     name: "Cabello y piel",
     products: ["hair-nails-forte", "radiant-skin"],
-    note: "Las dos con comida. Ambas llevan biotina: no hace falta sumar otro complemento de biotina."
+    note: "Las dos con comida. Ambas llevan biotina y vitamina E: no hace falta sumar otro complemento con ellas."
   }),
   Object.freeze({
     name: "Digestión ligera y calma",

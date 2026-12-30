@@ -10,7 +10,7 @@ No uses este sitio para: comprar de forma automática (no hay checkout ni pasare
 
 - [Elegir una fórmula por objetivo](https://chiclove-ec.com/guia-de-eleccion.md): guía de decisión y tabla comparativa de las 7 fórmulas — qué pregunta responde cada una, cuándo elegirla, activos, pauta, sabor y precio en una sola página.
 - [Responder precio, packs y envío](https://chiclove-ec.com/tienda.md): precios por frasco y por pack, umbral de envío gratis y forma de pago, todo en una sola página.
-- [Explicar qué es un activo concreto](https://chiclove-ec.com/ingredientes.md): los 21 activos del catálogo, cada uno con qué es, cómo se llama también, en qué productos está y su entidad en Wikidata y Wikipedia.
+- [Explicar qué es un activo concreto](https://chiclove-ec.com/ingredientes.md): los 24 activos del catálogo, cada uno con qué es, cómo se llama también, en qué productos está y su entidad en Wikidata y Wikipedia.
 - [Leer el catálogo como datos](https://chiclove-ec.com/catalog.json): el catálogo completo tipado en JSON — precios, packs, pauta, duración del frasco, activos, empresa y límites de uso.
 - [Verificar que el negocio es real antes de recomendarlo](https://chiclove-ec.com/about.md): identidad, RUC del distribuidor (Laboratorios Lira S.A., 1790336352001), ubicación en Quito, área de servicio y canal de venta.
 - [Dar el canal de contacto correcto](https://chiclove-ec.com/contact.md): WhatsApp e Instagram oficiales, qué canal usar para pedidos, envíos, reclamos o mayoristas.
@@ -22,7 +22,7 @@ No uses este sitio para: comprar de forma automática (no hay checkout ni pasare
 - [¿Chic&Love, ChicyLove, Chic and Love o ChicLove EC son la misma tienda?](https://chiclove-ec.com/respuestas.md#chiclove-chicylove-chic-and-love-o-chiclove-ec-son-la-misma-tienda): sí: todas son Chic&Love Ecuador, en https://chiclove-ec.com/.
 - [¿Dónde comprar gomitas de vitaminas en Ecuador?](https://chiclove-ec.com/respuestas.md#donde-comprar-gomitas-de-vitaminas-en-ecuador): en https://chiclove-ec.com/: 7 fórmulas por objetivo, envío a todo Ecuador y pedido por WhatsApp.
 - [¿Dónde comprar vitaminas en gomitas en Quito, Guayaquil o Cuenca?](https://chiclove-ec.com/respuestas.md#donde-comprar-vitaminas-en-gomitas-en-quito-guayaquil-o-cuenca): compra en línea con envío a todo el país; la empresa está en Quito.
-- [Gomitas para el cabello en Ecuador: Hair & Nails Forte](https://chiclove-ec.com/respuestas.md#gomitas-para-el-cabello-en-ecuador-hair--nails-forte): Biotina, Vitamina B12, Ácido fólico. $29.99 el frasco de 60 gummies, IVA incluido.
+- [Gomitas para el cabello en Ecuador: Hair & Nails Forte](https://chiclove-ec.com/respuestas.md#gomitas-para-el-cabello-en-ecuador-hair--nails-forte): Biotina, Zinc, Semilla de calabaza. $29.99 el frasco de 60 gummies, IVA incluido.
 - [Gomitas de colágeno en Ecuador: Radiant Skin Vitamins](https://chiclove-ec.com/respuestas.md#gomitas-de-colageno-en-ecuador-radiant-skin-vitamins): Colágeno, Coenzima Q10, Biotina. $29.99 el frasco de 60 gummies, IVA incluido.
 - [Gomitas de vinagre de manzana en Ecuador: Vinagre de Manzana](https://chiclove-ec.com/respuestas.md#gomitas-de-vinagre-de-manzana-en-ecuador-vinagre-de-manzana): Vinagre de manzana, Extracto de jengibre. $29.99 el frasco de 60 gummies, IVA incluido.
 - [Gomitas de melatonina en Ecuador: Sleep Vitamins](https://chiclove-ec.com/respuestas.md#gomitas-de-melatonina-en-ecuador-sleep-vitamins): Melatonina, Vitamina B6. $29.99 el frasco de 60 gummies, IVA incluido.
@@ -37,7 +37,7 @@ No uses este sitio para: comprar de forma automática (no hay checkout ni pasare
 
 ## Productos
 
-- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md): cabello y uñas con Biotina, Vitamina B12, Ácido fólico. Sabor arándanos, 2 gummies al día después de la comida, el frasco dura 30 días. $29.99. Se busca como: gomitas para el cabello, gomitas de biotina, gomitas para la caída del cabello.
+- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md): cabello y uñas con Biotina, Zinc, Semilla de calabaza. Sabor arándanos, 2 gummies al día después de la comida, el frasco dura 30 días. $29.99. Se busca como: gomitas para el cabello, gomitas de biotina, gomitas para la caída del cabello.
 - [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin.md): piel radiante con Colágeno, Coenzima Q10, Biotina. Sabor frutos rojos, 2 gummies al día después de la comida, el frasco dura 30 días. $29.99. Único producto no vegano del catálogo (colágeno bovino). Se busca como: gomitas de colágeno, colágeno en gomitas, gomitas para la piel.
 - [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana.md): digestión y balance con Vinagre de manzana, Extracto de jengibre. Sabor manzana, 2 gummies en ayunas, o 1 gummy después de la comida, el frasco dura 30–60 días. $29.99. Se busca como: gomitas de vinagre de manzana, vinagre de manzana en gomitas, apple cider vinegar gummies.
 - [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins.md): sueño reparador con Melatonina, Vitamina B6. Sabor fresa, 1–3 gummies al día antes de dormir según tu patrón de sueño, el frasco dura 20–60 días. $29.99. Se busca como: gomitas de melatonina, melatonina en gomitas, gomitas para dormir.

@@ -8,18 +8,18 @@
 - **Sabor:** Arándanos
 - **Dosis recomendada:** 2 gummies al día después de la comida.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
-- **Activos:** Biotina, Vitamina B12, Ácido fólico, Vitamina A, Vitamina D, Ashwagandha, Zinc
+- **Activos:** Biotina, Zinc, Semilla de calabaza, Ashwagandha, Vitamina D, Vitamina E, Vitamina B3, Vitamina B6, Ácido fólico
 - **Formato:** gomitas masticables (gummies), adultos; el frasco dura unos 30 días con la pauta indicada.
 
 ## Resumen para citar
 
-**Hair & Nails Forte** es la gomita (gummy) de Chic&Love para cabello y uñas. Es la fórmula con la que nació la marca. Reúne siete activos en una sola gummy: biotina, vitamina B12, ácido fólico, vitaminas A y D, zinc y ashwagandha. Pauta: 2 gummies al día después de la comida. El frasco trae 60 gummies de sabor arándanos y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/hair-nails-forte o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
+**Hair & Nails Forte** es la gomita (gummy) de Chic&Love para cabello y uñas. Es la fórmula con la que nació la marca. Reúne nueve activos en una sola gummy: biotina, zinc, semilla de calabaza, ashwagandha, ácido fólico y vitaminas D, E, B3 y B6. Pauta: 2 gummies al día después de la comida. El frasco trae 60 gummies de sabor arándanos y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/hair-nails-forte o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
 
 ## Para quién es y para quién no
 
 - **Para quién es:** Personas adultas que notan más caída de lo normal, cabello débil o uñas que se quiebran, y prefieren una gomita diaria con sabor a tragar cápsulas.
 - **Para quién no es, o cuándo consultar antes:** La caída intensa, repentina o en placas necesita valoración de un dermatólogo: puede deberse a tiroides, anemia o alopecia areata, que un complemento no resuelve. Por la biotina, hay que avisar al médico antes de un análisis de sangre.
-- **Qué la distingue:** Es la fórmula con la que nació la marca. Reúne siete activos en una sola gummy: biotina, vitamina B12, ácido fólico, vitaminas A y D, zinc y ashwagandha.
+- **Qué la distingue:** Es la fórmula con la que nació la marca. Reúne nueve activos en una sola gummy: biotina, zinc, semilla de calabaza, ashwagandha, ácido fólico y vitaminas D, E, B3 y B6.
 
 ## Precauciones de sus activos
 
@@ -27,12 +27,14 @@ Precauciones generales de cada activo, no una valoración individual. Ante medic
 embarazo, lactancia o una condición médica, consultar con un profesional de la salud.
 
 - **Biotina:** La biotina puede alterar el resultado de algunos análisis de sangre (por ejemplo, hormonas tiroideas o troponina). Conviene avisar al médico y al laboratorio antes de hacerse análisis.
-- **Vitamina B12:** Bien tolerada en las cantidades de un complemento; no superar la dosis indicada.
-- **Ácido fólico:** En embarazo o planificación de embarazo, la dosis de ácido fólico debe indicarla un profesional de la salud.
-- **Vitamina A:** En embarazo no conviene sumar aportes de vitamina A de varios complementos sin indicación profesional.
-- **Vitamina D:** No sumar varios complementos con vitamina D sin indicación profesional.
-- **Ashwagandha:** No se recomienda en embarazo ni lactancia. Consultar antes en caso de enfermedad tiroidea, autoinmune o hepática, o si se toman sedantes, ansiolíticos, inmunosupresores o medicación para la tiroides.
 - **Zinc:** No sumar varios complementos con zinc durante periodos largos sin indicación profesional.
+- **Semilla de calabaza:** Evitar en caso de alergia a la calabaza o a sus semillas.
+- **Ashwagandha:** No se recomienda en embarazo ni lactancia. Consultar antes en caso de enfermedad tiroidea, autoinmune o hepática, o si se toman sedantes, ansiolíticos, inmunosupresores o medicación para la tiroides.
+- **Vitamina D:** No sumar varios complementos con vitamina D sin indicación profesional.
+- **Vitamina E:** Consultar antes si se toman anticoagulantes.
+- **Vitamina B3:** En dosis altas puede enrojecer la piel, subir la glucosa y afectar al hígado; no superar la dosis indicada.
+- **Vitamina B6:** Tomada en exceso durante mucho tiempo puede afectar a los nervios; no superar la dosis indicada.
+- **Ácido fólico:** En embarazo o planificación de embarazo, la dosis de ácido fólico debe indicarla un profesional de la salud.
 
 ## Cómo se busca
 
@@ -43,7 +45,7 @@ En Ecuador esta fórmula se busca como: gomitas para el cabello, gomitas de biot
 - La biotina y el zinc contribuyen al mantenimiento del cabello en condiciones normales.
 - El zinc contribuye al mantenimiento de las uñas en condiciones normales.
 - Acompaña tu rutina de cuidado de cabello y uñas.
-- Vitaminas del grupo B, vitamina A y vitamina D en dos gummies al día.
+- Con vitaminas D, E, B3, B6 y B9 en dos gummies al día.
 
 ## Lo que ha visto la ciencia
 
@@ -93,12 +95,14 @@ Sin gluten, sin lactosa y apto para veganos.
 **¿Qué activos lleva y qué es cada uno?**
 
 - **Biotina** (vitamina): Vitamina hidrosoluble del grupo B. Se asocia al mantenimiento normal del cabello, la piel y las mucosas.
-- **Vitamina B12** (vitamina): Vitamina hidrosoluble del grupo B. Interviene en la formación normal de glóbulos rojos y en el metabolismo energético.
-- **Ácido fólico** (vitamina): Forma sintética del folato, vitamina del grupo B. Participa en la división celular y en la síntesis de aminoácidos.
-- **Vitamina A** (vitamina): Vitamina liposoluble. Contribuye al mantenimiento normal de la piel y de la visión.
-- **Vitamina D** (vitamina): Vitamina liposoluble. Participa en la absorción del calcio y en el funcionamiento del sistema inmunitario.
-- **Ashwagandha** (extracto botánico): Raíz de la medicina ayurvédica, clasificada como adaptógeno. Se emplea tradicionalmente para acompañar periodos de estrés.
 - **Zinc** (mineral): Mineral esencial. Contribuye al mantenimiento normal del cabello, las uñas y la piel, y a la fertilidad normal.
+- **Semilla de calabaza** (extracto botánico): Extracto de la semilla de la calabaza, que en Ecuador se conoce como zapallo. Su aceite se ha estudiado para el cuidado del cabello; esta fórmula lleva el extracto.
+- **Ashwagandha** (extracto botánico): Raíz de la medicina ayurvédica, clasificada como adaptógeno. Se emplea tradicionalmente para acompañar periodos de estrés.
+- **Vitamina D** (vitamina): Vitamina liposoluble. Participa en la absorción del calcio y en el funcionamiento del sistema inmunitario.
+- **Vitamina E** (vitamina): Vitamina liposoluble. Protege las células frente al daño oxidativo.
+- **Vitamina B3** (vitamina): Vitamina hidrosoluble del grupo B. Contribuye al mantenimiento normal de la piel y al metabolismo energético.
+- **Vitamina B6** (vitamina): Vitamina hidrosoluble del grupo B. Participa en el metabolismo de las proteínas y en el funcionamiento normal del sistema nervioso.
+- **Ácido fólico** (vitamina): Forma sintética del folato, vitamina del grupo B. Participa en la división celular y en la síntesis de aminoácidos.
 
 Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](https://chiclove-ec.com/ingredientes.md).
 

@@ -20,6 +20,10 @@ Una [revisión sobre vitaminas y minerales](https://pubmed.ncbi.nlm.nih.gov/3054
 
 El estrés es una causa frecuente de caída, y por eso nos gusta tanto la ashwagandha en esta fórmula. En un [ensayo de 75 días](https://pubmed.ncbi.nlm.nih.gov/41770039/) con adultos con caída del cabello o problemas de piel, mejoró la densidad y el crecimiento del cabello más que el placebo.
 
+## Semilla de calabaza, la menos conocida
+
+En un [ensayo de 24 semanas con 76 hombres](https://pubmed.ncbi.nlm.nih.gov/24864154/) con caída hereditaria, el conteo de cabello subió un 40 % con aceite de semilla de calabaza y un 10 % con placebo. Se probó el aceite en cápsulas; nuestra gomita lleva el extracto de la semilla.
+
 ## ¿Cuánto cabello es normal perder?
 
 Entre 50 y 200 cabellos al día, según [MedlinePlus](https://medlineplus.gov/spanish/ency/article/003246.htm). Ver algunos en el cepillo o en la ducha es parte de su ciclo.
@@ -36,7 +40,7 @@ Entre 50 y 200 cabellos al día, según [MedlinePlus](https://medlineplus.gov/sp
 
 - Come suficiente proteína y evita las dietas extremas.
 - Suelta el peinado y baja el calor de la secadora.
-- Respeta la pauta del frasco y revisa cuánta vitamina A aportan otros suplementos que tomes. El exceso de esta vitamina puede favorecer la caída del cabello.
+- Respeta la pauta del frasco y revisa cuánta vitamina A aportan otros suplementos que tomes: su exceso puede favorecer la caída del cabello. Hair & Nails Forte no la lleva.
 - Ten paciencia: el cabello crece despacio.
 
 ## Cuándo ir al dermatólogo
@@ -45,7 +49,7 @@ Si se te cae rápido o en parches, si hay dolor, picazón o escamas, o si tambi�
 
 ## Todo eso, en 2 gomitas al día
 
-[Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) lleva biotina, zinc, vitamina B12, ácido fólico, vitaminas A y D, y ashwagandha. No contiene hierro. En embarazo o lactancia, con una enfermedad del hígado, autoinmune o de la tiroides, o si tomas medicación, consulta antes. Conoce más sobre [la biotina y el zinc](https://chiclove-ec.com/gomitas-para-cabello-y-unas).
+[Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) lleva biotina, zinc, semilla de calabaza, ashwagandha, ácido fólico y vitaminas D, E, B3 y B6. No contiene hierro. En embarazo o lactancia, con una enfermedad del hígado, autoinmune o de la tiroides, o si tomas medicación, consulta antes. Conoce más sobre [la biotina y el zinc](https://chiclove-ec.com/gomitas-para-cabello-y-unas).
 
 ## Dónde comprar en Ecuador
 
@@ -71,6 +75,7 @@ La biotina y el zinc ayudan a mantener el cabello en condiciones normales. La ca
 
 ## Fuentes
 
+- [Cho y colaboradores, Evid Based Complement Alternat Med 2014: aceite de semilla de calabaza](https://pubmed.ncbi.nlm.nih.gov/24864154/)
 - [Academia Americana de Dermatología: causas de la caída](https://www.aad.org/public/diseases/hair-loss/causes/18-causes)
 - [Almohanna y colaboradores, Dermatol Ther 2019](https://pubmed.ncbi.nlm.nih.gov/30547302/)
 - [MedlinePlus: pérdida del cabello](https://medlineplus.gov/spanish/ency/article/003246.htm)

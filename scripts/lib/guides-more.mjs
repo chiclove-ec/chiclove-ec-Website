@@ -209,12 +209,12 @@ export const MORE_GUIDES = [
         ul: [
           "Avisa que tomas biotina antes de un análisis de sangre: puede alterar algunos resultados.",
           "El colágeno de Radiant Skin es bovino: evítalo si tienes alergia a esa proteína.",
-          "En el embarazo, la lactancia o si tomas medicación, consulta primero. Hair & Nails Forte lleva ashwagandha y vitamina A."
+          "En el embarazo, la lactancia o si tomas medicación, consulta primero. Hair & Nails Forte lleva ashwagandha."
         ]
       },
       {
         h: "Tus dos opciones",
-        p: ["[Radiant Skin Vitamins](radiant-skin) reúne colágeno, coenzima Q10, biotina y vitaminas C y E. [Hair & Nails Forte](hair-nails-forte) reúne biotina, zinc, ácido fólico, ashwagandha y vitaminas A, B12 y D, y es vegana."]
+        p: ["[Radiant Skin Vitamins](radiant-skin) reúne colágeno, coenzima Q10, biotina y vitaminas C y E. [Hair & Nails Forte](hair-nails-forte) reúne biotina, zinc, semilla de calabaza, ashwagandha, ácido fólico y vitaminas D, E, B3 y B6, y es vegana."]
       }
     ],
     faq: [
@@ -358,7 +358,7 @@ export const MORE_GUIDES = [
         h: "Antes de tomar biotina",
         ul: [
           "Avisa que la tomas antes de un análisis de sangre: puede alterar algunos resultados.",
-          "Hair & Nails Forte lleva también vitamina A y ashwagandha: no la tomes en el embarazo, la lactancia o con enfermedades del hígado, autoinmunes o de la tiroides sin indicación médica."
+          "Hair & Nails Forte lleva también ashwagandha: no la tomes en el embarazo, la lactancia o con enfermedades del hígado, autoinmunes o de la tiroides sin indicación médica."
         ]
       },
       {
@@ -480,7 +480,7 @@ export const MORE_GUIDES = [
     products: ["sexual-booster-men"],
     findings: ["zincHombres", "fenogrecoSexual", "fenogrecoLibido"],
     offer: {
-      "sexual-booster-men": "Fenogreco, maca, zinc y L-arginina en 2 gomitas con sabor a cereza."
+      "sexual-booster-men": "Fenogreco, maca, zinc, L-arginina y nueve vitaminas en 2 gomitas con sabor a cereza."
     },
     keywords: ["fenogreco para qué sirve", "fenogreco para hombres", "fenogreco y testosterona", "vitaminas para hombres", "maca y fenogreco", "libido masculina"],
     actives: ["Fenogreco", "Maca", "Zinc", "L-arginina"],
@@ -516,14 +516,15 @@ export const MORE_GUIDES = [
           "Puede bajar el azúcar en la sangre: consulta si usas insulina u otra medicación para la diabetes.",
           "Consulta también si tomas anticoagulantes, nitratos o medicación para la presión o la disfunción eréctil, y no lo tomes después de un infarto reciente.",
           "Evítalo si eres alérgico al maní, al garbanzo o a otras legumbres.",
+          "La fórmula lleva biotina: avisa que la tomas antes de un análisis de sangre.",
           "Puede causar diarrea, náuseas u otras molestias digestivas.",
           "Si la disfunción eréctil es persistente, ve al médico: a veces avisa de un problema del corazón."
         ]
       },
       {
-        h: "Los cuatro, en una gomita",
+        h: "Todo junto, en una gomita",
         p: [
-          "[Sexual Booster Men](sexual-booster-men) reúne maca, fenogreco, zinc y L-arginina con sabor a cereza. Son 2 gomitas al día después del desayuno, solo para hombres adultos."
+          "[Sexual Booster Men](sexual-booster-men) reúne maca, fenogreco, zinc y L-arginina con vitaminas A, C, D, E y del grupo B, y sabe a cereza. Son 2 gomitas al día después del desayuno, solo para hombres adultos."
         ]
       }
     ],
@@ -555,7 +556,7 @@ export const MORE_GUIDES = [
     products: ["sexual-booster-women"],
     findings: ["ashwaMujer", "macaMujeres", "damianaFormula"],
     offer: {
-      "sexual-booster-women": "Maca, damiana y ashwagandha en 2 gomitas con sabor a cereza, después del desayuno."
+      "sexual-booster-women": "Maca, damiana, ashwagandha y zinc en 2 gomitas con sabor a cereza, después del desayuno."
     },
     keywords: ["libido femenina", "falta de deseo sexual en la mujer", "damiana para qué sirve", "maca para mujeres", "cómo aumentar la libido femenina", "potenciador sexual femenino natural"],
     actives: ["Damiana", "Maca", "Ashwagandha"],
@@ -598,7 +599,7 @@ export const MORE_GUIDES = [
       {
         h: "Las tres plantas, en una gomita",
         p: [
-          "[Sexual Booster Women](sexual-booster-women) combina maca, damiana y ashwagandha con sabor a cereza. Es vegana y se toma después del desayuno, solo para mujeres adultas."
+          "[Sexual Booster Women](sexual-booster-women) combina maca, damiana y ashwagandha, con zinc y sabor a cereza. Es vegana y se toma después del desayuno, solo para mujeres adultas."
         ]
       }
     ],
@@ -642,7 +643,7 @@ export const MORE_GUIDES = [
       {
         h: "Con comida o en ayunas",
         p: [
-          "Las vitaminas A, D, E y K se absorben mejor cuando la comida lleva algo de grasa, explica [MedlinePlus](https://medlineplus.gov/spanish/ency/article/002399.htm). Por eso una fórmula con vitaminas A y D va bien después del almuerzo.",
+          "Las vitaminas A, D, E y K se absorben mejor cuando la comida lleva algo de grasa, explica [MedlinePlus](https://medlineplus.gov/spanish/ency/article/002399.htm). Por eso una fórmula con vitaminas D y E, como Hair & Nails Forte, va bien después del almuerzo.",
           "La vitamina C y las vitaminas del grupo B son hidrosolubles. Para elegir un horario, revisa también los demás ingredientes de tu fórmula."
         ]
       },
@@ -669,8 +670,8 @@ export const MORE_GUIDES = [
         h: "Ingredientes que comparten varias fórmulas",
         ul: [
           "Ashwagandha: está en Hair & Nails Forte, Anti-Stress y Sexual Booster Women. Elige una de las tres.",
-          "Zinc: está en Hair & Nails Forte y Sexual Booster Men.",
-          "Vitaminas A y D: el cuerpo las almacena, así que revisa si tu multivitamínico ya las lleva.",
+          "Zinc: está en Hair & Nails Forte y en los dos Sexual Booster.",
+          "Vitaminas A y D: el cuerpo las almacena. Hair & Nails Forte lleva D y Sexual Booster Men, las dos: revisa si tu multivitamínico ya las tiene.",
           "Ninguna gomita se toma por encima de la dosis de la etiqueta, aunque sepa a dulce."
         ]
       },
@@ -799,7 +800,7 @@ export const MORE_GUIDES = [
     products: ["hair-nails-forte", "radiant-skin"],
     findings: ["biotinaPiel", "nutrientesCabello", "biotinaUnas"],
     offer: {
-      "hair-nails-forte": "Biotina con zinc, ácido fólico, ashwagandha y vitaminas A, B12 y D, para el cabello y las uñas.",
+      "hair-nails-forte": "Biotina con zinc, semilla de calabaza, ashwagandha y vitaminas D y E, para el cabello y las uñas.",
       "radiant-skin": "Biotina con colágeno, coenzima Q10 y vitaminas C y E, para la piel."
     },
     keywords: ["biotina para qué sirve", "biotina cómo se toma", "biotina efectos secundarios", "biotina para mujeres", "biotina para hombres", "vitamina B7", "gomitas de biotina"],
@@ -838,7 +839,7 @@ export const MORE_GUIDES = [
         ul: [
           "Antes de un análisis de sangre, indica al médico y al laboratorio qué suplemento tomas y en qué cantidad. La biotina puede alterar algunos resultados, como los de la tiroides. Sigue las indicaciones del equipo que solicita el examen.",
           "Por vía oral, es probable que sea segura para la mayoría de las personas.",
-          "Mira el resto de la fórmula: Hair & Nails Forte lleva ashwagandha y vitamina A, así que no es para el embarazo ni la lactancia sin indicación médica.",
+          "Mira el resto de la fórmula: Hair & Nails Forte lleva ashwagandha, así que no es para el embarazo ni la lactancia sin indicación médica.",
           "Si se te cae mucho el cabello, a parches o de golpe, ve al dermatólogo."
         ]
       },
@@ -879,9 +880,9 @@ export const MORE_GUIDES = [
     findingsTitle: "Funciones y estudios de los ingredientes",
     findings: ["vitaminaCPiel", "ashwaMujer", "nutrientesCabello"],
     offer: {
-      "hair-nails-forte": "Cabello y uñas: biotina, zinc, ácido fólico, ashwagandha y vitaminas A, B12 y D.",
+      "hair-nails-forte": "Cabello y uñas: biotina, zinc, semilla de calabaza, ashwagandha y vitaminas D y E.",
       "radiant-skin": "Piel: colágeno, coenzima Q10, biotina y vitaminas C y E.",
-      "sexual-booster-women": "Deseo y energía: maca, damiana y ashwagandha, solo para ella."
+      "sexual-booster-women": "Deseo y energía: maca, damiana, ashwagandha y zinc, solo para ella."
     },
     keywords: ["vitaminas para mujeres", "vitaminas para mujeres de 40 años", "vitaminas para mujeres de 50 años", "vitaminas para mujeres de 30 años", "vitaminas en gomitas para mujer", "vitaminas para la menopausia"],
     actives: ["Ácido fólico", "Vitamina D", "Vitamina B12", "Colágeno"],
@@ -905,7 +906,7 @@ export const MORE_GUIDES = [
         h: "Desde los 50: calcio, vitamina D y B12",
         ul: [
           "Calcio: la necesidad sube a [1200 miligramos al día](https://medlineplus.gov/spanish/ency/article/002412.htm) a partir de los 51. La mejor fuente son los lácteos; las sardinas con hueso también ayudan.",
-          "Vitamina B12: su falta es [más común después de los 50](https://medlineplus.gov/spanish/ency/article/002403.htm) y en dietas vegetarianas o veganas."
+          "Vitamina B12: su falta es [más común después de los 50](https://medlineplus.gov/spanish/ency/article/002403.htm) y en dietas vegetarianas o veganas. Nuestras fórmulas para mujer no la llevan: pide consejo médico si te falta."
         ]
       },
       {

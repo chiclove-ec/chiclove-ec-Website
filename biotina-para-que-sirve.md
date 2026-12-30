@@ -36,7 +36,7 @@ La etiqueta de [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) y 
 
 - Antes de un análisis de sangre, indica al médico y al laboratorio qué suplemento tomas y en qué cantidad. La biotina puede alterar algunos resultados, como los de la tiroides. Sigue las indicaciones del equipo que solicita el examen.
 - Por vía oral, es probable que sea segura para la mayoría de las personas.
-- Mira el resto de la fórmula: Hair & Nails Forte lleva ashwagandha y vitamina A, así que no es para el embarazo ni la lactancia sin indicación médica.
+- Mira el resto de la fórmula: Hair & Nails Forte lleva ashwagandha, así que no es para el embarazo ni la lactancia sin indicación médica.
 - Si se te cae mucho el cabello, a parches o de golpe, ve al dermatólogo.
 
 ## Tu biotina, bien acompañada

@@ -41,7 +41,7 @@ Si cambian de color o de forma, se despegan, duelen o se inflaman, o si además 
 ## Antes de tomar biotina
 
 - Avisa que la tomas antes de un análisis de sangre: puede alterar algunos resultados.
-- Hair & Nails Forte lleva también vitamina A y ashwagandha: no la tomes en el embarazo, la lactancia o con enfermedades del hígado, autoinmunes o de la tiroides sin indicación médica.
+- Hair & Nails Forte lleva también ashwagandha: no la tomes en el embarazo, la lactancia o con enfermedades del hígado, autoinmunes o de la tiroides sin indicación médica.
 
 ## Biotina y zinc, todos los días
 

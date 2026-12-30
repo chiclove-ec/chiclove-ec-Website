@@ -34,11 +34,11 @@ Radiant Skin combina colágeno y biotina. Si te interesa añadir otra fórmula, 
 
 - Avisa que tomas biotina antes de un análisis de sangre: puede alterar algunos resultados.
 - El colágeno de Radiant Skin es bovino: evítalo si tienes alergia a esa proteína.
-- En el embarazo, la lactancia o si tomas medicación, consulta primero. Hair & Nails Forte lleva ashwagandha y vitamina A.
+- En el embarazo, la lactancia o si tomas medicación, consulta primero. Hair & Nails Forte lleva ashwagandha.
 
 ## Tus dos opciones
 
-[Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin) reúne colágeno, coenzima Q10, biotina y vitaminas C y E. [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) reúne biotina, zinc, ácido fólico, ashwagandha y vitaminas A, B12 y D, y es vegana.
+[Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin) reúne colágeno, coenzima Q10, biotina y vitaminas C y E. [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) reúne biotina, zinc, semilla de calabaza, ashwagandha, ácido fólico y vitaminas D, E, B3 y B6, y es vegana.
 
 ## Dónde comprar en Ecuador
 

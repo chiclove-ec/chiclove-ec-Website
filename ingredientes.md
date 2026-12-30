@@ -1,6 +1,6 @@
 # Activos de Chic&Love Ecuador — qué es cada ingrediente
 
-> Glosario de los 21 activos que aparecen en las 7 fórmulas de Chic&Love en Ecuador: qué es cada uno, con qué se asocia, qué precauciones tiene, cómo se llama también y en qué productos está. Cada entrada enlaza su entidad en Wikidata y en Wikipedia para que no haya ambigüedad sobre la especie o la molécula.
+> Glosario de los 24 activos que aparecen en las 7 fórmulas de Chic&Love en Ecuador: qué es cada uno, con qué se asocia, qué precauciones tiene, cómo se llama también y en qué productos está. Cada entrada enlaza su entidad en Wikidata y en Wikipedia para que no haya ambigüedad sobre la especie o la molécula.
 
 Este glosario es informativo y describe los activos, no promete resultados: las
 afirmaciones comerciales de cada fórmula están en su ficha. No es consejo médico ni una
@@ -12,11 +12,14 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 ## Índice
 
 - [Biotina](#biotina): Vitamina hidrosoluble del grupo B.
+- [Vitamina B3](#vitamina-b3): Vitamina hidrosoluble del grupo B.
+- [Vitamina B5](#vitamina-b5): Vitamina hidrosoluble del grupo B.
 - [Vitamina B12](#vitamina-b12): Vitamina hidrosoluble del grupo B.
 - [Ácido fólico](#acido-folico): Forma sintética del folato, vitamina del grupo B.
 - [Vitamina A](#vitamina-a): Vitamina liposoluble.
 - [Vitamina D](#vitamina-d): Vitamina liposoluble.
 - [Ashwagandha](#ashwagandha): Raíz de la medicina ayurvédica, clasificada como adaptógeno.
+- [Semilla de calabaza](#semilla-de-calabaza): Extracto de la semilla de la calabaza, que en Ecuador se conoce como zapallo.
 - [Zinc](#zinc): Mineral esencial.
 - [Colágeno](#colageno): Proteína estructural mayoritaria de la piel y el tejido conectivo. El de esta fórmula es de origen bovino, y es la única excepción vegana del catálogo.
 - [Coenzima Q10](#coenzima-q10): Molécula presente en las mitocondrias de las células.
@@ -41,8 +44,30 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 - **Con qué se asocia:** Se asocia al mantenimiento normal del cabello, la piel y las mucosas.
 - **Precauciones:** La biotina puede alterar el resultado de algunos análisis de sangre (por ejemplo, hormonas tiroideas o troponina). Conviene avisar al médico y al laboratorio antes de hacerse análisis.
 - **Se busca como:** gomitas de biotina, biotina en gomitas, biotina en Ecuador
-- **Está en:** [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md), [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin.md)
+- **Está en:** [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md), [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin.md), [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md)
 - **Entidad:** [Wikidata](https://www.wikidata.org/wiki/Q181354), [Wikipedia (es)](https://es.wikipedia.org/wiki/Biotina)
+
+## Vitamina B3
+
+- **Qué es:** Vitamina hidrosoluble del grupo B.
+- **Tipo:** vitamina
+- **También se llama:** Niacina
+- **Con qué se asocia:** Contribuye al mantenimiento normal de la piel y al metabolismo energético.
+- **Precauciones:** En dosis altas puede enrojecer la piel, subir la glucosa y afectar al hígado; no superar la dosis indicada.
+- **Se busca como:** gomitas de vitamina B3, vitamina B3 en gomitas, vitamina B3 en Ecuador
+- **Está en:** [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md)
+- **Entidad:** [Wikidata](https://www.wikidata.org/wiki/Q134658), [Wikipedia (es)](https://es.wikipedia.org/wiki/Vitamina_B3)
+
+## Vitamina B5
+
+- **Qué es:** Vitamina hidrosoluble del grupo B.
+- **Tipo:** vitamina
+- **También se llama:** Ácido pantoténico
+- **Con qué se asocia:** Contribuye a reducir el cansancio y al metabolismo energético normal.
+- **Precauciones:** Bien tolerada en las cantidades de un complemento; no superar la dosis indicada.
+- **Se busca como:** gomitas de vitamina B5, vitamina B5 en gomitas, vitamina B5 en Ecuador
+- **Está en:** [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md)
+- **Entidad:** [Wikidata](https://www.wikidata.org/wiki/Q179894), [Wikipedia (es)](https://es.wikipedia.org/wiki/Vitamina_B5)
 
 ## Vitamina B12
 
@@ -52,7 +77,7 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 - **Con qué se asocia:** Interviene en la formación normal de glóbulos rojos y en el metabolismo energético.
 - **Precauciones:** Bien tolerada en las cantidades de un complemento; no superar la dosis indicada.
 - **Se busca como:** gomitas de vitamina B12, vitamina B12 en gomitas, vitamina B12 en Ecuador
-- **Está en:** [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md)
+- **Está en:** [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md)
 - **Entidad:** [Wikidata](https://www.wikidata.org/wiki/Q187706), [Wikipedia (es)](https://es.wikipedia.org/wiki/Vitamina_B12)
 
 ## Ácido fólico
@@ -63,7 +88,7 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 - **Con qué se asocia:** Participa en la división celular y en la síntesis de aminoácidos.
 - **Precauciones:** En embarazo o planificación de embarazo, la dosis de ácido fólico debe indicarla un profesional de la salud.
 - **Se busca como:** gomitas de ácido fólico, ácido fólico en gomitas, ácido fólico en Ecuador
-- **Está en:** [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md)
+- **Está en:** [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md), [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md)
 - **Entidad:** [Wikidata](https://www.wikidata.org/wiki/Q127060), [Wikipedia (es)](https://es.wikipedia.org/wiki/%C3%81cido_f%C3%B3lico)
 
 ## Vitamina A
@@ -74,18 +99,18 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 - **Con qué se asocia:** Contribuye al mantenimiento normal de la piel y de la visión.
 - **Precauciones:** En embarazo no conviene sumar aportes de vitamina A de varios complementos sin indicación profesional.
 - **Se busca como:** gomitas de vitamina A, vitamina A en gomitas, vitamina A en Ecuador
-- **Está en:** [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md)
+- **Está en:** [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md)
 - **Entidad:** [Wikidata](https://www.wikidata.org/wiki/Q18225), [Wikipedia (es)](https://es.wikipedia.org/wiki/Vitamina_A)
 
 ## Vitamina D
 
 - **Qué es:** Vitamina liposoluble.
 - **Tipo:** vitamina
-- **También se llama:** Colecalciferol, Vitamina D3
+- **También se llama:** Calciferol
 - **Con qué se asocia:** Participa en la absorción del calcio y en el funcionamiento del sistema inmunitario.
 - **Precauciones:** No sumar varios complementos con vitamina D sin indicación profesional.
 - **Se busca como:** gomitas de vitamina D, vitamina D en gomitas, vitamina D en Ecuador
-- **Está en:** [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md)
+- **Está en:** [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md), [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md)
 - **Entidad:** [Wikidata](https://www.wikidata.org/wiki/Q175621), [Wikipedia (es)](https://es.wikipedia.org/wiki/Vitamina_D)
 
 ## Ashwagandha
@@ -99,6 +124,17 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 - **Está en:** [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md), [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women.md), [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress.md)
 - **Entidad:** [Wikidata](https://www.wikidata.org/wiki/Q852660), [Wikipedia (es)](https://es.wikipedia.org/wiki/Withania_somnifera)
 
+## Semilla de calabaza
+
+- **Qué es:** Extracto de la semilla de la calabaza, que en Ecuador se conoce como zapallo.
+- **Tipo:** extracto botánico
+- **También se llama:** Pepita de calabaza, Semilla de zapallo
+- **Con qué se asocia:** Su aceite se ha estudiado para el cuidado del cabello; esta fórmula lleva el extracto.
+- **Precauciones:** Evitar en caso de alergia a la calabaza o a sus semillas.
+- **Se busca como:** gomitas de semilla de calabaza, semilla de calabaza en gomitas, semilla de calabaza en Ecuador
+- **Está en:** [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md)
+- **Entidad:** [Wikidata](https://www.wikidata.org/wiki/Q3056521), [Wikipedia (es)](https://es.wikipedia.org/wiki/Pepita_de_calabaza)
+
 ## Zinc
 
 - **Qué es:** Mineral esencial.
@@ -107,7 +143,7 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 - **Con qué se asocia:** Contribuye al mantenimiento normal del cabello, las uñas y la piel, y a la fertilidad normal.
 - **Precauciones:** No sumar varios complementos con zinc durante periodos largos sin indicación profesional.
 - **Se busca como:** gomitas de zinc, zinc en gomitas, zinc en Ecuador
-- **Está en:** [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md), [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md)
+- **Está en:** [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md), [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women.md), [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md)
 - **Entidad:** [Wikidata](https://www.wikidata.org/wiki/Q758), [Wikipedia (es)](https://es.wikipedia.org/wiki/Zinc)
 
 ## Colágeno
@@ -140,7 +176,7 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 - **Con qué se asocia:** Contribuye a la formación normal de colágeno y protege las células del daño oxidativo.
 - **Precauciones:** Bien tolerada en las cantidades de un complemento; no superar la dosis indicada.
 - **Se busca como:** gomitas de vitamina C, vitamina C en gomitas, vitamina C en Ecuador
-- **Está en:** [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin.md)
+- **Está en:** [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin.md), [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md)
 - **Entidad:** [Wikidata](https://www.wikidata.org/wiki/Q199678), [Wikipedia (es)](https://es.wikipedia.org/wiki/Vitamina_C)
 
 ## Vitamina E
@@ -151,7 +187,7 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 - **Con qué se asocia:** Protege las células frente al daño oxidativo.
 - **Precauciones:** Consultar antes si se toman anticoagulantes.
 - **Se busca como:** gomitas de vitamina E, vitamina E en gomitas, vitamina E en Ecuador
-- **Está en:** [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin.md)
+- **Está en:** [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md), [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin.md), [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md)
 - **Entidad:** [Wikidata](https://www.wikidata.org/wiki/Q141180), [Wikipedia (es)](https://es.wikipedia.org/wiki/Vitamina_E)
 
 ## Vinagre de manzana
@@ -195,7 +231,7 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 - **Con qué se asocia:** Participa en el metabolismo de las proteínas y en el funcionamiento normal del sistema nervioso.
 - **Precauciones:** Tomada en exceso durante mucho tiempo puede afectar a los nervios; no superar la dosis indicada.
 - **Se busca como:** gomitas de vitamina B6, vitamina B6 en gomitas, vitamina B6 en Ecuador
-- **Está en:** [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins.md)
+- **Está en:** [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md), [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins.md), [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md)
 - **Entidad:** [Wikidata](https://www.wikidata.org/wiki/Q205130), [Wikipedia (es)](https://es.wikipedia.org/wiki/Vitamina_B6)
 
 ## Maca
@@ -266,12 +302,12 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 
 ## Qué activo lleva cada fórmula
 
-- **[Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md)** (Cabello y uñas): Biotina, Vitamina B12, Ácido fólico, Vitamina A, Vitamina D, Ashwagandha, Zinc. 2 gummies al día después de la comida.
+- **[Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md)** (Cabello y uñas): Biotina, Zinc, Semilla de calabaza, Ashwagandha, Vitamina D, Vitamina E, Vitamina B3, Vitamina B6, Ácido fólico. 2 gummies al día después de la comida.
 - **[Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin.md)** (Piel radiante): Colágeno, Coenzima Q10, Biotina, Vitamina C, Vitamina E. 2 gummies al día después de la comida.
 - **[Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana.md)** (Digestión y balance): Vinagre de manzana, Extracto de jengibre. 2 gummies en ayunas, o 1 gummy después de la comida.
 - **[Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins.md)** (Sueño reparador): Melatonina, Vitamina B6. 1–3 gummies al día antes de dormir según tu patrón de sueño.
-- **[Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women.md)** (Energía íntima): Maca, Damiana, Ashwagandha. 2 gummies al día después del desayuno.
-- **[Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md)** (Energía íntima): Maca, Fenogreco, Zinc, L-arginina. 2 gummies al día después del desayuno.
+- **[Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women.md)** (Energía íntima): Maca, Damiana, Ashwagandha, Zinc. 2 gummies al día después del desayuno.
+- **[Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md)** (Energía íntima): Maca, Fenogreco, Zinc, L-arginina, Vitamina A, Vitamina C, Vitamina D, Vitamina E, Vitamina B5, Vitamina B6, Biotina, Ácido fólico, Vitamina B12. 2 gummies al día después del desayuno.
 - **[Anti-Stress Gummies](https://chiclove-ec.com/anti-stress.md)** (Calma y enfoque): Ashwagandha, Melisa, Ginseng. 2 gummies al día durante periodos de mucha exigencia.
 
 ## Activos que se repiten entre fórmulas
@@ -279,9 +315,14 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 Útil al combinar fórmulas: estos activos están en más de una, así que tomarlas juntas suma
 su aporte.
 
-- **Biotina:** Hair & Nails Forte, Radiant Skin Vitamins.
+- **Biotina:** Hair & Nails Forte, Radiant Skin Vitamins, Sexual Booster Men.
+- **Zinc:** Hair & Nails Forte, Sexual Booster Women, Sexual Booster Men.
 - **Ashwagandha:** Hair & Nails Forte, Sexual Booster Women, Anti-Stress Gummies.
-- **Zinc:** Hair & Nails Forte, Sexual Booster Men.
+- **Vitamina D:** Hair & Nails Forte, Sexual Booster Men.
+- **Vitamina E:** Hair & Nails Forte, Radiant Skin Vitamins, Sexual Booster Men.
+- **Vitamina B6:** Hair & Nails Forte, Sleep Vitamins, Sexual Booster Men.
+- **Ácido fólico:** Hair & Nails Forte, Sexual Booster Men.
+- **Vitamina C:** Radiant Skin Vitamins, Sexual Booster Men.
 - **Maca:** Sexual Booster Women, Sexual Booster Men.
 
 ## Enlaces

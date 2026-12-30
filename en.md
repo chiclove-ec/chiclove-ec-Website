@@ -21,7 +21,7 @@ This is an English summary of https://chiclove-ec.com/, whose content is in Span
 ### Hair & Nails Forte
 
 - **For:** hair and nails. Biotin-based formula for hair fall, weak hair and brittle nails.
-- **Actives:** Biotin, Vitamin B12, Folic acid, Vitamin A, Vitamin D, Ashwagandha (Withania somnifera), Zinc.
+- **Actives:** Biotin, Zinc, Pumpkin seed extract, Ashwagandha (Withania somnifera), Vitamin D, Vitamin E, Vitamin B3 (niacin), Vitamin B6, Folic acid.
 - **How to take:** 2 gummies a day after a meal. A bottle lasts about 30 days.
 - **Flavor:** blueberry.
 - **Price:** $29.99 per bottle of 60 gummies (2-pack $49.99, 3-pack $74.99), VAT included.
@@ -60,8 +60,8 @@ This is an English summary of https://chiclove-ec.com/, whose content is in Span
 
 ### Sexual Booster Women
 
-- **For:** intimate energy (women) — adult women only. Maca, damiana and ashwagandha for women's libido and energy. Adult women only.
-- **Actives:** Maca (Lepidium meyenii), Damiana (Turnera diffusa), Ashwagandha (Withania somnifera).
+- **For:** intimate energy (women) — adult women only. Maca, damiana, ashwagandha and zinc for women's libido and energy. Adult women only.
+- **Actives:** Maca (Lepidium meyenii), Damiana (Turnera diffusa), Ashwagandha (Withania somnifera), Zinc.
 - **How to take:** 2 gummies a day after breakfast. A bottle lasts about 30 days.
 - **Flavor:** cherry.
 - **Price:** $29.99 per bottle of 60 gummies (2-pack $49.99, 3-pack $74.99), VAT included.
@@ -70,8 +70,8 @@ This is an English summary of https://chiclove-ec.com/, whose content is in Span
 
 ### Sexual Booster Men
 
-- **For:** intimate energy (men) — adult men only. Maca, fenugreek, zinc and L-arginine for men's libido, performance and fertility. Adult men only.
-- **Actives:** Maca (Lepidium meyenii), Fenugreek, Zinc, L-arginine.
+- **For:** intimate energy (men) — adult men only. Maca, fenugreek, zinc, L-arginine and nine vitamins for men's libido, performance and fertility. Adult men only.
+- **Actives:** Maca (Lepidium meyenii), Fenugreek, Zinc, L-arginine, Vitamin A, Vitamin C, Vitamin D, Vitamin E, Vitamin B5 (pantothenic acid), Vitamin B6, Biotin, Folic acid, Vitamin B12.
 - **How to take:** 2 gummies a day after breakfast. A bottle lasts about 30 days.
 - **Flavor:** cherry.
 - **Price:** $29.99 per bottle of 60 gummies (2-pack $49.99, 3-pack $74.99), VAT included.

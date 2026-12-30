@@ -12,7 +12,7 @@ La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los r
 
 ## Con comida o en ayunas
 
-Las vitaminas A, D, E y K se absorben mejor cuando la comida lleva algo de grasa, explica [MedlinePlus](https://medlineplus.gov/spanish/ency/article/002399.htm). Por eso una fórmula con vitaminas A y D va bien después del almuerzo.
+Las vitaminas A, D, E y K se absorben mejor cuando la comida lleva algo de grasa, explica [MedlinePlus](https://medlineplus.gov/spanish/ency/article/002399.htm). Por eso una fórmula con vitaminas D y E, como Hair & Nails Forte, va bien después del almuerzo.
 
 La vitamina C y las vitaminas del grupo B son hidrosolubles. Para elegir un horario, revisa también los demás ingredientes de tu fórmula.
 
@@ -34,8 +34,8 @@ La vitamina C y las vitaminas del grupo B son hidrosolubles. Para elegir un hora
 ## Ingredientes que comparten varias fórmulas
 
 - Ashwagandha: está en Hair & Nails Forte, Anti-Stress y Sexual Booster Women. Elige una de las tres.
-- Zinc: está en Hair & Nails Forte y Sexual Booster Men.
-- Vitaminas A y D: el cuerpo las almacena, así que revisa si tu multivitamínico ya las lleva.
+- Zinc: está en Hair & Nails Forte y en los dos Sexual Booster.
+- Vitaminas A y D: el cuerpo las almacena. Hair & Nails Forte lleva D y Sexual Booster Men, las dos: revisa si tu multivitamínico ya las tiene.
 - Ninguna gomita se toma por encima de la dosis de la etiqueta, aunque sepa a dulce.
 
 ## Trucos para no olvidarlas

@@ -186,9 +186,9 @@ const CL_PRODUCTS = [
       "La biotina y el zinc contribuyen al mantenimiento del cabello en condiciones normales.",
       "El zinc contribuye al mantenimiento de las uñas en condiciones normales.",
       "Acompaña tu rutina de cuidado de cabello y uñas.",
-      "Vitaminas del grupo B, vitamina A y vitamina D en dos gummies al día."
+      "Con vitaminas D, E, B3, B6 y B9 en dos gummies al día."
     ],
-    actives: ["Biotina", "Vitamina B12", "Ácido fólico", "Vitamina A", "Vitamina D", "Ashwagandha", "Zinc"],
+    actives: ["Biotina", "Zinc", "Semilla de calabaza", "Ashwagandha", "Vitamina D", "Vitamina E", "Vitamina B3", "Vitamina B6", "Ácido fólico"],
     dose: "2 gummies al día después de la comida."
   },
   {
@@ -298,7 +298,7 @@ const CL_PRODUCTS = [
     name: "Sexual Booster Women",
     short: "Booster Her",
     tagline: "Maca y damiana con sabor a cereza.",
-    desc: "Maca, damiana y ashwagandha en una fórmula para la rutina íntima de mujeres adultas.",
+    desc: "Maca, damiana, ashwagandha y zinc en una fórmula para la rutina íntima de mujeres adultas.",
     accent: "#B3538F",
     accentDark: "#8C3A6E",
     soft: "#F7EAF2",
@@ -322,7 +322,7 @@ const CL_PRODUCTS = [
       "Con ashwagandha, planta de uso tradicional en periodos de estrés.",
       "Sabor a cereza en un formato masticable."
     ],
-    actives: ["Maca", "Damiana", "Ashwagandha"],
+    actives: ["Maca", "Damiana", "Ashwagandha", "Zinc"],
     dose: "2 gummies al día después del desayuno."
   },
   {
@@ -354,10 +354,10 @@ const CL_PRODUCTS = [
     benefits: [
       "La maca se usa tradicionalmente como apoyo de la libido.",
       "El zinc contribuye a la fertilidad y la reproducción normales.",
-      "Maca, fenogreco, zinc y L-arginina en una sola fórmula.",
+      "Con L-arginina y vitaminas A, C, D, E y del grupo B en la misma gummy.",
       "Gummies masticables con sabor a cereza."
     ],
-    actives: ["Maca", "Fenogreco", "Zinc", "L-arginina"],
+    actives: ["Maca", "Fenogreco", "Zinc", "L-arginina", "Vitamina A", "Vitamina C", "Vitamina D", "Vitamina E", "Vitamina B5", "Vitamina B6", "Biotina", "Ácido fólico", "Vitamina B12"],
     dose: "2 gummies al día después del desayuno."
   },
   {
@@ -415,6 +415,22 @@ const CL_ACTIVES = Object.freeze({
     wikipedia: "https://es.wikipedia.org/wiki/Biotina",
     wikidata: "https://www.wikidata.org/wiki/Q181354"
   }),
+  "Vitamina B3": Object.freeze({
+    kind: "vitamina",
+    aka: ["Niacina"],
+    what: "Vitamina hidrosoluble del grupo B.",
+    role: "Contribuye al mantenimiento normal de la piel y al metabolismo energético.",
+    wikipedia: "https://es.wikipedia.org/wiki/Vitamina_B3",
+    wikidata: "https://www.wikidata.org/wiki/Q134658"
+  }),
+  "Vitamina B5": Object.freeze({
+    kind: "vitamina",
+    aka: ["Ácido pantoténico"],
+    what: "Vitamina hidrosoluble del grupo B.",
+    role: "Contribuye a reducir el cansancio y al metabolismo energético normal.",
+    wikipedia: "https://es.wikipedia.org/wiki/Vitamina_B5",
+    wikidata: "https://www.wikidata.org/wiki/Q179894"
+  }),
   "Vitamina B12": Object.freeze({
     kind: "vitamina",
     aka: ["Cobalamina"],
@@ -441,7 +457,7 @@ const CL_ACTIVES = Object.freeze({
   }),
   "Vitamina D": Object.freeze({
     kind: "vitamina",
-    aka: ["Colecalciferol", "Vitamina D3"],
+    aka: ["Calciferol"],
     what: "Vitamina liposoluble.",
     role: "Participa en la absorción del calcio y en el funcionamiento del sistema inmunitario.",
     wikipedia: "https://es.wikipedia.org/wiki/Vitamina_D",
@@ -454,6 +470,14 @@ const CL_ACTIVES = Object.freeze({
     role: "Se emplea tradicionalmente para acompañar periodos de estrés.",
     wikipedia: "https://es.wikipedia.org/wiki/Withania_somnifera",
     wikidata: "https://www.wikidata.org/wiki/Q852660"
+  }),
+  "Semilla de calabaza": Object.freeze({
+    kind: "extracto botánico",
+    aka: ["Pepita de calabaza", "Semilla de zapallo"],
+    what: "Extracto de la semilla de la calabaza, que en Ecuador se conoce como zapallo.",
+    role: "Su aceite se ha estudiado para el cuidado del cabello; esta fórmula lleva el extracto.",
+    wikipedia: "https://es.wikipedia.org/wiki/Pepita_de_calabaza",
+    wikidata: "https://www.wikidata.org/wiki/Q3056521"
   }),
   "Zinc": Object.freeze({
     kind: "mineral",

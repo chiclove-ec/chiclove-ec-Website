@@ -35,12 +35,13 @@ Dormir bien, hacer ejercicio de fuerza, moderar el alcohol y no fumar cuidan tu 
 - Puede bajar el azúcar en la sangre: consulta si usas insulina u otra medicación para la diabetes.
 - Consulta también si tomas anticoagulantes, nitratos o medicación para la presión o la disfunción eréctil, y no lo tomes después de un infarto reciente.
 - Evítalo si eres alérgico al maní, al garbanzo o a otras legumbres.
+- La fórmula lleva biotina: avisa que la tomas antes de un análisis de sangre.
 - Puede causar diarrea, náuseas u otras molestias digestivas.
 - Si la disfunción eréctil es persistente, ve al médico: a veces avisa de un problema del corazón.
 
-## Los cuatro, en una gomita
+## Todo junto, en una gomita
 
-[Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) reúne maca, fenogreco, zinc y L-arginina con sabor a cereza. Son 2 gomitas al día después del desayuno, solo para hombres adultos.
+[Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) reúne maca, fenogreco, zinc y L-arginina con vitaminas A, C, D, E y del grupo B, y sabe a cereza. Son 2 gomitas al día después del desayuno, solo para hombres adultos.
 
 ## Dónde comprar en Ecuador
 
