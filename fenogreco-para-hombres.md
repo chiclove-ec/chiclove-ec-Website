@@ -42,7 +42,9 @@ Dormir bien, hacer ejercicio de fuerza, moderar el alcohol y no fumar cuidan tu 
 
 [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) reúne maca, fenogreco, zinc y L-arginina con sabor a cereza. Son 2 gomitas al día después del desayuno, solo para hombres adultos.
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men): Maca, fenogreco y zinc en cada gummy. $29.99 el frasco, IVA incluido.
 

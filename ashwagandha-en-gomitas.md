@@ -1,6 +1,6 @@
 # Gomitas de ashwagandha: para qué sirven y cómo tomarlas
 
-> La ashwagandha es una raíz de uso tradicional en la India. Algunos ensayos en adultos han observado una reducción del estrés percibido con extractos específicos. La experiencia diaria y los niveles de cortisol se estudian por separado.
+> Algunos extractos de ashwagandha se han estudiado para el estrés cotidiano en adultos. Las gomitas Anti-Stress también llevan melisa y ginseng. Conviene revisar la fórmula completa, especialmente si tomas medicación o tienes una enfermedad tiroidea.
 
 ## Qué sabemos de los ingredientes
 
@@ -44,7 +44,9 @@ Sigue la dosis de la etiqueta y úsala en las temporadas de más exigencia: se h
 
 [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress) reúne ashwagandha, melisa y ginseng en una gomita vegana con sabor a naranja. Si la ansiedad es fuerte o dura semanas, busca además a un profesional de la salud mental.
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress): Serenidad para días intensos. $29.99 el frasco, IVA incluido.
 
@@ -54,6 +56,9 @@ Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra po
 
 **¿Para qué sirve la ashwagandha?**  
 Algunos estudios con extractos de la raíz han observado mejoras en la percepción del estrés y en la calidad del sueño.
+
+**¿Qué gomitas de Chic&Love contienen ashwagandha?**  
+Además de [Anti-Stress](https://chiclove-ec.com/anti-stress), la incluyen [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) y [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women). Tienen objetivos e ingredientes distintos. Consulta a un profesional antes de combinar productos que repiten este activo.
 
 **¿La ashwagandha quita la ansiedad?**  
 Algunas investigaciones han observado cambios favorables en el estrés percibido. Si la ansiedad afecta tu día a día, busca orientación profesional.

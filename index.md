@@ -15,6 +15,8 @@ consentimiento.
 
 ## Colección
 
+[Comparar precios, sabores y duración de los frascos](https://chiclove-ec.com/tienda#precios)
+
 - [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md): Biotina y zinc para tu rutina diaria. Cabello y uñas, sabor arándanos, $29.99.
 - [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin.md): Colágeno y vitamina C en sabor frutos rojos. Piel radiante, sabor frutos rojos, $29.99.
 - [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana.md): Vinagre y jengibre con sabor a manzana. Digestión y balance, sabor manzana, $29.99.

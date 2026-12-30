@@ -1,6 +1,6 @@
-# Vinagre de manzana en gomitas: para qué sirve y cómo tomarlo
+# ¿Para qué sirven las gomitas de vinagre de manzana?
 
-> El vinagre de manzana aporta ácido acético. El jengibre, su compañero en esta fórmula, se ha estudiado por su relación con la digestión después de comer. La presentación en gomitas tiene sabor a manzana y viene lista para tomar.
+> Estas gomitas combinan vinagre de manzana y jengibre para acompañar tu rutina digestiva. Su ventaja es la porción lista para tomar, sin medir vinagre líquido. Los estudios con vinagre o extractos de jengibre no demuestran que estas gomitas adelgacen.
 
 ## Qué sabemos de los ingredientes
 
@@ -30,9 +30,11 @@ El ácido acético le da su sabor característico. Una [revisión de ensayos](ht
 - La porción viene lista para tomar.
 - Va contigo al trabajo o de viaje, y así es más fácil ser constante.
 
-## Cómo sacarle provecho
+## ¿En ayunas o después de comer?
 
-Elige una de las dos pautas de la etiqueta. Puedes tomar dos gomitas en ayunas o una después de la comida. También puedes consultar la guía sobre [vinagre de manzana y hábitos de alimentación](https://chiclove-ec.com/vinagre-de-manzana-para-bajar-de-peso).
+La etiqueta de [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana) indica dos alternativas. Con dos gomitas en ayunas, un frasco de 60 dura 30 días. Con una después de la comida, dura 60 días. Elige una sola pauta.
+
+La cantidad de ácido acético de una gomita puede variar entre fórmulas. Evita convertir cucharadas de vinagre líquido en gomitas. Lee también [qué se sabe sobre el vinagre de manzana y el peso](https://chiclove-ec.com/vinagre-de-manzana-para-bajar-de-peso).
 
 ## Antes de tomarlas
 
@@ -44,7 +46,9 @@ Elige una de las dos pautas de la etiqueta. Puedes tomar dos gomitas en ayunas o
 
 [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana) de Chic&Love reúne vinagre de manzana y extracto de jengibre. Es vegana, sin gluten y sin lactosa, y cabe en la cartera.
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Vinagre y jengibre con sabor a manzana. $29.99 el frasco, IVA incluido.
 
@@ -53,7 +57,7 @@ Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra po
 ## Preguntas frecuentes
 
 **¿Para qué sirven las gomitas de vinagre de manzana?**  
-Para sumar jengibre y vinagre de manzana a tu día. El jengibre es el que tiene mejores datos en marcadores de inflamación y en digestión; el vinagre, en la glucosa después de comer.
+Son una forma masticable de consumir vinagre y jengibre. Los estudios sobre digestión que citamos evaluaron preparaciones específicas de jengibre. Sus resultados no se pueden atribuir directamente a estas gomitas.
 
 **¿El vinagre de manzana desinflama?**  
 Los estudios de esta guía se centran en el jengibre y en marcadores de inflamación. Para la hinchazón después de comer, también conviene revisar la porción y el ritmo de las comidas.

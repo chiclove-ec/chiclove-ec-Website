@@ -35,7 +35,9 @@ Una [revisión de tres ensayos con 151 personas mayores](https://pubmed.ncbi.nlm
 
 [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins) lleva melatonina y vitamina B6, y no contiene magnesio. Mira [cómo se toma](https://chiclove-ec.com/melatonina-en-gomitas) y acompáñala con [una buena rutina de noche](https://chiclove-ec.com/como-dormir-mejor).
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Melatonina y vitamina B6 para la noche. $29.99 el frasco, IVA incluido.
 

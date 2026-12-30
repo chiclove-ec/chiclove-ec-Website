@@ -47,7 +47,9 @@ Si se te cae rápido o en parches, si hay dolor, picazón o escamas, o si tambi�
 
 [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) lleva biotina, zinc, vitamina B12, ácido fólico, vitaminas A y D, y ashwagandha. No contiene hierro. En embarazo o lactancia, con una enfermedad del hígado, autoinmune o de la tiroides, o si tomas medicación, consulta antes. Conoce más sobre [la biotina y el zinc](https://chiclove-ec.com/gomitas-para-cabello-y-unas).
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
 

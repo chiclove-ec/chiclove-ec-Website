@@ -19,6 +19,12 @@ La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los r
 - Para épocas exigentes, [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress) reúne [ashwagandha y melisa](https://chiclove-ec.com/ashwagandha-en-gomitas) con ginseng.
 - Para el bienestar íntimo, compara las dos fórmulas con [maca](https://chiclove-ec.com/maca-en-gomitas). [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women) y [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) tienen composiciones diferentes.
 
+## Cómo comparar el precio de dos frascos
+
+Comprueba primero cuántas gomitas trae el frasco y cuántas indica la etiqueta para un día. Por ejemplo, 60 unidades a razón de dos diarias alcanzan para 30 días. Dos frascos con el mismo precio pueden durar tiempos distintos.
+
+Puedes [comparar el precio, el sabor y la duración de cada fórmula](https://chiclove-ec.com/tienda#precios). Para saber cuánto pagarás en total, indica tu ciudad y sector por WhatsApp y espera la confirmación del envío antes de transferir.
+
 ## Por qué en gomita
 
 - Es fácil de tomar si no te gustan las pastillas.
@@ -43,7 +49,9 @@ Las gomitas complementan una alimentación equilibrada, no la reemplazan. Si est
 
 Compara las siete fórmulas de Chic&Love Ecuador en [la tienda](https://chiclove-ec.com/tienda). Si dudas entre dos, escríbenos por WhatsApp y te ayudamos a elegir.
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
 - [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Melatonina y vitamina B6 para la noche. $29.99 el frasco, IVA incluido.

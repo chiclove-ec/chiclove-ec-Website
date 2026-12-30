@@ -257,7 +257,7 @@ const storeHtml = upsertJsonLd(readFileSync(storePath, "utf8"), "CollectionPage"
   "@type": "CollectionPage",
   "@id": BASE + pagePath("tienda.html"),
   url: BASE + pagePath("tienda.html"),
-  name: "Tienda " + SITE_NAME + " — colección completa",
+  name: "Gomitas de vitaminas y precios — " + SITE_NAME,
   inLanguage: "es-EC",
   dateModified: CONTENT_MODIFIED,
   isPartOf: { "@id": BASE + "#website" },
@@ -275,7 +275,7 @@ writeFileSync(storePath, storeHtml);
 
 const editorialPages = {
   "index.html": { type: "WebPage", id: BASE, name: SITE_NAME },
-  "nosotros.html": { type: "WebPage", id: BASE + pagePath("nosotros.html"), name: "Nosotros — " + SITE_NAME }
+  "nosotros.html": { type: "WebPage", id: BASE + pagePath("nosotros.html"), name: "Origen de la marca en España — " + SITE_NAME }
 };
 
 for (const [file, page] of Object.entries(editorialPages)) {

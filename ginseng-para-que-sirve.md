@@ -1,4 +1,4 @@
-# Ginseng coreano, energía y precauciones de uso
+# ¿Para qué sirve el ginseng coreano?
 
 > El ginseng coreano, también llamado Panax ginseng, es una raíz de uso tradicional en Asia. Algunos estudios en adultos sugieren un efecto favorable y modesto sobre la fatiga general.
 
@@ -10,7 +10,7 @@
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
-## Para cuando el cansancio pesa
+## Ginseng para el cansancio en mujeres y hombres
 
 Una [revisión de 19 ensayos](https://pubmed.ncbi.nlm.nih.gov/36730693/) vio un efecto pequeño pero favorable del ginseng sobre el cansancio general, el que no viene de una enfermedad. En [52 adultos sanos](https://pubmed.ncbi.nlm.nih.gov/27754709/) ya se notó a las 4 semanas en una de las dos escalas usadas. El [NCCIH](https://www.nccih.nih.gov/health/asian-ginseng) aclara que no todos los estudios coinciden.
 
@@ -38,13 +38,18 @@ Dormir poco, el estrés y una alimentación pobre son causas habituales. Si desc
 
 [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress) combina el ginseng con [ashwagandha](https://chiclove-ec.com/ashwagandha-en-gomitas) y [melisa o toronjil](https://chiclove-ec.com/toronjil-para-los-nervios). La ashwagandha también tiene lo suyo: en un [ensayo con 120 adultos](https://pubmed.ncbi.nlm.nih.gov/39498904/) mejoraron el ánimo, el vigor y la memoria en 8 semanas. Son 2 gomitas al día con sabor a naranja.
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress): Serenidad para días intensos. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
 ## Preguntas frecuentes
+
+**¿Para qué sirve el ginseng en mujeres?**  
+Se ha estudiado para el cansancio general en adultos, con resultados modestos y variables. Esos estudios no establecen un beneficio específico para todas las mujeres. Si el cansancio persiste, consulta para identificar su causa.
 
 **¿El ginseng da energía?**  
 Una revisión de 19 ensayos encontró un beneficio modesto para la fatiga general en algunos grupos. La respuesta puede variar con la preparación de ginseng utilizada.

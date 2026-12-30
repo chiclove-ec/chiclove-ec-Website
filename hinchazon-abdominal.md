@@ -50,7 +50,9 @@ Consulta si tomas anticoagulantes, diuréticos, digoxina o medicación para la d
 
 [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana) combina extracto de jengibre y vinagre de manzana, sin el trago ácido. Una gomita después de la comida, o 2 en ayunas, y listo: cabe en la cartera y no necesita agua.
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Vinagre y jengibre con sabor a manzana. $29.99 el frasco, IVA incluido.
 

@@ -17,13 +17,10 @@ maca, ashwagandha— en el formato más disfrutable que existe.
 
 ## Cómo empezó
 
-La fundadora, tras ser diagnosticada con alopecia androgénica, no encontró soluciones realmente
-efectivas en el mercado y decidió crear la suya. De esa búsqueda nació **Hair & Nails**, la primera
-fórmula. Hoy Chic&Love es una colección de gummies con propósito para cabello, piel, sueño,
-digestión, energía y calma.
-
-Todas se desarrollan en **España**, junto a un fabricante europeo de referencia, con activos
-naturales y altos estándares de calidad.
+El interés de la fundadora por el cuidado del cabello dio origen a Hair & Nails, la primera
+fórmula. Hoy puedes consultar los ingredientes de [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte)
+y las [guías de ingredientes](https://chiclove-ec.com/guias). Chic&Love Wellness desarrolla sus
+fórmulas en España. Laboratorios Lira las distribuye en Ecuador y atiende desde Quito.
 
 ## Respaldo en Ecuador
 
@@ -34,6 +31,7 @@ exclusivo de Chic&Love en Ecuador**.
 
 ## Enlaces
 
+- [Comparar precios y duración de los frascos](https://chiclove-ec.com/tienda#precios)
 - [Catálogo completo](https://chiclove-ec.com/tienda.md)
 - [Información de la empresa](https://chiclove-ec.com/about.md)
 - [Contacto](https://chiclove-ec.com/contact.md)

@@ -219,3 +219,25 @@ test("las afirmaciones sobre ingredientes llevan fuentes y contexto, sin plazos 
   assert.match(read("ashwagandha-en-gomitas.md"), /tiroides/);
   assert.match(read("melatonina-en-gomitas.md"), /somnolencia/);
 });
+
+test("las lecturas relacionadas conservan el tema y los enlaces de compra funcionan sin JavaScript", () => {
+  const general = GUIDE_TOPICS.find((topic) => topic.guides.includes(GUIDES.find((g) => g.slug === "vitaminas-en-gomitas-ecuador")));
+  for (const topic of GUIDE_TOPICS) {
+    for (const guide of topic.guides) {
+      const related = relatedGuides(guide);
+      assert.equal(new Set(related).size, 4, guide.slug);
+      assert.ok(!related.includes(guide), guide.slug);
+      if (topic !== general) {
+        assert.ok(related.every((g) => topic.guides.includes(g) || general.guides.includes(g)), guide.slug);
+        assert.ok(related.filter((g) => topic.guides.includes(g)).length >= 2, guide.slug);
+      }
+      const main = read(guide.slug + ".html").split("<main ")[1].split("</main>")[0];
+      assert.ok(main.includes('href="tienda#precios"'));
+      assert.ok(read(guide.slug + ".md").includes("/tienda#precios)"));
+      for (const anchor of ["compra", "preguntas", "fuentes"]) {
+        assert.ok(main.includes('href="#' + anchor + '"'), guide.slug);
+        assert.equal(main.split('id="' + anchor + '"').length, 2, guide.slug);
+      }
+    }
+  }
+});

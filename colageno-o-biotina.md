@@ -1,6 +1,6 @@
-# ¿Colágeno o biotina? Cuál elegir para piel, cabello y uñas
+# ¿Colágeno con biotina o biotina con zinc?
 
-> La biotina contribuye al mantenimiento normal del cabello y la piel. El colágeno da estructura a la piel. Si quieres cuidar también las uñas, fíjate en el zinc. Estos tres ingredientes te ayudan a distinguir las fórmulas.
+> Si buscas colágeno más biotina en una sola gomita, Radiant Skin Vitamins combina ambos para el cuidado de la piel. Hair & Nails Forte reúne biotina y zinc para el cabello y las uñas. Las dos fórmulas contienen biotina.
 
 ## Qué sabemos de los ingredientes
 
@@ -10,22 +10,21 @@
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
-## Colágeno: piel más hidratada y elástica
+## Qué se sabe del colágeno para la piel
 
-El colágeno da estructura a la piel. Una [revisión de 26 ensayos](https://pubmed.ncbi.nlm.nih.gov/37432180/) encontró cambios favorables en hidratación y elasticidad con algunas preparaciones de colágeno hidrolizado. Las dosis y las fórmulas estudiadas varían. Más en [colágeno en gomitas](https://chiclove-ec.com/colageno-en-gomitas).
+El colágeno da estructura a la piel. Una [revisión de 26 ensayos](https://pubmed.ncbi.nlm.nih.gov/37432180/) encontró cambios favorables en hidratación y elasticidad con algunas preparaciones de colágeno hidrolizado. Una [revisión posterior](https://pubmed.ncbi.nlm.nih.gov/40324552/) no encontró ese beneficio en los ensayos sin financiación de empresas farmacéuticas. Revisa los detalles en la [guía del colágeno en gomitas](https://chiclove-ec.com/colageno-en-gomitas).
 
-## Biotina: uñas firmes y cabello nutrido
+## Biotina para las uñas y el cabello
 
-Es una vitamina del grupo B que contribuye al mantenimiento normal del cabello y la piel. En un estudio con uñas frágiles, [41 de las 45 personas evaluadas](https://pubmed.ncbi.nlm.nih.gov/2648686/) las tuvieron más firmes tras unos meses de biotina diaria.
+Es una vitamina del grupo B que contribuye al mantenimiento normal del cabello y la piel. En un estudio sin grupo de control sobre uñas frágiles, [41 de las 45 personas evaluadas](https://pubmed.ncbi.nlm.nih.gov/2648686/) las tuvieron más firmes tras unos meses de biotina diaria.
 
 Cuando falta, puede haber caída del cabello y uñas quebradizas, según [MedlinePlus](https://medlineplus.gov/spanish/ency/article/002410.htm). En personas con esa carencia o con uñas frágiles es donde [más se ha visto su efecto](https://pubmed.ncbi.nlm.nih.gov/28879195/).
 
 ## Cuál elegir según lo que buscas
 
-- Piel seca o con menos firmeza: colágeno.
-- Cabello y uñas: biotina, mejor acompañada de zinc.
-- Dieta vegana: biotina. El colágeno siempre es de origen animal.
-- Un poco de todo: una fórmula que ya combine los dos.
+- Para la piel, [Radiant Skin](https://chiclove-ec.com/radiant-skin) combina colágeno bovino, biotina, coenzima Q10 y vitaminas C y E. Tiene sabor a frutos rojos.
+- Para cabello y uñas, [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) combina biotina y zinc. Es vegana y tiene sabor a arándanos.
+- Si ya usas un suplemento, revisa cuánto aporta cada porción de biotina. Puedes [comparar precios y duración de los frascos](https://chiclove-ec.com/tienda#precios).
 
 ## ¿Se pueden tomar juntos?
 
@@ -41,7 +40,9 @@ Radiant Skin combina colágeno y biotina. Si te interesa añadir otra fórmula, 
 
 [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin) reúne colágeno, coenzima Q10, biotina y vitaminas C y E. [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) reúne biotina, zinc, ácido fólico, ashwagandha y vitaminas A, B12 y D, y es vegana.
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos. $29.99 el frasco, IVA incluido.
 - [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
@@ -66,6 +67,7 @@ Cada estudio define cuándo evaluar la piel o las uñas. Esos tiempos correspond
 
 - [Biotina y uñas frágiles, estudio de Floersheim](https://pubmed.ncbi.nlm.nih.gov/2648686/)
 - [Pu y colaboradores, Nutrients 2023: colágeno](https://pubmed.ncbi.nlm.nih.gov/37432180/)
+- [Colágeno, calidad y financiación de los ensayos, American Journal of Medicine 2025](https://pubmed.ncbi.nlm.nih.gov/40324552/)
 - [Patel y colaboradores, Skin Appendage Disord 2017: biotina](https://pubmed.ncbi.nlm.nih.gov/28879195/)
 - [MedlinePlus: biotina y ácido pantoténico](https://medlineplus.gov/spanish/ency/article/002410.htm)
 - [MedlinePlus: péptidos de colágeno](https://medlineplus.gov/spanish/druginfo/natural/1606.html)

@@ -45,7 +45,9 @@ Cada fórmula de Chic&Love se centra en un objetivo. Puedes comparar los ingredi
 
 Compara [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) para el cabello y las uñas, [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin) para la piel y [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women) para el bienestar íntimo. Las dos primeras contienen biotina. Revisa las etiquetas antes de combinar complementos.
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
 - [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos. $29.99 el frasco, IVA incluido.

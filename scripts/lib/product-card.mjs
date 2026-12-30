@@ -15,7 +15,7 @@ function productUrl(product, baseUrl) {
   return String(baseUrl || "") + encodeURIComponent(pagePath(product.id + ".html"));
 }
 
-export function renderProductCard(product, { page = "home", headingLevel = 3, baseUrl = "" } = {}) {
+export function renderProductCard(product, { page = "home", headingLevel = 3, baseUrl = "", priority = false } = {}) {
   const heading = Number(headingLevel) === 2 ? "h2" : "h3";
   const url = productUrl(product, baseUrl);
   const { title, benefit, image, imageSmall, width, height, alt } = catalog.clCardContent(product, page);
@@ -44,7 +44,8 @@ export function renderProductCard(product, { page = "home", headingLevel = 3, ba
     (inStock ? "" : '<span class="pcard-stock-tag">Agotado</span>') +
     (promo ? '<span class="pcard-promo-tag">−' + escapeHtml(catalog.clPromoPercent(product)) + "%</span>" : "") +
     '<a class="pcard-img" href="' + escapeHtml(url) + '" aria-label="Ver ' + escapeHtml(product.name) + '">' +
-      '<img src="' + escapeHtml(imageSmall) + '" srcset="' + escapeHtml(imageSmall) + " 640w, " + escapeHtml(image) + " " + width + 'w" sizes="(max-width: 720px) 80vw, 280px" alt="' + escapeHtml(alt) + '" width="' + width + '" height="' + height + '" loading="lazy" decoding="async">' +
+      '<img src="' + escapeHtml(imageSmall) + '" srcset="' + escapeHtml(imageSmall) + " 640w, " + escapeHtml(image) + " " + width + 'w" sizes="(max-width: 720px) 80vw, 280px" alt="' + escapeHtml(alt) + '" width="' + width + '" height="' + height + '" ' +
+        (priority ? 'fetchpriority="high"' : 'loading="lazy"') + ' decoding="async">' +
     "</a>" +
     '<div class="pcard-body">' +
       '<div class="pcard-rating">Sabor ' + escapeHtml(product.flavor) + ", 60 gummies</div>" +
@@ -62,6 +63,7 @@ export function renderProductGrid(products, options = {}) {
   return products
     .filter((product) => product.id !== exclude && (filter === "todos" || product.goal === filter))
     .slice(0, limit)
-    .map((product) => renderProductCard(product, options))
+    // Solo en la tienda el primer frasco está en la parte inicial de la página.
+    .map((product, index) => renderProductCard(product, { ...options, priority: options.page === "store" && index === 0 }))
     .join("\n");
 }

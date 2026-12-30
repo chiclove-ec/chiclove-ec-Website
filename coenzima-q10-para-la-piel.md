@@ -39,7 +39,9 @@ La [vitamina C](https://medlineplus.gov/spanish/ency/article/002404.htm) es nece
 
 [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin) combina coenzima Q10, colágeno, biotina y vitaminas C y E en dos gomitas de frutos rojos que se toman después de la comida.
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos. $29.99 el frasco, IVA incluido.
 

@@ -47,7 +47,9 @@ Toronjil y melisa, sí. «Hierba limón» se usa a veces para la melisa y otras 
 
 [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress) reúne melisa, ashwagandha y ginseng con sabor a naranja. Es vegana, sin gluten y sin lactosa. Por la ashwagandha, no es para el embarazo, la lactancia ni enfermedades del hígado, autoinmunes o de la tiroides sin indicación médica.
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress): Serenidad para días intensos. $29.99 el frasco, IVA incluido.
 

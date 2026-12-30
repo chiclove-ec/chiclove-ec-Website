@@ -47,7 +47,9 @@ Si cambian de color o de forma, se despegan, duelen o se inflaman, o si además 
 
 [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) lleva biotina y zinc, que contribuye al mantenimiento normal de las uñas. Son 2 gomitas al día después de comer, con sabor a arándanos. Si también cuidas tu cabello, lee [gomitas para el cabello y las uñas](https://chiclove-ec.com/gomitas-para-cabello-y-unas).
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
 

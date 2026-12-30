@@ -1967,6 +1967,17 @@ main:focus { outline: none; box-shadow: none; }
 .doc-facts dd { margin-top: 6px; color: var(--ink-2); font-size: 15.5px; }
 .doc-updated { margin-top: 32px; font-size: 13.5px; color: var(--muted); }
 .guide-crumbs { font-size: 13px; color: var(--muted); margin-bottom: 32px; }
+.guide-jumps { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 clamp(12px, 3vw, 28px); margin-top: 16px; }
+.guide-jumps a, .doc .guide-compare {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.doc .guide-compare { margin-top: 6px; }
 .doc .guide-crumbs a { color: inherit; text-decoration: none; }
 .doc .guide-crumbs a:hover { color: var(--ink); }
 .doc .guide-crumbs + h2 { margin-top: 0; }
@@ -3039,7 +3050,7 @@ html.story-ready .cinema { height: 190vh; }
 @media (max-width: 900px) {
   .store-hero .section-head { grid-template-columns: 1fr; gap: 12px; margin-bottom: 18px; }
   .store-hero .section-head h1 { max-width: 26ch; font-size: clamp(27px, 6.8vw, 40px); }
-  .page-store .store-hero .section-head h1 + p { margin-top: 0; max-width: 56ch; font-size: 15px; line-height: 1.4; }
+  .page-store .store-hero .section-head p { margin-top: 0; max-width: 56ch; font-size: 15px; line-height: 1.4; }
   .page-store .chips { margin-bottom: 16px; gap: 2px; }
   .page-store .chip { font-size: 13px; min-height: 42px; padding: 7px 8px; }
 }
@@ -3880,6 +3891,20 @@ html.story-ready .manifesto-copy { transform: translate3d(0, calc((1 - var(--me,
 }
 @media (min-width: 1040px) {
   #guias .guide-cards:has(> li:nth-child(7):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* En móvil se conservan los encabezados de columna y los enlaces a cada ficha. */
+.store-prices { width: 100%; margin-block: 24px; border-spacing: 0; font-variant-numeric: tabular-nums; text-align: right; }
+.store-prices :is(th, td) { padding: 15px 10px; border-bottom: 1px solid var(--line); }
+.store-prices tr > :first-child { text-align: left; padding-left: 0; }
+.store-prices tr > :last-child { padding-right: 0; font-weight: 700; }
+.store-prices thead { color: var(--muted); font-size: 14px; }
+.store-prices small { display: block; margin-top: 4px; color: var(--muted); font-weight: 400; }
+.store-prices td { white-space: nowrap; }
+@media (max-width: 520px) {
+  .store-prices { font-size: 14px; line-height: 1.4; }
+  .store-prices :is(th, td) { padding: 12px 5px; }
+  .store-prices thead, .store-prices small { font-size: 13px; }
 }
 
 /* Tienda, «Cómo elegir»: cada objetivo es una ficha con el color de su fórmula. */

@@ -43,7 +43,9 @@ Después del desayuno y con constancia: en el ensayo con maca, la diferencia apa
 
 [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women) combina maca, damiana y ashwagandha. [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) combina maca, fenogreco, zinc y L-arginina. Las dos saben a cereza y se toman después del desayuno: es fácil llevar el hábito en pareja.
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women): Maca y damiana con sabor a cereza. $29.99 el frasco, IVA incluido.
 - [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men): Maca, fenogreco y zinc en cada gummy. $29.99 el frasco, IVA incluido.
