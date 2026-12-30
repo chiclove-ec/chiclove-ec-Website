@@ -659,6 +659,14 @@ function clBottleDuration(product) {
   };
 }
 
+/* Lo que dice el botón de «1 frasco». Un mes solo si la pauta es fija de 2 al día. */
+function clBottleLabel(product) {
+  var days = clBottleDuration(product);
+  var time = days.min !== days.max ? ", de " + days.min + " a " + days.max + " días"
+    : days.min === 30 ? " para 1 mes" : " para " + days.min + " días";
+  return CL_SERVINGS + " gummies" + time;
+}
+
 function clActiveInfo(name) {
   var info = CL_ACTIVES[name];
   if (!info) throw new Error("Activo sin ficha en CL_ACTIVES: " + name);

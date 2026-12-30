@@ -169,7 +169,7 @@ function variantsMarkup(p) {
       name: "1 frasco",
       sub: promo
         ? "Antes " + clMoney(p.price) + ", ahorras " + clMoney(p.price - singlePrice)
-        : "60 gummies para 1 mes",
+        : catalog.clBottleLabel(p),
       price: singlePrice,
       badge: promo ? "−" + clPromoPercent(p) + "%" : ""
     }
@@ -350,7 +350,11 @@ function homeMarkdown() {
     "  se confirman productos, dirección y pago por transferencia.",
     "- **¿Hacen envíos a todo Ecuador?** Sí, a todo el país. Envío gratis en compras desde " +
       clFreeShippingLabel() + ". IVA incluido. " + SHIPPING_ZONE_ES,
-    "- **¿Cuánto dura un frasco?** Cada frasco trae 60 gummies; con 2 al día dura alrededor de un mes.",
+    "- **¿Cuánto dura un frasco?** Cada frasco trae 60 gummies; con 2 al día dura un mes.",
+    "  " + catalog.CL_PRODUCTS.filter((p) => Array.isArray(p.perDay)).map((p) => {
+      const { min, max } = catalog.clBottleDuration(p);
+      return p.name + " dura de " + min + " a " + max + " días, según cuántas tomes.";
+    }).join(" "),
     "- **¿Hay opciones veganas y sin gluten?** Todas son sin gluten y sin lactosa, y todas son",
     "  veganas excepto Radiant Skin, cuyo colágeno es de origen bovino.",
     "- **¿Cuándo se notan los resultados?** Cada fórmula es diferente. Los resultados pueden variar",
