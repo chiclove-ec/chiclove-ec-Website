@@ -1,6 +1,6 @@
 # Sexual Booster Men — Chic&Love Ecuador
 
-> Rendimiento al máximo. Maca y fenogreco con zinc y L-arginina para acompañar la energía del hombre adulto.
+> Maca, fenogreco y zinc en cada gummy. Maca y fenogreco con zinc y L-arginina para acompañar la energía del hombre adulto.
 
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99, frasco de 60 gummies
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49.99. IVA incluido.
@@ -40,7 +40,7 @@ En Ecuador esta fórmula se busca como: gomitas para la libido masculina, maca p
 - La maca se usa tradicionalmente como apoyo de la libido.
 - El zinc contribuye a la fertilidad y la reproducción normales.
 - Maca, fenogreco, zinc y L-arginina en una sola fórmula.
-- Ingredientes activos 100% naturales.
+- Gummies masticables con sabor a cereza.
 
 ## Lo que ha visto la ciencia
 
@@ -106,7 +106,7 @@ El zinc contribuye al mantenimiento de niveles normales de testosterona. La fór
 Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. Lo que sí se recomienda es mantener la pauta a diario y no superarla.
 
 **¿Se puede combinar con otras fórmulas de Chic&Love?**  
-Sí, muchas se combinan sin problema: por ejemplo Booster Him durante el día y Sleep por la noche. Ojo con Sexual Booster Women: comparte objetivo con esta fórmula y están pensadas para públicos distintos, no para tomarse juntas. Si tomas medicación o tienes una condición médica, consúltalo antes con un profesional de la salud.
+Depende de los activos de cada fórmula. Comprueba si se repiten y consulta las cantidades en las etiquetas. Ojo con Sexual Booster Women: comparte objetivo con esta fórmula y están pensadas para públicos distintos, no para tomarse juntas. Antes de combinarlas, consulta con un profesional de la salud.
 
 **¿Tiene contraindicaciones?**  
 Es un complemento alimenticio, no un medicamento: no trata ni previene enfermedades. No superar la dosis diaria recomendada. Consultar con un profesional de la salud en caso de embarazo, lactancia, medicación o condición médica previa. Este sitio no da consejo médico ni dosificación individual.

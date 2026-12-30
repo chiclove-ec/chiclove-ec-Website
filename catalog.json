@@ -366,7 +366,7 @@
       "sku": "hair-nails-forte",
       "name": "Hair & Nails Forte",
       "shortName": "Hair & Nails",
-      "tagline": "Cabello más fuerte. Uñas de acero.",
+      "tagline": "Biotina y zinc para tu rutina diaria.",
       "description": "La fórmula forte con biotina, ashwagandha y extracto de semilla de calabaza pensada para el cuidado diario de cabello y uñas.",
       "url": "https://chiclove-ec.com/hair-nails-forte",
       "markdownUrl": "https://chiclove-ec.com/hair-nails-forte.md",
@@ -554,7 +554,7 @@
       "sku": "radiant-skin",
       "name": "Radiant Skin Vitamins",
       "shortName": "Radiant Skin",
-      "tagline": "Tu piel, en modo glow.",
+      "tagline": "Colágeno y vitamina C en sabor frutos rojos.",
       "description": "Colágeno, coenzima Q10 y biotina en una gummy para acompañar tu rutina de cuidado de la piel.",
       "url": "https://chiclove-ec.com/radiant-skin",
       "markdownUrl": "https://chiclove-ec.com/radiant-skin.md",
@@ -715,7 +715,7 @@
       "sku": "vinagre-de-manzana",
       "name": "Vinagre de Manzana",
       "shortName": "Vinagre",
-      "tagline": "Digestión ligera.",
+      "tagline": "Vinagre y jengibre con sabor a manzana.",
       "description": "Vinagre de manzana con extracto de jengibre en gummies, sin el sabor ácido del vinagre líquido.",
       "url": "https://chiclove-ec.com/vinagre-de-manzana",
       "markdownUrl": "https://chiclove-ec.com/vinagre-de-manzana.md",
@@ -846,7 +846,7 @@
       "sku": "sleep-vitamins",
       "name": "Sleep Vitamins",
       "shortName": "Sleep",
-      "tagline": "Duerme profundo. Despierta increíble.",
+      "tagline": "Melatonina y vitamina B6 para la noche.",
       "description": "Melatonina + vitamina B6 para acompañar tu rutina de descanso.",
       "url": "https://chiclove-ec.com/sleep-vitamins",
       "markdownUrl": "https://chiclove-ec.com/sleep-vitamins.md",
@@ -972,8 +972,8 @@
       "sku": "sexual-booster-women",
       "name": "Sexual Booster Women",
       "shortName": "Booster Her",
-      "tagline": "Enciende tu energía.",
-      "description": "Maca y damiana 100% naturales que se usan tradicionalmente para acompañar la energía y el deseo.",
+      "tagline": "Maca y damiana con sabor a cereza.",
+      "description": "Maca, damiana y ashwagandha en una fórmula para la rutina íntima de mujeres adultas.",
       "url": "https://chiclove-ec.com/sexual-booster-women",
       "markdownUrl": "https://chiclove-ec.com/sexual-booster-women.md",
       "goal": "energia",
@@ -1041,7 +1041,7 @@
         "La maca se usa tradicionalmente como apoyo de la libido.",
         "La damiana se usa tradicionalmente como tónico.",
         "Con ashwagandha, planta de uso tradicional en periodos de estrés.",
-        "Maca y damiana: ingredientes activos 100% naturales."
+        "Sabor a cereza en un formato masticable."
       ],
       "benefitsAre": "Declaraciones de la marca, no afirmaciones médicas.",
       "searchTerms": [
@@ -1107,7 +1107,7 @@
       "sku": "sexual-booster-men",
       "name": "Sexual Booster Men",
       "shortName": "Booster Him",
-      "tagline": "Rendimiento al máximo.",
+      "tagline": "Maca, fenogreco y zinc en cada gummy.",
       "description": "Maca y fenogreco con zinc y L-arginina para acompañar la energía del hombre adulto.",
       "url": "https://chiclove-ec.com/sexual-booster-men",
       "markdownUrl": "https://chiclove-ec.com/sexual-booster-men.md",
@@ -1187,7 +1187,7 @@
         "La maca se usa tradicionalmente como apoyo de la libido.",
         "El zinc contribuye a la fertilidad y la reproducción normales.",
         "Maca, fenogreco, zinc y L-arginina en una sola fórmula.",
-        "Ingredientes activos 100% naturales."
+        "Gummies masticables con sabor a cereza."
       ],
       "benefitsAre": "Declaraciones de la marca, no afirmaciones médicas.",
       "searchTerms": [

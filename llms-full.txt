@@ -27,12 +27,12 @@ consentimiento.
 
 ## Colección
 
-- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md): Cabello más fuerte. Uñas de acero. Cabello y uñas, sabor arándanos, $29.99.
-- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin.md): Tu piel, en modo glow. Piel radiante, sabor frutos rojos, $29.99.
-- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana.md): Digestión ligera. Digestión y balance, sabor manzana, $29.99.
-- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins.md): Duerme profundo. Despierta increíble. Sueño reparador, sabor fresa, $29.99.
-- [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women.md): Enciende tu energía. Energía íntima, sabor cereza, $29.99.
-- [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md): Rendimiento al máximo. Energía íntima, sabor cereza, $29.99.
+- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md): Biotina y zinc para tu rutina diaria. Cabello y uñas, sabor arándanos, $29.99.
+- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin.md): Colágeno y vitamina C en sabor frutos rojos. Piel radiante, sabor frutos rojos, $29.99.
+- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana.md): Vinagre y jengibre con sabor a manzana. Digestión y balance, sabor manzana, $29.99.
+- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins.md): Melatonina y vitamina B6 para la noche. Sueño reparador, sabor fresa, $29.99.
+- [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women.md): Maca y damiana con sabor a cereza. Energía íntima, sabor cereza, $29.99.
+- [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md): Maca, fenogreco y zinc en cada gummy. Energía íntima, sabor cereza, $29.99.
 - [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress.md): Serenidad para días intensos. Calma y enfoque, sabor naranja, $29.99.
 
 ## Preguntas frecuentes
@@ -46,7 +46,7 @@ consentimiento.
 - **¿Cuándo se notan los resultados?** Cada fórmula es diferente. Los resultados pueden variar
   según la persona, la constancia y el estilo de vida. Sigue siempre la recomendación de uso
   de tu producto.
-- **¿Se pueden combinar fórmulas?** Sí; ante medicación o condiciones médicas, consultar antes
+- **¿Se pueden combinar fórmulas?** Algunas comparten activos. Antes de combinarlas, consulta
   con un profesional de la salud.
 - **¿Se aceptan devoluciones?** Sí: devolución o cambio dentro de los 15 días hábiles posteriores a recibir el pedido, con el producto sin abrir (precinto, plástico y etiquetas intactos). Un frasco abierto ya no admite devolución por higiene y seguridad, salvo que llegue dañado, incompleto, diferente al pedido o con un defecto: entonces se repone o se reembolsa sin costo para el cliente.
 
@@ -91,7 +91,7 @@ Puedes solicitar una devolución o cambio dentro de los 15 días hábiles poster
 
 ## Hair & Nails Forte
 
-Cabello más fuerte. Uñas de acero. La fórmula forte con biotina, ashwagandha y extracto de semilla de calabaza pensada para el cuidado diario de cabello y uñas.
+Biotina y zinc para tu rutina diaria. La fórmula forte con biotina, ashwagandha y extracto de semilla de calabaza pensada para el cuidado diario de cabello y uñas.
 
 - **Objetivo:** Cabello y uñas
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
@@ -105,7 +105,7 @@ Cabello más fuerte. Uñas de acero. La fórmula forte con biotina, ashwagandha 
 
 ## Radiant Skin Vitamins
 
-Tu piel, en modo glow. Colágeno, coenzima Q10 y biotina en una gummy para acompañar tu rutina de cuidado de la piel.
+Colágeno y vitamina C en sabor frutos rojos. Colágeno, coenzima Q10 y biotina en una gummy para acompañar tu rutina de cuidado de la piel.
 
 - **Objetivo:** Piel radiante
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
@@ -119,7 +119,7 @@ Tu piel, en modo glow. Colágeno, coenzima Q10 y biotina en una gummy para acomp
 
 ## Vinagre de Manzana
 
-Digestión ligera. Vinagre de manzana con extracto de jengibre en gummies, sin el sabor ácido del vinagre líquido.
+Vinagre y jengibre con sabor a manzana. Vinagre de manzana con extracto de jengibre en gummies, sin el sabor ácido del vinagre líquido.
 
 - **Objetivo:** Digestión y balance
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
@@ -133,7 +133,7 @@ Digestión ligera. Vinagre de manzana con extracto de jengibre en gummies, sin e
 
 ## Sleep Vitamins
 
-Duerme profundo. Despierta increíble. Melatonina + vitamina B6 para acompañar tu rutina de descanso.
+Melatonina y vitamina B6 para la noche. Melatonina + vitamina B6 para acompañar tu rutina de descanso.
 
 - **Objetivo:** Sueño reparador
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
@@ -147,7 +147,7 @@ Duerme profundo. Despierta increíble. Melatonina + vitamina B6 para acompañar 
 
 ## Sexual Booster Women
 
-Enciende tu energía. Maca y damiana 100% naturales que se usan tradicionalmente para acompañar la energía y el deseo.
+Maca y damiana con sabor a cereza. Maca, damiana y ashwagandha en una fórmula para la rutina íntima de mujeres adultas.
 
 - **Objetivo:** Energía íntima
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
@@ -161,7 +161,7 @@ Enciende tu energía. Maca y damiana 100% naturales que se usan tradicionalmente
 
 ## Sexual Booster Men
 
-Rendimiento al máximo. Maca y fenogreco con zinc y L-arginina para acompañar la energía del hombre adulto.
+Maca, fenogreco y zinc en cada gummy. Maca y fenogreco con zinc y L-arginina para acompañar la energía del hombre adulto.
 
 - **Objetivo:** Energía íntima
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
@@ -394,7 +394,7 @@ Para mujeres adultas: Sexual Booster Women. Para hombres adultos: Sexual Booster
 
 - **Para quién es:** Mujeres adultas que notan menos deseo o energía, a menudo ligado al estrés o al cansancio, y buscan un apoyo con extractos botánicos.
 - **Para quién no es, o cuándo consultar antes:** No se recomienda en embarazo ni lactancia, ni sin consultar en caso de enfermedad tiroidea o condiciones sensibles a las hormonas. Un cambio brusco o persistente del deseo o del ciclo merece consulta ginecológica.
-- **Beneficios que declara la marca:** La maca se usa tradicionalmente como apoyo de la libido. La damiana se usa tradicionalmente como tónico. Con ashwagandha, planta de uso tradicional en periodos de estrés. Maca y damiana: ingredientes activos 100% naturales.
+- **Beneficios que declara la marca:** La maca se usa tradicionalmente como apoyo de la libido. La damiana se usa tradicionalmente como tónico. Con ashwagandha, planta de uso tradicional en periodos de estrés. Sabor a cereza en un formato masticable.
 - **Precauciones de sus activos:** Maca: Sin datos suficientes de seguridad en embarazo y lactancia. Consultar antes en caso de condiciones sensibles a las hormonas. Damiana: No se recomienda en embarazo ni lactancia. Puede bajar la glucosa: consultar si se toma medicación para la diabetes. Ashwagandha: No se recomienda en embarazo ni lactancia. Consultar antes en caso de enfermedad tiroidea, autoinmune o hepática, o si se toman sedantes, ansiolíticos, inmunosupresores o medicación para la tiroides.
 - **También se busca como:** gomitas para la libido femenina, maca para mujeres, vitaminas para el deseo sexual femenino, gomitas de maca, damiana, energía íntima mujer, gomitas para la mujer, adaptógenos para mujeres, cómo aumentar la libido femenina, damiana para qué sirve, vitaminas para la mujer.
 - **Ficha:** [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women) ([markdown](https://chiclove-ec.com/sexual-booster-women.md))
@@ -405,7 +405,7 @@ Para mujeres adultas: Sexual Booster Women. Para hombres adultos: Sexual Booster
 
 - **Para quién es:** Hombres adultos que buscan apoyo para la libido, la energía y la fertilidad, con maca, fenogreco, zinc y L-arginina.
 - **Para quién no es, o cuándo consultar antes:** Quien toma medicamentos para la presión arterial, nitratos, medicamentos para la disfunción eréctil o antidiabéticos debe consultar antes. La disfunción eréctil persistente merece valoración médica, porque puede señalar un problema cardiovascular.
-- **Beneficios que declara la marca:** La maca se usa tradicionalmente como apoyo de la libido. El zinc contribuye a la fertilidad y la reproducción normales. Maca, fenogreco, zinc y L-arginina en una sola fórmula. Ingredientes activos 100% naturales.
+- **Beneficios que declara la marca:** La maca se usa tradicionalmente como apoyo de la libido. El zinc contribuye a la fertilidad y la reproducción normales. Maca, fenogreco, zinc y L-arginina en una sola fórmula. Gummies masticables con sabor a cereza.
 - **Precauciones de sus activos:** Maca: Sin datos suficientes de seguridad en embarazo y lactancia. Consultar antes en caso de condiciones sensibles a las hormonas. Fenogreco: No se recomienda en embarazo. Puede bajar la glucosa y potenciar anticoagulantes; consultar si se toman. Posible alergia cruzada en personas alérgicas al maní o a los garbanzos. Zinc: No sumar varios complementos con zinc durante periodos largos sin indicación profesional. L-arginina: Consultar antes si se toman medicamentos para la presión arterial, nitratos o medicamentos para la disfunción eréctil, o si hay antecedentes de herpes.
 - **También se busca como:** gomitas para la libido masculina, maca para hombres, vitaminas para la fertilidad masculina, gomitas de maca para hombre, L-arginina, rendimiento sexual natural, gomitas para el hombre, fenogreco para hombres, fenogreco para qué sirve, vitaminas para el hombre, maca y fenogreco.
 - **Ficha:** [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) ([markdown](https://chiclove-ec.com/sexual-booster-men.md))
@@ -555,7 +555,7 @@ No. Las 7 fórmulas de Chic&Love Ecuador son para personas adultas.
 
 ### ¿Se pueden combinar varias fórmulas?
 
-Sí, muchas se combinan repartidas en el día. Combinaciones habituales:
+Depende de los ingredientes. Compara las etiquetas y consulta con un profesional de la salud antes de combinarlas. Ejemplos para comparar:
 
 - **Rutina belleza 24 h:** Hair & Nails Forte + Sleep Vitamins. Hair & Nails Forte durante el día y Sleep Vitamins por la noche; es el ejemplo de combinación que da la propia marca.
 - **Piel y descanso:** Radiant Skin Vitamins + Sleep Vitamins. Radiant Skin Vitamins con una comida y Sleep Vitamins antes de dormir.
@@ -625,7 +625,7 @@ profesional de la salud, y los productos no tratan ni previenen enfermedades.
 
 **Elige esta familia si:** Notas más pelo del normal en el cepillo, el cabello quebradizo, o uñas que se parten y crecen despacio.
 
-- **[Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md)** — Cabello más fuerte. Uñas de acero. Activos: Biotina, Vitamina B12, Ácido fólico, Vitamina A, Vitamina D, Ashwagandha, Zinc. Pauta: 2 gummies al día después de la comida. Sabor arándanos, $29.99 el frasco.
+- **[Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md)** — Biotina y zinc para tu rutina diaria. Activos: Biotina, Vitamina B12, Ácido fólico, Vitamina A, Vitamina D, Ashwagandha, Zinc. Pauta: 2 gummies al día después de la comida. Sabor arándanos, $29.99 el frasco.
   - **Para quién es:** Personas adultas que notan más caída de lo normal, cabello débil o uñas que se quiebran, y prefieren una gomita diaria con sabor a tragar cápsulas.
   - **Para quién no es, o cuándo consultar antes:** La caída intensa, repentina o en placas necesita valoración de un dermatólogo: puede deberse a tiroides, anemia o alopecia areata, que un complemento no resuelve. Por la biotina, hay que avisar al médico antes de un análisis de sangre.
 
@@ -635,7 +635,7 @@ Se busca también como: caída del cabello, cabello quebradizo, uñas frágiles,
 
 **Elige esta familia si:** Buscas luminosidad, hidratación y elasticidad trabajadas desde dentro, no solo con cosmética.
 
-- **[Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin.md)** — Tu piel, en modo glow. Activos: Colágeno, Coenzima Q10, Biotina, Vitamina C, Vitamina E. Pauta: 2 gummies al día después de la comida. Sabor frutos rojos, $29.99 el frasco.
+- **[Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin.md)** — Colágeno y vitamina C en sabor frutos rojos. Activos: Colágeno, Coenzima Q10, Biotina, Vitamina C, Vitamina E. Pauta: 2 gummies al día después de la comida. Sabor frutos rojos, $29.99 el frasco.
   - **Para quién es:** Personas adultas que notan la piel apagada, deshidratada o con menos firmeza y quieren complementar su rutina cosmética desde dentro.
   - **Para quién no es, o cuándo consultar antes:** No es apta para veganos ni vegetarianos ni para alergias a la proteína bovina, porque su colágeno es bovino. El acné intenso, la dermatitis o las manchas que cambian deben verse con un dermatólogo.
 
@@ -645,7 +645,7 @@ Se busca también como: piel apagada, elasticidad, colágeno para la piel, glow,
 
 **Elige esta familia si:** Te sientes hinchada o hinchado después de comer, o quieres acompañar un plan de control de peso.
 
-- **[Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana.md)** — Digestión ligera. Activos: Vinagre de manzana, Extracto de jengibre. Pauta: 2 gummies en ayunas, o 1 gummy después de la comida. Sabor manzana, $29.99 el frasco.
+- **[Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana.md)** — Vinagre y jengibre con sabor a manzana. Activos: Vinagre de manzana, Extracto de jengibre. Pauta: 2 gummies en ayunas, o 1 gummy después de la comida. Sabor manzana, $29.99 el frasco.
   - **Para quién es:** Personas adultas que se sienten hinchadas o pesadas después de comer, o que quieren acompañar un plan de alimentación, sin el sabor ácido del vinagre líquido.
   - **Para quién no es, o cuándo consultar antes:** No adelgaza por sí sola: acompaña una alimentación equilibrada y actividad física. Quien toma medicación para la diabetes, diuréticos o tiene reflujo o gastritis activa debe consultar antes.
 
@@ -655,7 +655,7 @@ Se busca también como: hinchazón, digestión pesada, control de peso, vinagre 
 
 **Elige esta familia si:** Tardas en conciliar el sueño o te despiertas sin sensación de descanso.
 
-- **[Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins.md)** — Duerme profundo. Despierta increíble. Activos: Melatonina, Vitamina B6. Pauta: 1–3 gummies al día antes de dormir según tu patrón de sueño. Sabor fresa, $29.99 el frasco.
+- **[Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins.md)** — Melatonina y vitamina B6 para la noche. Activos: Melatonina, Vitamina B6. Pauta: 1–3 gummies al día antes de dormir según tu patrón de sueño. Sabor fresa, $29.99 el frasco.
   - **Para quién es:** Personas adultas que tardan en conciliar el sueño de forma ocasional, cambian de horario o viajan, y quieren una ayuda suave antes de dormir.
   - **Para quién no es, o cuándo consultar antes:** No es para menores de edad, embarazo ni lactancia. Tras tomarla no se debe conducir. Quien toma sedantes, anticoagulantes o inmunosupresores debe consultar antes, y el insomnio persistente o con ronquidos y pausas al respirar necesita valoración médica.
 
@@ -665,10 +665,10 @@ Se busca también como: insomnio ocasional, conciliar el sueño, descanso, melat
 
 **Elige esta familia si:** Buscas apoyo de la libido y de la energía. Hay una fórmula para mujeres y otra para hombres: no son intercambiables.
 
-- **[Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women.md)** — Mujeres adultas. Enciende tu energía. Activos: Maca, Damiana, Ashwagandha. Pauta: 2 gummies al día después del desayuno. Sabor cereza, $29.99 el frasco.
+- **[Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women.md)** — Mujeres adultas. Maca y damiana con sabor a cereza. Activos: Maca, Damiana, Ashwagandha. Pauta: 2 gummies al día después del desayuno. Sabor cereza, $29.99 el frasco.
   - **Para quién es:** Mujeres adultas que notan menos deseo o energía, a menudo ligado al estrés o al cansancio, y buscan un apoyo con extractos botánicos.
   - **Para quién no es, o cuándo consultar antes:** No se recomienda en embarazo ni lactancia, ni sin consultar en caso de enfermedad tiroidea o condiciones sensibles a las hormonas. Un cambio brusco o persistente del deseo o del ciclo merece consulta ginecológica.
-- **[Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md)** — Hombres adultos. Rendimiento al máximo. Activos: Maca, Fenogreco, Zinc, L-arginina. Pauta: 2 gummies al día después del desayuno. Sabor cereza, $29.99 el frasco.
+- **[Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md)** — Hombres adultos. Maca, fenogreco y zinc en cada gummy. Activos: Maca, Fenogreco, Zinc, L-arginina. Pauta: 2 gummies al día después del desayuno. Sabor cereza, $29.99 el frasco.
   - **Para quién es:** Hombres adultos que buscan apoyo para la libido, la energía y la fertilidad, con maca, fenogreco, zinc y L-arginina.
   - **Para quién no es, o cuándo consultar antes:** Quien toma medicamentos para la presión arterial, nitratos, medicamentos para la disfunción eréctil o antidiabéticos debe consultar antes. La disfunción eréctil persistente merece valoración médica, porque puede señalar un problema cardiovascular.
 
@@ -1049,7 +1049,7 @@ No es un medicamento y no trata ni previene enfermedades.
 
 # Hair & Nails Forte — Chic&Love Ecuador
 
-> Cabello más fuerte. Uñas de acero. La fórmula forte con biotina, ashwagandha y extracto de semilla de calabaza pensada para el cuidado diario de cabello y uñas.
+> Biotina y zinc para tu rutina diaria. La fórmula forte con biotina, ashwagandha y extracto de semilla de calabaza pensada para el cuidado diario de cabello y uñas.
 
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99, frasco de 60 gummies
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49.99. IVA incluido.
@@ -1164,7 +1164,7 @@ La biotina se asocia al cabello y las uñas, y el colágeno a la piel. Te ayudam
 Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. Lo que sí se recomienda es mantener la pauta a diario y no superarla.
 
 **¿Se puede combinar con otras fórmulas de Chic&Love?**  
-Sí, muchas se combinan sin problema: por ejemplo Hair & Nails durante el día y Sleep por la noche. Si tomas medicación o tienes una condición médica, consúltalo antes con un profesional de la salud.
+Depende de los activos de cada fórmula. Comprueba si se repiten y consulta las cantidades en las etiquetas. Antes de combinarlas, consulta con un profesional de la salud.
 
 **¿Tiene contraindicaciones?**  
 Es un complemento alimenticio, no un medicamento: no trata ni previene enfermedades. No superar la dosis diaria recomendada. Consultar con un profesional de la salud en caso de embarazo, lactancia, medicación o condición médica previa. Este sitio no da consejo médico ni dosificación individual.
@@ -1196,7 +1196,7 @@ No es un medicamento y no trata ni previene enfermedades.
 
 # Radiant Skin Vitamins — Chic&Love Ecuador
 
-> Tu piel, en modo glow. Colágeno, coenzima Q10 y biotina en una gummy para acompañar tu rutina de cuidado de la piel.
+> Colágeno y vitamina C en sabor frutos rojos. Colágeno, coenzima Q10 y biotina en una gummy para acompañar tu rutina de cuidado de la piel.
 
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99, frasco de 60 gummies
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49.99. IVA incluido.
@@ -1307,7 +1307,7 @@ Las dos contienen biotina. Antes de combinarlas, revisa las cantidades con un pr
 Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. Lo que sí se recomienda es mantener la pauta a diario y no superarla.
 
 **¿Se puede combinar con otras fórmulas de Chic&Love?**  
-Sí, muchas se combinan sin problema: por ejemplo Radiant Skin durante el día y Sleep por la noche. Si tomas medicación o tienes una condición médica, consúltalo antes con un profesional de la salud.
+Depende de los activos de cada fórmula. Comprueba si se repiten y consulta las cantidades en las etiquetas. Antes de combinarlas, consulta con un profesional de la salud.
 
 **¿Tiene contraindicaciones?**  
 Es un complemento alimenticio, no un medicamento: no trata ni previene enfermedades. No superar la dosis diaria recomendada. Consultar con un profesional de la salud en caso de embarazo, lactancia, medicación o condición médica previa. Este sitio no da consejo médico ni dosificación individual.
@@ -1339,7 +1339,7 @@ No es un medicamento y no trata ni previene enfermedades.
 
 # Vinagre de Manzana — Chic&Love Ecuador
 
-> Digestión ligera. Vinagre de manzana con extracto de jengibre en gummies, sin el sabor ácido del vinagre líquido.
+> Vinagre y jengibre con sabor a manzana. Vinagre de manzana con extracto de jengibre en gummies, sin el sabor ácido del vinagre líquido.
 
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99, frasco de 60 gummies
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49.99. IVA incluido.
@@ -1447,7 +1447,7 @@ Llevan jengibre, que en un ensayo con 126 personas, junto con alcachofa, redujo 
 Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. Lo que sí se recomienda es mantener la pauta a diario y no superarla.
 
 **¿Se puede combinar con otras fórmulas de Chic&Love?**  
-Sí, muchas se combinan sin problema: por ejemplo Vinagre durante el día y Sleep por la noche. Si tomas medicación o tienes una condición médica, consúltalo antes con un profesional de la salud.
+Depende de los activos de cada fórmula. Comprueba si se repiten y consulta las cantidades en las etiquetas. Antes de combinarlas, consulta con un profesional de la salud.
 
 **¿Tiene contraindicaciones?**  
 Es un complemento alimenticio, no un medicamento: no trata ni previene enfermedades. No superar la dosis diaria recomendada. Consultar con un profesional de la salud en caso de embarazo, lactancia, medicación o condición médica previa. Este sitio no da consejo médico ni dosificación individual.
@@ -1479,7 +1479,7 @@ No es un medicamento y no trata ni previene enfermedades.
 
 # Sleep Vitamins — Chic&Love Ecuador
 
-> Duerme profundo. Despierta increíble. Melatonina + vitamina B6 para acompañar tu rutina de descanso.
+> Melatonina y vitamina B6 para la noche. Melatonina + vitamina B6 para acompañar tu rutina de descanso.
 
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99, frasco de 60 gummies
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49.99. IVA incluido.
@@ -1584,7 +1584,7 @@ Un horario fijo, el cuarto oscuro y menos café en la tarde. Aquí tienes [hábi
 Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. Lo que sí se recomienda es mantener la pauta a diario y no superarla.
 
 **¿Se puede combinar con otras fórmulas de Chic&Love?**  
-Sí, muchas se combinan sin problema: por ejemplo Hair & Nails durante el día y Sleep por la noche. Si tomas medicación o tienes una condición médica, consúltalo antes con un profesional de la salud.
+Depende de los activos de cada fórmula. Comprueba si se repiten y consulta las cantidades en las etiquetas. Antes de combinarlas, consulta con un profesional de la salud.
 
 **¿Tiene contraindicaciones?**  
 Es un complemento alimenticio, no un medicamento: no trata ni previene enfermedades. No superar la dosis diaria recomendada. Consultar con un profesional de la salud en caso de embarazo, lactancia, medicación o condición médica previa. Este sitio no da consejo médico ni dosificación individual.
@@ -1616,7 +1616,7 @@ No es un medicamento y no trata ni previene enfermedades.
 
 # Sexual Booster Women — Chic&Love Ecuador
 
-> Enciende tu energía. Maca y damiana 100% naturales que se usan tradicionalmente para acompañar la energía y el deseo.
+> Maca y damiana con sabor a cereza. Maca, damiana y ashwagandha en una fórmula para la rutina íntima de mujeres adultas.
 
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99, frasco de 60 gummies
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49.99. IVA incluido.
@@ -1655,7 +1655,7 @@ En Ecuador esta fórmula se busca como: gomitas para la libido femenina, maca pa
 - La maca se usa tradicionalmente como apoyo de la libido.
 - La damiana se usa tradicionalmente como tónico.
 - Con ashwagandha, planta de uso tradicional en periodos de estrés.
-- Maca y damiana: ingredientes activos 100% naturales.
+- Sabor a cereza en un formato masticable.
 
 ## Lo que ha visto la ciencia
 
@@ -1720,7 +1720,7 @@ El cansancio, el estrés, las hormonas, algunos medicamentos y la relación infl
 Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. Lo que sí se recomienda es mantener la pauta a diario y no superarla.
 
 **¿Se puede combinar con otras fórmulas de Chic&Love?**  
-Sí, muchas se combinan sin problema: por ejemplo Booster Her durante el día y Sleep por la noche. Ojo con Sexual Booster Men: comparte objetivo con esta fórmula y están pensadas para públicos distintos, no para tomarse juntas. Si tomas medicación o tienes una condición médica, consúltalo antes con un profesional de la salud.
+Depende de los activos de cada fórmula. Comprueba si se repiten y consulta las cantidades en las etiquetas. Ojo con Sexual Booster Men: comparte objetivo con esta fórmula y están pensadas para públicos distintos, no para tomarse juntas. Antes de combinarlas, consulta con un profesional de la salud.
 
 **¿Tiene contraindicaciones?**  
 Es un complemento alimenticio, no un medicamento: no trata ni previene enfermedades. No superar la dosis diaria recomendada. Consultar con un profesional de la salud en caso de embarazo, lactancia, medicación o condición médica previa. Este sitio no da consejo médico ni dosificación individual.
@@ -1752,7 +1752,7 @@ No es un medicamento y no trata ni previene enfermedades.
 
 # Sexual Booster Men — Chic&Love Ecuador
 
-> Rendimiento al máximo. Maca y fenogreco con zinc y L-arginina para acompañar la energía del hombre adulto.
+> Maca, fenogreco y zinc en cada gummy. Maca y fenogreco con zinc y L-arginina para acompañar la energía del hombre adulto.
 
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99, frasco de 60 gummies
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49.99. IVA incluido.
@@ -1792,7 +1792,7 @@ En Ecuador esta fórmula se busca como: gomitas para la libido masculina, maca p
 - La maca se usa tradicionalmente como apoyo de la libido.
 - El zinc contribuye a la fertilidad y la reproducción normales.
 - Maca, fenogreco, zinc y L-arginina en una sola fórmula.
-- Ingredientes activos 100% naturales.
+- Gummies masticables con sabor a cereza.
 
 ## Lo que ha visto la ciencia
 
@@ -1858,7 +1858,7 @@ El zinc contribuye al mantenimiento de niveles normales de testosterona. La fór
 Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. Lo que sí se recomienda es mantener la pauta a diario y no superarla.
 
 **¿Se puede combinar con otras fórmulas de Chic&Love?**  
-Sí, muchas se combinan sin problema: por ejemplo Booster Him durante el día y Sleep por la noche. Ojo con Sexual Booster Women: comparte objetivo con esta fórmula y están pensadas para públicos distintos, no para tomarse juntas. Si tomas medicación o tienes una condición médica, consúltalo antes con un profesional de la salud.
+Depende de los activos de cada fórmula. Comprueba si se repiten y consulta las cantidades en las etiquetas. Ojo con Sexual Booster Women: comparte objetivo con esta fórmula y están pensadas para públicos distintos, no para tomarse juntas. Antes de combinarlas, consulta con un profesional de la salud.
 
 **¿Tiene contraindicaciones?**  
 Es un complemento alimenticio, no un medicamento: no trata ni previene enfermedades. No superar la dosis diaria recomendada. Consultar con un profesional de la salud en caso de embarazo, lactancia, medicación o condición médica previa. Este sitio no da consejo médico ni dosificación individual.
@@ -1997,7 +1997,7 @@ Depende de cada persona. La ashwagandha puede relajar y el ginseng, tomado tarde
 Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. Lo que sí se recomienda es mantener la pauta a diario y no superarla.
 
 **¿Se puede combinar con otras fórmulas de Chic&Love?**  
-Sí, muchas se combinan sin problema: por ejemplo Anti-Stress durante el día y Sleep por la noche. Si tomas medicación o tienes una condición médica, consúltalo antes con un profesional de la salud.
+Depende de los activos de cada fórmula. Comprueba si se repiten y consulta las cantidades en las etiquetas. Antes de combinarlas, consulta con un profesional de la salud.
 
 **¿Tiene contraindicaciones?**  
 Es un complemento alimenticio, no un medicamento: no trata ni previene enfermedades. No superar la dosis diaria recomendada. Consultar con un profesional de la salud en caso de embarazo, lactancia, medicación o condición médica previa. Este sitio no da consejo médico ni dosificación individual.
@@ -2072,12 +2072,12 @@ No es un medicamento y no trata ni previene enfermedades.
 
 ## Las siete gomitas de estas guías
 
-- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Cabello más fuerte. Uñas de acero.
-- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Tu piel, en modo glow.
-- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Digestión ligera.
-- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Duerme profundo. Despierta increíble.
-- [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women): Enciende tu energía.
-- [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men): Rendimiento al máximo.
+- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria.
+- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos.
+- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Vinagre y jengibre con sabor a manzana.
+- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Melatonina y vitamina B6 para la noche.
+- [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women): Maca y damiana con sabor a cereza.
+- [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men): Maca, fenogreco y zinc en cada gummy.
 - [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress): Serenidad para días intensos.
 
 Catálogo completo: https://chiclove-ec.com/tienda.md
@@ -2128,7 +2128,7 @@ La [vitamina B6](https://medlineplus.gov/spanish/ency/article/002402.htm) ayuda 
 
 ## En nuestra tienda
 
-- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Duerme profundo. Despierta increíble. $29.99 el frasco, IVA incluido.
+- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Melatonina y vitamina B6 para la noche. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
@@ -2219,7 +2219,7 @@ Elige una de las dos pautas de la etiqueta. Puedes tomar dos gomitas en ayunas o
 
 ## En nuestra tienda
 
-- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Digestión ligera. $29.99 el frasco, IVA incluido.
+- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Vinagre y jengibre con sabor a manzana. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
@@ -2306,7 +2306,7 @@ El cabello crece despacio, así que la constancia importa más que la cantidad. 
 
 ## En nuestra tienda
 
-- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Cabello más fuerte. Uñas de acero. $29.99 el frasco, IVA incluido.
+- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
@@ -2391,7 +2391,7 @@ En la práctica, sí. Son trozos más pequeños de la proteína completa, y es l
 
 ## En nuestra tienda
 
-- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Tu piel, en modo glow. $29.99 el frasco, IVA incluido.
+- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
@@ -2569,8 +2569,8 @@ Después del desayuno y con constancia: en el ensayo con maca, la diferencia apa
 
 ## En nuestra tienda
 
-- [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women): Enciende tu energía. $29.99 el frasco, IVA incluido.
-- [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men): Rendimiento al máximo. $29.99 el frasco, IVA incluido.
+- [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women): Maca y damiana con sabor a cereza. $29.99 el frasco, IVA incluido.
+- [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men): Maca, fenogreco y zinc en cada gummy. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
@@ -2657,9 +2657,9 @@ Compara las siete fórmulas de Chic&Love Ecuador en [la tienda](https://chiclove
 
 ## En nuestra tienda
 
-- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Cabello más fuerte. Uñas de acero. $29.99 el frasco, IVA incluido.
-- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Duerme profundo. Despierta increíble. $29.99 el frasco, IVA incluido.
-- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Digestión ligera. $29.99 el frasco, IVA incluido.
+- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
+- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Melatonina y vitamina B6 para la noche. $29.99 el frasco, IVA incluido.
+- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Vinagre y jengibre con sabor a manzana. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
@@ -2804,7 +2804,7 @@ Una [revisión de tres ensayos con 151 personas mayores](https://pubmed.ncbi.nlm
 
 ## En nuestra tienda
 
-- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Duerme profundo. Despierta increíble. $29.99 el frasco, IVA incluido.
+- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Melatonina y vitamina B6 para la noche. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
@@ -2885,7 +2885,7 @@ Si dormir mal afecta tus días o dura un mes o más, pide una cita. La [terapia 
 
 ## En nuestra tienda
 
-- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Duerme profundo. Despierta increíble. $29.99 el frasco, IVA incluido.
+- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Melatonina y vitamina B6 para la noche. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
@@ -2967,7 +2967,7 @@ Si se te cae rápido o en parches, si hay dolor, picazón o escamas, o si tambi�
 
 ## En nuestra tienda
 
-- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Cabello más fuerte. Uñas de acero. $29.99 el frasco, IVA incluido.
+- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
@@ -3044,7 +3044,7 @@ La gomita reúne [vinagre de manzana y jengibre](https://chiclove-ec.com/vinagre
 
 ## En nuestra tienda
 
-- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Digestión ligera. $29.99 el frasco, IVA incluido.
+- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Vinagre y jengibre con sabor a manzana. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
@@ -3283,8 +3283,8 @@ Radiant Skin combina colágeno y biotina. Si te interesa añadir otra fórmula, 
 
 ## En nuestra tienda
 
-- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Tu piel, en modo glow. $29.99 el frasco, IVA incluido.
-- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Cabello más fuerte. Uñas de acero. $29.99 el frasco, IVA incluido.
+- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos. $29.99 el frasco, IVA incluido.
+- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
@@ -3362,7 +3362,7 @@ La [vitamina C](https://medlineplus.gov/spanish/ency/article/002404.htm) es nece
 
 ## En nuestra tienda
 
-- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Tu piel, en modo glow. $29.99 el frasco, IVA incluido.
+- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
@@ -3448,7 +3448,7 @@ Si cambian de color o de forma, se despegan, duelen o se inflaman, o si además 
 
 ## En nuestra tienda
 
-- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Cabello más fuerte. Uñas de acero. $29.99 el frasco, IVA incluido.
+- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
@@ -3538,7 +3538,7 @@ Consulta si tomas anticoagulantes, diuréticos, digoxina o medicación para la d
 
 ## En nuestra tienda
 
-- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Digestión ligera. $29.99 el frasco, IVA incluido.
+- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Vinagre y jengibre con sabor a manzana. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
@@ -3621,7 +3621,7 @@ Dormir bien, hacer ejercicio de fuerza, moderar el alcohol y no fumar cuidan tu 
 
 ## En nuestra tienda
 
-- [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men): Rendimiento al máximo. $29.99 el frasco, IVA incluido.
+- [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men): Maca, fenogreco y zinc en cada gummy. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
@@ -3703,7 +3703,7 @@ La damiana es un arbusto americano de uso tradicional. En un [estudio piloto con
 
 ## En nuestra tienda
 
-- [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women): Enciende tu energía. $29.99 el frasco, IVA incluido.
+- [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women): Maca y damiana con sabor a cereza. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
@@ -3792,9 +3792,9 @@ Si tomas medicación, estás en embarazo o lactancia o tienes una condición mé
 
 ## En nuestra tienda
 
-- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Cabello más fuerte. Uñas de acero. $29.99 el frasco, IVA incluido.
-- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Tu piel, en modo glow. $29.99 el frasco, IVA incluido.
-- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Duerme profundo. Despierta increíble. $29.99 el frasco, IVA incluido.
+- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
+- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos. $29.99 el frasco, IVA incluido.
+- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Melatonina y vitamina B6 para la noche. $29.99 el frasco, IVA incluido.
 - [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress): Serenidad para días intensos. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
@@ -3877,9 +3877,9 @@ Puedes compartir tu experiencia por [WhatsApp o Instagram](https://chiclove-ec.c
 
 ## En nuestra tienda
 
-- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Cabello más fuerte. Uñas de acero. $29.99 el frasco, IVA incluido.
-- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Tu piel, en modo glow. $29.99 el frasco, IVA incluido.
-- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Digestión ligera. $29.99 el frasco, IVA incluido.
+- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
+- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos. $29.99 el frasco, IVA incluido.
+- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Vinagre y jengibre con sabor a manzana. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
@@ -3959,8 +3959,8 @@ Por eso conviene mirar el conjunto: el zinc, la vitamina D, el hierro, el estré
 
 ## En nuestra tienda
 
-- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Cabello más fuerte. Uñas de acero. $29.99 el frasco, IVA incluido.
-- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Tu piel, en modo glow. $29.99 el frasco, IVA incluido.
+- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
+- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
@@ -4047,9 +4047,9 @@ Compara [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) para el c
 
 ## En nuestra tienda
 
-- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Cabello más fuerte. Uñas de acero. $29.99 el frasco, IVA incluido.
-- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Tu piel, en modo glow. $29.99 el frasco, IVA incluido.
-- [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women): Enciende tu energía. $29.99 el frasco, IVA incluido.
+- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
+- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos. $29.99 el frasco, IVA incluido.
+- [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women): Maca y damiana con sabor a cereza. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 

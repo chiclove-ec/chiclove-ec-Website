@@ -1,6 +1,6 @@
 # Radiant Skin Vitamins — Chic&Love Ecuador
 
-> Tu piel, en modo glow. Colágeno, coenzima Q10 y biotina en una gummy para acompañar tu rutina de cuidado de la piel.
+> Colágeno y vitamina C en sabor frutos rojos. Colágeno, coenzima Q10 y biotina en una gummy para acompañar tu rutina de cuidado de la piel.
 
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99, frasco de 60 gummies
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49.99. IVA incluido.
@@ -111,7 +111,7 @@ Las dos contienen biotina. Antes de combinarlas, revisa las cantidades con un pr
 Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. Lo que sí se recomienda es mantener la pauta a diario y no superarla.
 
 **¿Se puede combinar con otras fórmulas de Chic&Love?**  
-Sí, muchas se combinan sin problema: por ejemplo Radiant Skin durante el día y Sleep por la noche. Si tomas medicación o tienes una condición médica, consúltalo antes con un profesional de la salud.
+Depende de los activos de cada fórmula. Comprueba si se repiten y consulta las cantidades en las etiquetas. Antes de combinarlas, consulta con un profesional de la salud.
 
 **¿Tiene contraindicaciones?**  
 Es un complemento alimenticio, no un medicamento: no trata ni previene enfermedades. No superar la dosis diaria recomendada. Consultar con un profesional de la salud en caso de embarazo, lactancia, medicación o condición médica previa. Este sitio no da consejo médico ni dosificación individual.

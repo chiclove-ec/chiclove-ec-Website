@@ -11,7 +11,7 @@ Puedes solicitar una devolución o cambio dentro de los 15 días hábiles poster
 
 ## Hair & Nails Forte
 
-Cabello más fuerte. Uñas de acero. La fórmula forte con biotina, ashwagandha y extracto de semilla de calabaza pensada para el cuidado diario de cabello y uñas.
+Biotina y zinc para tu rutina diaria. La fórmula forte con biotina, ashwagandha y extracto de semilla de calabaza pensada para el cuidado diario de cabello y uñas.
 
 - **Objetivo:** Cabello y uñas
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
@@ -25,7 +25,7 @@ Cabello más fuerte. Uñas de acero. La fórmula forte con biotina, ashwagandha 
 
 ## Radiant Skin Vitamins
 
-Tu piel, en modo glow. Colágeno, coenzima Q10 y biotina en una gummy para acompañar tu rutina de cuidado de la piel.
+Colágeno y vitamina C en sabor frutos rojos. Colágeno, coenzima Q10 y biotina en una gummy para acompañar tu rutina de cuidado de la piel.
 
 - **Objetivo:** Piel radiante
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
@@ -39,7 +39,7 @@ Tu piel, en modo glow. Colágeno, coenzima Q10 y biotina en una gummy para acomp
 
 ## Vinagre de Manzana
 
-Digestión ligera. Vinagre de manzana con extracto de jengibre en gummies, sin el sabor ácido del vinagre líquido.
+Vinagre y jengibre con sabor a manzana. Vinagre de manzana con extracto de jengibre en gummies, sin el sabor ácido del vinagre líquido.
 
 - **Objetivo:** Digestión y balance
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
@@ -53,7 +53,7 @@ Digestión ligera. Vinagre de manzana con extracto de jengibre en gummies, sin e
 
 ## Sleep Vitamins
 
-Duerme profundo. Despierta increíble. Melatonina + vitamina B6 para acompañar tu rutina de descanso.
+Melatonina y vitamina B6 para la noche. Melatonina + vitamina B6 para acompañar tu rutina de descanso.
 
 - **Objetivo:** Sueño reparador
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
@@ -67,7 +67,7 @@ Duerme profundo. Despierta increíble. Melatonina + vitamina B6 para acompañar 
 
 ## Sexual Booster Women
 
-Enciende tu energía. Maca y damiana 100% naturales que se usan tradicionalmente para acompañar la energía y el deseo.
+Maca y damiana con sabor a cereza. Maca, damiana y ashwagandha en una fórmula para la rutina íntima de mujeres adultas.
 
 - **Objetivo:** Energía íntima
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
@@ -81,7 +81,7 @@ Enciende tu energía. Maca y damiana 100% naturales que se usan tradicionalmente
 
 ## Sexual Booster Men
 
-Rendimiento al máximo. Maca y fenogreco con zinc y L-arginina para acompañar la energía del hombre adulto.
+Maca, fenogreco y zinc en cada gummy. Maca y fenogreco con zinc y L-arginina para acompañar la energía del hombre adulto.
 
 - **Objetivo:** Energía íntima
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99

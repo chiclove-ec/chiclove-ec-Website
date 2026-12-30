@@ -44,7 +44,7 @@ La damiana es un arbusto americano de uso tradicional. En un [estudio piloto con
 
 ## En nuestra tienda
 
-- [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women): Enciende tu energía. $29.99 el frasco, IVA incluido.
+- [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women): Maca y damiana con sabor a cereza. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 

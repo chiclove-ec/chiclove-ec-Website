@@ -44,9 +44,9 @@ Puedes compartir tu experiencia por [WhatsApp o Instagram](https://chiclove-ec.c
 
 ## En nuestra tienda
 
-- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Cabello más fuerte. Uñas de acero. $29.99 el frasco, IVA incluido.
-- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Tu piel, en modo glow. $29.99 el frasco, IVA incluido.
-- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Digestión ligera. $29.99 el frasco, IVA incluido.
+- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
+- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos. $29.99 el frasco, IVA incluido.
+- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Vinagre y jengibre con sabor a manzana. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 

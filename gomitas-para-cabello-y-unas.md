@@ -43,7 +43,7 @@ El cabello crece despacio, así que la constancia importa más que la cantidad. 
 
 ## En nuestra tienda
 
-- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Cabello más fuerte. Uñas de acero. $29.99 el frasco, IVA incluido.
+- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 

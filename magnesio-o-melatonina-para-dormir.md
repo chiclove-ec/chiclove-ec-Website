@@ -37,7 +37,7 @@ Una [revisión de tres ensayos con 151 personas mayores](https://pubmed.ncbi.nlm
 
 ## En nuestra tienda
 
-- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Duerme profundo. Despierta increíble. $29.99 el frasco, IVA incluido.
+- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Melatonina y vitamina B6 para la noche. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 

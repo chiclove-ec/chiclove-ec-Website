@@ -15,12 +15,12 @@ consentimiento.
 
 ## Colección
 
-- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md): Cabello más fuerte. Uñas de acero. Cabello y uñas, sabor arándanos, $29.99.
-- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin.md): Tu piel, en modo glow. Piel radiante, sabor frutos rojos, $29.99.
-- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana.md): Digestión ligera. Digestión y balance, sabor manzana, $29.99.
-- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins.md): Duerme profundo. Despierta increíble. Sueño reparador, sabor fresa, $29.99.
-- [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women.md): Enciende tu energía. Energía íntima, sabor cereza, $29.99.
-- [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md): Rendimiento al máximo. Energía íntima, sabor cereza, $29.99.
+- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md): Biotina y zinc para tu rutina diaria. Cabello y uñas, sabor arándanos, $29.99.
+- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin.md): Colágeno y vitamina C en sabor frutos rojos. Piel radiante, sabor frutos rojos, $29.99.
+- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana.md): Vinagre y jengibre con sabor a manzana. Digestión y balance, sabor manzana, $29.99.
+- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins.md): Melatonina y vitamina B6 para la noche. Sueño reparador, sabor fresa, $29.99.
+- [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women.md): Maca y damiana con sabor a cereza. Energía íntima, sabor cereza, $29.99.
+- [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men.md): Maca, fenogreco y zinc en cada gummy. Energía íntima, sabor cereza, $29.99.
 - [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress.md): Serenidad para días intensos. Calma y enfoque, sabor naranja, $29.99.
 
 ## Preguntas frecuentes
@@ -34,7 +34,7 @@ consentimiento.
 - **¿Cuándo se notan los resultados?** Cada fórmula es diferente. Los resultados pueden variar
   según la persona, la constancia y el estilo de vida. Sigue siempre la recomendación de uso
   de tu producto.
-- **¿Se pueden combinar fórmulas?** Sí; ante medicación o condiciones médicas, consultar antes
+- **¿Se pueden combinar fórmulas?** Algunas comparten activos. Antes de combinarlas, consulta
   con un profesional de la salud.
 - **¿Se aceptan devoluciones?** Sí: devolución o cambio dentro de los 15 días hábiles posteriores a recibir el pedido, con el producto sin abrir (precinto, plástico y etiquetas intactos). Un frasco abierto ya no admite devolución por higiene y seguridad, salvo que llegue dañado, incompleto, diferente al pedido o con un defecto: entonces se repone o se reembolsa sin costo para el cliente.
 

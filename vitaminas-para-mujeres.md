@@ -47,9 +47,9 @@ Compara [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) para el c
 
 ## En nuestra tienda
 
-- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Cabello más fuerte. Uñas de acero. $29.99 el frasco, IVA incluido.
-- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Tu piel, en modo glow. $29.99 el frasco, IVA incluido.
-- [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women): Enciende tu energía. $29.99 el frasco, IVA incluido.
+- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
+- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos. $29.99 el frasco, IVA incluido.
+- [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women): Maca y damiana con sabor a cereza. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 

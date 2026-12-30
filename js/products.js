@@ -163,7 +163,7 @@ const CL_PRODUCTS = [
     perDay: 2,
     name: "Hair & Nails Forte",
     short: "Hair & Nails",
-    tagline: "Cabello más fuerte. Uñas de acero.",
+    tagline: "Biotina y zinc para tu rutina diaria.",
     desc: "La fórmula forte con biotina, ashwagandha y extracto de semilla de calabaza pensada para el cuidado diario de cabello y uñas.",
     accent: "#8C6FC9",
     accentDark: "#6A4FA8",
@@ -196,7 +196,7 @@ const CL_PRODUCTS = [
     perDay: 2,
     name: "Radiant Skin Vitamins",
     short: "Radiant Skin",
-    tagline: "Tu piel, en modo glow.",
+    tagline: "Colágeno y vitamina C en sabor frutos rojos.",
     desc: "Colágeno, coenzima Q10 y biotina en una gummy para acompañar tu rutina de cuidado de la piel.",
     accent: "#E88998",
     accentDark: "#B44F64",
@@ -229,7 +229,7 @@ const CL_PRODUCTS = [
     perDay: [1, 2],
     name: "Vinagre de Manzana",
     short: "Vinagre",
-    tagline: "Digestión ligera.",
+    tagline: "Vinagre y jengibre con sabor a manzana.",
     desc: "Vinagre de manzana con extracto de jengibre en gummies, sin el sabor ácido del vinagre líquido.",
     accent: "#35B34A",
     accentDark: "#1D712D",
@@ -262,7 +262,7 @@ const CL_PRODUCTS = [
     perDay: [1, 3],
     name: "Sleep Vitamins",
     short: "Sleep",
-    tagline: "Duerme profundo. Despierta increíble.",
+    tagline: "Melatonina y vitamina B6 para la noche.",
     desc: "Melatonina + vitamina B6 para acompañar tu rutina de descanso.",
     accent: "#4FA8D8",
     accentDark: "#256A92",
@@ -297,8 +297,8 @@ const CL_PRODUCTS = [
     audienceLabel: "Mujeres adultas",
     name: "Sexual Booster Women",
     short: "Booster Her",
-    tagline: "Enciende tu energía.",
-    desc: "Maca y damiana 100% naturales que se usan tradicionalmente para acompañar la energía y el deseo.",
+    tagline: "Maca y damiana con sabor a cereza.",
+    desc: "Maca, damiana y ashwagandha en una fórmula para la rutina íntima de mujeres adultas.",
     accent: "#B3538F",
     accentDark: "#8C3A6E",
     soft: "#F7EAF2",
@@ -320,7 +320,7 @@ const CL_PRODUCTS = [
       "La maca se usa tradicionalmente como apoyo de la libido.",
       "La damiana se usa tradicionalmente como tónico.",
       "Con ashwagandha, planta de uso tradicional en periodos de estrés.",
-      "Maca y damiana: ingredientes activos 100% naturales."
+      "Sabor a cereza en un formato masticable."
     ],
     actives: ["Maca", "Damiana", "Ashwagandha"],
     dose: "2 gummies al día después del desayuno."
@@ -332,7 +332,7 @@ const CL_PRODUCTS = [
     audienceLabel: "Hombres adultos",
     name: "Sexual Booster Men",
     short: "Booster Him",
-    tagline: "Rendimiento al máximo.",
+    tagline: "Maca, fenogreco y zinc en cada gummy.",
     desc: "Maca y fenogreco con zinc y L-arginina para acompañar la energía del hombre adulto.",
     accent: "#2E7FC2",
     accentDark: "#1F5C90",
@@ -355,7 +355,7 @@ const CL_PRODUCTS = [
       "La maca se usa tradicionalmente como apoyo de la libido.",
       "El zinc contribuye a la fertilidad y la reproducción normales.",
       "Maca, fenogreco, zinc y L-arginina en una sola fórmula.",
-      "Ingredientes activos 100% naturales."
+      "Gummies masticables con sabor a cereza."
     ],
     actives: ["Maca", "Fenogreco", "Zinc", "L-arginina"],
     dose: "2 gummies al día después del desayuno."

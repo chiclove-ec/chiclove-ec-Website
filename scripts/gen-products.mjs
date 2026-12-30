@@ -324,7 +324,7 @@ function homeMarkdown() {
     "- **¿Cuándo se notan los resultados?** Cada fórmula es diferente. Los resultados pueden variar",
     "  según la persona, la constancia y el estilo de vida. Sigue siempre la recomendación de uso",
     "  de tu producto.",
-    "- **¿Se pueden combinar fórmulas?** Sí; ante medicación o condiciones médicas, consultar antes",
+    "- **¿Se pueden combinar fórmulas?** Algunas comparten activos. Antes de combinarlas, consulta",
     "  con un profesional de la salud.",
     "- **¿Se aceptan devoluciones?** Sí: " + returnsRuleEs(catalog.CL_LEGAL.returnDays) + ". " +
       RETURNS_OPENED_ES,
@@ -428,11 +428,6 @@ function productFaq(p) {
       : "entre " + duration.min + " y " + duration.max + " días, según la cantidad que tomes";
   const vegan = p.badges.includes("Vegano");
   const siblings = catalog.CL_PRODUCTS.filter((o) => o.goal === p.goal && o.id !== p.id);
-  const nightly = catalog.CL_PRODUCTS.find((o) => o.goal === "sueno");
-  const isNightly = p.goal === "sueno";
-  const companion = isNightly ? catalog.CL_PRODUCTS[0] : nightly;
-  const dayName = (isNightly ? companion : p).short;
-  const nightName = (isNightly ? p : companion).short;
 
   return [
     "## Preguntas frecuentes sobre " + p.name,
@@ -475,13 +470,12 @@ function productFaq(p) {
       "Lo que sí se recomienda es mantener la pauta a diario y no superarla.",
     "",
     "**¿Se puede combinar con otras fórmulas de Chic&Love?**  ",
-    "Sí, muchas se combinan sin problema: por ejemplo " + dayName + " durante el día y " +
-      nightName + " por la noche." +
+    "Depende de los activos de cada fórmula. Comprueba si se repiten y consulta las cantidades en las etiquetas." +
       (siblings.length
         ? " Ojo con " + siblings.map((o) => o.name).join(" y ") +
           ": comparte objetivo con esta fórmula y están pensadas para públicos distintos, no para tomarse juntas."
         : "") +
-      " Si tomas medicación o tienes una condición médica, consúltalo antes con un profesional de la salud.",
+      " Antes de combinarlas, consulta con un profesional de la salud.",
     "",
     "**¿Tiene contraindicaciones?**  ",
     "Es un complemento alimenticio, no un medicamento: no trata ni previene enfermedades. " +

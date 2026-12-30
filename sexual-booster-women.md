@@ -1,6 +1,6 @@
 # Sexual Booster Women — Chic&Love Ecuador
 
-> Enciende tu energía. Maca y damiana 100% naturales que se usan tradicionalmente para acompañar la energía y el deseo.
+> Maca y damiana con sabor a cereza. Maca, damiana y ashwagandha en una fórmula para la rutina íntima de mujeres adultas.
 
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99, frasco de 60 gummies
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49.99. IVA incluido.
@@ -39,7 +39,7 @@ En Ecuador esta fórmula se busca como: gomitas para la libido femenina, maca pa
 - La maca se usa tradicionalmente como apoyo de la libido.
 - La damiana se usa tradicionalmente como tónico.
 - Con ashwagandha, planta de uso tradicional en periodos de estrés.
-- Maca y damiana: ingredientes activos 100% naturales.
+- Sabor a cereza en un formato masticable.
 
 ## Lo que ha visto la ciencia
 
@@ -104,7 +104,7 @@ El cansancio, el estrés, las hormonas, algunos medicamentos y la relación infl
 Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. Lo que sí se recomienda es mantener la pauta a diario y no superarla.
 
 **¿Se puede combinar con otras fórmulas de Chic&Love?**  
-Sí, muchas se combinan sin problema: por ejemplo Booster Her durante el día y Sleep por la noche. Ojo con Sexual Booster Men: comparte objetivo con esta fórmula y están pensadas para públicos distintos, no para tomarse juntas. Si tomas medicación o tienes una condición médica, consúltalo antes con un profesional de la salud.
+Depende de los activos de cada fórmula. Comprueba si se repiten y consulta las cantidades en las etiquetas. Ojo con Sexual Booster Men: comparte objetivo con esta fórmula y están pensadas para públicos distintos, no para tomarse juntas. Antes de combinarlas, consulta con un profesional de la salud.
 
 **¿Tiene contraindicaciones?**  
 Es un complemento alimenticio, no un medicamento: no trata ni previene enfermedades. No superar la dosis diaria recomendada. Consultar con un profesional de la salud en caso de embarazo, lactancia, medicación o condición médica previa. Este sitio no da consejo médico ni dosificación individual.

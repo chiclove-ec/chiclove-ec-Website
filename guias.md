@@ -43,12 +43,12 @@
 
 ## Las siete gomitas de estas guías
 
-- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Cabello más fuerte. Uñas de acero.
-- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Tu piel, en modo glow.
-- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Digestión ligera.
-- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Duerme profundo. Despierta increíble.
-- [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women): Enciende tu energía.
-- [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men): Rendimiento al máximo.
+- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria.
+- [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos.
+- [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Vinagre y jengibre con sabor a manzana.
+- [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Melatonina y vitamina B6 para la noche.
+- [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women): Maca y damiana con sabor a cereza.
+- [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men): Maca, fenogreco y zinc en cada gummy.
 - [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress): Serenidad para días intensos.
 
 Catálogo completo: https://chiclove-ec.com/tienda.md

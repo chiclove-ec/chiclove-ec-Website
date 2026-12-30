@@ -44,7 +44,7 @@ Dormir bien, hacer ejercicio de fuerza, moderar el alcohol y no fumar cuidan tu 
 
 ## En nuestra tienda
 
-- [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men): Rendimiento al máximo. $29.99 el frasco, IVA incluido.
+- [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men): Maca, fenogreco y zinc en cada gummy. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
