@@ -389,13 +389,13 @@
     var visual = makeEl("div", "fs-visual");
     visual.appendChild(makeEl("span", "fs-orb"));
     var image = makeEl("img", "fs-bottle");
+    image.loading = "lazy";
     image.src = product.splashSmall;
     image.srcset = product.splashSmall + " 640w, " + product.splash + " " + product.splashWidth + "w";
     image.sizes = "(max-width: 720px) 46vw, 420px";
     image.width = product.splashWidth;
     image.height = 1600;
     image.alt = "Frasco de " + product.name;
-    image.loading = "lazy";
     image.decoding = "async";
     visual.appendChild(image);
     var actives = makeEl("ul", "fs-orbit");
@@ -504,16 +504,8 @@
 
     section.hidden = false;
     document.documentElement.classList.add("has-formula-story");
-    // Los frascos de las siete escenas se decodifican en reposo, antes de que hagan falta:
-    // así el cambio de escena no espera a decodificar una imagen grande en pleno scroll.
-    var warm = function () {
-      section.querySelectorAll(".fs-bottle").forEach(function (img) {
-        img.loading = "eager";
-        if (img.decode) img.decode().catch(function () {});
-      });
-    };
-    if ("requestIdleCallback" in window) window.requestIdleCallback(warm, { timeout: 2500 });
-    else window.setTimeout(warm, 1200);
+    // Las escenas comparten posición. Con carga nativa diferida el navegador
+    // prepara los siete frascos al acercarse a la sección, también desde #elige.
     section.style.setProperty("--fs-count", total);
     if (typeof observeLazyImages === "function") observeLazyImages(section);
 
