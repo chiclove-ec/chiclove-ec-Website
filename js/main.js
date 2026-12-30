@@ -124,10 +124,13 @@ var MAX_CART_STORAGE_LENGTH = 8192;
 var MAX_CART_LINES = CL_PRODUCTS.length * 3;
 // Nombres de los productos que se quitaron del carrito guardado porque se agotaron.
 var cartSoldOut = [];
+// Si el navegador rechaza la escritura, conserva el pedido solo en esta página.
+// Se guarda serializado para volver a validar stock, límites y promociones al leer.
+var temporaryCart = null;
 
 function cartLoad() {
   try {
-    var stored = localStorage.getItem(CART_KEY) || "[]";
+    var stored = temporaryCart !== null ? temporaryCart : localStorage.getItem(CART_KEY) || "[]";
     if (stored.length > MAX_CART_STORAGE_LENGTH) {
       localStorage.removeItem(CART_KEY);
       return [];
@@ -175,7 +178,13 @@ function cartLoad() {
 }
 
 function cartSave(items) {
-  try { localStorage.setItem(CART_KEY, JSON.stringify(items)); } catch (e) { /* modo privado */ }
+  var next = JSON.stringify(items);
+  try {
+    localStorage.setItem(CART_KEY, next);
+    temporaryCart = null;
+  } catch (e) {
+    temporaryCart = next;
+  }
 }
 
 function itemPrice(it) {
@@ -489,6 +498,8 @@ function buildCartChrome() {
   total.appendChild(totalLabel);
   var totalValue = makeEl("span", "", "$0.00");
   totalValue.id = "cart-total";
+  totalValue.setAttribute("aria-live", "polite");
+  totalValue.setAttribute("aria-atomic", "true");
   total.appendChild(totalValue);
   foot.appendChild(total);
   var shipping = makeEl("div", "cart-shipping");
@@ -627,6 +638,10 @@ function renderCart() {
     if (cartTrigger) cartTrigger.setAttribute("aria-label", "Abrir carrito, " + visibleCount + (n === 1 ? " producto" : " productos"));
   }
   if (!box) return;
+  // El repintado reemplaza la fila. Guarda la acción que tenía el foco.
+  var active = document.activeElement;
+  var focused = active && box.contains(active) && active.dataset.cartAction;
+  var rowIndex = focused ? active.dataset.cartRow : null;
   box.textContent = "";
   if (cartSoldOut.length) {
     box.appendChild(makeEl("p", "cart-soldout", cartSoldOut.length === 1
@@ -641,7 +656,7 @@ function renderCart() {
     empty.appendChild(emptyText);
     box.appendChild(empty);
   } else {
-    items.forEach(function (it) {
+    items.forEach(function (it, index) {
       var p = clFindProduct(it.id);
       var vLabel;
       if (it.variant === "pack3") vLabel = "Pack x3 frascos";
@@ -673,6 +688,12 @@ function renderCart() {
       var remove = makeEl("button", "rm", "×");
       remove.type = "button";
       remove.setAttribute("aria-label", "Eliminar del carrito");
+      row.setAttribute("role", "group");
+      row.setAttribute("aria-label", p.name + ", " + vLabel);
+      [minus, plus, remove].forEach(function (control, action) {
+        control.dataset.cartRow = index;
+        control.dataset.cartAction = ["minus", "plus", "remove"][action];
+      });
       row.append(image, details, remove);
       minus.addEventListener("click", function () { cartSetQty(it.id, it.variant, it.qty - 1); });
       plus.addEventListener("click", function () { cartSetQty(it.id, it.variant, Math.min(it.qty + 1, 99)); });
@@ -685,14 +706,23 @@ function renderCart() {
   var addMoreIcon = makeEl("span", "cart-add-more-icon", "+");
   addMoreIcon.setAttribute("aria-hidden", "true");
   addMore.append(addMoreIcon, document.createTextNode("Añadir más productos"));
+  var temporary = temporaryCart !== null && items.length > 0;
+  if (temporary) {
+    box.appendChild(makeEl("p", "cart-soldout", "Tu navegador bloquea el almacenamiento. Envía el pedido antes de salir de esta página."));
+  }
   addMore.addEventListener("click", function (event) {
-    if (!document.body.classList.contains("page-store")) return;
+    if (!temporary && !document.body.classList.contains("page-store")) return;
     event.preventDefault();
     closeCart();
     var productGrid = document.querySelector("[data-products-grid]");
     if (productGrid) productGrid.scrollIntoView({ block: "start" });
   });
+  if (temporary && !document.querySelector("[data-products-grid]")) addMore.textContent = "Seguir en esta página";
   box.appendChild(addMore);
+  if (focused) {
+    var nextControl = box.querySelector('[data-cart-row="' + rowIndex + '"][data-cart-action="' + focused + '"]');
+    (nextControl || addMore).focus();
+  }
   var total = cartTotal(items);
   if (totalEl) {
     totalEl.textContent = clMoney(total);
