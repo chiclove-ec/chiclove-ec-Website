@@ -37,12 +37,21 @@ test("el recorrido del día repite la dosis del catálogo, palabra por palabra",
   }
 });
 
+test("las tarjetas muestran la gomita de cada fórmula sin ocultarla por producto", () => {
+  const css = read("css/styles.css");
+  const rules = css.match(/\.pcard-img::after\s*\{[^}]*\}/g) ?? [];
+  assert.ok(rules.some(rule => /content:\s*""/.test(rule) && rule.includes("var(--gomita)")), "falta la gomita en las tarjetas");
+  for (const rule of rules) {
+    assert.doesNotMatch(rule, /content:\s*(?:none|normal)|display:\s*none/);
+  }
+  for (const p of CL_PRODUCTS) {
+    assert.ok(css.includes(`[data-product-id="${p.id}"] { --gomita: url("../${p.gummy.imageSmall}")`), p.id + " no tiene su gomita en las tarjetas");
+  }
+});
+
 test("la paleta y las secciones de siempre siguen en su sitio", () => {
   const css = read("css/styles.css");
   for (const token of ["--paper: #f7f4ef", "--card: #fffdfb", "--ink: #111112"]) assert.ok(css.includes(token), "falta " + token);
-  for (const p of CL_PRODUCTS) {
-    assert.ok(css.includes(`[data-product-id="${p.id}"] { --gomita:`), p.id + " no tiene su gomita en las tarjetas");
-  }
   const home = read("index.html");
   for (const hook of ["data-manifesto", "data-formula-story", "data-benefits", 'id="ritual"', "data-stack-card", "data-dia", "data-cinema", 'id="faq"']) {
     assert.ok(home.includes(hook), "la portada perdió " + hook);

@@ -4458,7 +4458,12 @@ main :is(.section-head, .split, .faq-aside, .cta-copy, .cta-banner, .about-hero 
   .guide-buy .btn { grid-column: 1 / -1; width: 100%; }
 }
 
-/* La foto de Radiant Skin ya incluye las gomitas y la etiqueta. */
-.page-store .pcard[data-product-id="radiant-skin"] .pcard-img::after { content: none; }
+/* El frasco de Radiant Skin ocupa la derecha. El corazón cabe a la izquierda incluso en dos columnas. */
+.page-store .pcard[data-product-id="radiant-skin"] .pcard-img::after {
+  inset: auto auto 0 3%;
+  max-width: 34%;
+  height: auto;
+  aspect-ratio: 1;
+}
 .page-store .pcard[data-product-id="radiant-skin"] .pcard-img img { object-position: center bottom; }
 .page-store .pcard[data-product-id="radiant-skin"] .ptagline { display: block; color: var(--ink-2); line-height: 1.4; }
