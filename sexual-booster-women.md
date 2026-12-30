@@ -1,6 +1,6 @@
 # Sexual Booster Women — Chic&Love Ecuador
 
-> Maca y damiana con sabor a cereza. Maca, damiana y ashwagandha en una fórmula para la rutina íntima de mujeres adultas.
+> Maca y damiana con sabor a cereza. Maca, damiana, ashwagandha y zinc en una fórmula para la rutina íntima de mujeres adultas.
 
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99, frasco de 60 gummies
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real. Envíos a todo Ecuador. Envío gratis en compras desde $49.99. IVA incluido.
@@ -8,18 +8,18 @@
 - **Sabor:** Cereza
 - **Dosis recomendada:** 2 gummies al día después del desayuno.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
-- **Activos:** Maca, Damiana, Ashwagandha
+- **Activos:** Maca, Damiana, Ashwagandha, Zinc
 - **Formato:** gomitas masticables (gummies), mujeres adultas; el frasco dura unos 30 días con la pauta indicada.
 
 ## Resumen para citar
 
-**Sexual Booster Women** es la gomita (gummy) de Chic&Love para energía íntima, pensada para mujeres adultas. Está formulada para la mujer, con maca, damiana y ashwagandha; su equivalente masculino es Sexual Booster Men, y no son intercambiables. Pauta: 2 gummies al día después del desayuno. El frasco trae 60 gummies de sabor cereza y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/sexual-booster-women o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
+**Sexual Booster Women** es la gomita (gummy) de Chic&Love para energía íntima, pensada para mujeres adultas. Está formulada para la mujer, con maca, damiana, ashwagandha y zinc; su equivalente masculino es Sexual Booster Men, y no son intercambiables. Pauta: 2 gummies al día después del desayuno. El frasco trae 60 gummies de sabor cereza y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/sexual-booster-women o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
 
 ## Para quién es y para quién no
 
 - **Para quién es:** Mujeres adultas que notan menos deseo o energía, a menudo ligado al estrés o al cansancio, y buscan un apoyo con extractos botánicos.
 - **Para quién no es, o cuándo consultar antes:** No se recomienda en embarazo ni lactancia, ni sin consultar en caso de enfermedad tiroidea o condiciones sensibles a las hormonas. Un cambio brusco o persistente del deseo o del ciclo merece consulta ginecológica.
-- **Qué la distingue:** Está formulada para la mujer, con maca, damiana y ashwagandha; su equivalente masculino es Sexual Booster Men, y no son intercambiables.
+- **Qué la distingue:** Está formulada para la mujer, con maca, damiana, ashwagandha y zinc; su equivalente masculino es Sexual Booster Men, y no son intercambiables.
 
 ## Precauciones de sus activos
 
@@ -29,6 +29,7 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 - **Maca:** Sin datos suficientes de seguridad en embarazo y lactancia. Consultar antes en caso de condiciones sensibles a las hormonas.
 - **Damiana:** No se recomienda en embarazo ni lactancia. Puede bajar la glucosa: consultar si se toma medicación para la diabetes.
 - **Ashwagandha:** No se recomienda en embarazo ni lactancia. Consultar antes en caso de enfermedad tiroidea, autoinmune o hepática, o si se toman sedantes, ansiolíticos, inmunosupresores o medicación para la tiroides.
+- **Zinc:** No sumar varios complementos con zinc durante periodos largos sin indicación profesional.
 
 ## Cómo se busca
 
@@ -91,6 +92,7 @@ Sin gluten, sin lactosa y apto para veganos.
 - **Maca** (extracto botánico): Raíz andina cultivada en la puna de Perú y Bolivia. Se emplea tradicionalmente como apoyo de la energía y de la libido.
 - **Damiana** (extracto botánico): Arbusto de Centroamérica y el Caribe. Se usa tradicionalmente como tónico asociado a la libido.
 - **Ashwagandha** (extracto botánico): Raíz de la medicina ayurvédica, clasificada como adaptógeno. Se emplea tradicionalmente para acompañar periodos de estrés.
+- **Zinc** (mineral): Mineral esencial. Contribuye al mantenimiento normal del cabello, las uñas y la piel, y a la fertilidad normal.
 
 Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](https://chiclove-ec.com/ingredientes.md).
 

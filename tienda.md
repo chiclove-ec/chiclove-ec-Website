@@ -20,7 +20,7 @@ Biotina y zinc para tu rutina diaria. La fórmula forte con biotina, ashwagandha
 - **Dosis:** 2 gummies al día después de la comida.
 - **Duración:** Un frasco dura unos 30 días.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
-- **Activos:** Biotina, Vitamina B12, Ácido fólico, Vitamina A, Vitamina D, Ashwagandha, Zinc
+- **Activos:** Biotina, Zinc, Semilla de calabaza, Ashwagandha, Vitamina D, Vitamina E, Vitamina B3, Vitamina B6, Ácido fólico
 - **Se busca como:** gomitas para el cabello, gomitas de biotina, gomitas para la caída del cabello, vitaminas para el pelo
 - **Ficha completa:** [hair-nails-forte.md](https://chiclove-ec.com/hair-nails-forte.md), [versión HTML](https://chiclove-ec.com/hair-nails-forte)
 
@@ -71,7 +71,7 @@ Melatonina y vitamina B6 para la noche. Melatonina + vitamina B6 para acompañar
 
 ## Sexual Booster Women
 
-Maca y damiana con sabor a cereza. Maca, damiana y ashwagandha en una fórmula para la rutina íntima de mujeres adultas.
+Maca y damiana con sabor a cereza. Maca, damiana, ashwagandha y zinc en una fórmula para la rutina íntima de mujeres adultas.
 
 - **Objetivo:** Energía íntima
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
@@ -80,7 +80,7 @@ Maca y damiana con sabor a cereza. Maca, damiana y ashwagandha en una fórmula p
 - **Dosis:** 2 gummies al día después del desayuno.
 - **Duración:** Un frasco dura unos 30 días.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
-- **Activos:** Maca, Damiana, Ashwagandha
+- **Activos:** Maca, Damiana, Ashwagandha, Zinc
 - **Se busca como:** gomitas para la libido femenina, maca para mujeres, vitaminas para el deseo sexual femenino, gomitas de maca
 - **Ficha completa:** [sexual-booster-women.md](https://chiclove-ec.com/sexual-booster-women.md), [versión HTML](https://chiclove-ec.com/sexual-booster-women)
 
@@ -95,7 +95,7 @@ Maca, fenogreco y zinc en cada gummy. Maca y fenogreco con zinc y L-arginina par
 - **Dosis:** 2 gummies al día después del desayuno.
 - **Duración:** Un frasco dura unos 30 días.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
-- **Activos:** Maca, Fenogreco, Zinc, L-arginina
+- **Activos:** Maca, Fenogreco, Zinc, L-arginina, Vitamina A, Vitamina C, Vitamina D, Vitamina E, Vitamina B5, Vitamina B6, Biotina, Ácido fólico, Vitamina B12
 - **Se busca como:** gomitas para la libido masculina, maca para hombres, vitaminas para la fertilidad masculina, gomitas de maca para hombre
 - **Ficha completa:** [sexual-booster-men.md](https://chiclove-ec.com/sexual-booster-men.md), [versión HTML](https://chiclove-ec.com/sexual-booster-men)
 

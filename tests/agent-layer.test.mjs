@@ -51,6 +51,24 @@ test("todo activo del catálogo tiene ficha, y toda ficha se usa", () => {
   }
 });
 
+// Leído en el frente de cada etiqueta (assets/img/frente-*.jpg). La ficha de Hair & Nails Forte
+// anunció vitaminas A y B12, que el frasco no lleva: estas listas solo cambian con la etiqueta delante.
+test("los activos de cada fórmula son los que dice su etiqueta", () => {
+  const label = {
+    "hair-nails-forte": ["Biotina", "Zinc", "Semilla de calabaza", "Ashwagandha", "Vitamina D", "Vitamina E", "Vitamina B3", "Vitamina B6", "Ácido fólico"],
+    "sexual-booster-women": ["Maca", "Damiana", "Ashwagandha", "Zinc"],
+    "sexual-booster-men": ["Maca", "Fenogreco", "L-arginina", "Vitamina A", "Vitamina C", "Vitamina D", "Vitamina E", "Vitamina B5", "Vitamina B6", "Biotina", "Ácido fólico", "Vitamina B12"]
+  };
+  for (const [id, actives] of Object.entries(label)) {
+    const published = catalog.CL_PRODUCTS.find((product) => product.id === id).actives;
+    for (const active of actives) assert.ok(published.includes(active), `${id}: falta ${active}`);
+  }
+  assert.deepEqual([...catalog.CL_PRODUCTS.find((p) => p.id === "hair-nails-forte").actives].sort(), [...label["hair-nails-forte"]].sort());
+  for (const page of ["hair-nails-forte.html", "hair-nails-forte.md"]) {
+    assert.doesNotMatch(readFileSync(resolve(projectRoot, page), "utf8"), /vitaminas? A\b|B12/i, page);
+  }
+});
+
 test("cada activo declara entidad externa verificable en Wikidata y Wikipedia", () => {
   for (const [name, info] of Object.entries(catalog.CL_ACTIVES)) {
     assert.match(

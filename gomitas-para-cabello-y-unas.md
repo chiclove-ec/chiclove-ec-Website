@@ -1,6 +1,6 @@
 # Gomitas de biotina para el cabello y las uñas
 
-> Tu cabello y tus uñas se cuidan también desde dentro, y la biotina y el zinc ayudan a mantenerlos. Hair & Nails Forte los reúne con vitamina D, ashwagandha y otros tres activos en dos gomitas de arándanos al día. Si ya cubres tu biotina, hay poca evidencia de que tomar más acelere el crecimiento.
+> Tu cabello y tus uñas se cuidan también desde dentro, y la biotina y el zinc ayudan a mantenerlos. Hair & Nails Forte los reúne con semilla de calabaza, ashwagandha y vitaminas D y E en dos gomitas de arándanos al día. Si ya cubres tu biotina, hay poca evidencia de que tomar más acelere el crecimiento.
 
 ## Lo que ha visto la ciencia
 
@@ -26,8 +26,9 @@ Se conoce por el estrés, pero en 2026 un [ensayo de 75 días](https://pubmed.nc
 
 - La vitamina D: en una [revisión de 23 estudios](https://pubmed.ncbi.nlm.nih.gov/38010941/), quienes tenían caída del cabello solían tenerla baja con más frecuencia.
 - El [zinc](https://medlineplus.gov/spanish/ency/article/002416.htm) participa en la división y el crecimiento de las células.
-- El [ácido fólico](https://medlineplus.gov/spanish/ency/article/002408.htm) ayuda al crecimiento de los tejidos y trabaja junto con la vitamina B12.
-- La [vitamina A](https://medlineplus.gov/spanish/ency/article/002400.htm) ayuda a formar y mantener la piel sana.
+- El [ácido fólico](https://medlineplus.gov/spanish/ency/article/002408.htm) ayuda al crecimiento de los tejidos.
+- La [vitamina B3 o niacina](https://medlineplus.gov/spanish/ency/article/002409.htm) ayuda al buen funcionamiento de la piel, también la del cuero cabelludo.
+- La [vitamina E](https://medlineplus.gov/spanish/ency/article/002406.htm) es un antioxidante que ayuda a proteger los tejidos.
 
 ## Cómo se toma Hair & Nails Forte
 
@@ -38,12 +39,12 @@ Si buscas una fórmula con colágeno, [compara Hair & Nails Forte con Radiant Sk
 ## Antes de tomarlas
 
 - Avisa que tomas biotina antes de un análisis de sangre: puede alterar algunos resultados, como la troponina, según la [FDA](https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference).
-- En embarazo o lactancia, o si tomas medicación, consulta primero. Esta fórmula lleva vitamina A y [ashwagandha](https://chiclove-ec.com/ashwagandha-en-gomitas), que no es para enfermedades del hígado, autoinmunes o de la tiroides sin indicación médica.
+- En embarazo o lactancia, o si tomas medicación, consulta primero. Esta fórmula lleva [ashwagandha](https://chiclove-ec.com/ashwagandha-en-gomitas), que no es para enfermedades del hígado, autoinmunes o de la tiroides sin indicación médica.
 - Si la caída es intensa, repentina o en placas, empieza por el dermatólogo. Aquí tienes [las causas más frecuentes](https://chiclove-ec.com/vitaminas-para-la-caida-del-cabello).
 
-## Siete activos, un solo hábito
+## Nueve activos, un solo hábito
 
-[Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) reúne biotina, zinc, ácido fólico, vitaminas A, B12 y D, y ashwagandha. Es vegana y es la fórmula con la que nació la marca.
+[Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) reúne biotina, zinc, semilla de calabaza, ashwagandha, ácido fólico y vitaminas D, E, B3 y B6. Es vegana y es la fórmula con la que nació la marca.
 
 ## Dónde comprar en Ecuador
 
@@ -62,7 +63,7 @@ La función de la biotina es contribuir al mantenimiento normal del cabello. El 
 Sí. Hair & Nails Forte incluye zinc, que contribuye al mantenimiento normal de las uñas y del cabello.
 
 **¿Puedo tomarlas junto a otro multivitamínico?**  
-Revisa las etiquetas para no repetir activos, sobre todo zinc, ácido fólico y vitaminas A y D.
+Revisa las etiquetas para no repetir activos, sobre todo zinc, ácido fólico y vitaminas D y B6.
 
 ## Fuentes
 
@@ -74,7 +75,8 @@ Revisa las etiquetas para no repetir activos, sobre todo zinc, ácido fólico y 
 - [MedlinePlus: biotina y ácido pantoténico](https://medlineplus.gov/spanish/ency/article/002410.htm)
 - [MedlinePlus: zinc en la dieta](https://medlineplus.gov/spanish/ency/article/002416.htm)
 - [MedlinePlus: ácido fólico](https://medlineplus.gov/spanish/ency/article/002408.htm)
-- [MedlinePlus: vitamina A](https://medlineplus.gov/spanish/ency/article/002400.htm)
+- [MedlinePlus: niacina o vitamina B3](https://medlineplus.gov/spanish/ency/article/002409.htm)
+- [MedlinePlus: vitamina E](https://medlineplus.gov/spanish/ency/article/002406.htm)
 - [FDA: biotina y pruebas de troponina](https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference)
 - [Funciones de vitaminas y minerales, Reglamento (UE) 432/2012, anexo](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX%3A02012R0432-20250820)
 - [Jillella y colaboradores, Phytother Res 2026: ashwagandha](https://pubmed.ncbi.nlm.nih.gov/41770039/)

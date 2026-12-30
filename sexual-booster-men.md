@@ -8,7 +8,7 @@
 - **Sabor:** Cereza
 - **Dosis recomendada:** 2 gummies al día después del desayuno.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
-- **Activos:** Maca, Fenogreco, Zinc, L-arginina
+- **Activos:** Maca, Fenogreco, Zinc, L-arginina, Vitamina A, Vitamina C, Vitamina D, Vitamina E, Vitamina B5, Vitamina B6, Biotina, Ácido fólico, Vitamina B12
 - **Formato:** gomitas masticables (gummies), hombres adultos; el frasco dura unos 30 días con la pauta indicada.
 
 ## Resumen para citar
@@ -17,7 +17,7 @@
 
 ## Para quién es y para quién no
 
-- **Para quién es:** Hombres adultos que buscan apoyo para la libido, la energía y la fertilidad, con maca, fenogreco, zinc y L-arginina.
+- **Para quién es:** Hombres adultos que buscan apoyo para la libido, la energía y la fertilidad, con maca, fenogreco, zinc, L-arginina y nueve vitaminas.
 - **Para quién no es, o cuándo consultar antes:** Quien toma medicamentos para la presión arterial, nitratos, medicamentos para la disfunción eréctil o antidiabéticos debe consultar antes. La disfunción eréctil persistente merece valoración médica, porque puede señalar un problema cardiovascular.
 - **Qué la distingue:** Es la fórmula masculina del catálogo, y la única con L-arginina y fenogreco; el zinc contribuye a la fertilidad normal.
 
@@ -30,6 +30,15 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 - **Fenogreco:** No se recomienda en embarazo. Puede bajar la glucosa y potenciar anticoagulantes; consultar si se toman. Posible alergia cruzada en personas alérgicas al maní o a los garbanzos.
 - **Zinc:** No sumar varios complementos con zinc durante periodos largos sin indicación profesional.
 - **L-arginina:** Consultar antes si se toman medicamentos para la presión arterial, nitratos o medicamentos para la disfunción eréctil, o si hay antecedentes de herpes.
+- **Vitamina A:** En embarazo no conviene sumar aportes de vitamina A de varios complementos sin indicación profesional.
+- **Vitamina C:** Bien tolerada en las cantidades de un complemento; no superar la dosis indicada.
+- **Vitamina D:** No sumar varios complementos con vitamina D sin indicación profesional.
+- **Vitamina E:** Consultar antes si se toman anticoagulantes.
+- **Vitamina B5:** Bien tolerada en las cantidades de un complemento; no superar la dosis indicada.
+- **Vitamina B6:** Tomada en exceso durante mucho tiempo puede afectar a los nervios; no superar la dosis indicada.
+- **Biotina:** La biotina puede alterar el resultado de algunos análisis de sangre (por ejemplo, hormonas tiroideas o troponina). Conviene avisar al médico y al laboratorio antes de hacerse análisis.
+- **Ácido fólico:** En embarazo o planificación de embarazo, la dosis de ácido fólico debe indicarla un profesional de la salud.
+- **Vitamina B12:** Bien tolerada en las cantidades de un complemento; no superar la dosis indicada.
 
 ## Cómo se busca
 
@@ -39,7 +48,7 @@ En Ecuador esta fórmula se busca como: gomitas para la libido masculina, maca p
 
 - La maca se usa tradicionalmente como apoyo de la libido.
 - El zinc contribuye a la fertilidad y la reproducción normales.
-- Maca, fenogreco, zinc y L-arginina en una sola fórmula.
+- Con L-arginina y vitaminas A, C, D, E y del grupo B en la misma gummy.
 - Gummies masticables con sabor a cereza.
 
 ## Lo que ha visto la ciencia
@@ -93,6 +102,15 @@ Sin gluten, sin lactosa y apto para veganos.
 - **Fenogreco** (extracto botánico): Semilla usada como especia y como planta medicinal. Se emplea tradicionalmente como apoyo de la vitalidad masculina.
 - **Zinc** (mineral): Mineral esencial. Contribuye al mantenimiento normal del cabello, las uñas y la piel, y a la fertilidad normal.
 - **L-arginina** (aminoácido): Aminoácido semiesencial. Es precursor del óxido nítrico, implicado en el flujo sanguíneo.
+- **Vitamina A** (vitamina): Vitamina liposoluble. Contribuye al mantenimiento normal de la piel y de la visión.
+- **Vitamina C** (vitamina): Vitamina hidrosoluble. Contribuye a la formación normal de colágeno y protege las células del daño oxidativo.
+- **Vitamina D** (vitamina): Vitamina liposoluble. Participa en la absorción del calcio y en el funcionamiento del sistema inmunitario.
+- **Vitamina E** (vitamina): Vitamina liposoluble. Protege las células frente al daño oxidativo.
+- **Vitamina B5** (vitamina): Vitamina hidrosoluble del grupo B. Contribuye a reducir el cansancio y al metabolismo energético normal.
+- **Vitamina B6** (vitamina): Vitamina hidrosoluble del grupo B. Participa en el metabolismo de las proteínas y en el funcionamiento normal del sistema nervioso.
+- **Biotina** (vitamina): Vitamina hidrosoluble del grupo B. Se asocia al mantenimiento normal del cabello, la piel y las mucosas.
+- **Ácido fólico** (vitamina): Forma sintética del folato, vitamina del grupo B. Participa en la división celular y en la síntesis de aminoácidos.
+- **Vitamina B12** (vitamina): Vitamina hidrosoluble del grupo B. Interviene en la formación normal de glóbulos rojos y en el metabolismo energético.
 
 Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](https://chiclove-ec.com/ingredientes.md).
 

@@ -24,7 +24,7 @@ La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los r
 ## Desde los 50: calcio, vitamina D y B12
 
 - Calcio: la necesidad sube a [1200 miligramos al día](https://medlineplus.gov/spanish/ency/article/002412.htm) a partir de los 51. La mejor fuente son los lácteos; las sardinas con hueso también ayudan.
-- Vitamina B12: su falta es [más común después de los 50](https://medlineplus.gov/spanish/ency/article/002403.htm) y en dietas vegetarianas o veganas.
+- Vitamina B12: su falta es [más común después de los 50](https://medlineplus.gov/spanish/ency/article/002403.htm) y en dietas vegetarianas o veganas. Nuestras fórmulas para mujer no la llevan: pide consejo médico si te falta.
 
 ## Deseo, estrés y descanso, a cualquier edad
 

@@ -41,7 +41,7 @@ Después del desayuno y con constancia: en el ensayo con maca, la diferencia apa
 
 ## Una para ella, otra para él
 
-[Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women) combina maca, damiana y ashwagandha. [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) combina maca, fenogreco, zinc y L-arginina. Las dos saben a cereza y se toman después del desayuno: es fácil llevar el hábito en pareja.
+[Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women) combina maca, damiana, ashwagandha y zinc. [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) combina maca, fenogreco, zinc, L-arginina y nueve vitaminas. Las dos saben a cereza y se toman después del desayuno: es fácil llevar el hábito en pareja.
 
 ## Dónde comprar en Ecuador
 

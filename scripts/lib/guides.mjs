@@ -223,14 +223,14 @@ export const GUIDES = Object.freeze([
     description:
       "Biotina y zinc para mantener tu cabello y tus uñas, y lo que se vio con ashwagandha. Cómo tomar las gomitas y cuánto cuestan en Ecuador.",
     intro:
-      "Tu cabello y tus uñas se cuidan también desde dentro, y la biotina y el zinc ayudan a mantenerlos. Hair & Nails Forte los reúne con vitamina D, ashwagandha y otros tres activos en dos gomitas de arándanos al día. Si ya cubres tu biotina, hay poca evidencia de que tomar más acelere el crecimiento.",
+      "Tu cabello y tus uñas se cuidan también desde dentro, y la biotina y el zinc ayudan a mantenerlos. Hair & Nails Forte los reúne con semilla de calabaza, ashwagandha y vitaminas D y E en dos gomitas de arándanos al día. Si ya cubres tu biotina, hay poca evidencia de que tomar más acelere el crecimiento.",
     products: ["hair-nails-forte"],
     findings: ["nutrientesCabello", "biotinaUnas", "ashwaCabello"],
     offer: {
-      "hair-nails-forte": "Siete activos para tu cabello y tus uñas en 2 gomitas con sabor a arándanos."
+      "hair-nails-forte": "Nueve activos para tu cabello y tus uñas en 2 gomitas con sabor a arándanos."
     },
     keywords: ["gomitas para el cabello", "gomitas de biotina", "biotina para el cabello", "vitaminas para las uñas", "uñas quebradizas"],
-    actives: ["Biotina", "Zinc", "Ácido fólico", "Vitamina B12", "Vitamina A"],
+    actives: ["Biotina", "Zinc", "Semilla de calabaza", "Vitamina D", "Vitamina B3", "Ácido fólico"],
     sections: [
       {
         h: "¿Qué aporta una gomita de biotina?",
@@ -251,8 +251,9 @@ export const GUIDES = Object.freeze([
         ul: [
           "La vitamina D: en una [revisión de 23 estudios](https://pubmed.ncbi.nlm.nih.gov/38010941/), quienes tenían caída del cabello solían tenerla baja con más frecuencia.",
           "El [zinc](https://medlineplus.gov/spanish/ency/article/002416.htm) participa en la división y el crecimiento de las células.",
-          "El [ácido fólico](https://medlineplus.gov/spanish/ency/article/002408.htm) ayuda al crecimiento de los tejidos y trabaja junto con la vitamina B12.",
-          "La [vitamina A](https://medlineplus.gov/spanish/ency/article/002400.htm) ayuda a formar y mantener la piel sana."
+          "El [ácido fólico](https://medlineplus.gov/spanish/ency/article/002408.htm) ayuda al crecimiento de los tejidos.",
+          "La [vitamina B3 o niacina](https://medlineplus.gov/spanish/ency/article/002409.htm) ayuda al buen funcionamiento de la piel, también la del cuero cabelludo.",
+          "La [vitamina E](https://medlineplus.gov/spanish/ency/article/002406.htm) es un antioxidante que ayuda a proteger los tejidos."
         ]
       },
       {
@@ -266,21 +267,21 @@ export const GUIDES = Object.freeze([
         h: "Antes de tomarlas",
         ul: [
           "Avisa que tomas biotina antes de un análisis de sangre: puede alterar algunos resultados, como la troponina, según la [FDA](https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference).",
-          "En embarazo o lactancia, o si tomas medicación, consulta primero. Esta fórmula lleva vitamina A y [ashwagandha](ashwagandha-en-gomitas), que no es para enfermedades del hígado, autoinmunes o de la tiroides sin indicación médica.",
+          "En embarazo o lactancia, o si tomas medicación, consulta primero. Esta fórmula lleva [ashwagandha](ashwagandha-en-gomitas), que no es para enfermedades del hígado, autoinmunes o de la tiroides sin indicación médica.",
           "Si la caída es intensa, repentina o en placas, empieza por el dermatólogo. Aquí tienes [las causas más frecuentes](vitaminas-para-la-caida-del-cabello)."
         ]
       },
       {
-        h: "Siete activos, un solo hábito",
+        h: "Nueve activos, un solo hábito",
         p: [
-          "[Hair & Nails Forte](hair-nails-forte) reúne biotina, zinc, ácido fólico, vitaminas A, B12 y D, y ashwagandha. Es vegana y es la fórmula con la que nació la marca."
+          "[Hair & Nails Forte](hair-nails-forte) reúne biotina, zinc, semilla de calabaza, ashwagandha, ácido fólico y vitaminas D, E, B3 y B6. Es vegana y es la fórmula con la que nació la marca."
         ]
       }
     ],
     faq: [
       ["¿En cuánto tiempo se nota la biotina en el cabello?", "La función de la biotina es contribuir al mantenimiento normal del cabello. El ciclo de crecimiento y las necesidades nutricionales varían en cada persona."],
       ["¿Las gomitas para cabello sirven también para las uñas?", "Sí. Hair & Nails Forte incluye zinc, que contribuye al mantenimiento normal de las uñas y del cabello."],
-      ["¿Puedo tomarlas junto a otro multivitamínico?", "Revisa las etiquetas para no repetir activos, sobre todo zinc, ácido fólico y vitaminas A y D."]
+      ["¿Puedo tomarlas junto a otro multivitamínico?", "Revisa las etiquetas para no repetir activos, sobre todo zinc, ácido fólico y vitaminas D y B6."]
     ],
     sources: [
       ["Institutos Nacionales de Salud, biotina y evidencia sobre el cabello", "https://ods.od.nih.gov/factsheets/Biotin-DatosEnEspanol/"],
@@ -291,7 +292,8 @@ export const GUIDES = Object.freeze([
       ["MedlinePlus: biotina y ácido pantoténico", "https://medlineplus.gov/spanish/ency/article/002410.htm"],
       ["MedlinePlus: zinc en la dieta", "https://medlineplus.gov/spanish/ency/article/002416.htm"],
       ["MedlinePlus: ácido fólico", "https://medlineplus.gov/spanish/ency/article/002408.htm"],
-      ["MedlinePlus: vitamina A", "https://medlineplus.gov/spanish/ency/article/002400.htm"],
+      ["MedlinePlus: niacina o vitamina B3", "https://medlineplus.gov/spanish/ency/article/002409.htm"],
+      ["MedlinePlus: vitamina E", "https://medlineplus.gov/spanish/ency/article/002406.htm"],
       ["FDA: biotina y pruebas de troponina", "https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference"]
     ]
   }),
@@ -472,8 +474,8 @@ export const GUIDES = Object.freeze([
     products: ["sexual-booster-women", "sexual-booster-men"],
     findings: ["macaHombres", "macaMujeres", "fenogrecoLibido"],
     offer: {
-      "sexual-booster-women": "Maca, damiana y ashwagandha para ella, con sabor a cereza.",
-      "sexual-booster-men": "Maca, fenogreco, zinc y L-arginina para él, con sabor a cereza."
+      "sexual-booster-women": "Maca, damiana, ashwagandha y zinc para ella, con sabor a cereza.",
+      "sexual-booster-men": "Maca, fenogreco, zinc, L-arginina y nueve vitaminas para él, con sabor a cereza."
     },
     keywords: ["gomitas de maca", "maca para qué sirve", "maca para hombres", "maca para mujeres", "libido"],
     actives: ["Maca", "Damiana", "Fenogreco", "L-arginina", "Zinc", "Ashwagandha"],
@@ -517,7 +519,7 @@ export const GUIDES = Object.freeze([
       {
         h: "Una para ella, otra para él",
         p: [
-          "[Sexual Booster Women](sexual-booster-women) combina maca, damiana y ashwagandha. [Sexual Booster Men](sexual-booster-men) combina maca, fenogreco, zinc y L-arginina. Las dos saben a cereza y se toman después del desayuno: es fácil llevar el hábito en pareja."
+          "[Sexual Booster Women](sexual-booster-women) combina maca, damiana, ashwagandha y zinc. [Sexual Booster Men](sexual-booster-men) combina maca, fenogreco, zinc, L-arginina y nueve vitaminas. Las dos saben a cereza y se toman después del desayuno: es fácil llevar el hábito en pareja."
         ]
       }
     ],
@@ -841,10 +843,10 @@ export const GUIDES = Object.freeze([
     products: ["hair-nails-forte"],
     findings: ["nutrientesCabello", "vitaminaDCabello", "ashwaCabello"],
     offer: {
-      "hair-nails-forte": "Biotina, zinc, vitaminas D, A y B12, ácido fólico y ashwagandha en 2 gomitas al día."
+      "hair-nails-forte": "Biotina, zinc, vitamina D, semilla de calabaza y ashwagandha en 2 gomitas al día."
     },
     keywords: ["vitaminas para la caída del cabello", "caída del cabello en mujeres", "caída del cabello posparto", "caída del cabello por estrés", "vitaminas para el pelo", "biotina para el cabello"],
-    actives: ["Biotina", "Zinc", "Vitamina D", "Vitamina A", "Vitamina B12", "Ácido fólico"],
+    actives: ["Biotina", "Zinc", "Vitamina D", "Semilla de calabaza", "Ashwagandha", "Ácido fólico"],
     sections: [
       {
         h: "Los nutrientes que más importan",
@@ -857,6 +859,12 @@ export const GUIDES = Object.freeze([
         h: "Y si el estrés tiene la culpa",
         p: [
           "El estrés es una causa frecuente de caída, y por eso nos gusta tanto la ashwagandha en esta fórmula. En un [ensayo de 75 días](https://pubmed.ncbi.nlm.nih.gov/41770039/) con adultos con caída del cabello o problemas de piel, mejoró la densidad y el crecimiento del cabello más que el placebo."
+        ]
+      },
+      {
+        h: "Semilla de calabaza, la menos conocida",
+        p: [
+          "En un [ensayo de 24 semanas con 76 hombres](https://pubmed.ncbi.nlm.nih.gov/24864154/) con caída hereditaria, el conteo de cabello subió un 40 % con aceite de semilla de calabaza y un 10 % con placebo. Se probó el aceite en cápsulas; nuestra gomita lleva el extracto de la semilla."
         ]
       },
       {
@@ -878,7 +886,7 @@ export const GUIDES = Object.freeze([
         ul: [
           "Come suficiente proteína y evita las dietas extremas.",
           "Suelta el peinado y baja el calor de la secadora.",
-          "Respeta la pauta del frasco y revisa cuánta vitamina A aportan otros suplementos que tomes. El exceso de esta vitamina puede favorecer la caída del cabello.",
+          "Respeta la pauta del frasco y revisa cuánta vitamina A aportan otros suplementos que tomes: su exceso puede favorecer la caída del cabello. Hair & Nails Forte no la lleva.",
           "Ten paciencia: el cabello crece despacio."
         ]
       },
@@ -889,7 +897,7 @@ export const GUIDES = Object.freeze([
       {
         h: "Todo eso, en 2 gomitas al día",
         p: [
-          "[Hair & Nails Forte](hair-nails-forte) lleva biotina, zinc, vitamina B12, ácido fólico, vitaminas A y D, y ashwagandha. No contiene hierro. En embarazo o lactancia, con una enfermedad del hígado, autoinmune o de la tiroides, o si tomas medicación, consulta antes. Conoce más sobre [la biotina y el zinc](gomitas-para-cabello-y-unas)."
+          "[Hair & Nails Forte](hair-nails-forte) lleva biotina, zinc, semilla de calabaza, ashwagandha, ácido fólico y vitaminas D, E, B3 y B6. No contiene hierro. En embarazo o lactancia, con una enfermedad del hígado, autoinmune o de la tiroides, o si tomas medicación, consulta antes. Conoce más sobre [la biotina y el zinc](gomitas-para-cabello-y-unas)."
         ]
       }
     ],
@@ -900,6 +908,7 @@ export const GUIDES = Object.freeze([
       ["¿Las gomitas sirven para la calvicie hereditaria?", "La biotina y el zinc ayudan a mantener el cabello en condiciones normales. La caída hereditaria requiere una valoración dermatológica para elegir un tratamiento adecuado."]
     ],
     sources: [
+      ["Cho y colaboradores, Evid Based Complement Alternat Med 2014: aceite de semilla de calabaza", "https://pubmed.ncbi.nlm.nih.gov/24864154/"],
       ["Academia Americana de Dermatología: causas de la caída", "https://www.aad.org/public/diseases/hair-loss/causes/18-causes"],
       ["Almohanna y colaboradores, Dermatol Ther 2019", "https://pubmed.ncbi.nlm.nih.gov/30547302/"],
       ["MedlinePlus: pérdida del cabello", "https://medlineplus.gov/spanish/ency/article/003246.htm"]
