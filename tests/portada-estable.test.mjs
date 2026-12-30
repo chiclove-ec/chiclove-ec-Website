@@ -23,3 +23,11 @@ test("el alto de la cabecera tiene un valor inicial en la hoja de estilos", () =
   assert.match(css, /:root \{[^}]*--site-top-h: 117px;/);
   assert.match(css, /@media \(max-width: 720px\) \{ :root \{ --site-top-h: 98px; \} \}/);
 });
+
+test("la cabecera de Inicio mantiene las mismas acciones que la de Tienda", () => {
+  function actions(page) {
+    const block = read(page).match(/<div class="nav-actions">([\s\S]*?)<\/div>/)[1];
+    return [...block.matchAll(/<(?:a|button)\b[^>]*>/g)].map(([tag]) => tag.match(/aria-label="([^"]+)"/)?.[1]);
+  }
+  assert.deepEqual(actions("index.html"), actions("tienda.html"));
+});
