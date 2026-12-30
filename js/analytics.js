@@ -1,14 +1,10 @@
 /* Chic&Love — analítica opcional y respetuosa con el consentimiento.
-   Completa los identificadores cuando estén creadas las propiedades:
-   - GA4: formato G-XXXXXXXXXX
-   - Microsoft Clarity: identificador del proyecto
    Solo se envían interacciones consentidas y datos del catálogo público. */
 "use strict";
 
 (function initAnalytics() {
   var config = {
-    ga4MeasurementId: "G-9QHN0YJKJW",
-    clarityProjectId: ""
+    ga4MeasurementId: "G-9QHN0YJKJW"
   };
   var CONSENT_KEY = "cl_analytics_consent_v1";
   var PREFERENCES_KEY = "cl_consent_preferences_v2";
@@ -80,12 +76,8 @@
     return /^G-[A-Z0-9-]+$/i.test(String(id || ""));
   }
 
-  function validClarityId(id) {
-    return /^[a-z0-9]+$/i.test(String(id || ""));
-  }
-
   function hasConfiguredTool() {
-    return validGaId(config.ga4MeasurementId) || validClarityId(config.clarityProjectId);
+    return validGaId(config.ga4MeasurementId);
   }
 
   function readConsent() {
@@ -156,14 +148,6 @@
       "ga4"
     );
     state.gaReady = true;
-  }
-
-  function startClarity() {
-    if (!validClarityId(config.clarityProjectId)) return;
-    window.clarity = window.clarity || function () {
-      (window.clarity.q = window.clarity.q || []).push(arguments);
-    };
-    loadScript("https://www.clarity.ms/tag/" + encodeURIComponent(config.clarityProjectId), "clarity");
   }
 
   function cleanParams(params) {
@@ -290,14 +274,12 @@
     if (state.toolsStarted) {
       window["ga-disable-" + config.ga4MeasurementId] = false;
       updateGoogleConsent();
-      if (window.clarity) window.clarity("consent", true);
       pageView();
       measureContent();
       return;
     }
     state.toolsStarted = true;
     startGoogleAnalytics();
-    startClarity();
     flush();
     pageView();
     measureContent();
@@ -324,7 +306,6 @@
       if (exposureObserver) { exposureObserver.disconnect(); exposureObserver = null; }
       state.observed = new WeakMap();
       updateGoogleConsent();
-      if (window.clarity) window.clarity("consent", false);
       clearGoogleCookies(true, true);
     }
   }
