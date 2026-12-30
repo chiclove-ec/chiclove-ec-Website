@@ -461,7 +461,7 @@
     var title = document.createElement("strong");
     title.textContent = "Cookies opcionales";
     var copy = document.createElement("p");
-    copy.textContent = "Si aceptas, usamos cookies de Google Analytics para saber qué páginas visitas y cómo usas la tienda. Puedes cambiar tu decisión en el pie de página.";
+    copy.textContent = "Si aceptas, Google Analytics usa cookies para medir las visitas a la tienda.";
     var policy = document.createElement("a");
     policy.href = "/privacy";
     policy.textContent = "Política de privacidad";
@@ -481,7 +481,7 @@
     var campaigns = document.createElement("input");
     campaigns.type = "checkbox";
     campaigns.checked = state.campaignConsent === "granted";
-    label.append(campaigns, "Permitir también que Google mida nuestras campañas");
+    label.append(campaigns, "Medir también las campañas de Google");
     accept.addEventListener("click", function () { setConsent("granted", campaigns.checked); });
     actions.append(reject, accept);
     banner.append(title, copy, label, actions);

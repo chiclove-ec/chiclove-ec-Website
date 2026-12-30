@@ -10,7 +10,21 @@
 
 (function () {
   var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var paused = false;
   var scheduler = window.__CL_SCROLL_SCHEDULER__;
+  function initMotionSwitch() {
+    var toggle = document.querySelector(".motion-switch");
+    if (!toggle || reduceMotion) return;
+    toggle.hidden = false;
+    toggle.addEventListener("click", function () {
+      paused = !paused;
+      document.documentElement.classList.toggle("motion-paused", paused);
+      toggle.title = (paused ? "Reanudar" : "Pausar") + " movimiento automático";
+      toggle.setAttribute("aria-label", toggle.title);
+      if (goma) goma.wake();
+    });
+  }
+
   var scrubbers = [];
   var viewportH = window.innerHeight;
   // Misma condición que la hoja de estilos usa para fijar (sticky) promociones y belleza.
@@ -164,7 +178,7 @@
       engine.resize(clamp(slot.clientWidth * density, 200, 760) * quality);
     }
     function paint(now) {
-      var sway = calm ? 0 : now / 1000;
+      var sway = calm || paused ? 0 : now / 1000;
       pointer.cx += (pointer.x - pointer.cx) * 0.07;
       pointer.cy += (pointer.y - pointer.cy) * 0.07;
       var moving = false;
@@ -196,7 +210,7 @@
         }
       }
       last = now;
-      if (paint(now) || !calm) window.requestAnimationFrame(loop);
+      if (paint(now) || (!calm && !paused)) window.requestAnimationFrame(loop);
       else { running = false; last = 0; }
     }
     function wake() {
@@ -219,6 +233,7 @@
       }, { rootMargin: "10%" }).observe(canvas);
     } else visible = true;
     goma = {
+      wake: wake,
       show: function (host, next) {
         if (slot !== host) {
           if (slot) slot.classList.remove("is-live");
@@ -244,10 +259,10 @@
     if (!section) return;
     var slot = section.querySelector("[data-goma-slot]");
     var lines = Array.from(section.querySelectorAll(".bo-line"));
-    var base = section.querySelector(".bo-base");
+    var base = section.querySelector(".bo-intro");
     var tint = window.CLGomita ? window.CLGomita.hexToRgb("#e0142f") : null;
     var render = chase(function (p) {
-      var leave = ease(span(p, 0, 0.16));
+      var leave = viewportH <= 550 ? 0 : ease(span(p, 0, 0.16));
       section.style.setProperty("--leave", leave.toFixed(4));
       base.inert = leave > 0.6;
       lines.forEach(function (line, i) { line.classList.toggle("is-on", p > BITES[i]); });
@@ -1123,6 +1138,7 @@
     document.documentElement.classList.add("story-ready");
     measureSiteTop();
     if (!reduceMotion && document.querySelector("[data-goma-slot]")) initGoma();
+    initMotionSwitch();
     initFormulaStory();
     initActivesStory();
     initStickyFilters();
