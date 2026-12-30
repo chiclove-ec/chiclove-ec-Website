@@ -116,6 +116,16 @@ function renderStoreGrid(html) {
   );
 }
 
+// Los filtros van en el HTML para que la rejilla no baje cuando cargue main.js.
+function renderStoreChips(html) {
+  const pattern = /(<div class="chips" data-chips [^>]*>)[\s\S]*?(<\/div>)/;
+  if (!pattern.test(html)) throw new Error("tienda.html: falta la barra de filtros data-chips");
+  const chips = catalog.CL_GOALS.map((goal, i) =>
+    '          <button class="chip' + (i ? "" : " on") + '" type="button" data-analytics-filter="' + esc(goal.id) +
+    '" aria-pressed="' + !i + '">' + esc(goal.label) + "</button>");
+  return html.replace(pattern, (match, open, close) => open + "\n" + chips.join("\n") + "\n        " + close);
+}
+
 // La tabla permanece completa aunque el visitante filtre las tarjetas por objetivo.
 function renderStorePrices(html) {
   const available = catalog.CL_PRODUCTS.filter(catalog.clInStock);
@@ -1858,7 +1868,7 @@ function renderHomePrices(html) {
 }
 
 writeFileSync(resolve(root, "index.html"), renderHomePrices(renderHomeGuides(renderHomeGrid(homeTemplate))));
-writeFileSync(resolve(root, "tienda.html"), renderStorePrices(renderStoreGrid(storeTemplate)));
+writeFileSync(resolve(root, "tienda.html"), renderStorePrices(renderStoreGrid(renderStoreChips(storeTemplate))));
 writeFileSync(resolve(root, "index.md"), homeMarkdown());
 writeFileSync(resolve(root, "tienda.md"), storeMarkdown());
 writeFileSync(resolve(root, "guia-de-eleccion.md"), choiceGuideMarkdown());
