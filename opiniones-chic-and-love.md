@@ -42,7 +42,9 @@ Una opinión cuenta una experiencia; un ensayo compara a muchas personas. Mira q
 
 Puedes compartir tu experiencia por [WhatsApp o Instagram](https://chiclove-ec.com/contact). Hoy esta web no publica reseñas de clientes.
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
 - [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos. $29.99 el frasco, IVA incluido.

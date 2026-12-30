@@ -49,7 +49,9 @@ La vitamina C y las vitaminas del grupo B son hidrosolubles. Para elegir un hora
 
 Si tomas medicación, estás en embarazo o lactancia o tienes una condición médica, lleva los frascos o una foto de las etiquetas a tu médico o farmacéutico antes de empezar. Si aún no sabes cuál es la tuya, empieza por [cómo elegir vitaminas en gomitas](https://chiclove-ec.com/vitaminas-en-gomitas-ecuador).
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
 - [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos. $29.99 el frasco, IVA incluido.

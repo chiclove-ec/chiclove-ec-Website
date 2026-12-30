@@ -1,6 +1,6 @@
-# Biotina: para qué sirve, cómo tomarla y cuánto tarda
+# ¿Para qué sirve la biotina y cómo se toma?
 
-> La biotina o vitamina B7 contribuye al mantenimiento normal del cabello y de la piel. También ayuda al cuerpo a aprovechar los nutrientes de los alimentos. En una fórmula para uñas suele acompañarse de zinc.
+> La biotina o vitamina B7 ayuda a aprovechar los nutrientes de los alimentos. Para saber cómo se toma en gomitas, revisa la porción de tu fórmula. Avisa al laboratorio si tomas biotina porque puede alterar algunos análisis de sangre.
 
 ## Qué sabemos de los ingredientes
 
@@ -24,16 +24,17 @@ La biotina contribuye al mantenimiento normal del cabello. Una [revisión de 18 
 
 Por eso conviene mirar el conjunto: el zinc, la vitamina D, el hierro, el estrés y las hormonas también cuentan. Lo repasamos en [vitaminas para la caída del cabello](https://chiclove-ec.com/vitaminas-para-la-caida-del-cabello).
 
-## Cuánta necesitas y cómo tomarla
+## Cómo se toma la biotina en gomitas
 
-- Un adulto necesita unos 30 microgramos al día, y 35 durante la lactancia, contando la comida.
-- Tómala a la misma hora, después de comer, y sigue la dosis de la etiqueta.
-- Revisa la cantidad de biotina en la etiqueta para evitar duplicarla con otros complementos.
-- Sigue la pauta de tu fórmula y consulta si tienes preguntas sobre cuánto tiempo tomarla.
+La etiqueta de [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) y la de [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin) indican dos gomitas al día después de la comida. Esa pauta corresponde a cada fórmula por separado. Ambas contienen biotina.
+
+- Busca en la etiqueta cuántas gomitas forman una porción. Si los microgramos corresponden a dos gomitas, esa cifra ya incluye las dos.
+- Distingue la cantidad de la etiqueta de la ingesta diaria de referencia. Los [Institutos Nacionales de Salud](https://ods.od.nih.gov/factsheets/Biotin-DatosEnEspanol/) indican 30 microgramos al día para adultos, contando también la alimentación.
+- Si tomas un multivitamínico, comprueba si ya contiene biotina antes de añadir otra fuente. Consulta la combinación con un profesional.
 
 ## Antes de tomarla
 
-- Avisa a tu médico y al laboratorio antes de un análisis de sangre: puede alterar los resultados, por ejemplo los de la tiroides, y quizá tengas que suspenderla unos días.
+- Antes de un análisis de sangre, indica al médico y al laboratorio qué suplemento tomas y en qué cantidad. La biotina puede alterar algunos resultados, como los de la tiroides. Sigue las indicaciones del equipo que solicita el examen.
 - Por vía oral, es probable que sea segura para la mayoría de las personas.
 - Mira el resto de la fórmula: Hair & Nails Forte lleva ashwagandha y vitamina A, así que no es para el embarazo ni la lactancia sin indicación médica.
 - Si se te cae mucho el cabello, a parches o de golpe, ve al dermatólogo.
@@ -42,7 +43,9 @@ Por eso conviene mirar el conjunto: el zinc, la vitamina D, el hierro, el estré
 
 [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) es la fórmula para el cabello y las uñas, y es vegana. [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin) lleva la biotina junto al colágeno, para la piel. Si dudas entre las dos, lee [colágeno o biotina](https://chiclove-ec.com/colageno-o-biotina).
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
 - [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos. $29.99 el frasco, IVA incluido.

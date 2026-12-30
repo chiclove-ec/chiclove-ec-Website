@@ -42,7 +42,9 @@ La damiana es un arbusto americano de uso tradicional. En un [estudio piloto con
 
 [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women) combina maca, damiana y ashwagandha con sabor a cereza. Es vegana y se toma después del desayuno, solo para mujeres adultas.
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women): Maca y damiana con sabor a cereza. $29.99 el frasco, IVA incluido.
 

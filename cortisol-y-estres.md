@@ -35,7 +35,9 @@ Amanecer con la cara hinchada no significa que tengas el cortisol alto. Solo una
 
 [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress) suma a la ashwagandha dos plantas más: [melisa](https://chiclove-ec.com/toronjil-para-los-nervios), para la calma, y [ginseng](https://chiclove-ec.com/ginseng-para-que-sirve), para el cansancio. No es para embarazo, lactancia ni enfermedades del hígado, autoinmunes o de la tiroides. Si tomas medicación, consulta antes y mira [cómo se toma](https://chiclove-ec.com/ashwagandha-en-gomitas).
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress): Serenidad para días intensos. $29.99 el frasco, IVA incluido.
 

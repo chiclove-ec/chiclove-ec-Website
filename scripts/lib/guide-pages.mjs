@@ -104,7 +104,7 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
     ]
   });
 
-  const hero = (eyebrow, h1, intro) => [
+  const hero = (eyebrow, h1, intro, jumps = []) => [
     '    <section class="about-hero">',
     '      <div class="blob blob-1"></div>',
     '      <div class="blob blob-2"></div>',
@@ -112,6 +112,7 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
     '        <span class="eyebrow">' + esc(eyebrow) + "</span>",
     "        <h1>" + esc(h1) + "</h1>",
     "        <p>" + inlineHtml(intro) + "</p>",
+    ...jumps,
     "      </div>",
     "    </section>"
   ].join("\n");
@@ -121,7 +122,7 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
 
   const duration = (p) => {
     const { min, max } = catalog.clBottleDuration(p);
-    return "60 gomitas, " + (min === max ? min : "de " + min + " a " + max) + " días";
+    return catalog.CL_SERVINGS + " gomitas, " + (min === max ? min : "de " + min + " a " + max) + " días";
   };
 
   /* La compra, justo después de los hallazgos. Sin JavaScript el botón lleva a la ficha;
@@ -149,7 +150,13 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
     const image = absolute("assets/img/frente-" + products[0].id + "-16x9.jpg");
     const related = relatedGuides(guide);
     const main = [
-      hero("Guía", guide.h1, guide.intro),
+      hero("Guía", guide.h1, guide.intro, [
+        '        <nav class="guide-jumps" aria-label="En esta guía">',
+        '          <a href="#compra">Precio y envío</a>',
+        '          <a href="#preguntas">Preguntas</a>',
+        '          <a href="#fuentes">Fuentes</a>',
+        '        </nav>'
+      ]),
       '    <section class="section pt-0">',
       '      <div class="wrap">',
       '        <article class="doc">',
@@ -166,14 +173,15 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
       ]),
       "        </article>",
       '        <div class="doc">',
-      "          <h2>En nuestra tienda</h2>",
-      "          <p>Precio con IVA incluido y envío a todo el Ecuador, gratis desde " + esc(clFreeShippingLabel()) + ". El pedido se cierra por WhatsApp y se paga con transferencia bancaria.</p>",
+      '          <h2 id="compra">Dónde comprar en Ecuador</h2>',
+      '          <p>Los precios incluyen IVA y el envío es gratis desde ' + esc(clFreeShippingLabel()) + '. Confirmamos tu pedido por WhatsApp antes del pago por transferencia bancaria.</p>',
+      '          <a class="guide-compare" href="tienda#precios">Comparar precios y duración</a>',
       '          <ul class="guide-buy">',
       ...products.map(buyRow(guide)),
       "          </ul>",
       "        </div>",
       '        <div class="doc">',
-      "          <h2>Preguntas frecuentes</h2>",
+      '          <h2 id="preguntas">Preguntas frecuentes</h2>',
       '          <div class="faq">',
       ...guide.faq.map(([q, a]) =>
         "            <details>\n              <summary>" + esc(q) + '</summary>\n              <div class="faq-body">' +
@@ -181,7 +189,7 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
       "          </div>",
       "        </div>",
       '        <div class="doc">',
-      "          <h2>Fuentes</h2>",
+      '          <h2 id="fuentes">Fuentes</h2>',
       '          <ul class="guide-sources">',
       ...guide.sources.map(([name, url]) => "            <li>" + inlineHtml("[" + name + "](" + url + ")") + "</li>"),
       "          </ul>",
@@ -286,7 +294,9 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
         ...(section.p || []).flatMap((p) => [markdownLinks(p), ""]),
         ...(section.ul ? [...section.ul.map((li) => "- " + markdownLinks(li)), ""] : [])
       ]),
-      "## En nuestra tienda",
+      "## Dónde comprar en Ecuador",
+      "",
+      "[Comparar precios y duración](" + BASE + "tienda#precios)",
       "",
       ...guide.products.map(product).map((p) =>
         "- [" + p.name + "](" + BASE + pagePath(p.id + ".html") + "): " + p.tagline + " " + clMoney(clSinglePrice(p)) + " el frasco, IVA incluido." + (catalog.clInStock(p) ? "" : " Agotado por ahora.")),
@@ -329,6 +339,7 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
       ]),
       '        <div class="doc">',
       '          <h2 id="formulas">Las siete gomitas de estas guías</h2>',
+      '          <p><a href="tienda#precios">Compara precios, sabores y duración de las siete fórmulas</a>.</p>',
       '          <ul class="guide-cards">',
       ...catalog.CL_PRODUCTS.map(productCard),
       "          </ul>",
@@ -376,6 +387,8 @@ export function createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, p
         ""
       ]),
       "## Las siete gomitas de estas guías",
+      "",
+      "[Comparar precios, sabores y duración](" + BASE + "tienda#precios)",
       "",
       ...catalog.CL_PRODUCTS.map((p) => "- [" + p.name + "](" + BASE + pagePath(p.id + ".html") + "): " + p.tagline),
       "",

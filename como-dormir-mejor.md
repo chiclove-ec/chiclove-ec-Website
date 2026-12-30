@@ -41,7 +41,9 @@ Si dormir mal afecta tus días o dura un mes o más, pide una cita. La [terapia 
 
 [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins), con melatonina, vitamina B6 y sabor a fresa, es una forma fácil de marcar el final del día. No es para embarazo ni lactancia; si tomas medicación, consulta antes.
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Melatonina y vitamina B6 para la noche. $29.99 el frasco, IVA incluido.
 

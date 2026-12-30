@@ -1,6 +1,6 @@
-# Gomitas de melatonina para dormir: para qué sirven y cómo tomarlas
+# ¿Para qué sirven las gomitas de melatonina para adultos?
 
-> Cuando baja la luz, el cuerpo produce melatonina como señal de que se acerca la hora de dormir. En estudios sobre el inicio del sueño, algunos participantes conciliaron el sueño antes al tomarla.
+> La melatonina ayuda a regular el horario del sueño. Puede acortar un poco el tiempo que tardas en dormirte. En Sleep Vitamins se combina con vitamina B6. La etiqueta indica tomarla antes de acostarse y está dirigida a adultos.
 
 ## Qué sabemos de los ingredientes
 
@@ -16,7 +16,9 @@ En un [análisis de 19 estudios](https://pubmed.ncbi.nlm.nih.gov/23691095/) con 
 
 [MedlinePlus](https://medlineplus.gov/spanish/druginfo/natural/940.html) la considera probablemente eficaz para quienes se duermen muy tarde aunque quieran acostarse antes. El [NCCIH](https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know) añade que también puede ayudar con el desfase horario de los viajes.
 
-## Cómo se toman
+## Cómo se toman las gomitas para dormir
+
+Comprueba los miligramos de melatonina por porción y cuántas gomitas forman esa porción. La cantidad por gomita cambia según la marca. Si también usas otro producto para dormir, revisa los ingredientes con un profesional antes de combinarlos.
 
 - Con algo de margen antes de acostarte y dentro de la dosis de la etiqueta. Un [análisis de 26 ensayos](https://pubmed.ncbi.nlm.nih.gov/38888087/) vio que adelantar la toma ayuda más que dejarla para el último momento.
 - Con la luz baja y el celular lejos: la oscuridad es la señal natural de la melatonina.
@@ -38,13 +40,18 @@ La [vitamina B6](https://medlineplus.gov/spanish/ency/article/002402.htm) ayuda 
 
 [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins) reúne melatonina y vitamina B6 con sabor a fresa. Queda en el velador, se toma sin agua y se vuelve la señal de que el día terminó.
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Melatonina y vitamina B6 para la noche. $29.99 el frasco, IVA incluido.
 
 Envío a todo el Ecuador, gratis en compras desde $49.99. El pedido se cierra por WhatsApp.
 
 ## Preguntas frecuentes
+
+**¿Las vitaminas para dormir siempre contienen melatonina?**  
+Depende de la fórmula. La melatonina es una hormona. La vitamina B6 es un nutriente distinto. En [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins) encontrarás ambas y en la etiqueta puedes comprobar su cantidad por porción.
 
 **¿A qué hora tomo las gomitas de melatonina?**  
 Antes de dormir, como indica la etiqueta, y cuando ya no vayas a conducir.

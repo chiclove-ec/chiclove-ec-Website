@@ -14,7 +14,7 @@ La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los r
 
 Una [revisión de 26 ensayos](https://pubmed.ncbi.nlm.nih.gov/37432180/) encontró mejoras promedio de hidratación y elasticidad con colágeno hidrolizado frente a placebo.
 
-La formulación y el diseño del ensayo importan. En [otra revisión](https://pubmed.ncbi.nlm.nih.gov/40324552/), los resultados variaron según la calidad y la financiación de los estudios. El beneficio mejor establecido de la vitamina C es su papel en la formación de colágeno.
+Una [revisión de 2025](https://pubmed.ncbi.nlm.nih.gov/40324552/) analizó por separado los ensayos sin financiación de empresas farmacéuticas. En ese grupo no se observaron mejoras en hidratación, elasticidad ni arrugas. Los estudios no permiten asegurar qué resultado tendrá una gomita concreta.
 
 ## Por qué la fórmula incluye vitamina C
 
@@ -44,7 +44,9 @@ En la práctica, sí. Son trozos más pequeños de la proteína completa, y es l
 
 [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin) es nuestra única fórmula con colágeno, y lo reúne con coenzima Q10, biotina y vitaminas C y E.
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos. $29.99 el frasco, IVA incluido.
 

@@ -90,11 +90,11 @@ export const MORE_GUIDES = [
     slug: "ginseng-para-que-sirve",
     crumb: "Ginseng",
     title: "Ginseng: para qué sirve y cómo tomarlo",
-    h1: "Ginseng coreano, energía y precauciones de uso",
+    h1: "¿Para qué sirve el ginseng coreano?",
     linkText: "Guía: ginseng para el cansancio",
     summary: "Qué sabemos sobre el ginseng coreano y el cansancio cotidiano.",
     description:
-      "Conoce el ginseng coreano, qué se ha observado en estudios sobre la fatiga y qué precauciones tener en cuenta al tomarlo.",
+      "Qué se sabe del ginseng para el cansancio en mujeres y hombres, cuál es su relación con el sueño y qué precauciones conviene revisar.",
     intro:
       "El ginseng coreano, también llamado Panax ginseng, es una raíz de uso tradicional en Asia. Algunos estudios en adultos sugieren un efecto favorable y modesto sobre la fatiga general.",
     products: ["anti-stress"],
@@ -106,7 +106,7 @@ export const MORE_GUIDES = [
     actives: ["Ginseng", "Ashwagandha", "Melisa"],
     sections: [
       {
-        h: "Para cuando el cansancio pesa",
+        h: "Ginseng para el cansancio en mujeres y hombres",
         p: [
           "Una [revisión de 19 ensayos](https://pubmed.ncbi.nlm.nih.gov/36730693/) vio un efecto pequeño pero favorable del ginseng sobre el cansancio general, el que no viene de una enfermedad. En [52 adultos sanos](https://pubmed.ncbi.nlm.nih.gov/27754709/) ya se notó a las 4 semanas en una de las dos escalas usadas. El [NCCIH](https://www.nccih.nih.gov/health/asian-ginseng) aclara que no todos los estudios coinciden."
         ]
@@ -145,6 +145,7 @@ export const MORE_GUIDES = [
       }
     ],
     faq: [
+      ["¿Para qué sirve el ginseng en mujeres?", "Se ha estudiado para el cansancio general en adultos, con resultados modestos y variables. Esos estudios no establecen un beneficio específico para todas las mujeres. Si el cansancio persiste, consulta para identificar su causa."],
       ["¿El ginseng da energía?", "Una revisión de 19 ensayos encontró un beneficio modesto para la fatiga general en algunos grupos. La respuesta puede variar con la preparación de ginseng utilizada."],
       ["¿El ginseng quita el sueño?", "Puede hacerlo, sobre todo en dosis altas o tomado tarde. La dificultad para dormir es su efecto secundario más común."],
       ["¿El ginseng y la ashwagandha se pueden tomar juntos?", "Van juntos en Anti-Stress. Si tomas medicación o tienes una condición médica, consulta antes."],
@@ -161,43 +162,42 @@ export const MORE_GUIDES = [
   {
     slug: "colageno-o-biotina",
     crumb: "Colágeno o biotina",
-    title: "¿Colágeno o biotina? Cuál elegir",
-    h1: "¿Colágeno o biotina? Cuál elegir para piel, cabello y uñas",
+    title: "Colágeno y biotina para piel y cabello",
+    h1: "¿Colágeno con biotina o biotina con zinc?",
     linkText: "Guía: colágeno o biotina, cuál elegir",
     summary: "Compara los nutrientes que acompañan al colágeno y a la biotina.",
     description:
-      "Compara las funciones de la biotina y el colágeno, la importancia del zinc para las uñas y las fórmulas disponibles en Ecuador.",
+      "Compara las gomitas de colágeno más biotina de Radiant Skin con Hair & Nails Forte. Revisa ingredientes, origen del colágeno y uso de cada fórmula.",
     intro:
-      "La biotina contribuye al mantenimiento normal del cabello y la piel. El colágeno da estructura a la piel. Si quieres cuidar también las uñas, fíjate en el zinc. Estos tres ingredientes te ayudan a distinguir las fórmulas.",
+      "Si buscas colágeno más biotina en una sola gomita, Radiant Skin Vitamins combina ambos para el cuidado de la piel. Hair & Nails Forte reúne biotina y zinc para el cabello y las uñas. Las dos fórmulas contienen biotina.",
     products: ["radiant-skin", "hair-nails-forte"],
     findings: ["vitaminaCPiel", "nutrientesCabello", "colagenoPiel"],
     offer: {
       "radiant-skin": "Para tu piel: colágeno, coenzima Q10, biotina y vitaminas C y E.",
       "hair-nails-forte": "Para tu cabello y tus uñas: biotina, zinc, vitamina D y ashwagandha."
     },
-    keywords: ["colágeno o biotina", "colágeno con biotina", "colágeno para el cabello", "colágeno y biotina juntos", "vitaminas para piel, cabello y uñas"],
+    keywords: ["colágeno o biotina", "colágeno más biotina", "colágeno con biotina", "colágeno para el cabello", "colágeno y biotina juntos", "vitaminas para piel, cabello y uñas"],
     actives: ["Colágeno", "Biotina", "Vitamina C", "Zinc"],
     sections: [
       {
-        h: "Colágeno: piel más hidratada y elástica",
+        h: "Qué se sabe del colágeno para la piel",
         p: [
-          "El colágeno da estructura a la piel. Una [revisión de 26 ensayos](https://pubmed.ncbi.nlm.nih.gov/37432180/) encontró cambios favorables en hidratación y elasticidad con algunas preparaciones de colágeno hidrolizado. Las dosis y las fórmulas estudiadas varían. Más en [colágeno en gomitas](colageno-en-gomitas)."
+          "El colágeno da estructura a la piel. Una [revisión de 26 ensayos](https://pubmed.ncbi.nlm.nih.gov/37432180/) encontró cambios favorables en hidratación y elasticidad con algunas preparaciones de colágeno hidrolizado. Una [revisión posterior](https://pubmed.ncbi.nlm.nih.gov/40324552/) no encontró ese beneficio en los ensayos sin financiación de empresas farmacéuticas. Revisa los detalles en la [guía del colágeno en gomitas](colageno-en-gomitas)."
         ]
       },
       {
-        h: "Biotina: uñas firmes y cabello nutrido",
+        h: "Biotina para las uñas y el cabello",
         p: [
-          "Es una vitamina del grupo B que contribuye al mantenimiento normal del cabello y la piel. En un estudio con uñas frágiles, [41 de las 45 personas evaluadas](https://pubmed.ncbi.nlm.nih.gov/2648686/) las tuvieron más firmes tras unos meses de biotina diaria.",
+          "Es una vitamina del grupo B que contribuye al mantenimiento normal del cabello y la piel. En un estudio sin grupo de control sobre uñas frágiles, [41 de las 45 personas evaluadas](https://pubmed.ncbi.nlm.nih.gov/2648686/) las tuvieron más firmes tras unos meses de biotina diaria.",
           "Cuando falta, puede haber caída del cabello y uñas quebradizas, según [MedlinePlus](https://medlineplus.gov/spanish/ency/article/002410.htm). En personas con esa carencia o con uñas frágiles es donde [más se ha visto su efecto](https://pubmed.ncbi.nlm.nih.gov/28879195/)."
         ]
       },
       {
         h: "Cuál elegir según lo que buscas",
         ul: [
-          "Piel seca o con menos firmeza: colágeno.",
-          "Cabello y uñas: biotina, mejor acompañada de zinc.",
-          "Dieta vegana: biotina. El colágeno siempre es de origen animal.",
-          "Un poco de todo: una fórmula que ya combine los dos."
+          "Para la piel, [Radiant Skin](radiant-skin) combina colágeno bovino, biotina, coenzima Q10 y vitaminas C y E. Tiene sabor a frutos rojos.",
+          "Para cabello y uñas, [Hair & Nails Forte](hair-nails-forte) combina biotina y zinc. Es vegana y tiene sabor a arándanos.",
+          "Si ya usas un suplemento, revisa cuánto aporta cada porción de biotina. Puedes [comparar precios y duración de los frascos](tienda#precios)."
         ]
       },
       {
@@ -226,6 +226,7 @@ export const MORE_GUIDES = [
     sources: [
       ["Biotina y uñas frágiles, estudio de Floersheim", "https://pubmed.ncbi.nlm.nih.gov/2648686/"],
       ["Pu y colaboradores, Nutrients 2023: colágeno", "https://pubmed.ncbi.nlm.nih.gov/37432180/"],
+      ["Colágeno, calidad y financiación de los ensayos, American Journal of Medicine 2025", "https://pubmed.ncbi.nlm.nih.gov/40324552/"],
       ["Patel y colaboradores, Skin Appendage Disord 2017: biotina", "https://pubmed.ncbi.nlm.nih.gov/28879195/"],
       ["MedlinePlus: biotina y ácido pantoténico", "https://medlineplus.gov/spanish/ency/article/002410.htm"],
       ["MedlinePlus: péptidos de colágeno", "https://medlineplus.gov/spanish/druginfo/natural/1606.html"]
@@ -788,13 +789,13 @@ export const MORE_GUIDES = [
     published: "2026-12-24",
     crumb: "Biotina",
     title: "Biotina: para qué sirve y cómo tomarla",
-    h1: "Biotina: para qué sirve, cómo tomarla y cuánto tarda",
+    h1: "¿Para qué sirve la biotina y cómo se toma?",
     linkText: "Guía: biotina, para qué sirve",
     summary: "Qué hace por tus uñas y tu cabello, cuánto se necesita al día y qué avisar antes de un examen.",
     description:
-      "Para qué sirve la biotina en el cabello, las uñas y la piel, cuánta necesitas al día, cuánto tarda en notarse y qué avisar antes de un examen.",
+      "Aprende a leer la porción de biotina o vitamina B7 en gomitas, qué indica la etiqueta de cada fórmula y por qué debes avisar antes de un análisis.",
     intro:
-      "La biotina o vitamina B7 contribuye al mantenimiento normal del cabello y de la piel. También ayuda al cuerpo a aprovechar los nutrientes de los alimentos. En una fórmula para uñas suele acompañarse de zinc.",
+      "La biotina o vitamina B7 ayuda a aprovechar los nutrientes de los alimentos. Para saber cómo se toma en gomitas, revisa la porción de tu fórmula. Avisa al laboratorio si tomas biotina porque puede alterar algunos análisis de sangre.",
     products: ["hair-nails-forte", "radiant-skin"],
     findings: ["biotinaPiel", "nutrientesCabello", "biotinaUnas"],
     offer: {
@@ -824,18 +825,18 @@ export const MORE_GUIDES = [
         ]
       },
       {
-        h: "Cuánta necesitas y cómo tomarla",
+        h: "Cómo se toma la biotina en gomitas",
+        p: ["La etiqueta de [Hair & Nails Forte](hair-nails-forte) y la de [Radiant Skin Vitamins](radiant-skin) indican dos gomitas al día después de la comida. Esa pauta corresponde a cada fórmula por separado. Ambas contienen biotina."],
         ul: [
-          "Un adulto necesita unos 30 microgramos al día, y 35 durante la lactancia, contando la comida.",
-          "Tómala a la misma hora, después de comer, y sigue la dosis de la etiqueta.",
-          "Revisa la cantidad de biotina en la etiqueta para evitar duplicarla con otros complementos.",
-          "Sigue la pauta de tu fórmula y consulta si tienes preguntas sobre cuánto tiempo tomarla."
+          "Busca en la etiqueta cuántas gomitas forman una porción. Si los microgramos corresponden a dos gomitas, esa cifra ya incluye las dos.",
+          "Distingue la cantidad de la etiqueta de la ingesta diaria de referencia. Los [Institutos Nacionales de Salud](https://ods.od.nih.gov/factsheets/Biotin-DatosEnEspanol/) indican 30 microgramos al día para adultos, contando también la alimentación.",
+          "Si tomas un multivitamínico, comprueba si ya contiene biotina antes de añadir otra fuente. Consulta la combinación con un profesional."
         ]
       },
       {
         h: "Antes de tomarla",
         ul: [
-          "Avisa a tu médico y al laboratorio antes de un análisis de sangre: puede alterar los resultados, por ejemplo los de la tiroides, y quizá tengas que suspenderla unos días.",
+          "Antes de un análisis de sangre, indica al médico y al laboratorio qué suplemento tomas y en qué cantidad. La biotina puede alterar algunos resultados, como los de la tiroides. Sigue las indicaciones del equipo que solicita el examen.",
           "Por vía oral, es probable que sea segura para la mayoría de las personas.",
           "Mira el resto de la fórmula: Hair & Nails Forte lleva ashwagandha y vitamina A, así que no es para el embarazo ni la lactancia sin indicación médica.",
           "Si se te cae mucho el cabello, a parches o de golpe, ve al dermatólogo."

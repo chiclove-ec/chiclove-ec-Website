@@ -1,6 +1,6 @@
-# Gomitas para el cabello y las uñas: qué hacen la biotina y el zinc
+# Gomitas de biotina para el cabello y las uñas
 
-> La biotina y el zinc contribuyen al mantenimiento normal del cabello. El zinc también ayuda a mantener las uñas en condiciones normales. Hair & Nails Forte combina ambos con ácido fólico, vitaminas A, B12 y D y ashwagandha.
+> La biotina y el zinc ayudan a mantener el cabello en condiciones normales. El zinc también contribuye al cuidado de las uñas. Hay poca evidencia de que tomar biotina extra acelere el crecimiento del pelo en personas sin deficiencia.
 
 ## Qué sabemos de los ingredientes
 
@@ -10,7 +10,9 @@
 
 La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los resultados pueden variar según la dosis, la fórmula y la persona.
 
-## El papel de la biotina
+## ¿Qué aporta una gomita de biotina?
+
+Una gomita aporta vitamina B7. Los [Institutos Nacionales de Salud](https://ods.od.nih.gov/factsheets/Biotin-DatosEnEspanol/) señalan que la mayoría de las personas obtiene suficiente biotina de la alimentación. Si comparas vitaminas para el pelo, revisa qué otros ingredientes contiene la porción diaria.
 
 La biotina participa en el aprovechamiento de nutrientes y en el mantenimiento del cabello. También se ha estudiado en uñas frágiles. En un [estudio sin grupo de control](https://pubmed.ncbi.nlm.nih.gov/2648686/), 41 de las 45 personas evaluadas presentaron uñas más firmes.
 
@@ -27,9 +29,11 @@ Se conoce por el estrés, pero en 2026 un [ensayo de 75 días](https://pubmed.nc
 - El [ácido fólico](https://medlineplus.gov/spanish/ency/article/002408.htm) ayuda al crecimiento de los tejidos y trabaja junto con la vitamina B12.
 - La [vitamina A](https://medlineplus.gov/spanish/ency/article/002400.htm) ayuda a formar y mantener la piel sana.
 
-## Cómo tomarlas para ser constante
+## Cómo se toma Hair & Nails Forte
 
-El cabello crece despacio, así que la constancia importa más que la cantidad. Toma la dosis de la etiqueta después de comer, a la misma hora, y acompáñala con suficiente proteína. Una foto al mes, con la misma luz, te deja comparar mejor que el espejo.
+La etiqueta indica dos gomitas al día después de la comida. El frasco de 60 alcanza para 30 días. Si comparas con otra marca, comprueba si la etiqueta informa la cantidad de biotina por gomita o por la porción completa.
+
+Si buscas una fórmula con colágeno, [compara Hair & Nails Forte con Radiant Skin](https://chiclove-ec.com/colageno-o-biotina). Ambas tienen biotina y solo Radiant Skin lleva colágeno.
 
 ## Antes de tomarlas
 
@@ -41,7 +45,9 @@ El cabello crece despacio, así que la constancia importa más que la cantidad. 
 
 [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) reúne biotina, zinc, ácido fólico, vitaminas A, B12 y D, y ashwagandha. Es vegana y es la fórmula con la que nació la marca.
 
-## En nuestra tienda
+## Dónde comprar en Ecuador
+
+[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
 
@@ -60,6 +66,7 @@ Revisa las etiquetas para no repetir activos, sobre todo zinc, ácido fólico y 
 
 ## Fuentes
 
+- [Institutos Nacionales de Salud, biotina y evidencia sobre el cabello](https://ods.od.nih.gov/factsheets/Biotin-DatosEnEspanol/)
 - [Vitamina D y salud capilar, revisión de estudios](https://pubmed.ncbi.nlm.nih.gov/38010941/)
 - [Floersheim, Z Hautkr 1989: biotina y uñas](https://pubmed.ncbi.nlm.nih.gov/2648686/)
 - [Academia Americana de Dermatología: causas de la caída](https://www.aad.org/public/diseases/hair-loss/causes/18-causes)

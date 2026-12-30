@@ -66,6 +66,7 @@ completas están en los [términos de compra](https://chiclove-ec.com/terms.md).
 
 - [Índice para agentes](https://chiclove-ec.com/llms.txt)
 - [Información de la empresa](https://chiclove-ec.com/about.md)
+- [Comparar precios y duración de los frascos](https://chiclove-ec.com/tienda#precios)
 - [Catálogo completo](https://chiclove-ec.com/tienda.md)
 - [Términos de compra](https://chiclove-ec.com/terms.md)
 - [Versión HTML de esta página](https://chiclove-ec.com/contact)

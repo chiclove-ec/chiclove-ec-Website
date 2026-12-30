@@ -1314,6 +1314,10 @@ function initBusinessData() {
   document.querySelectorAll("[data-single-start]").forEach(function (el) {
     el.textContent = "Desde " + clMoney(singleMinimum);
   });
+  document.querySelectorAll("[data-bottle-price]").forEach(function (cell) {
+    var product = clFindProduct(cell.getAttribute("data-bottle-price"));
+    if (product) cell.textContent = clInStock(product) ? clMoney(clSinglePrice(product)) : "Agotado";
+  });
   // La franja superior mantiene el formato compacto de la marca y toma el umbral
   // desde CL_FREE_SHIPPING para que el valor nunca se desincronice del carrito.
   document.querySelectorAll("[data-free-shipping-banner]").forEach(function (el) {

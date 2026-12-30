@@ -82,7 +82,7 @@ Es la fórmula de Chic&Love para energía íntima. La maca se usa tradicionalmen
 Con la pauta recomendada, unos 30 días.
 
 **¿Cuánto cuesta y cuánto vale el envío?**  
-1 frasco $29.99, pack x2 (2 frascos) $49.99, pack x3 (3 frascos) $74.99. IVA incluido. Envíos a todo Ecuador, gratis en compras desde $49.99.
+1 frasco $29.99, pack x2 (2 frascos) $49.99, pack x3 (3 frascos) $74.99. IVA incluido. Envíos a todo Ecuador, gratis en compras desde $49.99. [Comparar precios y duración](https://chiclove-ec.com/tienda#precios).
 
 **¿Es vegano? ¿Tiene gluten o lactosa?**  
 Sin gluten, sin lactosa y apto para veganos.

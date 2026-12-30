@@ -18,6 +18,7 @@ Biotina y zinc para tu rutina diaria. La fórmula forte con biotina, ashwagandha
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Arándanos
 - **Dosis:** 2 gummies al día después de la comida.
+- **Duración:** Un frasco dura unos 30 días.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
 - **Activos:** Biotina, Vitamina B12, Ácido fólico, Vitamina A, Vitamina D, Ashwagandha, Zinc
 - **Se busca como:** gomitas para el cabello, gomitas de biotina, gomitas para la caída del cabello, vitaminas para el pelo
@@ -32,6 +33,7 @@ Colágeno y vitamina C en sabor frutos rojos. Colágeno, coenzima Q10 y biotina 
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Frutos rojos
 - **Dosis:** 2 gummies al día después de la comida.
+- **Duración:** Un frasco dura unos 30 días.
 - **Distintivos:** Sin gluten, Sin lactosa
 - **Activos:** Colágeno, Coenzima Q10, Biotina, Vitamina C, Vitamina E
 - **Se busca como:** gomitas de colágeno, colágeno en gomitas, gomitas para la piel, vitaminas para la piel
@@ -46,6 +48,7 @@ Vinagre y jengibre con sabor a manzana. Vinagre de manzana con extracto de jengi
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Manzana
 - **Dosis:** 2 gummies en ayunas, o 1 gummy después de la comida.
+- **Duración:** Un frasco dura entre 30 y 60 días.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
 - **Activos:** Vinagre de manzana, Extracto de jengibre
 - **Se busca como:** gomitas de vinagre de manzana, vinagre de manzana en gomitas, apple cider vinegar gummies, gomitas ACV
@@ -60,6 +63,7 @@ Melatonina y vitamina B6 para la noche. Melatonina + vitamina B6 para acompañar
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Fresa
 - **Dosis:** 1–3 gummies al día antes de dormir según tu patrón de sueño.
+- **Duración:** Un frasco dura entre 20 y 60 días.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
 - **Activos:** Melatonina, Vitamina B6
 - **Se busca como:** gomitas de melatonina, melatonina en gomitas, gomitas para dormir, vitaminas para dormir
@@ -74,6 +78,7 @@ Maca y damiana con sabor a cereza. Maca, damiana y ashwagandha en una fórmula p
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Cereza
 - **Dosis:** 2 gummies al día después del desayuno.
+- **Duración:** Un frasco dura unos 30 días.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
 - **Activos:** Maca, Damiana, Ashwagandha
 - **Se busca como:** gomitas para la libido femenina, maca para mujeres, vitaminas para el deseo sexual femenino, gomitas de maca
@@ -88,6 +93,7 @@ Maca, fenogreco y zinc en cada gummy. Maca y fenogreco con zinc y L-arginina par
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Cereza
 - **Dosis:** 2 gummies al día después del desayuno.
+- **Duración:** Un frasco dura unos 30 días.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
 - **Activos:** Maca, Fenogreco, Zinc, L-arginina
 - **Se busca como:** gomitas para la libido masculina, maca para hombres, vitaminas para la fertilidad masculina, gomitas de maca para hombre
@@ -102,6 +108,7 @@ Serenidad para días intensos. Ashwagandha, melisa y ginseng para acompañar las
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Naranja
 - **Dosis:** 2 gummies al día durante periodos de mucha exigencia.
+- **Duración:** Un frasco dura unos 30 días.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
 - **Activos:** Ashwagandha, Melisa, Ginseng
 - **Se busca como:** gomitas de ashwagandha, ashwagandha en gomitas, ashwagandha Ecuador, gomitas para el estrés

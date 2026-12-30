@@ -53,15 +53,15 @@ const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").repl
    marca puesta. Lleva SIEMPRE el nombre: quien busca «chic and love hair and nails» está a
    punto de comprar, y ahí compiten farmacias que lo escriben entero (24 dic 2026: 8.ª en
    Ecuador, con Medicity primera). La búsqueda genérica la cubren además las guías.
-   `lead` es la frase del H1 y `with`, lo que distingue a cada fórmula en la descripción. */
+   `lead` es la frase del H1 y abre también la descripción de búsqueda. */
 const productSearch = {
-  "hair-nails-forte": { title: "Hair & Nails Forte: gomitas de biotina", lead: "Gomitas de biotina para cabello y uñas", with: "Con zinc, ácido fólico y vitaminas A, B12 y D" },
-  "radiant-skin": { title: "Radiant Skin: gomitas de colágeno", lead: "Gomitas de colágeno para la piel", with: "Con coenzima Q10, biotina y vitaminas C y E" },
-  "vinagre-de-manzana": { title: "Gomitas de Vinagre de Manzana x 60", lead: "Gomitas de vinagre de manzana con jengibre", with: "Para acompañar la digestión, sin sabor ácido" },
-  "sleep-vitamins": { title: "Sleep Vitamins: gomitas de melatonina", lead: "Gomitas de melatonina con vitamina B6", with: "Para tu rutina de noche, sabor a fresa" },
-  "sexual-booster-women": { title: "Sexual Booster Women: gomitas de maca", lead: "Gomitas de maca y damiana para mujeres", with: "Con ashwagandha y sabor a cereza" },
-  "sexual-booster-men": { title: "Sexual Booster Men: gomitas de maca", lead: "Gomitas de maca y fenogreco para hombres", with: "Con zinc, L-arginina y sabor a cereza" },
-  "anti-stress": { title: "Anti-Stress: gomitas de ashwagandha", lead: "Gomitas de ashwagandha y melisa", with: "Con ginseng, para los días intensos" }
+  "hair-nails-forte": { title: "Hair & Nails Forte: gomitas de biotina", lead: "Gomitas de biotina y zinc para cabello y uñas" },
+  "radiant-skin": { title: "Radiant Skin: gomitas de colágeno", lead: "Gomitas de colágeno y biotina para la piel" },
+  "vinagre-de-manzana": { title: "Gomitas de Vinagre de Manzana x 60", lead: "Gomitas de vinagre de manzana con jengibre" },
+  "sleep-vitamins": { title: "Sleep Vitamins: gomitas de melatonina", lead: "Gomitas de melatonina para adultos", detail: "con vitamina B6" },
+  "sexual-booster-women": { title: "Sexual Booster Women: gomitas de maca", lead: "Gomitas de maca y damiana para mujeres adultas" },
+  "sexual-booster-men": { title: "Sexual Booster Men: gomitas de maca", lead: "Gomitas de maca y fenogreco para hombres adultos" },
+  "anti-stress": { title: "Anti-Stress: gomitas de ashwagandha", lead: "Gomitas de ashwagandha con melisa y ginseng" }
 };
 
 const catalog = loadCatalog();
@@ -114,6 +114,27 @@ function renderStoreGrid(html) {
     catalog.CL_PRODUCTS,
     { page: "store", headingLevel: 2, baseUrl: BASE, filter: "todos" }
   );
+}
+
+// La tabla permanece completa aunque el visitante filtre las tarjetas por objetivo.
+function renderStorePrices(html) {
+  const available = catalog.CL_PRODUCTS.filter(catalog.clInStock);
+  const price = available.length
+    ? "Desde " + clMoney(Math.min(...available.map((p) => clSinglePrice(p)))) + " con IVA"
+    : "Consulta disponibilidad";
+  const description = "Compara gomitas de biotina, colágeno, melatonina y más. " + price +
+    " por " + catalog.CL_SERVINGS + " gomitas. Pide por WhatsApp. Envío gratis desde " + clFreeShippingLabel() + ".";
+  const rows = catalog.CL_PRODUCTS.map((p) => {
+    const { min, max } = catalog.clBottleDuration(p);
+    const days = min === max ? min : min + "–" + max;
+    return '              <tr><th scope="row"><a href="' + pagePath(p.id + ".html") + '">' + esc(p.name) +
+      "</a><small>" + esc(p.flavor) + "</small></th><td>" + days + ' días</td><td data-bottle-price="' +
+      p.id + '">' + (catalog.clInStock(p) ? esc(clMoney(clSinglePrice(p))) : "Agotado") + "</td></tr>";
+  });
+  const page = html.replace(/(<meta (?:name="description"|property="og:description") content=")[^"]*(")/g,
+    (_, open, close) => open + esc(description) + close);
+  const note = "Cada frasco contiene " + catalog.CL_SERVINGS + " gomitas. La duración depende de la pauta indicada en la etiqueta. Los precios incluyen IVA.";
+  return replaceInner(setText(page, "price-note", note), "price-rows", "\n" + rows.join("\n") + "\n            ");
 }
 
 function renderRelatedGrid(html, product) {
@@ -306,6 +327,8 @@ function homeMarkdown() {
     "",
     "## Colección",
     "",
+    "[Comparar precios, sabores y duración de los frascos](" + BASE + "tienda#precios)",
+    "",
     ...catalog.CL_PRODUCTS.map(
       (p) =>
         "- [" + p.name + "](" + BASE + p.id + ".md): " + p.tagline + " " + p.goalLabel +
@@ -384,6 +407,7 @@ function storeMarkdown() {
       "- **Disponibilidad:** " + availabilityText(p),
       "- **Sabor:** " + p.flavor,
       "- **Dosis:** " + p.dose,
+      "- **Duración:** " + bottleDurationLabel(p) + ".",
       "- **Distintivos:** " + p.badges.join(", "),
       "- **Activos:** " + p.actives.join(", "),
       "- **Se busca como:** " + PRODUCT_NOTES[p.id].searchTerms.slice(0, 4).join(", "),
@@ -444,7 +468,7 @@ function productFaq(p) {
     "",
     "**¿Cuánto cuesta y cuánto vale el envío?**  ",
     packLadder(p) + ". IVA incluido. Envíos a todo Ecuador, gratis en compras desde " +
-      clFreeShippingLabel() + ".",
+      clFreeShippingLabel() + ". [Comparar precios y duración](" + BASE + "tienda#precios).",
     "",
     "**¿Es vegano? ¿Tiene gluten o lactosa?**  ",
     vegan
@@ -524,7 +548,7 @@ function productFaqMarkup(p) {
     ]],
     ["¿Cuál es el precio en Ecuador?", [
       esc(p.name) + ": " + esc(packLadder(p)) + ". IVA incluido. " + (catalog.clInStock(p) ? "" : "Agotado por ahora: escríbenos por WhatsApp y te avisamos cuando vuelva. ") + "Envío gratis en compras desde " +
-        esc(clFreeShippingLabel()) + ". Si tu compra no llega a ese monto, el costo del envío depende de la zona y te lo confirmamos antes de pagar."
+        esc(clFreeShippingLabel()) + '. Si tu compra no llega a ese monto, el costo del envío depende de la zona y te lo confirmamos antes de pagar. <a href="tienda#precios">Compara precios y duración de los frascos</a>.'
     ]],
     ["¿Hacen envíos a Quito, Guayaquil y Cuenca?", [
       "Sí, enviamos a todo el Ecuador. " + esc(SHIPPING_ZONE_ES) + " El pedido se cierra por WhatsApp y se paga con transferencia bancaria."
@@ -1438,7 +1462,8 @@ for (const p of catalog.CL_PRODUCTS) {
   // umbral de envío gratis. Son los motivos para elegir este resultado frente a Instagram,
   // un revendedor o la marca global. El precio sale del catálogo (también el de promoción)
   // y refresh-catalog lo regenera cuando cambia.
-  const metaDesc = search.lead + ". " + search.with + ". $" + price + " con IVA. " + (inStock
+  const metaDesc = search.lead + ". " + catalog.CL_SERVINGS + " unidades " +
+    (search.detail || "sabor " + p.flavor.toLowerCase()) + " por $" + price + " con IVA. " + (inStock
     ? "Tienda oficial en Ecuador, envío gratis desde " + clFreeShippingLabel() + "."
     : "Agotado por ahora: te avisamos.");
   const ogDesc = p.tagline + " " + p.desc;
@@ -1834,7 +1859,7 @@ function renderHomePrices(html) {
 }
 
 writeFileSync(resolve(root, "index.html"), renderHomePrices(renderHomeGuides(renderHomeGrid(homeTemplate))));
-writeFileSync(resolve(root, "tienda.html"), renderStoreGrid(storeTemplate));
+writeFileSync(resolve(root, "tienda.html"), renderStorePrices(renderStoreGrid(storeTemplate)));
 writeFileSync(resolve(root, "index.md"), homeMarkdown());
 writeFileSync(resolve(root, "tienda.md"), storeMarkdown());
 writeFileSync(resolve(root, "guia-de-eleccion.md"), choiceGuideMarkdown());
@@ -1875,7 +1900,12 @@ function syncCatalogOffer() {
     const html = readFileSync(resolve(root, file), "utf8");
     if (!pattern.test(html)) continue;
     // Con función de reemplazo: el texto lleva «$49.99», y «$4» sería un grupo.
-    const next = html.replace(pattern, (_, open, close) => open + offer + close);
+    const next = html
+      .replace(/(<(?:span|strong)\b[^>]* data-catalog-offer>)[^<]*(<\/\w+>)/g, (_, open, close) => open + offer + close)
+      .replace(/(<span data-single-start>)[^<]*(<\/span>)/g,
+        (_, open, close) => open + "Desde " + esc(clMoney(catalog.clCurrentSingleMinimum())) + close)
+      .replace(/(<span data-free-shipping-short>)[^<]*(<\/span>)/g,
+        (_, open, close) => open + "Envío gratis en compras desde " + esc(clFreeShippingLabel()) + ". IVA incluido." + close);
     if (next !== html) writeFileSync(resolve(root, file), next);
     pages++;
   }

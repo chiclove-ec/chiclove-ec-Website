@@ -115,3 +115,53 @@ test("la portada lleva escrito el mismo precio que las fichas, sin esperar a Jav
   assert.ok(shown.includes(clMoney(clSinglePrice(product))));
   assert.equal(shown.includes("<del>"), Boolean(clActivePromo(product)));
 });
+
+test("la primera imagen de la tienda se puede cargar antes de calcular el diseño", () => {
+  const cards = [...read("tienda.html").matchAll(/<a class="pcard-img"[^>]*>(<img [^>]+>)/g)];
+  assert.equal(cards.length, loadCatalog().CL_PRODUCTS.length);
+  assert.match(cards[0][1], /fetchpriority="high"/);
+  assert.doesNotMatch(cards[0][1], /loading="lazy"/);
+  for (const [, image] of cards.slice(1)) assert.match(image, /loading="lazy"/);
+});
+
+test("la tienda muestra el precio de cada frasco y su duración en el HTML inicial", () => {
+  const catalog = loadCatalog();
+  const store = read("tienda.html");
+  const table = store.match(/<table class="store-prices"[\s\S]*?<\/table>/)?.[0];
+  assert.ok(table && store.includes('id="precios"') && store.includes('href="#precios"'));
+  const rows = [...table.matchAll(/<tr><th scope="row"><a href="([^"]+)">([^<]+)<\/a><small>([^<]+)<\/small><\/th><td>([^<]+)<\/td><td data-bottle-price="([^"]+)">([^<]+)<\/td><\/tr>/g)];
+  assert.equal(rows.length, catalog.CL_PRODUCTS.length);
+  for (const p of catalog.CL_PRODUCTS) {
+    const row = rows.find((r) => r[1] === p.id);
+    assert.ok(row, p.id);
+    const { min, max } = catalog.clBottleDuration(p);
+    assert.equal(row[2].replaceAll("&amp;", "&"), p.name);
+    assert.equal(row[3], p.flavor);
+    assert.equal(row[4], (min === max ? min : min + "–" + max) + " días");
+    assert.equal(row[5], p.id);
+    assert.equal(row[6], catalog.clInStock(p) ? catalog.clMoney(catalog.clSinglePrice(p)) : "Agotado");
+    const html = read(p.id + ".html");
+    assert.ok(html.includes('href="tienda#precios"'));
+    assert.ok(html.match(/id="pd-description" content="([^"]*)"/)[1].includes(catalog.CL_SERVINGS + " unidades"));
+  }
+});
+
+test("el importe en la descripción de tienda y los canales oficiales coincide con el catálogo", () => {
+  const catalog = loadCatalog();
+  const store = read("tienda.html");
+  const desc = store.match(/<meta name="description" content="([^"]+)">/)[1];
+  const available = catalog.CL_PRODUCTS.filter(catalog.clInStock);
+  if (available.length) {
+    const minimum = Math.min(...available.map((p) => catalog.clSinglePrice(p)));
+    assert.ok(desc.includes(catalog.clMoney(minimum) + " con IVA"));
+  }
+  assert.ok(desc.includes("Envío gratis desde " + catalog.clFreeShippingLabel()));
+  assert.ok(store.includes('<meta property="og:description" content="' + desc + '">'));
+  assert.ok(store.includes('<strong data-catalog-offer>' + catalog.clCatalogOfferText() + '</strong>'));
+  for (const file of ["about.html", "contact.html"]) {
+    const page = read(file);
+    assert.ok(page.includes('data-single-start>Desde ' + catalog.clMoney(catalog.clCurrentSingleMinimum())));
+    assert.ok(page.includes('data-free-shipping-short>Envío gratis en compras desde ' + catalog.clFreeShippingLabel()));
+    assert.ok(page.includes('href="tienda#precios"'));
+  }
+});

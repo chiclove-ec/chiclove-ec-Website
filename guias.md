@@ -4,29 +4,29 @@
 
 ## Dormir bien y bajar el ritmo
 
-- [Gomitas de melatonina para dormir: para qué sirven y cómo tomarlas](https://chiclove-ec.com/melatonina-en-gomitas): Cómo participa la melatonina en tu rutina de descanso.
-- [Cómo dormir mejor: hábitos que puedes probar esta noche](https://chiclove-ec.com/como-dormir-mejor): Una rutina de noche sencilla, y cómo sumar tus gomitas para dormir.
+- [¿Para qué sirven las gomitas de melatonina para adultos?](https://chiclove-ec.com/melatonina-en-gomitas): Cómo participa la melatonina en tu rutina de descanso.
 - [Magnesio o melatonina: ¿cuál elegir para dormir?](https://chiclove-ec.com/magnesio-o-melatonina-para-dormir): Qué hace cada uno y por qué la melatonina tiene más estudios para dormirse antes.
+- [Cómo dormir mejor: hábitos que puedes probar esta noche](https://chiclove-ec.com/como-dormir-mejor): Una rutina de noche sencilla, y cómo sumar tus gomitas para dormir.
 - [Cortisol alto y estrés: qué es, cómo se mide y qué puedes hacer](https://chiclove-ec.com/cortisol-y-estres): El ritmo natural del cortisol y los hábitos que favorecen el descanso.
+- [¿Para qué sirve el ginseng coreano?](https://chiclove-ec.com/ginseng-para-que-sirve): Qué sabemos sobre el ginseng coreano y el cansancio cotidiano.
 - [Gomitas de ashwagandha: para qué sirven y cómo tomarlas](https://chiclove-ec.com/ashwagandha-en-gomitas): Qué se ha estudiado sobre la ashwagandha, el estrés y el descanso.
 - [Toronjil o melisa: para qué sirve y cómo tomarlo](https://chiclove-ec.com/toronjil-para-los-nervios): Toronjil y melisa son la misma planta. Conoce sus usos y preparaciones.
-- [Ginseng coreano, energía y precauciones de uso](https://chiclove-ec.com/ginseng-para-que-sirve): Qué sabemos sobre el ginseng coreano y el cansancio cotidiano.
 
 ## Cabello, piel y uñas
 
-- [Gomitas para el cabello y las uñas: qué hacen la biotina y el zinc](https://chiclove-ec.com/gomitas-para-cabello-y-unas): Cómo contribuyen la biotina y el zinc al cuidado diario del cabello.
+- [Gomitas de biotina para el cabello y las uñas](https://chiclove-ec.com/gomitas-para-cabello-y-unas): Cómo contribuyen la biotina y el zinc al cuidado diario del cabello.
 - [Vitaminas para la caída del cabello: cuáles importan y por qué](https://chiclove-ec.com/vitaminas-para-la-caida-del-cabello): Qué nutrientes contribuyen al mantenimiento normal del cabello.
-- [Biotina: para qué sirve, cómo tomarla y cuánto tarda](https://chiclove-ec.com/biotina-para-que-sirve): Qué hace por tus uñas y tu cabello, cuánto se necesita al día y qué avisar antes de un examen.
 - [Uñas quebradizas: por qué pasa, cómo cuidarlas y qué vitaminas ayudan](https://chiclove-ec.com/unas-quebradizas): El papel del zinc y los cuidados diarios para las uñas frágiles.
-- [¿Colágeno o biotina? Cuál elegir para piel, cabello y uñas](https://chiclove-ec.com/colageno-o-biotina): Compara los nutrientes que acompañan al colágeno y a la biotina.
+- [¿Para qué sirve la biotina y cómo se toma?](https://chiclove-ec.com/biotina-para-que-sirve): Qué hace por tus uñas y tu cabello, cuánto se necesita al día y qué avisar antes de un examen.
+- [¿Colágeno con biotina o biotina con zinc?](https://chiclove-ec.com/colageno-o-biotina): Compara los nutrientes que acompañan al colágeno y a la biotina.
 - [Colágeno en gomitas: qué aporta a tu piel](https://chiclove-ec.com/colageno-en-gomitas): Cómo participa la vitamina C en la formación de colágeno.
 - [Coenzima Q10 para la piel: para qué sirve y cómo tomarla](https://chiclove-ec.com/coenzima-q10-para-la-piel): Qué función tiene la coenzima Q10 en las células de la piel.
 
 ## Digestión y peso
 
 - [Hinchazón abdominal: por qué pasa y qué puedes hacer](https://chiclove-ec.com/hinchazon-abdominal): Por qué te sientes inflado y qué se ha visto con el jengibre.
-- [Vinagre de manzana en gomitas: para qué sirve y cómo tomarlo](https://chiclove-ec.com/vinagre-de-manzana-en-gomitas): Vinagre de manzana y jengibre en una gomita de sabor suave.
-- [Vinagre de manzana y peso corporal](https://chiclove-ec.com/vinagre-de-manzana-para-bajar-de-peso): Qué midieron los estudios sobre apetito y cómo organizar tus comidas.
+- [¿Para qué sirven las gomitas de vinagre de manzana?](https://chiclove-ec.com/vinagre-de-manzana-en-gomitas): Vinagre de manzana y jengibre en una gomita de sabor suave.
+- [¿Sirve el vinagre de manzana para bajar de peso?](https://chiclove-ec.com/vinagre-de-manzana-para-bajar-de-peso): Qué midieron los estudios sobre apetito y cómo organizar tus comidas.
 
 ## Energía y deseo
 
@@ -42,6 +42,8 @@
 - [Opiniones de Chic&Love: qué mirar antes de comprar en Ecuador](https://chiclove-ec.com/opiniones-chic-and-love): Dónde leer opiniones, cuáles sirven de verdad y qué puedes comprobar de esta tienda.
 
 ## Las siete gomitas de estas guías
+
+[Comparar precios, sabores y duración](https://chiclove-ec.com/tienda#precios)
 
 - [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria.
 - [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos.
