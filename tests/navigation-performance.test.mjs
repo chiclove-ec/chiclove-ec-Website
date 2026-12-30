@@ -91,3 +91,10 @@ test("safeLazyImageSrcset and shouldPrefetchUrl enforce strict token and credent
   assert.match(mainSource, /safeDescriptors/);
   assert.match(mainSource, /MAX_CART_LINES/);
 });
+
+test("la portada no fuerza siete descargas de frascos al inicio", () => {
+  const story = readFileSync(new URL("../js/story.js", import.meta.url), "utf8");
+  const formulas = story.slice(story.indexOf("function sceneFor"), story.indexOf("function currentProduct"));
+  assert.match(formulas, /image\.loading = "lazy";\s*image\.src = product\.splashSmall/);
+  assert.doesNotMatch(formulas, /\.loading = "eager"/);
+});
