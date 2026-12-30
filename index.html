@@ -46,8 +46,8 @@
   <link rel="icon" href="favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <script src="js/frame-guard.js?v=20261229-15"></script>
-  <link rel="stylesheet" href="css/styles.css?v=20261229-15">
+  <script src="js/frame-guard.js?v=20261229-17"></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261229-17">
 </head>
 <body class="page-home">
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -73,6 +73,9 @@
         <a class="icon-btn" data-instagram-link href="https://www.instagram.com/chicloveec" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
         </a>
+        <button class="icon-btn motion-switch" type="button" aria-label="Pausar movimiento automático" title="Pausar movimiento automático" hidden>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="motion-pause" d="M6 5h4v14H6zM14 5h4v14h-4z"/><path class="motion-play" d="M7 4l13 8-13 8z"/></svg>
+        </button>
         <button class="icon-btn" id="cart-open" type="button" aria-label="Abrir carrito, 0 productos" aria-haspopup="dialog" aria-expanded="false">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7h12l1.2 13H4.8L6 7Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
           <span class="cart-count" id="cart-count">0</span>
@@ -109,25 +112,27 @@
     <!-- ============ HERO: LA GOMITA (se muerde con el scroll; story.js) ============ -->
     <section class="bocado" id="portada" data-chapter="Inicio">
       <div class="bo-pin">
-        <div class="bo-title">
-          <span class="eyebrow">Vitaminas y complementos en gummies</span>
-          <h1>Chic&amp;Love <span class="accent-word">Ecuador</span></h1>
+        <div class="bo-intro">
+          <div class="bo-title">
+            <span class="eyebrow">Vitaminas y complementos en gummies</span>
+            <h1>Chic&amp;Love <span class="accent-word">Ecuador</span></h1>
+          </div>
+          <div class="bo-base">
+            <p class="hero-sub">Siete fórmulas en gomitas para cabello y uñas, piel, sueño, digestión, energía y calma.</p>
+            <div class="bo-buy">
+              <div class="hero-offer" role="group" aria-label="Precio y contenido">
+                <strong data-single-start>Desde $29.99</strong>
+                <span class="hero-offer-content">60 gummies por frasco</span>
+              </div>
+              <div class="hero-ctas">
+                <a class="btn btn-primary" href="tienda">Ver la tienda</a>
+                <a class="btn btn-ghost" href="#productos" data-find-formula>Elegir mi fórmula</a>
+              </div>
+            </div>
+          </div>
         </div>
         <div class="bo-goma" data-goma-slot="hero" aria-hidden="true">
           <img src="assets/img/gomita-radiant-skin.webp" alt="" width="720" height="720" decoding="async" fetchpriority="high">
-        </div>
-        <div class="bo-base">
-          <p class="hero-sub">Siete fórmulas en gomitas para cabello y uñas, piel, sueño, digestión, energía y calma. Recíbelas en todo Ecuador.</p>
-          <div class="bo-buy">
-            <div class="hero-offer" role="group" aria-label="Precio y contenido">
-              <strong data-single-start>Desde $29.99</strong>
-              <span class="hero-offer-content">60 gummies por frasco</span>
-            </div>
-            <div class="hero-ctas">
-              <a class="btn btn-primary" href="tienda">Explorar la colección</a>
-              <a class="btn btn-ghost" href="#productos" data-find-formula>Encontrar mi fórmula</a>
-            </div>
-          </div>
         </div>
         <p class="bo-lines"><span class="bo-line">El bienestar,</span> <span class="bo-line">en su versión</span> <span class="bo-line"><em>más dulce.</em></span></p>
       </div>
@@ -517,10 +522,10 @@
     </div>
   </footer>
 
-  <script src="js/products.js?v=20261229-15"></script>
-  <script src="js/analytics.js?v=20261229-15"></script>
-  <script src="js/main.js?v=20261229-15"></script>
-  <script src="js/gomita.js?v=20261229-15"></script>
-  <script src="js/story.js?v=20261229-15"></script>
+  <script src="js/products.js?v=20261229-17"></script>
+  <script src="js/analytics.js?v=20261229-17"></script>
+  <script src="js/main.js?v=20261229-17"></script>
+  <script src="js/gomita.js?v=20261229-17"></script>
+  <script src="js/story.js?v=20261229-17"></script>
 </body>
 </html>
