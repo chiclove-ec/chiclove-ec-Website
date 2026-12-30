@@ -556,10 +556,22 @@
       window.scrollTo({ top: top + travel * ((index + 0.5) / total), behavior: "smooth" });
     }
 
-    if (reduceMotion) {
+    if (reduceMotion || viewportH < 540) {
       section.classList.add("is-static");
       scenes.forEach(function (scene) { scene.classList.add("is-active"); });
       return;
+    }
+
+    // Reserva el espacio real del aviso aunque el texto ocupe varias líneas.
+    // El margen se aplica solo mientras el aviso exista, sin alterar la altura
+    // total de la historia ni el progreso de la escena al aceptar o rechazar.
+    var banner = document.getElementById("cl-consent-banner");
+    if (banner && window.ResizeObserver) {
+      var observer = new ResizeObserver(function () {
+        if (!banner.isConnected) { observer.disconnect(); return; }
+        if (banner.offsetHeight) pin.style.setProperty("--consent-space", banner.offsetHeight + 30 + "px");
+      });
+      observer.observe(banner);
     }
 
     // Cada escena tiene dirección propia (#elige-<fórmula>) para compartirla; se
