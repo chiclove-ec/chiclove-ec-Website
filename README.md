@@ -719,7 +719,7 @@ Principios clave que todo agente y desarrollador debe seguir:
 
 - CSP cerrada por defecto (`default-src 'none'`), sin `unsafe-inline` ni `unsafe-eval`,
   con `object-src`/`base-uri`/`form-action`/`frame-ancestors` en `'none'`. Los únicos
-  orígenes de terceros permitidos son los de Google Analytics y Clarity, y solo se
+  orígenes de terceros permitidos son los de Google Analytics, y solo se
   contactan tras el consentimiento. `npm test` comprueba que la misma CSP esté escrita
   en `_headers`, en `vercel.json` y en el `<meta>` de cada página.
 - Cabeceras HTTP para CSP, clickjacking, MIME sniffing, referrer, permisos del

@@ -4265,7 +4265,7 @@ Ecuador. Puedes contactarnos en [ventas@laboratorioslira.com](mailto:ventas@labo
 
 ### Al navegar el sitio
 
-Si la persona acepta, usamos Google Analytics 4 y, cuando esté habilitado, Microsoft Clarity para
+Si la persona acepta, usamos Google Analytics 4 para
 conocer visitas, páginas y productos consultados, navegación, profundidad de lectura, tiempo de interacción, rendimiento y fallos técnicos. La analítica es
 opcional y solo se activa después del consentimiento; si se rechaza, esas herramientas no cargan.
 No enviamos nombres, teléfonos ni conversaciones de WhatsApp. Con consentimiento enviamos eventos del catálogo público: productos, variantes, cantidades y valores de las interacciones con el carrito, sin identificar a la persona con sus datos de contacto. El proveedor de
