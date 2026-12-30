@@ -4061,9 +4061,6 @@ html.story-ready .manifesto-copy { transform: translate3d(0, calc((1 - var(--me,
 /* ---------- Portada ---------- */
 /* El mismo corazón pasa de foto de producto a protagonista de los tres
    mordiscos. Las acciones se leen antes de la escena, también con cookies. */
-.motion-switch[hidden], .motion-play, .motion-paused .motion-pause { display: none; }
-.motion-paused .motion-play { display: block; }
-.motion-paused :is(.marquee-track, .as-note, .fs-orbit li, .bo-goma, .dia-momento img) { animation-play-state: paused !important; }
 .bocado { position: relative; --berry: #9b1837; }
 .bo-pin {
   position: relative;
