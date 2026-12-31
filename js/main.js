@@ -124,10 +124,13 @@ var MAX_CART_STORAGE_LENGTH = 8192;
 var MAX_CART_LINES = CL_PRODUCTS.length * 3;
 // Nombres de los productos que se quitaron del carrito guardado porque se agotaron.
 var cartSoldOut = [];
+// Si el navegador rechaza la escritura, conserva el pedido solo en esta página.
+// Se guarda serializado para volver a validar stock, límites y promociones al leer.
+var temporaryCart = null;
 
 function cartLoad() {
   try {
-    var stored = localStorage.getItem(CART_KEY) || "[]";
+    var stored = temporaryCart !== null ? temporaryCart : localStorage.getItem(CART_KEY) || "[]";
     if (stored.length > MAX_CART_STORAGE_LENGTH) {
       localStorage.removeItem(CART_KEY);
       return [];
@@ -175,7 +178,13 @@ function cartLoad() {
 }
 
 function cartSave(items) {
-  try { localStorage.setItem(CART_KEY, JSON.stringify(items)); } catch (e) { /* modo privado */ }
+  var next = JSON.stringify(items);
+  try {
+    localStorage.setItem(CART_KEY, next);
+    temporaryCart = null;
+  } catch (e) {
+    temporaryCart = next;
+  }
 }
 
 function itemPrice(it) {
@@ -311,29 +320,32 @@ function whatsappItemLine(it) {
   return line;
 }
 
-/* El mensaje es el pedido, no un formulario: nombre, dirección y demás se piden en la
-   conversación, cuando la tienda ya ha respondido. WhatsApp deja el cursor al final,
-   así que el único dato que se pide va en la última línea. Sin emojis (regla 9). */
+/* El pedido se puede enviar tal cual. Los datos de entrega se coordinan en el chat. */
 function whatsappOrderMessage(items) {
   var orderTotal = cartTotal(items);
   var freeShipping = orderTotal >= CL_FREE_SHIPPING;
-  return ["Hola Chic&Love, quiero hacer este pedido:", ""]
+  return ["¡Hola! Quisiera hacer este pedido.", ""]
     .concat(items.map(whatsappItemLine))
     .concat([
       "",
       "*Total: " + clMoney(orderTotal) + "*" + (freeShipping ? " con envío gratis" : " más envío") + ", " + CL_VAT_NOTE,
       freeShipping
-        ? "¿Me confirman disponibilidad? Mi ciudad es:"
-        : "¿Me confirman disponibilidad y el costo de envío? Mi ciudad es:"
+        ? "¿Me confirman si está disponible y cuándo llegaría?"
+        : "¿Me confirman la disponibilidad y cuánto costaría el envío?"
     ])
     .join("\n");
 }
 
-function checkoutWhatsApp() {
+function checkoutWhatsApp(event) {
   var items = cartLoad();
-  if (!items.length) { toast("Tu carrito está vacío"); return; }
+  if (!items.length) {
+    if (event) event.preventDefault();
+    toast("Tu carrito está vacío");
+    return;
+  }
   var url = clWhatsAppUrl(whatsappOrderMessage(items));
   if (!url) {
+    if (event) event.preventDefault();
     toast("No se pudo abrir WhatsApp. Escríbenos desde el enlace de contacto.");
     return;
   }
@@ -341,16 +353,19 @@ function checkoutWhatsApp() {
   // abrir WhatsApp: desde ya, el carrito ofrece reabrirlo con un enlace real o copiar
   // el pedido.
   showCheckoutFallback(url);
-  // La página vacía permite detectar bloqueos y quitar opener antes de navegar.
-  var checkoutWindow = window.open("about:blank", "_blank");
+  // Conserva la acción nativa del enlace si el navegador bloquea la ventana.
+  // Volvemos a calcular el pedido por si cambió en otra pestaña.
+  if (event) event.currentTarget.href = url;
+  var checkoutWindow;
+  try { checkoutWindow = window.open("about:blank", "_blank"); } catch (error) { /* Sigue el enlace. */ }
   if (checkoutWindow) {
-    checkoutWindow.opener = null;
     try {
+      checkoutWindow.opener = null;
       checkoutWindow.location.replace(url);
+      if (event) event.preventDefault();
     } catch (error) {
       checkoutWindow.close();
       if (window.clAnalytics) window.clAnalytics.track("checkout_error", { error_type: "navigation_failed" });
-      toast("No se pudo abrir WhatsApp. Usa «Abrir de nuevo» o copia tu pedido.");
       return;
     }
     if (window.clAnalytics) window.clAnalytics.track("begin_checkout", {
@@ -368,7 +383,6 @@ function checkoutWhatsApp() {
     });
   } else {
     if (window.clAnalytics) window.clAnalytics.track("checkout_error", { error_type: "popup_blocked" });
-    toast("Tu navegador no abrió WhatsApp. Usa «Abrir de nuevo» o copia tu pedido.");
   }
 }
 
@@ -411,7 +425,11 @@ function copyWithSelection(text) {
 
 function copyOrderMessage() {
   var items = cartLoad();
-  if (!items.length) { toast("Tu carrito está vacío"); return; }
+  if (!items.length) {
+    if (event) event.preventDefault();
+    toast("Tu carrito está vacío");
+    return;
+  }
   var text = whatsappOrderMessage(items);
   var number = clWhatsAppDisplay();
   var copyButton = document.getElementById("cart-copy-order");
@@ -473,12 +491,15 @@ function buildCartChrome() {
   var cartItems = makeEl("div", "cart-items");
   cartItems.id = "cart-items";
   var foot = makeEl("div", "cart-foot");
+  foot.id = "cart-foot";
   var total = makeEl("div", "cart-total");
   var totalLabel = makeEl("span", "", "Total");
   totalLabel.appendChild(makeEl("small", "cart-total-vat", CL_VAT_NOTE));
   total.appendChild(totalLabel);
   var totalValue = makeEl("span", "", "$0.00");
   totalValue.id = "cart-total";
+  totalValue.setAttribute("aria-live", "polite");
+  totalValue.setAttribute("aria-atomic", "true");
   total.appendChild(totalValue);
   foot.appendChild(total);
   var shipping = makeEl("div", "cart-shipping");
@@ -491,25 +512,22 @@ function buildCartChrome() {
   shippingProgress.setAttribute("aria-label", "Progreso para obtener envío gratis");
   shipping.append(shippingText, shippingProgress);
   foot.appendChild(shipping);
-  // Qué pasa al pulsar: quien abre el carrito no sabe que todavía no se paga.
-  var steps = makeEl("div", "cart-steps");
-  steps.appendChild(makeEl("p", "cart-steps-title", "Así sigue tu pedido"));
-  var stepList = makeEl("ol");
-  var shippingStep = makeEl("li", "", cartShippingStep(0));
-  shippingStep.id = "cart-step-shipping";
-  stepList.append(
-    makeEl("li", "", "Se abre WhatsApp con tu pedido ya escrito. Solo envíalo."),
-    shippingStep,
-    makeEl("li", "", "Pagas por transferencia solo cuando confirmemos tu pedido.")
-  );
-  steps.appendChild(stepList);
-  foot.appendChild(steps);
-  var checkout = makeEl("button", "btn btn-wa btn-wide");
-  checkout.type = "button";
+  var checkout = makeEl("a", "btn btn-wa btn-wide");
   checkout.id = "cart-checkout";
+  checkout.rel = "noreferrer";
+  checkout.setAttribute("data-whatsapp-link", "");
+  checkout.setAttribute("data-whatsapp-order", "");
+  checkout.setAttribute("data-analytics-context", "cart_checkout");
+  checkout.setAttribute("aria-describedby", "cart-next");
   checkout.appendChild(makeSvg(WHATSAPP_ICON_PATH));
-  checkout.appendChild(document.createTextNode("Enviar pedido por WhatsApp"));
+  checkout.appendChild(document.createTextNode("Continuar en WhatsApp"));
   foot.appendChild(checkout);
+  var steps = makeEl("div", "cart-steps");
+  steps.id = "cart-next";
+  var shippingStep = makeEl("span", "", cartShippingStep(0));
+  shippingStep.id = "cart-step-shipping";
+  steps.append("Revisa y envía el mensaje en el chat. ", shippingStep, " Pagas después por transferencia.");
+  foot.appendChild(steps);
 
   var fallback = makeEl("div", "cart-fallback");
   fallback.id = "cart-fallback";
@@ -620,6 +638,10 @@ function renderCart() {
     if (cartTrigger) cartTrigger.setAttribute("aria-label", "Abrir carrito, " + visibleCount + (n === 1 ? " producto" : " productos"));
   }
   if (!box) return;
+  // El repintado reemplaza la fila. Guarda la acción que tenía el foco.
+  var active = document.activeElement;
+  var focused = active && box.contains(active) && active.dataset.cartAction;
+  var rowIndex = focused ? active.dataset.cartRow : null;
   box.textContent = "";
   if (cartSoldOut.length) {
     box.appendChild(makeEl("p", "cart-soldout", cartSoldOut.length === 1
@@ -634,7 +656,7 @@ function renderCart() {
     empty.appendChild(emptyText);
     box.appendChild(empty);
   } else {
-    items.forEach(function (it) {
+    items.forEach(function (it, index) {
       var p = clFindProduct(it.id);
       var vLabel;
       if (it.variant === "pack3") vLabel = "Pack x3 frascos";
@@ -666,6 +688,12 @@ function renderCart() {
       var remove = makeEl("button", "rm", "×");
       remove.type = "button";
       remove.setAttribute("aria-label", "Eliminar del carrito");
+      row.setAttribute("role", "group");
+      row.setAttribute("aria-label", p.name + ", " + vLabel);
+      [minus, plus, remove].forEach(function (control, action) {
+        control.dataset.cartRow = index;
+        control.dataset.cartAction = ["minus", "plus", "remove"][action];
+      });
       row.append(image, details, remove);
       minus.addEventListener("click", function () { cartSetQty(it.id, it.variant, it.qty - 1); });
       plus.addEventListener("click", function () { cartSetQty(it.id, it.variant, Math.min(it.qty + 1, 99)); });
@@ -678,14 +706,23 @@ function renderCart() {
   var addMoreIcon = makeEl("span", "cart-add-more-icon", "+");
   addMoreIcon.setAttribute("aria-hidden", "true");
   addMore.append(addMoreIcon, document.createTextNode("Añadir más productos"));
+  var temporary = temporaryCart !== null && items.length > 0;
+  if (temporary) {
+    box.appendChild(makeEl("p", "cart-soldout", "Tu navegador bloquea el almacenamiento. Envía el pedido antes de salir de esta página."));
+  }
   addMore.addEventListener("click", function (event) {
-    if (!document.body.classList.contains("page-store")) return;
+    if (!temporary && !document.body.classList.contains("page-store")) return;
     event.preventDefault();
     closeCart();
     var productGrid = document.querySelector("[data-products-grid]");
     if (productGrid) productGrid.scrollIntoView({ block: "start" });
   });
+  if (temporary && !document.querySelector("[data-products-grid]")) addMore.textContent = "Seguir en esta página";
   box.appendChild(addMore);
+  if (focused) {
+    var nextControl = box.querySelector('[data-cart-row="' + rowIndex + '"][data-cart-action="' + focused + '"]');
+    (nextControl || addMore).focus();
+  }
   var total = cartTotal(items);
   if (totalEl) {
     totalEl.textContent = clMoney(total);
@@ -696,10 +733,19 @@ function renderCart() {
   if (shippingProgress) shippingProgress.value = Math.min(total, CL_FREE_SHIPPING);
   var shippingStep = document.getElementById("cart-step-shipping");
   if (shippingStep) shippingStep.textContent = cartShippingStep(total);
-  // El plan B siempre lleva el pedido tal como está ahora; sin pedido, desaparece.
+  var foot = document.getElementById("cart-foot");
+  if (foot) foot.hidden = !items.length;
+  var checkout = document.getElementById("cart-checkout");
+  var orderUrl = items.length ? clWhatsAppUrl(whatsappOrderMessage(items)) : "";
+  if (checkout) {
+    if (orderUrl) checkout.href = orderUrl;
+    else checkout.removeAttribute("href");
+  }
   var fallbackLink = document.getElementById("cart-fallback-link");
-  if (!items.length) hideCheckoutFallback();
-  else if (fallbackLink && fallbackLink.getAttribute("href")) fallbackLink.href = clWhatsAppUrl(whatsappOrderMessage(items));
+  if (!orderUrl) {
+    hideCheckoutFallback();
+    if (fallbackLink) fallbackLink.removeAttribute("href");
+  } else if (fallbackLink && fallbackLink.getAttribute("href")) fallbackLink.href = orderUrl;
   if (shippingText) {
     if (total >= CL_FREE_SHIPPING) shippingText.textContent = "Tu pedido incluye envío gratis";
     else if (total > 0) shippingText.textContent = "Te faltan " + clMoney(CL_FREE_SHIPPING - total) + " para el envío gratis";
@@ -742,16 +788,15 @@ function productCard(p, revealDelay) {
   imageLink.setAttribute("aria-label", "Ver " + p.name);
   var image = makeEl("img");
   image.className = "lazy-media";
-  var useStore = (document.body.classList.contains("page-store") || document.body.classList.contains("page-product")) && p.store;
-  var cardSrc = useStore ? p.store : p.splash;
-  var cardSmall = useStore ? p.storeSmall : p.splashSmall;
-  var cardWidth = useStore ? 900 : p.splashWidth;
-  image.setAttribute("data-lazy-src", cardSrc);
-  image.setAttribute("data-lazy-srcset", cardSmall + " 640w, " + cardSrc + " " + cardWidth + "w");
+  var page = document.body.classList.contains("page-store") ? "store" :
+    document.body.classList.contains("page-product") ? "product" : "home";
+  var content = clCardContent(p, page);
+  image.setAttribute("data-lazy-src", content.image);
+  image.setAttribute("data-lazy-srcset", content.imageSmall + " 640w, " + content.image + " " + content.width + "w");
   image.setAttribute("data-lazy-sizes", "(max-width: 720px) 80vw, 280px");
-  image.width = cardWidth;
-  image.height = useStore ? 1361 : 1600;
-  image.alt = p.name;
+  image.width = content.width;
+  image.height = content.height;
+  image.alt = content.alt;
   image.loading = "lazy";
   image.decoding = "async";
   imageLink.appendChild(image);
@@ -761,14 +806,14 @@ function productCard(p, revealDelay) {
   var meta = makeEl("div", "pcard-rating", "Sabor " + p.flavor + ", 60 gummies");
   body.appendChild(meta);
   var heading = makeEl(document.body.classList.contains("page-store") ? "h2" : "h3");
-  var nameLink = makeEl("a", "", p.name);
+  var nameLink = makeEl("a", "", content.title);
   nameLink.href = productUrl;
   nameLink.setAttribute("data-analytics-item", p.id);
   nameLink.setAttribute("data-analytics-item-name", p.name);
   nameLink.setAttribute("data-analytics-item-category", p.goalLabel);
   heading.appendChild(nameLink);
   body.appendChild(heading);
-  body.appendChild(makeEl("p", "ptagline", p.tagline));
+  body.appendChild(makeEl("p", "ptagline", content.benefit));
   var cardFoot = makeEl("div", "pcard-foot");
   var singlePrice = clSinglePrice(p);
   var price = makeEl("div", "pcard-price");
@@ -996,17 +1041,31 @@ function renderGrids() {
   document.dispatchEvent(new CustomEvent("cl:catalogrender"));
 }
 
+/* ---------- compra dentro de una guía ---------- */
+// El HTML trae un enlace a la ficha; con existencias pasa a añadir al carrito sin salir.
+function renderGuideBuy() {
+  document.querySelectorAll("[data-guide-buy]").forEach(function (row) {
+    var product = clFindProduct(row.getAttribute("data-product-id"));
+    if (!product) return;
+    row.querySelector("[data-guide-price]").textContent = clMoney(clSinglePrice(product));
+    var link = row.querySelector("a[data-guide-add]");
+    if (!link || !clInStock(product)) return;
+    var button = makeEl("button", link.className, "Añadir al carrito");
+    button.type = "button";
+    button.setAttribute("aria-label", "Añadir al carrito, " + product.name);
+    button.addEventListener("click", function () { cartAdd(product.id, "uno", 1); });
+    link.replaceWith(button);
+  });
+}
+
 /* chips de filtro (tienda) */
 function initChips() {
   var bar = document.querySelector("[data-chips]");
   var grid = document.querySelector("[data-products-grid]");
   if (!bar || !grid) return;
-  CL_GOALS.forEach(function (g, i) {
-    var b = document.createElement("button");
-    b.className = "chip" + (i === 0 ? " on" : "");
-    b.textContent = g.label;
-    b.setAttribute("data-analytics-filter", g.id);
-    b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
+  // Los botones ya vienen en el HTML (npm run gen): si los creara este script, la rejilla
+  // bajaría al aparecer la barra.
+  bar.querySelectorAll(".chip").forEach(function (b) {
     b.addEventListener("click", function () {
       bar.querySelectorAll(".chip").forEach(function (c) {
         c.classList.remove("on");
@@ -1014,11 +1073,10 @@ function initChips() {
       });
       b.classList.add("on");
       b.setAttribute("aria-pressed", "true");
-      grid.setAttribute("data-filter", g.id);
+      grid.setAttribute("data-filter", b.getAttribute("data-analytics-filter"));
       renderGrids();
       renderPromoBand();
     });
-    bar.appendChild(b);
   });
 }
 
@@ -1252,10 +1310,14 @@ function initBusinessData() {
   document.querySelectorAll("[data-single-start]").forEach(function (el) {
     el.textContent = "Desde " + clMoney(singleMinimum);
   });
+  document.querySelectorAll("[data-bottle-price]").forEach(function (cell) {
+    var product = clFindProduct(cell.getAttribute("data-bottle-price"));
+    if (product) cell.textContent = clInStock(product) ? clMoney(clSinglePrice(product)) : "Agotado";
+  });
   // La franja superior mantiene el formato compacto de la marca y toma el umbral
   // desde CL_FREE_SHIPPING para que el valor nunca se desincronice del carrito.
   document.querySelectorAll("[data-free-shipping-banner]").forEach(function (el) {
-    el.textContent = "Envío gratis desde " + clFreeShippingLabel().replace(",", ".");
+    el.textContent = "Envío gratis desde " + clFreeShippingLabel();
   });
   document.querySelectorAll("[data-vat-note]").forEach(function (el) {
     el.textContent = el.closest(".topbar") ? "IVA incluido" : CL_VAT_NOTE;
@@ -1273,7 +1335,7 @@ function initBusinessData() {
     el.textContent = catalogOffer;
   });
 
-  var whatsappContactMessage = "Hola Chic&Love, soy ... y quiero más información sobre las gummies.";
+  var whatsappContactMessage = "¡Hola! Me gustaría saber más sobre las gummies de Chic&Love.";
   // El plan B del carrito lleva el pedido y lo pinta renderCart, no el texto de contacto.
   document.querySelectorAll("[data-whatsapp-link]:not([data-whatsapp-order])").forEach(function (link) {
     var url = clWhatsAppUrl(link.getAttribute("data-whatsapp-text") || whatsappContactMessage);
@@ -1325,6 +1387,7 @@ function refreshPromotionState() {
   renderPromoBand();
   renderGrids();
   renderEditorialPrices();
+  renderGuideBuy();
   renderCart();
   document.dispatchEvent(new Event("cl:promotionchange"));
   clScrollScheduler.request();
@@ -1369,6 +1432,7 @@ document.addEventListener("DOMContentLoaded", function () {
   observeLazyImages(document);
 
   renderEditorialPrices();
+  renderGuideBuy();
   initPromoClock();
 
   var header = document.querySelector(".header");

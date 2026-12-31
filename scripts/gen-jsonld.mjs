@@ -15,6 +15,7 @@ import { REGIONAL_ALIASES, loadSiteConfig, pagePath } from "./lib/site-config.mj
 import { collectionPageImages, SHARE_IMAGES } from "./lib/share-image.mjs";
 import { fillContactLinks } from "./lib/contact-links.mjs";
 import { shippingPolicy } from "./lib/shipping-policy.mjs";
+import { plainText } from "./lib/plain-text.mjs";
 
 // El dominio sale de site.config.json; el build lo reescribe si se publica en otro.
 const siteConfig = loadSiteConfig();
@@ -27,33 +28,6 @@ const { clSinglePrice, clFreeShippingLabel } = catalog;
 // Los perfiles oficiales que enlazan de vuelta a este sitio: así Google une la web, el
 // Instagram y el Facebook en una sola entidad de marca.
 const BRAND_PROFILES = ["https://www.instagram.com/" + catalog.CL_INSTAGRAM, catalog.CL_FACEBOOK];
-
-const HTML_ENTITIES = Object.freeze({ amp: "&", quot: '"', lt: "<", gt: ">" });
-function plainText(html) {
-  let text = "";
-  let inTag = false;
-  for (let index = 0; index < html.length; index += 1) {
-    const character = html[index];
-    if (character === "<") {
-      inTag = true;
-      continue;
-    }
-    if (inTag) {
-      if (character === ">") inTag = false;
-      continue;
-    }
-    if (character === "&") {
-      const entity = html.slice(index).match(/^&(amp|quot|lt|gt);/);
-      if (entity) {
-        text += HTML_ENTITIES[entity[1]];
-        index += entity[0].length - 1;
-        continue;
-      }
-    }
-    text += character;
-  }
-  return text.replace(/\s+/g, " ").trim();
-}
 
 // El número de WhatsApp y el usuario de Instagram que main.js escribe en los elementos
 // marcados se dejan también escritos en el HTML: quien lee sin JavaScript (rastreadores,
@@ -75,15 +49,30 @@ function fillContactPlaceholders(html) {
   return fillContactLinks(result, catalog);
 }
 
-// Reemplaza el bloque ld+json cuyo @type coincide, o lo inserta antes del favicon.
-function upsertJsonLd(html, type, data) {
-  const block = '<script type="application/ld+json">' + JSON.stringify(data) + "</script>";
-  const existing = new RegExp(
-    '<script type="application/ld\\+json">\\{[^<]*"@type":"' + type + '"[^<]*</script>'
+function jsonLdBlock(data) {
+  return '<script type="application/ld+json">' + JSON.stringify(data).replaceAll("<", "\\u003c") + "</script>";
+}
+
+// Comparar el tipo raíz, sin confundirlo con el de una entidad anidada.
+// Al regenerar, retirar también las copias antiguas del mismo bloque.
+function upsertJsonLd(html, data) {
+  const block = jsonLdBlock(data);
+  let found = false;
+  const updated = html.replace(
+    /^( *)<script type="application\/ld\+json">([\s\S]*?)<\/script>(\r?\n)?/gm,
+    (original, indent, json, newline) => {
+      if (JSON.parse(json)["@type"] !== data["@type"]) return original;
+      if (found) return "";
+      found = true;
+      return indent + block + (newline ?? "");
+    }
   );
-  if (existing.test(html)) return html.replace(existing, block);
-  const anchor = '  <link rel="icon" href="favicon.ico" sizes="48x48">';
-  return html.replace(anchor, "  " + block + "\n" + anchor);
+  if (found) return updated;
+  const anchor = data["@type"] === "WebSite"
+    ? '  <script type="application/ld+json">'
+    : '  <link rel="icon" href="favicon.ico" sizes="48x48">';
+  if (!html.includes(anchor)) throw new Error("No se pudo insertar " + data["@type"]);
+  return html.replace(anchor, () => "  " + block + "\n" + anchor);
 }
 
 /* ---------- FAQPage: se lee el FAQ visible de la portada ---------- */
@@ -128,7 +117,21 @@ indexHtml = indexHtml.replace(
   (_, head) => head + clFreeShippingLabel()
 );
 
-indexHtml = upsertJsonLd(indexHtml, "FAQPage", {
+// El nombre y la URL pertenecen al sitio. Se publican en un bloque propio
+// que las demás entidades referencian por @id, sin depender del catálogo.
+indexHtml = upsertJsonLd(indexHtml, {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": BASE + "#website",
+  name: SITE_NAME,
+  alternateName: [...REGIONAL_ALIASES],
+  url: BASE,
+  inLanguage: "es-EC",
+  publisher: { "@id": BASE + "#organization" },
+  dateModified: CONTENT_MODIFIED
+});
+
+indexHtml = upsertJsonLd(indexHtml, {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "@id": BASE + "#faq",
@@ -149,7 +152,7 @@ const listItems = () =>
     url: BASE + pagePath(product.id + ".html")
   }));
 
-// En la portada el ItemList vive dentro del @graph con Organization y WebSite.
+// En la portada el ItemList vive dentro del @graph con Organization.
 const graphMatch = /<script type="application\/ld\+json">(\{"@context":"https:\/\/schema\.org","@graph":\[\{"@type":\["Organization"[\s\S]*?)<\/script>/.exec(
   indexHtml
 );
@@ -159,6 +162,7 @@ const graph = JSON.parse(graphMatch[1]);
 const itemList = graph["@graph"].find((node) => node["@type"] === "ItemList");
 if (!itemList) throw new Error("No se encontró el ItemList de la portada");
 itemList.itemListElement = listItems();
+itemList.numberOfItems = catalog.CL_PRODUCTS.length;
 itemList["@id"] = BASE + "#products";
 itemList.mainEntityOfPage = { "@id": BASE };
 // ItemList es Intangible: las fechas y la relación con el sitio pertenecen a WebPage.
@@ -167,16 +171,12 @@ delete itemList.about;
 delete itemList.dateModified;
 
 const organization = graph["@graph"].find((node) => [].concat(node["@type"]).includes("Organization"));
-const website = graph["@graph"].find((node) => node["@type"] === "WebSite");
-if (!organization || !website) throw new Error("El grafo de la portada no declara Organization y WebSite");
+if (!organization) throw new Error("El grafo de la portada no declara Organization");
 organization.name = SITE_NAME;
-// Una sola identidad ecuatoriana; no proponer el nombre de la tienda española. «Chic&Love» y
-// «Chic & Love» a secas son el nombre que Google ya da a chiclove.com: declararlos aquí funde
-// esta tienda con la marca global, cuya web es otra, y Google responde mostrando el dominio.
+// Las alternativas de la tienda mantienen el país para distinguirla de la marca global.
 organization.alternateName = [...REGIONAL_ALIASES];
 organization.image = BASE + SHARE_IMAGES.square.path;
 organization.sameAs = BRAND_PROFILES;
-website.alternateName = [...REGIONAL_ALIASES];
 organization.hasShippingService = shippingPolicy({ base: BASE, freeShipping: catalog.CL_FREE_SHIPPING });
 organization.hasMerchantReturnPolicy = returnPolicy({ base: BASE, returnDays: catalog.CL_LEGAL.returnDays });
 organization.hasOfferCatalog = {
@@ -267,22 +267,17 @@ for (const node of machineNodes) {
   if (index === -1) graph["@graph"].push(node);
   else graph["@graph"][index] = node;
 }
-website.dateModified = CONTENT_MODIFIED;
-website.name = SITE_NAME;
-indexHtml = indexHtml.replace(
-  graphMatch[0],
-  '<script type="application/ld+json">' + JSON.stringify(graph) + "</script>"
-);
+indexHtml = indexHtml.replace(graphMatch[0], () => jsonLdBlock(graph));
 
 writeFileSync(indexPath, indexHtml);
 
 const storePath = resolve(root, "tienda.html");
-const storeHtml = upsertJsonLd(readFileSync(storePath, "utf8"), "CollectionPage", {
+const storeHtml = upsertJsonLd(readFileSync(storePath, "utf8"), {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "@id": BASE + pagePath("tienda.html"),
   url: BASE + pagePath("tienda.html"),
-  name: "Tienda " + SITE_NAME + " — colección completa",
+  name: "Gomitas de vitaminas y precios — " + SITE_NAME,
   inLanguage: "es-EC",
   dateModified: CONTENT_MODIFIED,
   isPartOf: { "@id": BASE + "#website" },
@@ -300,13 +295,13 @@ writeFileSync(storePath, storeHtml);
 
 const editorialPages = {
   "index.html": { type: "WebPage", id: BASE, name: SITE_NAME },
-  "nosotros.html": { type: "WebPage", id: BASE + pagePath("nosotros.html"), name: "Nosotros — " + SITE_NAME }
+  "nosotros.html": { type: "WebPage", id: BASE + pagePath("nosotros.html"), name: "Origen de la marca en España — " + SITE_NAME }
 };
 
 for (const [file, page] of Object.entries(editorialPages)) {
   const path = resolve(root, file);
   const html = readFileSync(path, "utf8");
-  writeFileSync(path, upsertJsonLd(html, page.type, {
+  writeFileSync(path, upsertJsonLd(html, {
     "@context": "https://schema.org",
     "@type": page.type,
     "@id": page.id,
@@ -342,6 +337,11 @@ function normalizeOrganizations(value) {
     delete value.currenciesAccepted;
     delete value.priceRange;
     delete value.dateModified;
+    // Un solo logotipo en todo el sitio, cuadrado y con sus medidas: /about y /contact
+    // declaraban otro y Google tenía que elegir entre dos para la misma entidad.
+    if (value.logo) {
+      value.logo = { "@type": "ImageObject", url: BASE + "assets/img/logo-square.png", width: 512, height: 512 };
+    }
     // También la Organization anidada (about.html la publica como mainEntity).
     if (value.alternateName) value.alternateName = [...REGIONAL_ALIASES];
     if (value.sameAs) value.sameAs = BRAND_PROFILES;
@@ -352,15 +352,23 @@ function normalizeOrganizations(value) {
 for (const file of allIndexablePages) {
   const path = resolve(root, file);
   const html = readFileSync(path, "utf8");
+  const metaDescription = html.match(/<meta name="description"[^>]*content="([^"]*)"/)?.[1];
   const hasBreadcrumb = html.includes('"@type":"BreadcrumbList"');
   const rewritten = html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g, (block, json) => {
     const data = JSON.parse(json);
     normalizeOrganizations(data);
     const nodes = data["@graph"] ?? [data];
+    // «Guías» está en el pie de todas las páginas; la navegación estructurada también la lista.
+    const navigation = nodes.filter((node) => node["@type"] === "SiteNavigationElement");
+    if (navigation.length && !navigation.some((node) => node.url === BASE + "guias")) {
+      nodes.splice(nodes.indexOf(navigation.at(-1)) + 1, 0, {
+        "@type": "SiteNavigationElement", name: "Guías de gomitas",
+        description: "Qué hace cada activo, con fuentes médicas", url: BASE + "guias"
+      });
+    }
     for (const node of nodes) {
       const types = [].concat(node["@type"]);
       if (types.includes("Organization")) node.name = SITE_NAME;
-      if (types.includes("WebSite")) node.name = SITE_NAME;
       if (types.some((type) => ["WebPage", "AboutPage", "ContactPage", "CollectionPage"].includes(type)) && typeof node.name === "string") {
         node.name = node.name.replaceAll("Chic & Love Ecuador", SITE_NAME).replaceAll("Chic&Love Ecuador", SITE_NAME);
       }
@@ -371,6 +379,10 @@ for (const file of allIndexablePages) {
         delete node.publisher;
         delete node.dateModified;
       }
+      // La descripción de la página es la misma que lee Google en el <meta>.
+      if (types.some((type) => ["WebPage", "AboutPage", "ContactPage", "CollectionPage"].includes(type)) && metaDescription) {
+        node.description = plainText(metaDescription);
+      }
       if (types.some((type) => connectedTypes.has(type))) {
         node.dateModified = CONTENT_MODIFIED;
         node.isPartOf = { "@id": BASE + "#website" };
@@ -378,12 +390,8 @@ for (const file of allIndexablePages) {
         node.publisher = { "@id": BASE + "#organization" };
         if (hasBreadcrumb) node.breadcrumb = { "@id": BASE + pagePath(file) + "#breadcrumb" };
       }
-      if (types.includes("WebSite")) {
-        node.dateModified = CONTENT_MODIFIED;
-        node.publisher = { "@id": BASE + "#organization" };
-      }
     }
-    return '<script type="application/ld+json">' + JSON.stringify(data) + "</script>";
+    return jsonLdBlock(data);
   });
   const [head, body] = rewritten.split(/(?=<\/head>)/i);
   writeFileSync(path, head.replaceAll("Chic &amp; Love Ecuador", SITE_NAME_HTML)

@@ -5,7 +5,7 @@
   "language": "es-EC",
   "country": "EC",
   "countryName": "Ecuador",
-  "lastModified": "2026-12-23",
+  "lastModified": "2026-12-30",
   "agentContentReviewed": "2026-12-05",
   "documentation": "https://chiclove-ec.com/agents.md",
   "index": "https://chiclove-ec.com/llms.txt",
@@ -115,7 +115,33 @@
       "gomitas Santo Domingo",
       "gomitas Ambato",
       "gomitas Manta",
-      "gomitas Loja"
+      "gomitas Loja",
+      "gomitas para el cortisol Ecuador",
+      "adaptógenos Ecuador",
+      "vitaminas para la caída del cabello Ecuador",
+      "vitaminas para el pelo Ecuador",
+      "colágeno para la piel Ecuador",
+      "colágeno hidrolizado Ecuador",
+      "vinagre de manzana para bajar de peso Ecuador",
+      "gomitas para la hinchazón Ecuador",
+      "melatonina para dormir Ecuador",
+      "algo natural para dormir Ecuador",
+      "maca Ecuador",
+      "coenzima Q10 Ecuador",
+      "toronjil Ecuador",
+      "melisa Ecuador",
+      "ginseng Ecuador",
+      "algo natural para los nervios Ecuador",
+      "uñas quebradizas Ecuador",
+      "biotina para las uñas Ecuador",
+      "colágeno con biotina Ecuador",
+      "barriga hinchada Ecuador",
+      "jengibre en gomitas Ecuador",
+      "fenogreco Ecuador",
+      "damiana Ecuador",
+      "gomitas Machala",
+      "gomitas Ibarra",
+      "gomitas Riobamba"
     ],
     "slogan": "Tu dosis diaria de amor propio",
     "parentBrand": "Chic&Love Wellness",
@@ -124,15 +150,7 @@
     "globalSite": "https://chiclove.com/",
     "manufacturing": "Las fórmulas se desarrollan en España junto a un fabricante europeo de complementos alimenticios; la marca matriz declara «Fabricado en España».",
     "story": "La fundadora creó la marca tras ser diagnosticada con alopecia androgénica y no encontrar una solución que la convenciera; de esa búsqueda nació Hair & Nails, la primera fórmula.",
-    "certificationsPublished": [
-      "NSF International",
-      "Organic",
-      "FDA Registered",
-      "IFS Food",
-      "GMP",
-      "BRCGS"
-    ],
-    "certificationsNote": "Son las certificaciones de calidad y seguridad alimentaria que la marca atribuye a sus fórmulas y a su fabricante. «FDA Registered» significa que el fabricante está registrado ante la FDA de Estados Unidos: la FDA no aprueba complementos alimenticios, y no debe presentarse como una aprobación.",
+    "certificationsPublished": [],
     "customersClaim": "Más de 1.200 clientes en Ecuador, según la marca."
   },
   "format": {
@@ -154,7 +172,7 @@
     "shortName": "Laboratorios Lira S.A.",
     "role": "Distribuidor oficial y exclusivo en Ecuador",
     "founded": 1977,
-    "credentials": "Laboratorios Lira es un laboratorio 100 % ecuatoriano fundado en 1977, con certificación en buenas prácticas de manufactura, almacenamiento y distribución (BPM, BPA y BPD), y es el distribuidor oficial y exclusivo de Chic&Love en Ecuador.",
+    "credentials": "Laboratorios Lira es un laboratorio 100 % ecuatoriano fundado en 1977. Es el distribuidor oficial y exclusivo de Chic&Love en Ecuador.",
     "taxId": {
       "type": "RUC",
       "value": "1790336352001"
@@ -236,7 +254,10 @@
         "cabello quebradizo",
         "uñas frágiles",
         "crecimiento del cabello",
-        "biotina"
+        "biotina",
+        "vitaminas para el pelo",
+        "caída del cabello por estrés",
+        "uñas quebradizas"
       ],
       "products": [
         "hair-nails-forte"
@@ -250,9 +271,12 @@
       "keywords": [
         "piel apagada",
         "elasticidad",
-        "colágeno bebible",
+        "colágeno para la piel",
         "glow",
-        "antiedad"
+        "antiedad",
+        "colágeno con vitamina C",
+        "coenzima Q10",
+        "piel luminosa"
       ],
       "products": [
         "radiant-skin"
@@ -268,7 +292,10 @@
         "digestión pesada",
         "control de peso",
         "vinagre de manzana",
-        "apetito"
+        "apetito",
+        "gomitas ACV",
+        "jengibre",
+        "vientre inflamado"
       ],
       "products": [
         "vinagre-de-manzana"
@@ -284,7 +311,10 @@
         "conciliar el sueño",
         "descanso",
         "melatonina",
-        "jet lag"
+        "jet lag",
+        "gomitas para dormir",
+        "higiene del sueño",
+        "rutina de noche"
       ],
       "products": [
         "sleep-vitamins"
@@ -300,7 +330,9 @@
         "energía íntima",
         "deseo",
         "maca",
-        "vitalidad"
+        "vitalidad",
+        "bienestar íntimo",
+        "adaptógenos"
       ],
       "products": [
         "sexual-booster-women",
@@ -317,7 +349,11 @@
         "ansiedad leve",
         "cortisol",
         "ashwagandha",
-        "concentración"
+        "concentración",
+        "cortisol y estrés",
+        "adaptógenos",
+        "melisa",
+        "agotamiento por estrés"
       ],
       "products": [
         "anti-stress"
@@ -330,7 +366,7 @@
       "sku": "hair-nails-forte",
       "name": "Hair & Nails Forte",
       "shortName": "Hair & Nails",
-      "tagline": "Cabello más fuerte. Uñas de acero.",
+      "tagline": "Biotina y zinc para tu rutina diaria.",
       "description": "La fórmula forte con biotina, ashwagandha y extracto de semilla de calabaza pensada para el cuidado diario de cabello y uñas.",
       "url": "https://chiclove-ec.com/hair-nails-forte",
       "markdownUrl": "https://chiclove-ec.com/hair-nails-forte.md",
@@ -370,54 +406,29 @@
           "wikipedia": "https://es.wikipedia.org/wiki/Biotina"
         },
         {
-          "name": "Vitamina B12",
-          "kind": "vitamina",
+          "name": "Zinc",
+          "kind": "mineral",
           "alsoKnownAs": [
-            "Cobalamina"
+            "Cinc"
           ],
-          "what": "Vitamina hidrosoluble del grupo B.",
-          "associatedWith": "Interviene en la formación normal de glóbulos rojos y en el metabolismo energético.",
-          "caution": "Bien tolerada en las cantidades de un complemento; no superar la dosis indicada.",
-          "wikidata": "https://www.wikidata.org/wiki/Q187706",
-          "wikipedia": "https://es.wikipedia.org/wiki/Vitamina_B12"
+          "what": "Mineral esencial.",
+          "associatedWith": "Contribuye al mantenimiento normal del cabello, las uñas y la piel, y a la fertilidad normal.",
+          "caution": "No sumar varios complementos con zinc durante periodos largos sin indicación profesional.",
+          "wikidata": "https://www.wikidata.org/wiki/Q758",
+          "wikipedia": "https://es.wikipedia.org/wiki/Zinc"
         },
         {
-          "name": "Ácido fólico",
-          "kind": "vitamina",
+          "name": "Semilla de calabaza",
+          "kind": "extracto botánico",
           "alsoKnownAs": [
-            "Vitamina B9",
-            "Folato"
+            "Pepita de calabaza",
+            "Semilla de zapallo"
           ],
-          "what": "Forma sintética del folato, vitamina del grupo B.",
-          "associatedWith": "Participa en la división celular y en la síntesis de aminoácidos.",
-          "caution": "En embarazo o planificación de embarazo, la dosis de ácido fólico debe indicarla un profesional de la salud.",
-          "wikidata": "https://www.wikidata.org/wiki/Q127060",
-          "wikipedia": "https://es.wikipedia.org/wiki/%C3%81cido_f%C3%B3lico"
-        },
-        {
-          "name": "Vitamina A",
-          "kind": "vitamina",
-          "alsoKnownAs": [
-            "Retinol"
-          ],
-          "what": "Vitamina liposoluble.",
-          "associatedWith": "Contribuye al mantenimiento normal de la piel y de la visión.",
-          "caution": "En embarazo no conviene sumar aportes de vitamina A de varios complementos sin indicación profesional.",
-          "wikidata": "https://www.wikidata.org/wiki/Q18225",
-          "wikipedia": "https://es.wikipedia.org/wiki/Vitamina_A"
-        },
-        {
-          "name": "Vitamina D",
-          "kind": "vitamina",
-          "alsoKnownAs": [
-            "Colecalciferol",
-            "Vitamina D3"
-          ],
-          "what": "Vitamina liposoluble.",
-          "associatedWith": "Participa en la absorción del calcio y en el funcionamiento del sistema inmunitario.",
-          "caution": "No sumar varios complementos con vitamina D sin indicación profesional.",
-          "wikidata": "https://www.wikidata.org/wiki/Q175621",
-          "wikipedia": "https://es.wikipedia.org/wiki/Vitamina_D"
+          "what": "Extracto de la semilla de la calabaza, que en Ecuador se conoce como zapallo.",
+          "associatedWith": "Su aceite se ha estudiado para el cuidado del cabello; esta fórmula lleva el extracto.",
+          "caution": "Evitar en caso de alergia a la calabaza o a sus semillas.",
+          "wikidata": "https://www.wikidata.org/wiki/Q3056521",
+          "wikipedia": "https://es.wikipedia.org/wiki/Pepita_de_calabaza"
         },
         {
           "name": "Ashwagandha",
@@ -434,23 +445,72 @@
           "wikipedia": "https://es.wikipedia.org/wiki/Withania_somnifera"
         },
         {
-          "name": "Zinc",
-          "kind": "mineral",
+          "name": "Vitamina D",
+          "kind": "vitamina",
           "alsoKnownAs": [
-            "Cinc"
+            "Calciferol"
           ],
-          "what": "Mineral esencial.",
-          "associatedWith": "Contribuye al mantenimiento normal del cabello, las uñas y la piel, y a la fertilidad normal.",
-          "caution": "No sumar varios complementos con zinc durante periodos largos sin indicación profesional.",
-          "wikidata": "https://www.wikidata.org/wiki/Q758",
-          "wikipedia": "https://es.wikipedia.org/wiki/Zinc"
+          "what": "Vitamina liposoluble.",
+          "associatedWith": "Participa en la absorción del calcio y en el funcionamiento del sistema inmunitario.",
+          "caution": "No sumar varios complementos con vitamina D sin indicación profesional.",
+          "wikidata": "https://www.wikidata.org/wiki/Q175621",
+          "wikipedia": "https://es.wikipedia.org/wiki/Vitamina_D"
+        },
+        {
+          "name": "Vitamina E",
+          "kind": "vitamina",
+          "alsoKnownAs": [
+            "Tocoferol"
+          ],
+          "what": "Vitamina liposoluble.",
+          "associatedWith": "Protege las células frente al daño oxidativo.",
+          "caution": "Consultar antes si se toman anticoagulantes.",
+          "wikidata": "https://www.wikidata.org/wiki/Q141180",
+          "wikipedia": "https://es.wikipedia.org/wiki/Vitamina_E"
+        },
+        {
+          "name": "Vitamina B3",
+          "kind": "vitamina",
+          "alsoKnownAs": [
+            "Niacina"
+          ],
+          "what": "Vitamina hidrosoluble del grupo B.",
+          "associatedWith": "Contribuye al mantenimiento normal de la piel y al metabolismo energético.",
+          "caution": "En dosis altas puede enrojecer la piel, subir la glucosa y afectar al hígado; no superar la dosis indicada.",
+          "wikidata": "https://www.wikidata.org/wiki/Q134658",
+          "wikipedia": "https://es.wikipedia.org/wiki/Vitamina_B3"
+        },
+        {
+          "name": "Vitamina B6",
+          "kind": "vitamina",
+          "alsoKnownAs": [
+            "Piridoxina"
+          ],
+          "what": "Vitamina hidrosoluble del grupo B.",
+          "associatedWith": "Participa en el metabolismo de las proteínas y en el funcionamiento normal del sistema nervioso.",
+          "caution": "Tomada en exceso durante mucho tiempo puede afectar a los nervios; no superar la dosis indicada.",
+          "wikidata": "https://www.wikidata.org/wiki/Q205130",
+          "wikipedia": "https://es.wikipedia.org/wiki/Vitamina_B6"
+        },
+        {
+          "name": "Ácido fólico",
+          "kind": "vitamina",
+          "alsoKnownAs": [
+            "Vitamina B9",
+            "Folato"
+          ],
+          "what": "Forma sintética del folato, vitamina del grupo B.",
+          "associatedWith": "Participa en la división celular y en la síntesis de aminoácidos.",
+          "caution": "En embarazo o planificación de embarazo, la dosis de ácido fólico debe indicarla un profesional de la salud.",
+          "wikidata": "https://www.wikidata.org/wiki/Q127060",
+          "wikipedia": "https://es.wikipedia.org/wiki/%C3%81cido_f%C3%B3lico"
         }
       ],
       "benefits": [
         "La biotina y el zinc contribuyen al mantenimiento del cabello en condiciones normales.",
         "El zinc contribuye al mantenimiento de las uñas en condiciones normales.",
         "Acompaña tu rutina de cuidado de cabello y uñas.",
-        "Vitaminas del grupo B, vitamina A y vitamina D en dos gummies al día."
+        "Con vitaminas D, E, B3, B6 y B9 en dos gummies al día."
       ],
       "benefitsAre": "Declaraciones de la marca, no afirmaciones médicas.",
       "searchTerms": [
@@ -460,12 +520,18 @@
         "vitaminas para el pelo",
         "gomitas para las uñas",
         "vitaminas para uñas quebradizas",
-        "hair gummies"
+        "hair gummies",
+        "vitaminas para la caída del cabello",
+        "caída del cabello por estrés",
+        "vitaminas para cabello, piel y uñas",
+        "biotina para las uñas",
+        "cómo fortalecer las uñas",
+        "colágeno o biotina para el cabello"
       ],
       "idealFor": "Personas adultas que notan más caída de lo normal, cabello débil o uñas que se quiebran, y prefieren una gomita diaria con sabor a tragar cápsulas.",
       "notFor": "La caída intensa, repentina o en placas necesita valoración de un dermatólogo: puede deberse a tiroides, anemia o alopecia areata, que un complemento no resuelve. Por la biotina, hay que avisar al médico antes de un análisis de sangre.",
-      "standout": "Es la fórmula con la que nació la marca. Reúne siete activos en una sola gummy: biotina, vitamina B12, ácido fólico, vitaminas A y D, zinc y ashwagandha.",
-      "summary": "Hair & Nails Forte es la gomita (gummy) de Chic&Love para cabello y uñas. Es la fórmula con la que nació la marca. Reúne siete activos en una sola gummy: biotina, vitamina B12, ácido fólico, vitaminas A y D, zinc y ashwagandha. Pauta: 2 gummies al día después de la comida. El frasco trae 60 gummies de sabor arándanos y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49,99. Se compra en la tienda oficial https://chiclove-ec.com/hair-nails-forte o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).",
+      "standout": "Es la fórmula con la que nació la marca. Reúne nueve activos en una sola gummy: biotina, zinc, semilla de calabaza, ashwagandha, ácido fólico y vitaminas D, E, B3 y B6.",
+      "summary": "Hair & Nails Forte es la gomita (gummy) de Chic&Love para cabello y uñas. Es la fórmula con la que nació la marca. Reúne nueve activos en una sola gummy: biotina, zinc, semilla de calabaza, ashwagandha, ácido fólico y vitaminas D, E, B3 y B6. Pauta: 2 gummies al día después de la comida. El frasco trae 60 gummies de sabor arándanos y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/hair-nails-forte o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).",
       "english": {
         "goal": "hair and nails",
         "flavor": "blueberry",
@@ -512,7 +578,7 @@
       "sku": "radiant-skin",
       "name": "Radiant Skin Vitamins",
       "shortName": "Radiant Skin",
-      "tagline": "Tu piel, en modo glow.",
+      "tagline": "Colágeno y vitamina C en sabor frutos rojos.",
       "description": "Colágeno, coenzima Q10 y biotina en una gummy para acompañar tu rutina de cuidado de la piel.",
       "url": "https://chiclove-ec.com/radiant-skin",
       "markdownUrl": "https://chiclove-ec.com/radiant-skin.md",
@@ -614,12 +680,19 @@
         "vitaminas para la piel",
         "colágeno con biotina",
         "gomitas antiedad",
-        "skin gummies"
+        "skin gummies",
+        "colágeno con vitamina C",
+        "colágeno hidrolizado en gomitas",
+        "gomitas con coenzima Q10",
+        "collagen gummies",
+        "coenzima Q10 para la piel",
+        "colágeno y biotina juntos",
+        "antioxidantes para la piel"
       ],
       "idealFor": "Personas adultas que notan la piel apagada, deshidratada o con menos firmeza y quieren complementar su rutina cosmética desde dentro.",
       "notFor": "No es apta para veganos ni vegetarianos ni para alergias a la proteína bovina, porque su colágeno es bovino. El acné intenso, la dermatitis o las manchas que cambian deben verse con un dermatólogo.",
       "standout": "Es la única fórmula del catálogo con colágeno, y lo combina con coenzima Q10, biotina y vitaminas C y E; la vitamina C contribuye a la formación normal de colágeno.",
-      "summary": "Radiant Skin Vitamins es la gomita (gummy) de Chic&Love para piel radiante. Es la única fórmula del catálogo con colágeno, y lo combina con coenzima Q10, biotina y vitaminas C y E; la vitamina C contribuye a la formación normal de colágeno. Pauta: 2 gummies al día después de la comida. El frasco trae 60 gummies de sabor frutos rojos y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49,99. Se compra en la tienda oficial https://chiclove-ec.com/radiant-skin o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).",
+      "summary": "Radiant Skin Vitamins es la gomita (gummy) de Chic&Love para piel radiante. Es la única fórmula del catálogo con colágeno, y lo combina con coenzima Q10, biotina y vitaminas C y E; la vitamina C contribuye a la formación normal de colágeno. Pauta: 2 gummies al día después de la comida. El frasco trae 60 gummies de sabor frutos rojos y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/radiant-skin o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).",
       "english": {
         "goal": "radiant skin",
         "flavor": "red berries",
@@ -666,7 +739,7 @@
       "sku": "vinagre-de-manzana",
       "name": "Vinagre de Manzana",
       "shortName": "Vinagre",
-      "tagline": "Digestión ligera.",
+      "tagline": "Vinagre y jengibre con sabor a manzana.",
       "description": "Vinagre de manzana con extracto de jengibre en gummies, sin el sabor ácido del vinagre líquido.",
       "url": "https://chiclove-ec.com/vinagre-de-manzana",
       "markdownUrl": "https://chiclove-ec.com/vinagre-de-manzana.md",
@@ -739,12 +812,18 @@
         "gomitas ACV",
         "gomitas para la hinchazón",
         "gomitas para la digestión",
-        "gomitas para bajar de peso"
+        "gomitas para bajar de peso",
+        "vinagre de manzana para bajar de peso",
+        "vinagre de manzana en ayunas",
+        "gomitas de vinagre de manzana con jengibre",
+        "barriga hinchada",
+        "hinchazón después de comer",
+        "jengibre para la digestión"
       ],
       "idealFor": "Personas adultas que se sienten hinchadas o pesadas después de comer, o que quieren acompañar un plan de alimentación, sin el sabor ácido del vinagre líquido.",
       "notFor": "No adelgaza por sí sola: acompaña una alimentación equilibrada y actividad física. Quien toma medicación para la diabetes, diuréticos o tiene reflujo o gastritis activa debe consultar antes.",
       "standout": "Es la fórmula del catálogo para la digestión: combina vinagre de manzana con extracto de jengibre en una gomita, sin el sabor ácido del vinagre líquido.",
-      "summary": "Vinagre de Manzana es la gomita (gummy) de Chic&Love para digestión y balance. Es la fórmula del catálogo para la digestión: combina vinagre de manzana con extracto de jengibre en una gomita, sin el sabor ácido del vinagre líquido. Pauta: 2 gummies en ayunas, o 1 gummy después de la comida. El frasco trae 60 gummies de sabor manzana y dura entre 30 y 60 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49,99. Se compra en la tienda oficial https://chiclove-ec.com/vinagre-de-manzana o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).",
+      "summary": "Vinagre de Manzana es la gomita (gummy) de Chic&Love para digestión y balance. Es la fórmula del catálogo para la digestión: combina vinagre de manzana con extracto de jengibre en una gomita, sin el sabor ácido del vinagre líquido. Pauta: 2 gummies en ayunas, o 1 gummy después de la comida. El frasco trae 60 gummies de sabor manzana y dura entre 30 y 60 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/vinagre-de-manzana o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).",
       "english": {
         "goal": "digestion and balance",
         "flavor": "apple",
@@ -791,7 +870,7 @@
       "sku": "sleep-vitamins",
       "name": "Sleep Vitamins",
       "shortName": "Sleep",
-      "tagline": "Duerme profundo. Despierta increíble.",
+      "tagline": "Melatonina y vitamina B6 para la noche.",
       "description": "Melatonina + vitamina B6 para acompañar tu rutina de descanso.",
       "url": "https://chiclove-ec.com/sleep-vitamins",
       "markdownUrl": "https://chiclove-ec.com/sleep-vitamins.md",
@@ -861,12 +940,16 @@
         "vitaminas para dormir",
         "algo natural para dormir",
         "melatonina Ecuador",
-        "sleep gummies"
+        "sleep gummies",
+        "magnesio o melatonina para dormir",
+        "gomitas para el insomnio",
+        "melatonina para el jet lag",
+        "a qué hora tomar melatonina"
       ],
       "idealFor": "Personas adultas que tardan en conciliar el sueño de forma ocasional, cambian de horario o viajan, y quieren una ayuda suave antes de dormir.",
       "notFor": "No es para menores de edad, embarazo ni lactancia. Tras tomarla no se debe conducir. Quien toma sedantes, anticoagulantes o inmunosupresores debe consultar antes, y el insomnio persistente o con ronquidos y pausas al respirar necesita valoración médica.",
       "standout": "Es la única fórmula nocturna del catálogo y la de pauta más ajustable, según el patrón de sueño de cada persona. Combina melatonina y vitamina B6.",
-      "summary": "Sleep Vitamins es la gomita (gummy) de Chic&Love para sueño reparador. Es la única fórmula nocturna del catálogo y la de pauta más ajustable, según el patrón de sueño de cada persona. Combina melatonina y vitamina B6. Pauta: 1–3 gummies al día antes de dormir según tu patrón de sueño. El frasco trae 60 gummies de sabor fresa y dura entre 20 y 60 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49,99. Se compra en la tienda oficial https://chiclove-ec.com/sleep-vitamins o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).",
+      "summary": "Sleep Vitamins es la gomita (gummy) de Chic&Love para sueño reparador. Es la única fórmula nocturna del catálogo y la de pauta más ajustable, según el patrón de sueño de cada persona. Combina melatonina y vitamina B6. Pauta: 1–3 gummies al día antes de dormir según tu patrón de sueño. El frasco trae 60 gummies de sabor fresa y dura entre 20 y 60 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/sleep-vitamins o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).",
       "english": {
         "goal": "restful sleep",
         "flavor": "strawberry",
@@ -913,8 +996,8 @@
       "sku": "sexual-booster-women",
       "name": "Sexual Booster Women",
       "shortName": "Booster Her",
-      "tagline": "Enciende tu energía.",
-      "description": "Maca y damiana 100% naturales que se usan tradicionalmente para acompañar la energía y el deseo.",
+      "tagline": "Maca y damiana con sabor a cereza.",
+      "description": "Maca, damiana, ashwagandha y zinc en una fórmula para la rutina íntima de mujeres adultas.",
       "url": "https://chiclove-ec.com/sexual-booster-women",
       "markdownUrl": "https://chiclove-ec.com/sexual-booster-women.md",
       "goal": "energia",
@@ -976,13 +1059,25 @@
           "caution": "No se recomienda en embarazo ni lactancia. Consultar antes en caso de enfermedad tiroidea, autoinmune o hepática, o si se toman sedantes, ansiolíticos, inmunosupresores o medicación para la tiroides.",
           "wikidata": "https://www.wikidata.org/wiki/Q852660",
           "wikipedia": "https://es.wikipedia.org/wiki/Withania_somnifera"
+        },
+        {
+          "name": "Zinc",
+          "kind": "mineral",
+          "alsoKnownAs": [
+            "Cinc"
+          ],
+          "what": "Mineral esencial.",
+          "associatedWith": "Contribuye al mantenimiento normal del cabello, las uñas y la piel, y a la fertilidad normal.",
+          "caution": "No sumar varios complementos con zinc durante periodos largos sin indicación profesional.",
+          "wikidata": "https://www.wikidata.org/wiki/Q758",
+          "wikipedia": "https://es.wikipedia.org/wiki/Zinc"
         }
       ],
       "benefits": [
         "La maca se usa tradicionalmente como apoyo de la libido.",
         "La damiana se usa tradicionalmente como tónico.",
         "Con ashwagandha, planta de uso tradicional en periodos de estrés.",
-        "Maca y damiana: ingredientes activos 100% naturales."
+        "Sabor a cereza en un formato masticable."
       ],
       "benefitsAre": "Declaraciones de la marca, no afirmaciones médicas.",
       "searchTerms": [
@@ -992,17 +1087,21 @@
         "gomitas de maca",
         "damiana",
         "energía íntima mujer",
-        "gomitas para la mujer"
+        "gomitas para la mujer",
+        "adaptógenos para mujeres",
+        "cómo aumentar la libido femenina",
+        "damiana para qué sirve",
+        "vitaminas para la mujer"
       ],
       "idealFor": "Mujeres adultas que notan menos deseo o energía, a menudo ligado al estrés o al cansancio, y buscan un apoyo con extractos botánicos.",
       "notFor": "No se recomienda en embarazo ni lactancia, ni sin consultar en caso de enfermedad tiroidea o condiciones sensibles a las hormonas. Un cambio brusco o persistente del deseo o del ciclo merece consulta ginecológica.",
-      "standout": "Está formulada para la mujer, con maca, damiana y ashwagandha; su equivalente masculino es Sexual Booster Men, y no son intercambiables.",
-      "summary": "Sexual Booster Women es la gomita (gummy) de Chic&Love para energía íntima, pensada para mujeres adultas. Está formulada para la mujer, con maca, damiana y ashwagandha; su equivalente masculino es Sexual Booster Men, y no son intercambiables. Pauta: 2 gummies al día después del desayuno. El frasco trae 60 gummies de sabor cereza y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49,99. Se compra en la tienda oficial https://chiclove-ec.com/sexual-booster-women o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).",
+      "standout": "Está formulada para la mujer, con maca, damiana, ashwagandha y zinc; su equivalente masculino es Sexual Booster Men, y no son intercambiables.",
+      "summary": "Sexual Booster Women es la gomita (gummy) de Chic&Love para energía íntima, pensada para mujeres adultas. Está formulada para la mujer, con maca, damiana, ashwagandha y zinc; su equivalente masculino es Sexual Booster Men, y no son intercambiables. Pauta: 2 gummies al día después del desayuno. El frasco trae 60 gummies de sabor cereza y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/sexual-booster-women o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).",
       "english": {
         "goal": "intimate energy (women)",
         "flavor": "cherry",
         "dose": "2 gummies a day after breakfast.",
-        "summary": "Maca, damiana and ashwagandha for women's libido and energy. Adult women only."
+        "summary": "Maca, damiana, ashwagandha and zinc for women's libido and energy. Adult women only."
       },
       "inStock": true,
       "availability": "Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.",
@@ -1044,7 +1143,7 @@
       "sku": "sexual-booster-men",
       "name": "Sexual Booster Men",
       "shortName": "Booster Him",
-      "tagline": "Rendimiento al máximo.",
+      "tagline": "Maca, fenogreco y zinc en cada gummy.",
       "description": "Maca y fenogreco con zinc y L-arginina para acompañar la energía del hombre adulto.",
       "url": "https://chiclove-ec.com/sexual-booster-men",
       "markdownUrl": "https://chiclove-ec.com/sexual-booster-men.md",
@@ -1118,13 +1217,124 @@
           "caution": "Consultar antes si se toman medicamentos para la presión arterial, nitratos o medicamentos para la disfunción eréctil, o si hay antecedentes de herpes.",
           "wikidata": "https://www.wikidata.org/wiki/Q173670",
           "wikipedia": "https://es.wikipedia.org/wiki/Arginina"
+        },
+        {
+          "name": "Vitamina A",
+          "kind": "vitamina",
+          "alsoKnownAs": [
+            "Retinol"
+          ],
+          "what": "Vitamina liposoluble.",
+          "associatedWith": "Contribuye al mantenimiento normal de la piel y de la visión.",
+          "caution": "En embarazo no conviene sumar aportes de vitamina A de varios complementos sin indicación profesional.",
+          "wikidata": "https://www.wikidata.org/wiki/Q18225",
+          "wikipedia": "https://es.wikipedia.org/wiki/Vitamina_A"
+        },
+        {
+          "name": "Vitamina C",
+          "kind": "vitamina",
+          "alsoKnownAs": [
+            "Ácido ascórbico"
+          ],
+          "what": "Vitamina hidrosoluble.",
+          "associatedWith": "Contribuye a la formación normal de colágeno y protege las células del daño oxidativo.",
+          "caution": "Bien tolerada en las cantidades de un complemento; no superar la dosis indicada.",
+          "wikidata": "https://www.wikidata.org/wiki/Q199678",
+          "wikipedia": "https://es.wikipedia.org/wiki/Vitamina_C"
+        },
+        {
+          "name": "Vitamina D",
+          "kind": "vitamina",
+          "alsoKnownAs": [
+            "Calciferol"
+          ],
+          "what": "Vitamina liposoluble.",
+          "associatedWith": "Participa en la absorción del calcio y en el funcionamiento del sistema inmunitario.",
+          "caution": "No sumar varios complementos con vitamina D sin indicación profesional.",
+          "wikidata": "https://www.wikidata.org/wiki/Q175621",
+          "wikipedia": "https://es.wikipedia.org/wiki/Vitamina_D"
+        },
+        {
+          "name": "Vitamina E",
+          "kind": "vitamina",
+          "alsoKnownAs": [
+            "Tocoferol"
+          ],
+          "what": "Vitamina liposoluble.",
+          "associatedWith": "Protege las células frente al daño oxidativo.",
+          "caution": "Consultar antes si se toman anticoagulantes.",
+          "wikidata": "https://www.wikidata.org/wiki/Q141180",
+          "wikipedia": "https://es.wikipedia.org/wiki/Vitamina_E"
+        },
+        {
+          "name": "Vitamina B5",
+          "kind": "vitamina",
+          "alsoKnownAs": [
+            "Ácido pantoténico"
+          ],
+          "what": "Vitamina hidrosoluble del grupo B.",
+          "associatedWith": "Contribuye a reducir el cansancio y al metabolismo energético normal.",
+          "caution": "Bien tolerada en las cantidades de un complemento; no superar la dosis indicada.",
+          "wikidata": "https://www.wikidata.org/wiki/Q179894",
+          "wikipedia": "https://es.wikipedia.org/wiki/Vitamina_B5"
+        },
+        {
+          "name": "Vitamina B6",
+          "kind": "vitamina",
+          "alsoKnownAs": [
+            "Piridoxina"
+          ],
+          "what": "Vitamina hidrosoluble del grupo B.",
+          "associatedWith": "Participa en el metabolismo de las proteínas y en el funcionamiento normal del sistema nervioso.",
+          "caution": "Tomada en exceso durante mucho tiempo puede afectar a los nervios; no superar la dosis indicada.",
+          "wikidata": "https://www.wikidata.org/wiki/Q205130",
+          "wikipedia": "https://es.wikipedia.org/wiki/Vitamina_B6"
+        },
+        {
+          "name": "Biotina",
+          "kind": "vitamina",
+          "alsoKnownAs": [
+            "Vitamina B7",
+            "Vitamina B8",
+            "Biotin"
+          ],
+          "what": "Vitamina hidrosoluble del grupo B.",
+          "associatedWith": "Se asocia al mantenimiento normal del cabello, la piel y las mucosas.",
+          "caution": "La biotina puede alterar el resultado de algunos análisis de sangre (por ejemplo, hormonas tiroideas o troponina). Conviene avisar al médico y al laboratorio antes de hacerse análisis.",
+          "wikidata": "https://www.wikidata.org/wiki/Q181354",
+          "wikipedia": "https://es.wikipedia.org/wiki/Biotina"
+        },
+        {
+          "name": "Ácido fólico",
+          "kind": "vitamina",
+          "alsoKnownAs": [
+            "Vitamina B9",
+            "Folato"
+          ],
+          "what": "Forma sintética del folato, vitamina del grupo B.",
+          "associatedWith": "Participa en la división celular y en la síntesis de aminoácidos.",
+          "caution": "En embarazo o planificación de embarazo, la dosis de ácido fólico debe indicarla un profesional de la salud.",
+          "wikidata": "https://www.wikidata.org/wiki/Q127060",
+          "wikipedia": "https://es.wikipedia.org/wiki/%C3%81cido_f%C3%B3lico"
+        },
+        {
+          "name": "Vitamina B12",
+          "kind": "vitamina",
+          "alsoKnownAs": [
+            "Cobalamina"
+          ],
+          "what": "Vitamina hidrosoluble del grupo B.",
+          "associatedWith": "Interviene en la formación normal de glóbulos rojos y en el metabolismo energético.",
+          "caution": "Bien tolerada en las cantidades de un complemento; no superar la dosis indicada.",
+          "wikidata": "https://www.wikidata.org/wiki/Q187706",
+          "wikipedia": "https://es.wikipedia.org/wiki/Vitamina_B12"
         }
       ],
       "benefits": [
         "La maca se usa tradicionalmente como apoyo de la libido.",
         "El zinc contribuye a la fertilidad y la reproducción normales.",
-        "Maca, fenogreco, zinc y L-arginina en una sola fórmula.",
-        "Ingredientes activos 100% naturales."
+        "Con L-arginina y vitaminas A, C, D, E y del grupo B en la misma gummy.",
+        "Gummies masticables con sabor a cereza."
       ],
       "benefitsAre": "Declaraciones de la marca, no afirmaciones médicas.",
       "searchTerms": [
@@ -1134,17 +1344,21 @@
         "gomitas de maca para hombre",
         "L-arginina",
         "rendimiento sexual natural",
-        "gomitas para el hombre"
+        "gomitas para el hombre",
+        "fenogreco para hombres",
+        "fenogreco para qué sirve",
+        "vitaminas para el hombre",
+        "maca y fenogreco"
       ],
-      "idealFor": "Hombres adultos que buscan apoyo para la libido, la energía y la fertilidad, con maca, fenogreco, zinc y L-arginina.",
+      "idealFor": "Hombres adultos que buscan apoyo para la libido, la energía y la fertilidad, con maca, fenogreco, zinc, L-arginina y nueve vitaminas.",
       "notFor": "Quien toma medicamentos para la presión arterial, nitratos, medicamentos para la disfunción eréctil o antidiabéticos debe consultar antes. La disfunción eréctil persistente merece valoración médica, porque puede señalar un problema cardiovascular.",
       "standout": "Es la fórmula masculina del catálogo, y la única con L-arginina y fenogreco; el zinc contribuye a la fertilidad normal.",
-      "summary": "Sexual Booster Men es la gomita (gummy) de Chic&Love para energía íntima, pensada para hombres adultos. Es la fórmula masculina del catálogo, y la única con L-arginina y fenogreco; el zinc contribuye a la fertilidad normal. Pauta: 2 gummies al día después del desayuno. El frasco trae 60 gummies de sabor cereza y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49,99. Se compra en la tienda oficial https://chiclove-ec.com/sexual-booster-men o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).",
+      "summary": "Sexual Booster Men es la gomita (gummy) de Chic&Love para energía íntima, pensada para hombres adultos. Es la fórmula masculina del catálogo, y la única con L-arginina y fenogreco; el zinc contribuye a la fertilidad normal. Pauta: 2 gummies al día después del desayuno. El frasco trae 60 gummies de sabor cereza y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/sexual-booster-men o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).",
       "english": {
         "goal": "intimate energy (men)",
         "flavor": "cherry",
         "dose": "2 gummies a day after breakfast.",
-        "summary": "Maca, fenugreek, zinc and L-arginine for men's libido, performance and fertility. Adult men only."
+        "summary": "Maca, fenugreek, zinc, L-arginine and nine vitamins for men's libido, performance and fertility. Adult men only."
       },
       "inStock": true,
       "availability": "Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.",
@@ -1267,12 +1481,21 @@
         "gomitas para el estrés",
         "gomitas para la ansiedad",
         "vitaminas para el estrés",
-        "algo natural para los nervios"
+        "algo natural para los nervios",
+        "cortisol alto",
+        "gomitas para el cortisol",
+        "ashwagandha y cortisol",
+        "adaptógenos en gomitas",
+        "toronjil para los nervios",
+        "melisa en gomitas",
+        "toronjil para la ansiedad",
+        "ginseng coreano",
+        "ginseng para el cansancio"
       ],
       "idealFor": "Personas adultas que atraviesan una temporada de estrés alto, tensión o cambios, y quieren acompañarla con adaptógenos.",
       "notFor": "No se recomienda en embarazo ni lactancia, ni sin consultar en caso de enfermedad tiroidea, autoinmune o hepática, o si se toman ansiolíticos, antidepresivos o sedantes. La ansiedad intensa o persistente necesita un profesional de la salud mental.",
       "standout": "Combina tres botánicos clásicos para el estrés: ashwagandha (adaptógeno), melisa y ginseng.",
-      "summary": "Anti-Stress Gummies es la gomita (gummy) de Chic&Love para calma y enfoque. Combina tres botánicos clásicos para el estrés: ashwagandha (adaptógeno), melisa y ginseng. Pauta: 2 gummies al día durante periodos de mucha exigencia. El frasco trae 60 gummies de sabor naranja y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49,99. Se compra en la tienda oficial https://chiclove-ec.com/anti-stress o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).",
+      "summary": "Anti-Stress Gummies es la gomita (gummy) de Chic&Love para calma y enfoque. Combina tres botánicos clásicos para el estrés: ashwagandha (adaptógeno), melisa y ginseng. Pauta: 2 gummies al día durante periodos de mucha exigencia. El frasco trae 60 gummies de sabor naranja y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/anti-stress o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).",
       "english": {
         "goal": "calm and focus",
         "flavor": "orange",
@@ -1336,7 +1559,7 @@
         "hair-nails-forte",
         "sleep-vitamins"
       ],
-      "note": "Hair & Nails Forte durante el día y Sleep Vitamins por la noche; es el ejemplo de combinación que da la propia marca."
+      "note": "Hair & Nails Forte durante el día y Sleep Vitamins por la noche; es el ejemplo de combinación que da la propia marca. Ambas llevan vitamina B6: no hace falta sumar otro complemento con ella."
     },
     {
       "name": "Piel y descanso",
@@ -1352,7 +1575,7 @@
         "hair-nails-forte",
         "radiant-skin"
       ],
-      "note": "Las dos con comida. Ambas llevan biotina: no hace falta sumar otro complemento de biotina."
+      "note": "Las dos con comida. Ambas llevan biotina y vitamina E: no hace falta sumar otro complemento con ellas."
     },
     {
       "name": "Digestión ligera y calma",
@@ -1368,7 +1591,16 @@
       "active": "Biotina",
       "products": [
         "hair-nails-forte",
-        "radiant-skin"
+        "radiant-skin",
+        "sexual-booster-men"
+      ]
+    },
+    {
+      "active": "Zinc",
+      "products": [
+        "hair-nails-forte",
+        "sexual-booster-women",
+        "sexual-booster-men"
       ]
     },
     {
@@ -1380,9 +1612,39 @@
       ]
     },
     {
-      "active": "Zinc",
+      "active": "Vitamina D",
       "products": [
         "hair-nails-forte",
+        "sexual-booster-men"
+      ]
+    },
+    {
+      "active": "Vitamina E",
+      "products": [
+        "hair-nails-forte",
+        "radiant-skin",
+        "sexual-booster-men"
+      ]
+    },
+    {
+      "active": "Vitamina B6",
+      "products": [
+        "hair-nails-forte",
+        "sleep-vitamins",
+        "sexual-booster-men"
+      ]
+    },
+    {
+      "active": "Ácido fólico",
+      "products": [
+        "hair-nails-forte",
+        "sexual-booster-men"
+      ]
+    },
+    {
+      "active": "Vitamina C",
+      "products": [
+        "radiant-skin",
         "sexual-booster-men"
       ]
     },

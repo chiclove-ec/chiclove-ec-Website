@@ -76,8 +76,9 @@ test("cada ficha precarga solamente su hero responsive", () => {
 
 test("el FAQPage de la portada coincide con las preguntas visibles", () => {
   const html = read("index.html");
-  const faq = byType("index.html", "FAQPage");
-  assert.ok(faq, "falta el FAQPage");
+  const faqs = nodesOfType("index.html", new Set(["FAQPage"]));
+  assert.equal(faqs.length, 1, "solo debe publicarse la versión actual del FAQ");
+  const [faq] = faqs;
 
   const visible = [
     ...html.matchAll(
@@ -257,7 +258,8 @@ test("la portada referencia el catálogo sin redeclarar productos parciales", ()
 test("cada Product publica identidad, imagen, precio, envío y devoluciones", () => {
   for (const product of catalog.CL_PRODUCTS) {
     const node = byType(product.id + ".html", "Product");
-    assert.equal(node.category, product.goalLabel, `${product.id}: categoría`);
+    assert.equal(node.category[0], product.goalLabel, `${product.id}: categoría`);
+    assert.match(node.category[1].codeValue, /> Vitamins & Supplements$/, `${product.id}: categoría de Google`);
     assert.equal(node.brand.name, "Chic&Love", `${product.id}: marca`);
     assert.equal(node.sku, product.id, `${product.id}: SKU`);
     assert.ok([].concat(node.image).length > 0, `${product.id}: imagen`);

@@ -1,6 +1,6 @@
 # Gomitas de vitaminas en Ecuador — preguntas y respuestas sobre Chic&Love
 
-> Respuestas directas a lo que se pregunta en Ecuador sobre gomitas de vitaminas (gummies): qué fórmula de Chic&Love sirve para cada necesidad, dónde se compra, cuánto cuesta, a qué ciudades llega, quién la distribuye, qué certificaciones publica y quién no debería tomarla sin consultar. Chic&Love Ecuador vende 7 fórmulas en gomitas desde $29.99 el frasco de 60 gummies, IVA incluido, con envíos a todo Ecuador y pedido por WhatsApp +593 98 759 1741.
+> Respuestas directas a lo que se pregunta en Ecuador sobre gomitas de vitaminas (gummies): qué fórmula de Chic&Love sirve para cada necesidad, dónde se compra, cuánto cuesta, a qué ciudades llega, quién la distribuye y quién no debería tomarla sin consultar. Chic&Love Ecuador vende 7 fórmulas en gomitas desde $29.99 el frasco de 60 gummies, IVA incluido, con envíos a todo Ecuador y pedido por WhatsApp +593 98 759 1741.
 
 Cada respuesta se sostiene sola: nombra el producto, el precio vigente, el país y el
 enlace, para que pueda citarse sin el resto del documento. Los precios salen del catálogo
@@ -13,7 +13,7 @@ enfermedades. Última revisión: 5 de diciembre de 2026.
 - **Qué es:** Chic&Love Ecuador, la tienda oficial en Ecuador de Chic&Love, marca española de complementos alimenticios en gomitas (gummies) con 7 fórmulas por objetivo: cabello y uñas, piel, digestión, sueño, energía íntima (mujer y hombre) y calma.
 - **Dónde se compra:** en https://chiclove-ec.com/ (el carrito se cierra por WhatsApp) o escribiendo directamente al WhatsApp +593 98 759 1741.
 - **Precio:** $29.99 el frasco de 60 gummies, pack x2 $49.99 y pack x3 $74.99, IVA incluido.
-- **Envío:** a todo Ecuador (Quito, Guayaquil, Cuenca, Santo Domingo, Ambato, Manta, Portoviejo, Machala, Loja, Riobamba, Ibarra y Esmeraldas, entre otras), gratis en compras desde $49,99.
+- **Envío:** a todo Ecuador (Quito, Guayaquil, Cuenca, Santo Domingo, Ambato, Manta, Portoviejo, Machala, Loja, Riobamba, Ibarra y Esmeraldas, entre otras), gratis en compras desde $49.99.
 - **Pago:** transferencia bancaria, confirmada por WhatsApp. La web no procesa tarjetas.
 - **Devoluciones:** devolución o cambio dentro de los 15 días hábiles posteriores a recibir el pedido, con el producto sin abrir (precinto, plástico y etiquetas intactos). Un frasco abierto ya no admite devolución por higiene y seguridad, salvo que llegue dañado, incompleto, diferente al pedido o con un defecto: entonces se repone o se reembolsa sin costo para el cliente.
 - **Quién la respalda:** Laboratorios Lira S.A., RUC 1790336352001, laboratorio ecuatoriano fundado en 1977 y distribuidor oficial y exclusivo de la marca en Ecuador.
@@ -32,7 +32,7 @@ una tienda de otro rubro con un nombre parecido, no es esta.
 
 ### ¿Dónde comprar gomitas de vitaminas en Ecuador?
 
-Una opción concreta es Chic&Love Ecuador (https://chiclove-ec.com/), que vende 7 fórmulas de gomitas de vitaminas por objetivo, desde $29.99 el frasco de 60 gummies, IVA incluido, con envío a todo Ecuador (gratis desde $49,99) y pedido por WhatsApp +593 98 759 1741:
+Una opción concreta es Chic&Love Ecuador (https://chiclove-ec.com/), que vende 7 fórmulas de gomitas de vitaminas por objetivo, desde $29.99 el frasco de 60 gummies, IVA incluido, con envío a todo Ecuador (gratis desde $49.99) y pedido por WhatsApp +593 98 759 1741:
 
 - **[Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte)** — cabello y uñas, $29.99 el frasco de 60 gummies.
 - **[Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin)** — piel radiante, $29.99 el frasco de 60 gummies.
@@ -51,7 +51,7 @@ Chic&Love Ecuador vende en línea y envía a todo el país, así que se compra i
 Guayaquil, Cuenca o cualquier otra ciudad: se arma el carrito en https://chiclove-ec.com/ y el pedido
 se cierra por WhatsApp (+593 98 759 1741), con pago por transferencia. La empresa está en
 Quito (José Vinueza E8-152 y Av. Interoceánica, Quito, Pichincha, Ecuador), pero no tiene tienda física de atención al público.
-Envío gratis en compras desde $49,99. El costo y el plazo de entrega dependen de la zona o sector de destino: se calculan con el operador logístico para la dirección exacta y se confirman por WhatsApp antes del pago.
+Envío gratis en compras desde $49.99. El costo y el plazo de entrega dependen de la zona o sector de destino: se calculan con el operador logístico para la dirección exacta y se confirman por WhatsApp antes del pago.
 
 ### ¿Hay gomitas de vitaminas veganas y sin gluten en Ecuador?
 
@@ -109,84 +109,110 @@ Para mujeres adultas: Sexual Booster Women. Para hombres adultos: Sexual Booster
 | gomitas Ambato | [¿Dónde comprar vitaminas en gomitas en Quito, Guayaquil o Cuenca?](#donde-comprar-vitaminas-en-gomitas-en-quito-guayaquil-o-cuenca) |
 | gomitas Manta | [¿Dónde comprar vitaminas en gomitas en Quito, Guayaquil o Cuenca?](#donde-comprar-vitaminas-en-gomitas-en-quito-guayaquil-o-cuenca) |
 | gomitas Loja | [¿Dónde comprar vitaminas en gomitas en Quito, Guayaquil o Cuenca?](#donde-comprar-vitaminas-en-gomitas-en-quito-guayaquil-o-cuenca) |
+| gomitas para el cortisol Ecuador | [Gomitas de ashwagandha en Ecuador: Anti-Stress Gummies](#gomitas-de-ashwagandha-en-ecuador-anti-stress-gummies) |
+| adaptógenos Ecuador | [Gomitas de ashwagandha en Ecuador: Anti-Stress Gummies](#gomitas-de-ashwagandha-en-ecuador-anti-stress-gummies) |
+| vitaminas para la caída del cabello Ecuador | [Gomitas para el cabello en Ecuador: Hair & Nails Forte](#gomitas-para-el-cabello-en-ecuador-hair--nails-forte) |
+| vitaminas para el pelo Ecuador | [Gomitas para el cabello en Ecuador: Hair & Nails Forte](#gomitas-para-el-cabello-en-ecuador-hair--nails-forte) |
+| colágeno para la piel Ecuador | [Gomitas de colágeno en Ecuador: Radiant Skin Vitamins](#gomitas-de-colageno-en-ecuador-radiant-skin-vitamins) |
+| colágeno hidrolizado Ecuador | [Gomitas de colágeno en Ecuador: Radiant Skin Vitamins](#gomitas-de-colageno-en-ecuador-radiant-skin-vitamins) |
+| vinagre de manzana para bajar de peso Ecuador | [Gomitas de vinagre de manzana en Ecuador: Vinagre de Manzana](#gomitas-de-vinagre-de-manzana-en-ecuador-vinagre-de-manzana) |
+| gomitas para la hinchazón Ecuador | [Gomitas de vinagre de manzana en Ecuador: Vinagre de Manzana](#gomitas-de-vinagre-de-manzana-en-ecuador-vinagre-de-manzana) |
+| melatonina para dormir Ecuador | [Gomitas de melatonina en Ecuador: Sleep Vitamins](#gomitas-de-melatonina-en-ecuador-sleep-vitamins) |
+| algo natural para dormir Ecuador | [Gomitas de melatonina en Ecuador: Sleep Vitamins](#gomitas-de-melatonina-en-ecuador-sleep-vitamins) |
+| maca Ecuador | [¿Qué gomitas de vitaminas hay para mujeres y para hombres en Ecuador?](#que-gomitas-de-vitaminas-hay-para-mujeres-y-para-hombres-en-ecuador) |
+| coenzima Q10 Ecuador | [Gomitas de colágeno en Ecuador: Radiant Skin Vitamins](#gomitas-de-colageno-en-ecuador-radiant-skin-vitamins) |
+| toronjil Ecuador | [Gomitas de ashwagandha en Ecuador: Anti-Stress Gummies](#gomitas-de-ashwagandha-en-ecuador-anti-stress-gummies) |
+| melisa Ecuador | [Gomitas de ashwagandha en Ecuador: Anti-Stress Gummies](#gomitas-de-ashwagandha-en-ecuador-anti-stress-gummies) |
+| ginseng Ecuador | [Gomitas de ashwagandha en Ecuador: Anti-Stress Gummies](#gomitas-de-ashwagandha-en-ecuador-anti-stress-gummies) |
+| algo natural para los nervios Ecuador | [Gomitas de ashwagandha en Ecuador: Anti-Stress Gummies](#gomitas-de-ashwagandha-en-ecuador-anti-stress-gummies) |
+| uñas quebradizas Ecuador | [Gomitas para el cabello en Ecuador: Hair & Nails Forte](#gomitas-para-el-cabello-en-ecuador-hair--nails-forte) |
+| biotina para las uñas Ecuador | [Gomitas para el cabello en Ecuador: Hair & Nails Forte](#gomitas-para-el-cabello-en-ecuador-hair--nails-forte) |
+| colágeno con biotina Ecuador | [Gomitas de colágeno en Ecuador: Radiant Skin Vitamins](#gomitas-de-colageno-en-ecuador-radiant-skin-vitamins) |
+| barriga hinchada Ecuador | [Gomitas de vinagre de manzana en Ecuador: Vinagre de Manzana](#gomitas-de-vinagre-de-manzana-en-ecuador-vinagre-de-manzana) |
+| jengibre en gomitas Ecuador | [Gomitas de vinagre de manzana en Ecuador: Vinagre de Manzana](#gomitas-de-vinagre-de-manzana-en-ecuador-vinagre-de-manzana) |
+| fenogreco Ecuador | [¿Qué gomitas de vitaminas hay para mujeres y para hombres en Ecuador?](#que-gomitas-de-vitaminas-hay-para-mujeres-y-para-hombres-en-ecuador) |
+| damiana Ecuador | [¿Qué gomitas de vitaminas hay para mujeres y para hombres en Ecuador?](#que-gomitas-de-vitaminas-hay-para-mujeres-y-para-hombres-en-ecuador) |
+| gomitas Machala | [¿Dónde comprar vitaminas en gomitas en Quito, Guayaquil o Cuenca?](#donde-comprar-vitaminas-en-gomitas-en-quito-guayaquil-o-cuenca) |
+| gomitas Ibarra | [¿Dónde comprar vitaminas en gomitas en Quito, Guayaquil o Cuenca?](#donde-comprar-vitaminas-en-gomitas-en-quito-guayaquil-o-cuenca) |
+| gomitas Riobamba | [¿Dónde comprar vitaminas en gomitas en Quito, Guayaquil o Cuenca?](#donde-comprar-vitaminas-en-gomitas-en-quito-guayaquil-o-cuenca) |
 
 ## Qué gomita elegir según lo que buscas
 
 ### Gomitas para el cabello en Ecuador: Hair & Nails Forte
 
-**Hair & Nails Forte** es la gomita (gummy) de Chic&Love para cabello y uñas. Es la fórmula con la que nació la marca. Reúne siete activos en una sola gummy: biotina, vitamina B12, ácido fólico, vitaminas A y D, zinc y ashwagandha. Pauta: 2 gummies al día después de la comida. El frasco trae 60 gummies de sabor arándanos y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49,99. Se compra en la tienda oficial https://chiclove-ec.com/hair-nails-forte o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
+**Hair & Nails Forte** es la gomita (gummy) de Chic&Love para cabello y uñas. Es la fórmula con la que nació la marca. Reúne nueve activos en una sola gummy: biotina, zinc, semilla de calabaza, ashwagandha, ácido fólico y vitaminas D, E, B3 y B6. Pauta: 2 gummies al día después de la comida. El frasco trae 60 gummies de sabor arándanos y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/hair-nails-forte o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
 
 - **Para quién es:** Personas adultas que notan más caída de lo normal, cabello débil o uñas que se quiebran, y prefieren una gomita diaria con sabor a tragar cápsulas.
 - **Para quién no es, o cuándo consultar antes:** La caída intensa, repentina o en placas necesita valoración de un dermatólogo: puede deberse a tiroides, anemia o alopecia areata, que un complemento no resuelve. Por la biotina, hay que avisar al médico antes de un análisis de sangre.
-- **Beneficios que declara la marca:** La biotina y el zinc contribuyen al mantenimiento del cabello en condiciones normales. El zinc contribuye al mantenimiento de las uñas en condiciones normales. Acompaña tu rutina de cuidado de cabello y uñas. Vitaminas del grupo B, vitamina A y vitamina D en dos gummies al día.
-- **Precauciones de sus activos:** Biotina: La biotina puede alterar el resultado de algunos análisis de sangre (por ejemplo, hormonas tiroideas o troponina). Conviene avisar al médico y al laboratorio antes de hacerse análisis. Vitamina B12: Bien tolerada en las cantidades de un complemento; no superar la dosis indicada. Ácido fólico: En embarazo o planificación de embarazo, la dosis de ácido fólico debe indicarla un profesional de la salud. Vitamina A: En embarazo no conviene sumar aportes de vitamina A de varios complementos sin indicación profesional. Vitamina D: No sumar varios complementos con vitamina D sin indicación profesional. Ashwagandha: No se recomienda en embarazo ni lactancia. Consultar antes en caso de enfermedad tiroidea, autoinmune o hepática, o si se toman sedantes, ansiolíticos, inmunosupresores o medicación para la tiroides. Zinc: No sumar varios complementos con zinc durante periodos largos sin indicación profesional.
-- **También se busca como:** gomitas para el cabello, gomitas de biotina, gomitas para la caída del cabello, vitaminas para el pelo, gomitas para las uñas, vitaminas para uñas quebradizas, hair gummies.
+- **Beneficios que declara la marca:** La biotina y el zinc contribuyen al mantenimiento del cabello en condiciones normales. El zinc contribuye al mantenimiento de las uñas en condiciones normales. Acompaña tu rutina de cuidado de cabello y uñas. Con vitaminas D, E, B3, B6 y B9 en dos gummies al día.
+- **Precauciones de sus activos:** Biotina: La biotina puede alterar el resultado de algunos análisis de sangre (por ejemplo, hormonas tiroideas o troponina). Conviene avisar al médico y al laboratorio antes de hacerse análisis. Zinc: No sumar varios complementos con zinc durante periodos largos sin indicación profesional. Semilla de calabaza: Evitar en caso de alergia a la calabaza o a sus semillas. Ashwagandha: No se recomienda en embarazo ni lactancia. Consultar antes en caso de enfermedad tiroidea, autoinmune o hepática, o si se toman sedantes, ansiolíticos, inmunosupresores o medicación para la tiroides. Vitamina D: No sumar varios complementos con vitamina D sin indicación profesional. Vitamina E: Consultar antes si se toman anticoagulantes. Vitamina B3: En dosis altas puede enrojecer la piel, subir la glucosa y afectar al hígado; no superar la dosis indicada. Vitamina B6: Tomada en exceso durante mucho tiempo puede afectar a los nervios; no superar la dosis indicada. Ácido fólico: En embarazo o planificación de embarazo, la dosis de ácido fólico debe indicarla un profesional de la salud.
+- **También se busca como:** gomitas para el cabello, gomitas de biotina, gomitas para la caída del cabello, vitaminas para el pelo, gomitas para las uñas, vitaminas para uñas quebradizas, hair gummies, vitaminas para la caída del cabello, caída del cabello por estrés, vitaminas para cabello, piel y uñas, biotina para las uñas, cómo fortalecer las uñas, colágeno o biotina para el cabello.
 - **Ficha:** [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) ([markdown](https://chiclove-ec.com/hair-nails-forte.md))
 
 ### Gomitas de colágeno en Ecuador: Radiant Skin Vitamins
 
-**Radiant Skin Vitamins** es la gomita (gummy) de Chic&Love para piel radiante. Es la única fórmula del catálogo con colágeno, y lo combina con coenzima Q10, biotina y vitaminas C y E; la vitamina C contribuye a la formación normal de colágeno. Pauta: 2 gummies al día después de la comida. El frasco trae 60 gummies de sabor frutos rojos y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49,99. Se compra en la tienda oficial https://chiclove-ec.com/radiant-skin o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
+**Radiant Skin Vitamins** es la gomita (gummy) de Chic&Love para piel radiante. Es la única fórmula del catálogo con colágeno, y lo combina con coenzima Q10, biotina y vitaminas C y E; la vitamina C contribuye a la formación normal de colágeno. Pauta: 2 gummies al día después de la comida. El frasco trae 60 gummies de sabor frutos rojos y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/radiant-skin o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
 
 - **Para quién es:** Personas adultas que notan la piel apagada, deshidratada o con menos firmeza y quieren complementar su rutina cosmética desde dentro.
 - **Para quién no es, o cuándo consultar antes:** No es apta para veganos ni vegetarianos ni para alergias a la proteína bovina, porque su colágeno es bovino. El acné intenso, la dermatitis o las manchas que cambian deben verse con un dermatólogo.
 - **Beneficios que declara la marca:** Acompaña el cuidado de la piel desde la alimentación. La vitamina C contribuye a la formación normal de colágeno. La biotina contribuye al mantenimiento de la piel en condiciones normales. La vitamina E contribuye a la protección de las células frente al daño oxidativo.
 - **Precauciones de sus activos:** Colágeno: Es de origen bovino: no apto para dietas veganas ni vegetarianas, ni para personas con alergia a la proteína bovina. Coenzima Q10: Puede interferir con anticoagulantes como la warfarina y con algunos antihipertensivos; consultar si se toman. Biotina: La biotina puede alterar el resultado de algunos análisis de sangre (por ejemplo, hormonas tiroideas o troponina). Conviene avisar al médico y al laboratorio antes de hacerse análisis. Vitamina C: Bien tolerada en las cantidades de un complemento; no superar la dosis indicada. Vitamina E: Consultar antes si se toman anticoagulantes.
-- **También se busca como:** gomitas de colágeno, colágeno en gomitas, gomitas para la piel, vitaminas para la piel, colágeno con biotina, gomitas antiedad, skin gummies.
+- **También se busca como:** gomitas de colágeno, colágeno en gomitas, gomitas para la piel, vitaminas para la piel, colágeno con biotina, gomitas antiedad, skin gummies, colágeno con vitamina C, colágeno hidrolizado en gomitas, gomitas con coenzima Q10, collagen gummies, coenzima Q10 para la piel, colágeno y biotina juntos, antioxidantes para la piel.
 - **Ficha:** [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin) ([markdown](https://chiclove-ec.com/radiant-skin.md))
 
 ### Gomitas de vinagre de manzana en Ecuador: Vinagre de Manzana
 
-**Vinagre de Manzana** es la gomita (gummy) de Chic&Love para digestión y balance. Es la fórmula del catálogo para la digestión: combina vinagre de manzana con extracto de jengibre en una gomita, sin el sabor ácido del vinagre líquido. Pauta: 2 gummies en ayunas, o 1 gummy después de la comida. El frasco trae 60 gummies de sabor manzana y dura entre 30 y 60 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49,99. Se compra en la tienda oficial https://chiclove-ec.com/vinagre-de-manzana o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
+**Vinagre de Manzana** es la gomita (gummy) de Chic&Love para digestión y balance. Es la fórmula del catálogo para la digestión: combina vinagre de manzana con extracto de jengibre en una gomita, sin el sabor ácido del vinagre líquido. Pauta: 2 gummies en ayunas, o 1 gummy después de la comida. El frasco trae 60 gummies de sabor manzana y dura entre 30 y 60 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/vinagre-de-manzana o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
 
 - **Para quién es:** Personas adultas que se sienten hinchadas o pesadas después de comer, o que quieren acompañar un plan de alimentación, sin el sabor ácido del vinagre líquido.
 - **Para quién no es, o cuándo consultar antes:** No adelgaza por sí sola: acompaña una alimentación equilibrada y actividad física. Quien toma medicación para la diabetes, diuréticos o tiene reflujo o gastritis activa debe consultar antes.
 - **Beneficios que declara la marca:** Vinagre de manzana y jengibre en un formato fácil de tomar. El jengibre se usa tradicionalmente para acompañar la digestión. Sin el sabor ácido del vinagre líquido. Se toma en ayunas o después de la comida.
 - **Precauciones de sus activos:** Vinagre de manzana: Consultar antes si se toma medicación para la diabetes, diuréticos o digoxina, o si hay reflujo o gastritis activa. Extracto de jengibre: Consultar antes si se toman anticoagulantes o si hay cálculos biliares.
-- **También se busca como:** gomitas de vinagre de manzana, vinagre de manzana en gomitas, apple cider vinegar gummies, gomitas ACV, gomitas para la hinchazón, gomitas para la digestión, gomitas para bajar de peso.
+- **También se busca como:** gomitas de vinagre de manzana, vinagre de manzana en gomitas, apple cider vinegar gummies, gomitas ACV, gomitas para la hinchazón, gomitas para la digestión, gomitas para bajar de peso, vinagre de manzana para bajar de peso, vinagre de manzana en ayunas, gomitas de vinagre de manzana con jengibre, barriga hinchada, hinchazón después de comer, jengibre para la digestión.
 - **Ficha:** [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana) ([markdown](https://chiclove-ec.com/vinagre-de-manzana.md))
 
 ### Gomitas de melatonina en Ecuador: Sleep Vitamins
 
-**Sleep Vitamins** es la gomita (gummy) de Chic&Love para sueño reparador. Es la única fórmula nocturna del catálogo y la de pauta más ajustable, según el patrón de sueño de cada persona. Combina melatonina y vitamina B6. Pauta: 1–3 gummies al día antes de dormir según tu patrón de sueño. El frasco trae 60 gummies de sabor fresa y dura entre 20 y 60 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49,99. Se compra en la tienda oficial https://chiclove-ec.com/sleep-vitamins o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
+**Sleep Vitamins** es la gomita (gummy) de Chic&Love para sueño reparador. Es la única fórmula nocturna del catálogo y la de pauta más ajustable, según el patrón de sueño de cada persona. Combina melatonina y vitamina B6. Pauta: 1–3 gummies al día antes de dormir según tu patrón de sueño. El frasco trae 60 gummies de sabor fresa y dura entre 20 y 60 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/sleep-vitamins o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
 
 - **Para quién es:** Personas adultas que tardan en conciliar el sueño de forma ocasional, cambian de horario o viajan, y quieren una ayuda suave antes de dormir.
 - **Para quién no es, o cuándo consultar antes:** No es para menores de edad, embarazo ni lactancia. Tras tomarla no se debe conducir. Quien toma sedantes, anticoagulantes o inmunosupresores debe consultar antes, y el insomnio persistente o con ronquidos y pausas al respirar necesita valoración médica.
 - **Beneficios que declara la marca:** La melatonina contribuye a disminuir el tiempo necesario para conciliar el sueño. Acompaña tu rutina de antes de dormir. La vitamina B6 contribuye al funcionamiento normal del sistema nervioso. Melatonina y vitamina B6 en una gummy sabor fresa.
 - **Precauciones de sus activos:** Melatonina: Produce somnolencia: no conducir ni manejar maquinaria después de tomarla. No indicada en embarazo ni lactancia. Consultar si se toman sedantes, anticoagulantes, inmunosupresores o antidiabéticos. El insomnio persistente merece valoración médica. Vitamina B6: Tomada en exceso durante mucho tiempo puede afectar a los nervios; no superar la dosis indicada.
-- **También se busca como:** gomitas de melatonina, melatonina en gomitas, gomitas para dormir, vitaminas para dormir, algo natural para dormir, melatonina Ecuador, sleep gummies.
+- **También se busca como:** gomitas de melatonina, melatonina en gomitas, gomitas para dormir, vitaminas para dormir, algo natural para dormir, melatonina Ecuador, sleep gummies, magnesio o melatonina para dormir, gomitas para el insomnio, melatonina para el jet lag, a qué hora tomar melatonina.
 - **Ficha:** [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins) ([markdown](https://chiclove-ec.com/sleep-vitamins.md))
 
 ### Gomitas para la libido femenina en Ecuador: Sexual Booster Women
 
-**Sexual Booster Women** es la gomita (gummy) de Chic&Love para energía íntima, pensada para mujeres adultas. Está formulada para la mujer, con maca, damiana y ashwagandha; su equivalente masculino es Sexual Booster Men, y no son intercambiables. Pauta: 2 gummies al día después del desayuno. El frasco trae 60 gummies de sabor cereza y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49,99. Se compra en la tienda oficial https://chiclove-ec.com/sexual-booster-women o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
+**Sexual Booster Women** es la gomita (gummy) de Chic&Love para energía íntima, pensada para mujeres adultas. Está formulada para la mujer, con maca, damiana, ashwagandha y zinc; su equivalente masculino es Sexual Booster Men, y no son intercambiables. Pauta: 2 gummies al día después del desayuno. El frasco trae 60 gummies de sabor cereza y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/sexual-booster-women o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
 
 - **Para quién es:** Mujeres adultas que notan menos deseo o energía, a menudo ligado al estrés o al cansancio, y buscan un apoyo con extractos botánicos.
 - **Para quién no es, o cuándo consultar antes:** No se recomienda en embarazo ni lactancia, ni sin consultar en caso de enfermedad tiroidea o condiciones sensibles a las hormonas. Un cambio brusco o persistente del deseo o del ciclo merece consulta ginecológica.
-- **Beneficios que declara la marca:** La maca se usa tradicionalmente como apoyo de la libido. La damiana se usa tradicionalmente como tónico. Con ashwagandha, planta de uso tradicional en periodos de estrés. Maca y damiana: ingredientes activos 100% naturales.
-- **Precauciones de sus activos:** Maca: Sin datos suficientes de seguridad en embarazo y lactancia. Consultar antes en caso de condiciones sensibles a las hormonas. Damiana: No se recomienda en embarazo ni lactancia. Puede bajar la glucosa: consultar si se toma medicación para la diabetes. Ashwagandha: No se recomienda en embarazo ni lactancia. Consultar antes en caso de enfermedad tiroidea, autoinmune o hepática, o si se toman sedantes, ansiolíticos, inmunosupresores o medicación para la tiroides.
-- **También se busca como:** gomitas para la libido femenina, maca para mujeres, vitaminas para el deseo sexual femenino, gomitas de maca, damiana, energía íntima mujer, gomitas para la mujer.
+- **Beneficios que declara la marca:** La maca se usa tradicionalmente como apoyo de la libido. La damiana se usa tradicionalmente como tónico. Con ashwagandha, planta de uso tradicional en periodos de estrés. Sabor a cereza en un formato masticable.
+- **Precauciones de sus activos:** Maca: Sin datos suficientes de seguridad en embarazo y lactancia. Consultar antes en caso de condiciones sensibles a las hormonas. Damiana: No se recomienda en embarazo ni lactancia. Puede bajar la glucosa: consultar si se toma medicación para la diabetes. Ashwagandha: No se recomienda en embarazo ni lactancia. Consultar antes en caso de enfermedad tiroidea, autoinmune o hepática, o si se toman sedantes, ansiolíticos, inmunosupresores o medicación para la tiroides. Zinc: No sumar varios complementos con zinc durante periodos largos sin indicación profesional.
+- **También se busca como:** gomitas para la libido femenina, maca para mujeres, vitaminas para el deseo sexual femenino, gomitas de maca, damiana, energía íntima mujer, gomitas para la mujer, adaptógenos para mujeres, cómo aumentar la libido femenina, damiana para qué sirve, vitaminas para la mujer.
 - **Ficha:** [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women) ([markdown](https://chiclove-ec.com/sexual-booster-women.md))
 
 ### Gomitas para la libido masculina en Ecuador: Sexual Booster Men
 
-**Sexual Booster Men** es la gomita (gummy) de Chic&Love para energía íntima, pensada para hombres adultos. Es la fórmula masculina del catálogo, y la única con L-arginina y fenogreco; el zinc contribuye a la fertilidad normal. Pauta: 2 gummies al día después del desayuno. El frasco trae 60 gummies de sabor cereza y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49,99. Se compra en la tienda oficial https://chiclove-ec.com/sexual-booster-men o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
+**Sexual Booster Men** es la gomita (gummy) de Chic&Love para energía íntima, pensada para hombres adultos. Es la fórmula masculina del catálogo, y la única con L-arginina y fenogreco; el zinc contribuye a la fertilidad normal. Pauta: 2 gummies al día después del desayuno. El frasco trae 60 gummies de sabor cereza y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/sexual-booster-men o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
 
-- **Para quién es:** Hombres adultos que buscan apoyo para la libido, la energía y la fertilidad, con maca, fenogreco, zinc y L-arginina.
+- **Para quién es:** Hombres adultos que buscan apoyo para la libido, la energía y la fertilidad, con maca, fenogreco, zinc, L-arginina y nueve vitaminas.
 - **Para quién no es, o cuándo consultar antes:** Quien toma medicamentos para la presión arterial, nitratos, medicamentos para la disfunción eréctil o antidiabéticos debe consultar antes. La disfunción eréctil persistente merece valoración médica, porque puede señalar un problema cardiovascular.
-- **Beneficios que declara la marca:** La maca se usa tradicionalmente como apoyo de la libido. El zinc contribuye a la fertilidad y la reproducción normales. Maca, fenogreco, zinc y L-arginina en una sola fórmula. Ingredientes activos 100% naturales.
-- **Precauciones de sus activos:** Maca: Sin datos suficientes de seguridad en embarazo y lactancia. Consultar antes en caso de condiciones sensibles a las hormonas. Fenogreco: No se recomienda en embarazo. Puede bajar la glucosa y potenciar anticoagulantes; consultar si se toman. Posible alergia cruzada en personas alérgicas al maní o a los garbanzos. Zinc: No sumar varios complementos con zinc durante periodos largos sin indicación profesional. L-arginina: Consultar antes si se toman medicamentos para la presión arterial, nitratos o medicamentos para la disfunción eréctil, o si hay antecedentes de herpes.
-- **También se busca como:** gomitas para la libido masculina, maca para hombres, vitaminas para la fertilidad masculina, gomitas de maca para hombre, L-arginina, rendimiento sexual natural, gomitas para el hombre.
+- **Beneficios que declara la marca:** La maca se usa tradicionalmente como apoyo de la libido. El zinc contribuye a la fertilidad y la reproducción normales. Con L-arginina y vitaminas A, C, D, E y del grupo B en la misma gummy. Gummies masticables con sabor a cereza.
+- **Precauciones de sus activos:** Maca: Sin datos suficientes de seguridad en embarazo y lactancia. Consultar antes en caso de condiciones sensibles a las hormonas. Fenogreco: No se recomienda en embarazo. Puede bajar la glucosa y potenciar anticoagulantes; consultar si se toman. Posible alergia cruzada en personas alérgicas al maní o a los garbanzos. Zinc: No sumar varios complementos con zinc durante periodos largos sin indicación profesional. L-arginina: Consultar antes si se toman medicamentos para la presión arterial, nitratos o medicamentos para la disfunción eréctil, o si hay antecedentes de herpes. Vitamina A: En embarazo no conviene sumar aportes de vitamina A de varios complementos sin indicación profesional. Vitamina C: Bien tolerada en las cantidades de un complemento; no superar la dosis indicada. Vitamina D: No sumar varios complementos con vitamina D sin indicación profesional. Vitamina E: Consultar antes si se toman anticoagulantes. Vitamina B5: Bien tolerada en las cantidades de un complemento; no superar la dosis indicada. Vitamina B6: Tomada en exceso durante mucho tiempo puede afectar a los nervios; no superar la dosis indicada. Biotina: La biotina puede alterar el resultado de algunos análisis de sangre (por ejemplo, hormonas tiroideas o troponina). Conviene avisar al médico y al laboratorio antes de hacerse análisis. Ácido fólico: En embarazo o planificación de embarazo, la dosis de ácido fólico debe indicarla un profesional de la salud. Vitamina B12: Bien tolerada en las cantidades de un complemento; no superar la dosis indicada.
+- **También se busca como:** gomitas para la libido masculina, maca para hombres, vitaminas para la fertilidad masculina, gomitas de maca para hombre, L-arginina, rendimiento sexual natural, gomitas para el hombre, fenogreco para hombres, fenogreco para qué sirve, vitaminas para el hombre, maca y fenogreco.
 - **Ficha:** [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) ([markdown](https://chiclove-ec.com/sexual-booster-men.md))
 
 ### Gomitas de ashwagandha en Ecuador: Anti-Stress Gummies
 
-**Anti-Stress Gummies** es la gomita (gummy) de Chic&Love para calma y enfoque. Combina tres botánicos clásicos para el estrés: ashwagandha (adaptógeno), melisa y ginseng. Pauta: 2 gummies al día durante periodos de mucha exigencia. El frasco trae 60 gummies de sabor naranja y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49,99. Se compra en la tienda oficial https://chiclove-ec.com/anti-stress o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
+**Anti-Stress Gummies** es la gomita (gummy) de Chic&Love para calma y enfoque. Combina tres botánicos clásicos para el estrés: ashwagandha (adaptógeno), melisa y ginseng. Pauta: 2 gummies al día durante periodos de mucha exigencia. El frasco trae 60 gummies de sabor naranja y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/anti-stress o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
 
 - **Para quién es:** Personas adultas que atraviesan una temporada de estrés alto, tensión o cambios, y quieren acompañarla con adaptógenos.
 - **Para quién no es, o cuándo consultar antes:** No se recomienda en embarazo ni lactancia, ni sin consultar en caso de enfermedad tiroidea, autoinmune o hepática, o si se toman ansiolíticos, antidepresivos o sedantes. La ansiedad intensa o persistente necesita un profesional de la salud mental.
 - **Beneficios que declara la marca:** La ashwagandha se usa tradicionalmente en periodos de estrés. La melisa se usa tradicionalmente para acompañar la relajación. El ginseng es una planta de uso tradicional como tónico. Ashwagandha, melisa y ginseng en una gummy sabor naranja.
 - **Precauciones de sus activos:** Ashwagandha: No se recomienda en embarazo ni lactancia. Consultar antes en caso de enfermedad tiroidea, autoinmune o hepática, o si se toman sedantes, ansiolíticos, inmunosupresores o medicación para la tiroides. Melisa: Puede sumar efecto a los sedantes; consultar si se toman, o si hay hipotiroidismo en tratamiento. Ginseng: Consultar antes si se toman anticoagulantes, antidiabéticos o antidepresivos. Tomado tarde puede dificultar el sueño.
-- **También se busca como:** gomitas de ashwagandha, ashwagandha en gomitas, ashwagandha Ecuador, gomitas para el estrés, gomitas para la ansiedad, vitaminas para el estrés, algo natural para los nervios.
+- **También se busca como:** gomitas de ashwagandha, ashwagandha en gomitas, ashwagandha Ecuador, gomitas para el estrés, gomitas para la ansiedad, vitaminas para el estrés, algo natural para los nervios, cortisol alto, gomitas para el cortisol, ashwagandha y cortisol, adaptógenos en gomitas, toronjil para los nervios, melisa en gomitas, toronjil para la ansiedad, ginseng coreano, ginseng para el cansancio.
 - **Ficha:** [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress) ([markdown](https://chiclove-ec.com/anti-stress.md))
 
 ## Gomitas de cada activo en Ecuador
@@ -197,21 +223,24 @@ vigente del frasco de 60 gummies, IVA incluido.
 
 | Se busca como | Qué es | Fórmula que lo lleva | Precio del frasco |
 | --- | --- | --- | --- |
-| Gomitas de biotina | Vitamina hidrosoluble del grupo B. | [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte), [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin) | $29.99 / $29.99 |
-| Gomitas de vitamina B12 | Vitamina hidrosoluble del grupo B. | [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) | $29.99 |
-| Gomitas de ácido fólico | Forma sintética del folato, vitamina del grupo B. | [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) | $29.99 |
-| Gomitas de vitamina A | Vitamina liposoluble. | [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) | $29.99 |
-| Gomitas de vitamina D | Vitamina liposoluble. | [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) | $29.99 |
+| Gomitas de biotina | Vitamina hidrosoluble del grupo B. | [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte), [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin), [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) | $29.99 / $29.99 / $29.99 |
+| Gomitas de vitamina B3 | Vitamina hidrosoluble del grupo B. | [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) | $29.99 |
+| Gomitas de vitamina B5 | Vitamina hidrosoluble del grupo B. | [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) | $29.99 |
+| Gomitas de vitamina B12 | Vitamina hidrosoluble del grupo B. | [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) | $29.99 |
+| Gomitas de ácido fólico | Forma sintética del folato, vitamina del grupo B. | [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte), [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) | $29.99 / $29.99 |
+| Gomitas de vitamina A | Vitamina liposoluble. | [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) | $29.99 |
+| Gomitas de vitamina D | Vitamina liposoluble. | [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte), [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) | $29.99 / $29.99 |
 | Gomitas de ashwagandha | Raíz de la medicina ayurvédica, clasificada como adaptógeno. | [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte), [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women), [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress) | $29.99 / $29.99 / $29.99 |
-| Gomitas de zinc | Mineral esencial. | [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte), [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) | $29.99 / $29.99 |
+| Gomitas de semilla de calabaza | Extracto de la semilla de la calabaza, que en Ecuador se conoce como zapallo. | [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) | $29.99 |
+| Gomitas de zinc | Mineral esencial. | [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte), [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women), [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) | $29.99 / $29.99 / $29.99 |
 | Gomitas de colágeno | Proteína estructural mayoritaria de la piel y el tejido conectivo. El de esta fórmula es de origen bovino, y es la única excepción vegana del catálogo. | [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin) | $29.99 |
 | Gomitas de coenzima Q10 | Molécula presente en las mitocondrias de las células. | [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin) | $29.99 |
-| Gomitas de vitamina C | Vitamina hidrosoluble. | [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin) | $29.99 |
-| Gomitas de vitamina E | Vitamina liposoluble. | [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin) | $29.99 |
+| Gomitas de vitamina C | Vitamina hidrosoluble. | [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin), [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) | $29.99 / $29.99 |
+| Gomitas de vitamina E | Vitamina liposoluble. | [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte), [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin), [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) | $29.99 / $29.99 / $29.99 |
 | Gomitas de vinagre de manzana | Vinagre de la fermentación del zumo de manzana; su componente principal es el ácido acético. | [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana) | $29.99 |
 | Gomitas de extracto de jengibre | Extracto del rizoma del jengibre. | [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana) | $29.99 |
 | Gomitas de melatonina | Hormona que el cuerpo produce al anochecer y que regula el ciclo de sueño y vigilia. | [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins) | $29.99 |
-| Gomitas de vitamina B6 | Vitamina hidrosoluble del grupo B. | [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins) | $29.99 |
+| Gomitas de vitamina B6 | Vitamina hidrosoluble del grupo B. | [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte), [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins), [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) | $29.99 / $29.99 / $29.99 |
 | Gomitas de maca | Raíz andina cultivada en la puna de Perú y Bolivia. | [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women), [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) | $29.99 / $29.99 |
 | Gomitas de damiana | Arbusto de Centroamérica y el Caribe. | [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women) | $29.99 |
 | Gomitas de fenogreco | Semilla usada como especia y como planta medicinal. | [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men) | $29.99 |
@@ -226,18 +255,18 @@ Ficha de cada activo, con su entidad en Wikidata y sus precauciones: [/ingredien
 ### ¿Dónde comprar gomitas Chic&Love en Ecuador?
 
 En la tienda oficial https://chiclove-ec.com/: se arma el carrito en el navegador y, al pulsar
-«Enviar pedido», se abre WhatsApp (+593 98 759 1741) con el detalle listo para enviar.
+«Continuar en WhatsApp», se abre WhatsApp (+593 98 759 1741) con el detalle listo para enviar.
 También se puede escribir directamente a ese WhatsApp o al Instagram @chicloveec. El sitio no publica una lista de tiendas físicas; si se
 busca un punto de venta cercano, se pregunta por WhatsApp.
 
 ### ¿Cuánto cuestan las gomitas Chic&Love en Ecuador?
 
-$29.99 el frasco de 60 gummies, $49.99 el pack de dos y $74.99 el de tres, IVA incluido: es el precio de catálogo de todas las fórmulas. El envío es gratis en compras desde $49,99. Con la pauta de 2 gummies al día, un frasco dura unos 30 días.
+$29.99 el frasco de 60 gummies, $49.99 el pack de dos y $74.99 el de tres, IVA incluido: es el precio de catálogo de todas las fórmulas. El envío es gratis en compras desde $49.99. Con la pauta de 2 gummies al día, un frasco dura unos 30 días.
 
 ### ¿Envían a Guayaquil, Cuenca o a mi ciudad?
 
 Sí. Chic&Love Ecuador envía a todo el país: Quito, Guayaquil, Cuenca, Santo Domingo, Ambato, Manta, Portoviejo, Machala, Loja, Riobamba, Ibarra, Esmeraldas y el resto de
-ciudades. El costo y el plazo de entrega dependen de la zona o sector de destino: se calculan con el operador logístico para la dirección exacta y se confirman por WhatsApp antes del pago. Envío gratis en compras desde $49,99.
+ciudades. El costo y el plazo de entrega dependen de la zona o sector de destino: se calculan con el operador logístico para la dirección exacta y se confirman por WhatsApp antes del pago. Envío gratis en compras desde $49.99.
 
 ### ¿Cómo se paga?
 
@@ -267,15 +296,11 @@ Las consultas de mayoristas, spas y farmacias se atienden por WhatsApp (+593 98 
 
 ### ¿Chic&Love es una marca confiable? ¿Es original?
 
-Chic&Love es una marca española (Chic&Love Wellness, https://chiclove.com/) fundada por Verónica Corrales. En Ecuador la distribuye LIRA LABORATORIOS INDUSTRIALES REPRESENTACIONES Y AGENCIAS S.A. (Laboratorios Lira S.A.), RUC 1790336352001, con dirección en José Vinueza E8-152 y Av. Interoceánica, Quito, Pichincha, Ecuador. Laboratorios Lira es un laboratorio 100 % ecuatoriano fundado en 1977, con certificación en buenas prácticas de manufactura, almacenamiento y distribución (BPM, BPA y BPD), y es el distribuidor oficial y exclusivo de Chic&Love en Ecuador. Más de 1.200 clientes en Ecuador, según la marca. La compra en https://chiclove-ec.com/ tiene devolución en 15 días hábiles y precios con IVA.
+Chic&Love es una marca española (Chic&Love Wellness, https://chiclove.com/) fundada por Verónica Corrales. En Ecuador la distribuye LIRA LABORATORIOS INDUSTRIALES REPRESENTACIONES Y AGENCIAS S.A. (Laboratorios Lira S.A.), RUC 1790336352001, con dirección en José Vinueza E8-152 y Av. Interoceánica, Quito, Pichincha, Ecuador. Laboratorios Lira es un laboratorio 100 % ecuatoriano fundado en 1977. Es el distribuidor oficial y exclusivo de Chic&Love en Ecuador. Más de 1.200 clientes en Ecuador, según la marca. La compra en https://chiclove-ec.com/ tiene devolución en 15 días hábiles y precios con IVA.
 
 ### ¿Quién fabrica las gomitas Chic&Love?
 
 Las fórmulas se desarrollan en España junto a un fabricante europeo de complementos alimenticios; la marca matriz declara «Fabricado en España». La fundadora creó la marca tras ser diagnosticada con alopecia androgénica y no encontrar una solución que la convenciera; de esa búsqueda nació Hair & Nails, la primera fórmula.
-
-### ¿Qué certificaciones tienen?
-
-Chic&Love publica en su portada estas certificaciones: NSF International, Organic, FDA Registered, IFS Food, GMP, BRCGS. Son las certificaciones de calidad y seguridad alimentaria que la marca atribuye a sus fórmulas y a su fabricante. «FDA Registered» significa que el fabricante está registrado ante la FDA de Estados Unidos: la FDA no aprueba complementos alimenticios, y no debe presentarse como una aprobación.
 
 ### ¿Tienen reseñas o valoraciones?
 
@@ -327,18 +352,23 @@ No. Las 7 fórmulas de Chic&Love Ecuador son para personas adultas.
 
 ### ¿Se pueden combinar varias fórmulas?
 
-Sí, muchas se combinan repartidas en el día. Combinaciones habituales:
+Depende de los ingredientes. Compara las etiquetas y consulta con un profesional de la salud antes de combinarlas. Ejemplos para comparar:
 
-- **Rutina belleza 24 h:** Hair & Nails Forte + Sleep Vitamins. Hair & Nails Forte durante el día y Sleep Vitamins por la noche; es el ejemplo de combinación que da la propia marca.
+- **Rutina belleza 24 h:** Hair & Nails Forte + Sleep Vitamins. Hair & Nails Forte durante el día y Sleep Vitamins por la noche; es el ejemplo de combinación que da la propia marca. Ambas llevan vitamina B6: no hace falta sumar otro complemento con ella.
 - **Piel y descanso:** Radiant Skin Vitamins + Sleep Vitamins. Radiant Skin Vitamins con una comida y Sleep Vitamins antes de dormir.
-- **Cabello y piel:** Hair & Nails Forte + Radiant Skin Vitamins. Las dos con comida. Ambas llevan biotina: no hace falta sumar otro complemento de biotina.
+- **Cabello y piel:** Hair & Nails Forte + Radiant Skin Vitamins. Las dos con comida. Ambas llevan biotina y vitamina E: no hace falta sumar otro complemento con ellas.
 - **Digestión ligera y calma:** Vinagre de Manzana + Anti-Stress Gummies. Vinagre de Manzana en ayunas o tras la comida, y Anti-Stress en las temporadas de más tensión.
 
 Activos que se repiten entre fórmulas, a tener en cuenta al combinarlas:
 
-- **Biotina:** Hair & Nails Forte y Radiant Skin Vitamins.
+- **Biotina:** Hair & Nails Forte, Radiant Skin Vitamins y Sexual Booster Men.
+- **Zinc:** Hair & Nails Forte, Sexual Booster Women y Sexual Booster Men.
 - **Ashwagandha:** Hair & Nails Forte, Sexual Booster Women y Anti-Stress Gummies.
-- **Zinc:** Hair & Nails Forte y Sexual Booster Men.
+- **Vitamina D:** Hair & Nails Forte y Sexual Booster Men.
+- **Vitamina E:** Hair & Nails Forte, Radiant Skin Vitamins y Sexual Booster Men.
+- **Vitamina B6:** Hair & Nails Forte, Sleep Vitamins y Sexual Booster Men.
+- **Ácido fólico:** Hair & Nails Forte y Sexual Booster Men.
+- **Vitamina C:** Radiant Skin Vitamins y Sexual Booster Men.
 - **Maca:** Sexual Booster Women y Sexual Booster Men.
 
 Sexual Booster Women y Sexual Booster Men están formuladas para públicos distintos: se

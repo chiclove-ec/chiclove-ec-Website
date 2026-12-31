@@ -1,14 +1,10 @@
 /* Chic&Love — analítica opcional y respetuosa con el consentimiento.
-   Completa los identificadores cuando estén creadas las propiedades:
-   - GA4: formato G-XXXXXXXXXX
-   - Microsoft Clarity: identificador del proyecto
    Solo se envían interacciones consentidas y datos del catálogo público. */
 "use strict";
 
 (function initAnalytics() {
   var config = {
-    ga4MeasurementId: "G-9QHN0YJKJW",
-    clarityProjectId: ""
+    ga4MeasurementId: "G-9QHN0YJKJW"
   };
   var CONSENT_KEY = "cl_analytics_consent_v1";
   var PREFERENCES_KEY = "cl_consent_preferences_v2";
@@ -42,15 +38,31 @@
     return /^[a-z0-9][a-z0-9_. -]{0,99}$/i.test(value || "") ? value : "";
   }
 
+  // Solo rutas públicas comprobadas frente al catálogo de guías en la suite.
+  // Sus lecturas comparten una ruta y un título, sin indicar el tema de salud.
+  var guidePaths = new Set([
+    "/a-que-hora-tomar-las-vitaminas", "/ashwagandha-en-gomitas", "/biotina-para-que-sirve",
+    "/coenzima-q10-para-la-piel", "/colageno-en-gomitas", "/colageno-o-biotina",
+    "/como-dormir-mejor", "/cortisol-y-estres", "/fenogreco-para-hombres",
+    "/ginseng-para-que-sirve", "/gomitas-para-cabello-y-unas", "/guias",
+    "/hinchazon-abdominal", "/libido-femenina", "/maca-en-gomitas",
+    "/magnesio-o-melatonina-para-dormir", "/melatonina-en-gomitas", "/opiniones-chic-and-love",
+    "/toronjil-para-los-nervios", "/unas-quebradizas", "/vinagre-de-manzana-en-gomitas",
+    "/vinagre-de-manzana-para-bajar-de-peso", "/vitaminas-en-gomitas-ecuador", "/vitaminas-para-la-caida-del-cabello",
+    "/vitaminas-para-mujeres"
+  ]);
+
   function safePath(path) {
     path = (path || "/").replace(/\.html$/, "").replace(/\/$/, "") || "/";
     if (path === "/index") return "/";
+    if (guidePaths.has(path)) return "/guias";
     return /^\/(?:tienda|about|contact|privacy|terms|nosotros|producto|hair-nails-forte|radiant-skin|vinagre-de-manzana|sleep-vitamins|sexual-booster-women|sexual-booster-men|anti-stress)?$/.test(path) ? path : "/404";
   }
 
   function pageContext() {
     var path = safePath(window.location.pathname);
     return { page_path: path, page_type: path === "/" ? "home" : path === "/tienda" ? "catalog" :
+      path === "/guias" ? "guide" :
       /hair-nails|radiant-skin|vinagre|sleep-vitamins|sexual-booster|anti-stress|producto/.test(path) ? "product" : path === "/404" ? "not_found" : "information" };
   }
 
@@ -61,8 +73,13 @@
     } catch (e) { return ""; }
   }
 
+  function pageTitle() {
+    return pageContext().page_type === "guide" ? "Guías de Chic&Love Ecuador" : document.title;
+  }
+
   function googleDefaults() {
-    var params = { page_location: window.location.origin + pageContext().page_path, page_referrer: cleanReferrer() };
+    var params = { page_title: pageTitle(), page_location: window.location.origin + pageContext().page_path, page_referrer: cleanReferrer() };
+    if (state.campaignConsent !== "granted") return params;
     var query = new URLSearchParams(window.location.search);
     var campaigns = { utm_source: "campaign_source", utm_medium: "campaign_medium", utm_campaign: "campaign_name",
       utm_id: "campaign_id", utm_content: "campaign_content" };
@@ -79,12 +96,8 @@
     return /^G-[A-Z0-9-]+$/i.test(String(id || ""));
   }
 
-  function validClarityId(id) {
-    return /^[a-z0-9]+$/i.test(String(id || ""));
-  }
-
   function hasConfiguredTool() {
-    return validGaId(config.ga4MeasurementId) || validClarityId(config.clarityProjectId);
+    return validGaId(config.ga4MeasurementId);
   }
 
   function readConsent() {
@@ -100,7 +113,7 @@
         return { analytics: parsed.analytics, campaigns: parsed.analytics === "granted" ? parsed.campaigns : "denied", recorded: true };
       }
       var legacy = window.localStorage.getItem(CONSENT_KEY);
-      return { analytics: /^(granted|denied)$/.test(legacy) ? legacy : "", campaigns: "denied", recorded: false };
+      return legacy === "denied" ? { analytics: "denied", campaigns: "denied", recorded: true } : empty;
     } catch (e) { return empty; }
   }
 
@@ -140,6 +153,7 @@
 
   function startGoogleAnalytics() {
     if (!validGaId(config.ga4MeasurementId)) return;
+    initializeGoogleConsent();
     window["ga-disable-" + config.ga4MeasurementId] = false;
     updateGoogleConsent();
     window.gtag("js", new Date());
@@ -154,14 +168,6 @@
       "ga4"
     );
     state.gaReady = true;
-  }
-
-  function startClarity() {
-    if (!validClarityId(config.clarityProjectId)) return;
-    window.clarity = window.clarity || function () {
-      (window.clarity.q = window.clarity.q || []).push(arguments);
-    };
-    loadScript("https://www.clarity.ms/tag/" + encodeURIComponent(config.clarityProjectId), "clarity");
   }
 
   function cleanParams(params) {
@@ -215,7 +221,7 @@
   function pageView() {
     if (state.pageViewSent || state.consent !== "granted") return;
     var sent = send("page_view", {
-      page_title: document.title,
+      page_title: pageTitle(),
       page_path: pageContext().page_path,
       page_location: window.location.origin + pageContext().page_path,
       page_referrer: cleanReferrer()
@@ -288,14 +294,12 @@
     if (state.toolsStarted) {
       window["ga-disable-" + config.ga4MeasurementId] = false;
       updateGoogleConsent();
-      if (window.clarity) window.clarity("consent", true);
       pageView();
       measureContent();
       return;
     }
     state.toolsStarted = true;
     startGoogleAnalytics();
-    startClarity();
     flush();
     pageView();
     measureContent();
@@ -322,13 +326,14 @@
       if (exposureObserver) { exposureObserver.disconnect(); exposureObserver = null; }
       state.observed = new WeakMap();
       updateGoogleConsent();
-      if (window.clarity) window.clarity("consent", false);
       clearGoogleCookies(true, true);
     }
   }
 
   function clearGoogleCookies(analytics, campaigns) {
-    (document.cookie || "").split(";").forEach(function (entry) {
+    var cookies;
+    try { cookies = document.cookie || ""; } catch (e) { return; }
+    cookies.split(";").forEach(function (entry) {
       var key = entry.split("=")[0].trim();
       if (!(analytics && /^_ga(?:_|$)|^_gid$|^_gat/.test(key)) && !(campaigns && /^_gcl_/.test(key))) return;
       var base = key + "=; Max-Age=0; path=/; SameSite=Lax";
@@ -474,11 +479,13 @@
     banner.setAttribute("role", "dialog");
     banner.setAttribute("aria-label", "Preferencias de privacidad");
     var title = document.createElement("strong");
-    title.textContent = "Tu privacidad importa";
+    title.textContent = "Cookies opcionales";
     var copy = document.createElement("p");
-    copy.textContent = state.consent === "granted" && !state.preferencesRecorded
-      ? "Tu analítica sigue activa. Si quieres, Google puede medir también el resultado de nuestros anuncios, sin publicidad personalizada."
-      : "Solo medimos tu visita si lo permites. Con «Analítica y campañas», Google mide también el resultado de nuestros anuncios, sin publicidad personalizada. Nunca enviamos tus datos de contacto ni tus conversaciones.";
+    copy.textContent = "Si aceptas, Google Analytics usa cookies para medir las visitas a la tienda.";
+    var policy = document.createElement("a");
+    policy.href = "/privacy";
+    policy.textContent = "Política de privacidad";
+    copy.append(" ", policy);
     var actions = document.createElement("div");
     actions.className = "cl-consent-actions";
     var reject = document.createElement("button");
@@ -489,15 +496,15 @@
     var accept = document.createElement("button");
     accept.type = "button";
     accept.className = "btn btn-primary";
-    accept.textContent = "Solo analítica";
-    accept.addEventListener("click", function () { setConsent("granted"); });
-    var campaigns = document.createElement("button");
-    campaigns.type = "button";
-    campaigns.className = "btn btn-primary";
-    campaigns.textContent = "Analítica y campañas";
-    campaigns.addEventListener("click", function () { setConsent("granted", true); });
-    actions.append(reject, accept, campaigns);
-    banner.append(title, copy, actions);
+    accept.textContent = "Aceptar";
+    var label = document.createElement("label");
+    var campaigns = document.createElement("input");
+    campaigns.type = "checkbox";
+    campaigns.checked = state.campaignConsent === "granted";
+    label.append(campaigns, "Medir también las campañas de Google");
+    accept.addEventListener("click", function () { setConsent("granted", campaigns.checked); });
+    actions.append(reject, accept);
+    banner.append(title, copy, label, actions);
     document.body.appendChild(banner);
   }
 
@@ -509,16 +516,29 @@
   };
 
   if (preferences.legacyWithdrawal) saveConsent("denied", "denied");
-  if (state.consent === "denied") clearGoogleCookies(true, true);
-  initializeGoogleConsent();
+  if (state.consent !== "granted") clearGoogleCookies(true, true);
   if (state.consent === "granted") activate();
   if (state.consent !== "denied" && !state.preferencesRecorded) {
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", showBanner);
     else showBanner();
   }
   trackClicks();
+  var privacy = document.querySelector('.footer a[href="privacy"], .footer a[href="/privacy"]');
+  if (privacy && privacy.closest("li")) {
+    var item = document.createElement("li");
+    var settings = document.createElement("button");
+    settings.type = "button";
+    settings.textContent = "Configurar cookies";
+    settings.setAttribute("data-privacy-settings", "");
+    item.append(settings);
+    privacy.closest("li").after(item);
+  }
   document.querySelectorAll("[data-privacy-settings]").forEach(function (button) {
-    button.addEventListener("click", showBanner);
+    button.addEventListener("click", function () {
+      showBanner();
+      var banner = document.getElementById("cl-consent-banner");
+      if (banner) banner.querySelector("input").focus();
+    });
   });
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", pageView);
   document.addEventListener("DOMContentLoaded", measureContent);

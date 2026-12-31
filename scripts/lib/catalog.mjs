@@ -45,9 +45,9 @@ export function loadCatalog({ now = process.env.CL_NOW, outOfStock } = {}) {
   new Function(
     "Date",
     source +
-      "\nthis.CL_PRODUCTS=CL_PRODUCTS; this.CL_FREE_SHIPPING=CL_FREE_SHIPPING;" +
+      "\nthis.CL_PRODUCTS=CL_PRODUCTS; this.clCardContent=clCardContent; this.CL_FREE_SHIPPING=CL_FREE_SHIPPING;" +
       "\nthis.CL_INSTAGRAM=CL_INSTAGRAM; this.CL_FACEBOOK=CL_FACEBOOK; this.CL_WHATSAPP=CL_WHATSAPP;" +
-      "\nthis.clSinglePrice=clSinglePrice; this.clWhatsAppDisplay=clWhatsAppDisplay;" +
+      "\nthis.clSinglePrice=clSinglePrice; this.clCurrentSingleMinimum=clCurrentSingleMinimum; this.clWhatsAppDisplay=clWhatsAppDisplay;" +
       "\nthis.clWhatsAppUrl=clWhatsAppUrl; this.clInstagramUrl=clInstagramUrl;" +
       "\nthis.clMoney=clMoney; this.clActivePromo=clActivePromo; this.clHasPacks=clHasPacks;" +
       "\nthis.clFreeShippingLabel=clFreeShippingLabel; this.clPromoPercent=clPromoPercent;" +
@@ -56,7 +56,7 @@ export function loadCatalog({ now = process.env.CL_NOW, outOfStock } = {}) {
       "\nthis.CL_ACTIVES=CL_ACTIVES; this.clActiveInfo=clActiveInfo;" +
       "\nthis.CL_GOAL_GUIDE=CL_GOAL_GUIDE; this.CL_SERVINGS=CL_SERVINGS;" +
       "\nthis.CL_GOALS=CL_GOALS; this.CL_PRODUCT_PRICING=CL_PRODUCT_PRICING;" +
-      "\nthis.clBottleDuration=clBottleDuration;" +
+      "\nthis.clBottleDuration=clBottleDuration; this.clBottleLabel=clBottleLabel;" +
       "\nthis.CL_PROMOS=CL_PROMOS; this.CL_PROMO_GROUPS=CL_PROMO_GROUPS;" +
       "\nthis.clPromotedProducts=clPromotedProducts; this.clPromoBands=clPromoBands;" +
       "\nthis.clCatalogOfferText=clCatalogOfferText; this.clNextPromoBoundary=clNextPromoBoundary;" +

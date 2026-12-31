@@ -43,7 +43,7 @@ indique lo contrario.
 
 ## Cómo se hace un pedido
 
-El carrito se prepara directamente en el navegador. Al pulsar «Enviar pedido», la compra
+El carrito se prepara directamente en el navegador. Al pulsar «Continuar en WhatsApp», la compra
 continúa en WhatsApp con el detalle listo para enviar. Allí confirmamos disponibilidad, dirección
 de entrega y datos para la transferencia. La web no procesa pagos con tarjeta.
 
@@ -57,7 +57,7 @@ momento ni por ningún canal.
 
 ## Envíos
 
-Enviamos a todo Ecuador. Envío gratis en compras desde $49,99. IVA incluido. Por debajo de ese
+Enviamos a todo Ecuador. Envío gratis en compras desde $49.99. IVA incluido. Por debajo de ese
 importe, el costo de envío depende de la zona de entrega.
 
 El costo y el plazo de entrega dependen de la zona o sector de Ecuador donde se entrega. Los

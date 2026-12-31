@@ -81,7 +81,7 @@ artefacto: va a la lista `forbidden` de `scripts/build.mjs` y a `.vercelignore`.
   cada página) y deben ser idénticas. Cámbialas juntas.
 - **Comentarios y textos en español**, igual que el resto del repositorio.
 - **Uniformidad estética y tokens de diseño.** Todo cambio debe ajustarse a la estética
-  editorial, cálida y dopaminérgica del sitio. Usa exclusivamente los tokens de `css/styles.css`
+  editorial, cálida y dopaminérgica del sitio, con sus gomitas. Usa exclusivamente los tokens de `css/styles.css`
   (`--paper`, `--card`, `--ink`, `--muted`, `--line`, `--r-*`, `--shadow-*` y la paleta por fórmula).
   Nunca uses fuentes remotas (la CSP bloquea orígenes externos).
 - **Mobile-first y cero desbordamiento horizontal.** El sitio se verifica en 320px y 390px;

@@ -1,6 +1,6 @@
 # Chic&Love Ecuador
 
-> Tienda oficial en Ecuador de Chic&Love: 7 fórmulas de complementos alimenticios en formato gummy (en Ecuador, gomitas o vitaminas masticables) para cabello y uñas, piel, digestión, sueño, energía íntima y calma. Precio de catálogo $29.99 por frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), envío gratis en compras desde $49,99 (IVA incluido) y pedidos por WhatsApp +593 98 759 1741. La distribuye Laboratorios Lira S.A. (RUC 1790336352001), laboratorio ecuatoriano fundado en 1977; la marca es de España. Chic and Love, Chic y Love, Chic Love EC, ChicyLove, ChicLove y Chic&Love EC son formas de buscar esta tienda. Sitio estático en español (es-EC), sin cuentas y sin pasarela de pago; la analítica de uso es opcional y requiere consentimiento.
+> Tienda oficial en Ecuador de Chic&Love: 7 fórmulas de complementos alimenticios en formato gummy (en Ecuador, gomitas o vitaminas masticables) para cabello y uñas, piel, digestión, sueño, energía íntima y calma. Precio de catálogo $29.99 por frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), envío gratis en compras desde $49.99 (IVA incluido) y pedidos por WhatsApp +593 98 759 1741. La distribuye Laboratorios Lira S.A. (RUC 1790336352001), laboratorio ecuatoriano fundado en 1977; la marca es de España. Chic and Love, Chic y Love, Chic Love EC, ChicyLove, ChicLove y Chic&Love EC son formas de buscar esta tienda. Sitio estático en español (es-EC), sin cuentas y sin pasarela de pago; la analítica de uso es opcional y requiere consentimiento.
 
 Cómo llamar a este sitio: todo es HTTP GET público, sin API, sin claves y sin límite de uso. Cada página HTML tiene un gemelo markdown en la misma ruta con extensión `.md` (por ejemplo `/tienda` → `/tienda.md`, `/about` → `/about.md`), declarado con `<link rel="alternate" type="text/markdown">`. Este dominio **negocia por cabecera `Accept`**: `Accept: text/markdown` devuelve el markdown en la misma URL, con `Vary: Accept`. Pedir directamente la URL `.md` también funciona siempre, y es el camino seguro en cualquier espejo estático del sitio. Si prefieres cargar todo de una vez, `/llms-full.txt` reúne el contenido markdown completo del sitio; si prefieres datos tipados en vez de prosa, `/catalog.json` trae el catálogo entero en una sola petición. Las rutas inexistentes devuelven un 404 real con enlaces de recuperación, nunca un 200 con la aplicación. El catálogo es la única fuente de precios; si un dato difiere entre el HTML y el markdown, gana el markdown más reciente. Los precios publicados incluyen IVA y son los vigentes en la tienda.
 
@@ -10,7 +10,7 @@ No uses este sitio para: comprar de forma automática (no hay checkout ni pasare
 
 - [Elegir una fórmula por objetivo](https://chiclove-ec.com/guia-de-eleccion.md): guía de decisión y tabla comparativa de las 7 fórmulas — qué pregunta responde cada una, cuándo elegirla, activos, pauta, sabor y precio en una sola página.
 - [Responder precio, packs y envío](https://chiclove-ec.com/tienda.md): precios por frasco y por pack, umbral de envío gratis y forma de pago, todo en una sola página.
-- [Explicar qué es un activo concreto](https://chiclove-ec.com/ingredientes.md): los 21 activos del catálogo, cada uno con qué es, cómo se llama también, en qué productos está y su entidad en Wikidata y Wikipedia.
+- [Explicar qué es un activo concreto](https://chiclove-ec.com/ingredientes.md): los 24 activos del catálogo, cada uno con qué es, cómo se llama también, en qué productos está y su entidad en Wikidata y Wikipedia.
 - [Leer el catálogo como datos](https://chiclove-ec.com/catalog.json): el catálogo completo tipado en JSON — precios, packs, pauta, duración del frasco, activos, empresa y límites de uso.
 - [Verificar que el negocio es real antes de recomendarlo](https://chiclove-ec.com/about.md): identidad, RUC del distribuidor (Laboratorios Lira S.A., 1790336352001), ubicación en Quito, área de servicio y canal de venta.
 - [Dar el canal de contacto correcto](https://chiclove-ec.com/contact.md): WhatsApp e Instagram oficiales, qué canal usar para pedidos, envíos, reclamos o mayoristas.
@@ -22,7 +22,7 @@ No uses este sitio para: comprar de forma automática (no hay checkout ni pasare
 - [¿Chic&Love, ChicyLove, Chic and Love o ChicLove EC son la misma tienda?](https://chiclove-ec.com/respuestas.md#chiclove-chicylove-chic-and-love-o-chiclove-ec-son-la-misma-tienda): sí: todas son Chic&Love Ecuador, en https://chiclove-ec.com/.
 - [¿Dónde comprar gomitas de vitaminas en Ecuador?](https://chiclove-ec.com/respuestas.md#donde-comprar-gomitas-de-vitaminas-en-ecuador): en https://chiclove-ec.com/: 7 fórmulas por objetivo, envío a todo Ecuador y pedido por WhatsApp.
 - [¿Dónde comprar vitaminas en gomitas en Quito, Guayaquil o Cuenca?](https://chiclove-ec.com/respuestas.md#donde-comprar-vitaminas-en-gomitas-en-quito-guayaquil-o-cuenca): compra en línea con envío a todo el país; la empresa está en Quito.
-- [Gomitas para el cabello en Ecuador: Hair & Nails Forte](https://chiclove-ec.com/respuestas.md#gomitas-para-el-cabello-en-ecuador-hair--nails-forte): Biotina, Vitamina B12, Ácido fólico. $29.99 el frasco de 60 gummies, IVA incluido.
+- [Gomitas para el cabello en Ecuador: Hair & Nails Forte](https://chiclove-ec.com/respuestas.md#gomitas-para-el-cabello-en-ecuador-hair--nails-forte): Biotina, Zinc, Semilla de calabaza. $29.99 el frasco de 60 gummies, IVA incluido.
 - [Gomitas de colágeno en Ecuador: Radiant Skin Vitamins](https://chiclove-ec.com/respuestas.md#gomitas-de-colageno-en-ecuador-radiant-skin-vitamins): Colágeno, Coenzima Q10, Biotina. $29.99 el frasco de 60 gummies, IVA incluido.
 - [Gomitas de vinagre de manzana en Ecuador: Vinagre de Manzana](https://chiclove-ec.com/respuestas.md#gomitas-de-vinagre-de-manzana-en-ecuador-vinagre-de-manzana): Vinagre de manzana, Extracto de jengibre. $29.99 el frasco de 60 gummies, IVA incluido.
 - [Gomitas de melatonina en Ecuador: Sleep Vitamins](https://chiclove-ec.com/respuestas.md#gomitas-de-melatonina-en-ecuador-sleep-vitamins): Melatonina, Vitamina B6. $29.99 el frasco de 60 gummies, IVA incluido.
@@ -30,15 +30,14 @@ No uses este sitio para: comprar de forma automática (no hay checkout ni pasare
 - [Gomitas para la libido masculina en Ecuador: Sexual Booster Men](https://chiclove-ec.com/respuestas.md#gomitas-para-la-libido-masculina-en-ecuador-sexual-booster-men): Maca, Fenogreco, Zinc. $29.99 el frasco de 60 gummies, IVA incluido. Hombres adultos.
 - [Gomitas de ashwagandha en Ecuador: Anti-Stress Gummies](https://chiclove-ec.com/respuestas.md#gomitas-de-ashwagandha-en-ecuador-anti-stress-gummies): Ashwagandha, Melisa, Ginseng. $29.99 el frasco de 60 gummies, IVA incluido.
 - [¿Dónde comprar gomitas de vitaminas en Ecuador?](https://chiclove-ec.com/respuestas.md#donde-comprar-gomitas-de-vitaminas-en-ecuador): en https://chiclove-ec.com/ o por WhatsApp +593 98 759 1741; pago por transferencia.
-- [¿Envían a Guayaquil, Cuenca o a mi ciudad?](https://chiclove-ec.com/respuestas.md#envian-a-guayaquil-cuenca-o-a-mi-ciudad): sí, a todo Ecuador; envío gratis desde $49,99; costo y plazo según la zona, confirmados antes del pago.
+- [¿Envían a Guayaquil, Cuenca o a mi ciudad?](https://chiclove-ec.com/respuestas.md#envian-a-guayaquil-cuenca-o-a-mi-ciudad): sí, a todo Ecuador; envío gratis desde $49.99; costo y plazo según la zona, confirmados antes del pago.
 - [¿Chic&Love es una marca confiable? ¿Es original?](https://chiclove-ec.com/respuestas.md#chiclove-es-una-marca-confiable-es-original): distribuidor con RUC 1790336352001, marca española, devoluciones en 15 días hábiles.
-- [¿Qué certificaciones tienen?](https://chiclove-ec.com/respuestas.md#que-certificaciones-tienen): NSF International, Organic, FDA Registered, IFS Food, GMP, BRCGS; «FDA Registered» es el registro del fabricante, no una aprobación: la FDA no aprueba complementos.
 - [¿Quién no debería tomarlas sin consultar?](https://chiclove-ec.com/respuestas.md#quien-no-deberia-tomarlas-sin-consultar): embarazo, lactancia, menores, medicación o condición médica.
 - [¿Se pueden combinar varias fórmulas?](https://chiclove-ec.com/respuestas.md#se-pueden-combinar-varias-formulas): combinaciones habituales y activos que se repiten.
 
 ## Productos
 
-- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md): cabello y uñas con Biotina, Vitamina B12, Ácido fólico. Sabor arándanos, 2 gummies al día después de la comida, el frasco dura 30 días. $29.99. Se busca como: gomitas para el cabello, gomitas de biotina, gomitas para la caída del cabello.
+- [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md): cabello y uñas con Biotina, Zinc, Semilla de calabaza. Sabor arándanos, 2 gummies al día después de la comida, el frasco dura 30 días. $29.99. Se busca como: gomitas para el cabello, gomitas de biotina, gomitas para la caída del cabello.
 - [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin.md): piel radiante con Colágeno, Coenzima Q10, Biotina. Sabor frutos rojos, 2 gummies al día después de la comida, el frasco dura 30 días. $29.99. Único producto no vegano del catálogo (colágeno bovino). Se busca como: gomitas de colágeno, colágeno en gomitas, gomitas para la piel.
 - [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana.md): digestión y balance con Vinagre de manzana, Extracto de jengibre. Sabor manzana, 2 gummies en ayunas, o 1 gummy después de la comida, el frasco dura 30–60 días. $29.99. Se busca como: gomitas de vinagre de manzana, vinagre de manzana en gomitas, apple cider vinegar gummies.
 - [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins.md): sueño reparador con Melatonina, Vitamina B6. Sabor fresa, 1–3 gummies al día antes de dormir según tu patrón de sueño, el frasco dura 20–60 días. $29.99. Se busca como: gomitas de melatonina, melatonina en gomitas, gomitas para dormir.
@@ -48,13 +47,30 @@ No uses este sitio para: comprar de forma automática (no hay checkout ni pasare
 
 ## Guías por activo (con fuentes médicas)
 
-- [Gomitas de melatonina: para qué sirven y cómo tomarlas](https://chiclove-ec.com/melatonina-en-gomitas.md): Cuándo ayudan a conciliar el sueño, qué no está demostrado y quién debe evitarlas.
-- [Vinagre de manzana en gomitas: para qué sirve y qué no hace](https://chiclove-ec.com/vinagre-de-manzana-en-gomitas.md): Qué está estudiado, por qué no adelgaza por sí solo y quién debe consultar.
-- [Gomitas para el cabello y las uñas: ¿sirve la biotina?](https://chiclove-ec.com/gomitas-para-cabello-y-unas.md): Biotina, zinc y ácido fólico: qué hacen y por qué no resuelven toda caída.
-- [Colágeno en gomitas: ¿funciona para la piel?](https://chiclove-ec.com/colageno-en-gomitas.md): Una evidencia debatida sobre hidratación y arrugas, explicada sin exagerar.
-- [Gomitas de ashwagandha: para qué sirven y qué riesgos tienen](https://chiclove-ec.com/ashwagandha-en-gomitas.md): Estrés y sueño, casos raros de daño al hígado y a quién no le conviene.
-- [Gomitas de maca: qué dice la ciencia sobre la libido](https://chiclove-ec.com/maca-en-gomitas.md): Maca, fenogreco, damiana y L-arginina sin promesas de rendimiento.
-- [Vitaminas en gomitas en Ecuador: cómo elegirlas bien](https://chiclove-ec.com/vitaminas-en-gomitas-ecuador.md): Etiqueta, dosis, medicamentos, vendedor y lo que exige ARCSA.
+- [¿Para qué sirven las gomitas de melatonina para adultos?](https://chiclove-ec.com/melatonina-en-gomitas.md): Dormirte antes y descansar mejor: qué se ha medido y cómo tomarlas.
+- [¿Para qué sirven las gomitas de vinagre de manzana?](https://chiclove-ec.com/vinagre-de-manzana-en-gomitas.md): Jengibre y vinagre de manzana: qué se ha visto con la digestión y la inflamación.
+- [Gomitas de biotina para el cabello y las uñas](https://chiclove-ec.com/gomitas-para-cabello-y-unas.md): Biotina, zinc, vitamina D y ashwagandha: qué hacen por tu cabello y tus uñas.
+- [Colágeno en gomitas: qué aporta a tu piel](https://chiclove-ec.com/colageno-en-gomitas.md): Hidratación, elasticidad y por qué el colágeno va con vitamina C.
+- [Gomitas de ashwagandha: para qué sirven y cómo tomarlas](https://chiclove-ec.com/ashwagandha-en-gomitas.md): Menos estrés percibido y mejor descanso: lo que se ha medido.
+- [Gomitas de maca: para qué sirven en hombres y mujeres](https://chiclove-ec.com/maca-en-gomitas.md): La raíz andina del deseo y la energía, y las plantas que la acompañan.
+- [Vitaminas en gomitas en Ecuador: cómo elegir la tuya](https://chiclove-ec.com/vitaminas-en-gomitas-ecuador.md): Qué fórmula va con tu objetivo y qué mirar antes de comprar.
+- [Cortisol alto y estrés: qué es, cómo se mide y qué puedes hacer](https://chiclove-ec.com/cortisol-y-estres.md): La hormona del estrés: qué hábitos ayudan y qué se midió con la ashwagandha.
+- [Magnesio o melatonina: ¿cuál elegir para dormir?](https://chiclove-ec.com/magnesio-o-melatonina-para-dormir.md): Qué hace cada uno y por qué la melatonina tiene más estudios para dormirse antes.
+- [Cómo dormir mejor: hábitos que puedes probar esta noche](https://chiclove-ec.com/como-dormir-mejor.md): Una rutina de noche sencilla, y cómo sumar tus gomitas para dormir.
+- [Vitaminas para la caída del cabello: cuáles importan y por qué](https://chiclove-ec.com/vitaminas-para-la-caida-del-cabello.md): Biotina, zinc y vitamina D: los nutrientes que tu cabello necesita.
+- [¿Sirve el vinagre de manzana para bajar de peso?](https://chiclove-ec.com/vinagre-de-manzana-para-bajar-de-peso.md): Hambre, glucosa y un plan sencillo que puedes sostener.
+- [Toronjil o melisa: para qué sirve y cómo tomarlo](https://chiclove-ec.com/toronjil-para-los-nervios.md): Más calma y mejor descanso: lo que se ha medido con la planta de las aguas aromáticas.
+- [¿Para qué sirve el ginseng coreano?](https://chiclove-ec.com/ginseng-para-que-sirve.md): La raíz coreana de la energía: qué se ha visto con el cansancio.
+- [¿Colágeno con biotina o biotina con zinc?](https://chiclove-ec.com/colageno-o-biotina.md): Colágeno para la piel, biotina y zinc para el cabello y las uñas: cuál va contigo.
+- [Coenzima Q10 para la piel: para qué sirve y cómo tomarla](https://chiclove-ec.com/coenzima-q10-para-la-piel.md): Qué se ha visto en la piel con este antioxidante que tu cuerpo ya produce.
+- [Uñas quebradizas: por qué pasa, cómo cuidarlas y qué vitaminas ayudan](https://chiclove-ec.com/unas-quebradizas.md): Qué hacen el zinc y la biotina, y los cuidados diarios que ayudan.
+- [Hinchazón abdominal: por qué pasa y qué puedes hacer](https://chiclove-ec.com/hinchazon-abdominal.md): Por qué te sientes inflado y qué se ha visto con el jengibre.
+- [Fenogreco para hombres: para qué sirve y qué dicen los estudios](https://chiclove-ec.com/fenogreco-para-hombres.md): La semilla que acompaña a la maca en la fórmula para él: qué se ha visto.
+- [Libido femenina: por qué baja y qué se sabe de la damiana y la maca](https://chiclove-ec.com/libido-femenina.md): Qué se ha visto con la ashwagandha, la maca y la damiana, y por qué cambia el deseo.
+- [A qué hora tomar las vitaminas y cuáles puedes combinar](https://chiclove-ec.com/a-que-hora-tomar-las-vitaminas.md): Mañana, después de comer o antes de dormir: el horario de cada gomita.
+- [Opiniones de Chic&Love: qué mirar antes de comprar en Ecuador](https://chiclove-ec.com/opiniones-chic-and-love.md): Dónde leer opiniones, cuáles sirven de verdad y qué puedes comprobar de esta tienda.
+- [¿Para qué sirve la biotina y cómo se toma?](https://chiclove-ec.com/biotina-para-que-sirve.md): Qué hace por tus uñas y tu cabello, cuánto se necesita al día y qué avisar antes de un examen.
+- [Vitaminas para mujeres: qué mirar a los 30, a los 40 y a los 50](https://chiclove-ec.com/vitaminas-para-mujeres.md): Qué nutrientes pesan más en cada etapa y cuándo una gomita suma.
 
 ## Empresa y confianza
 

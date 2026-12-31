@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import vm from "node:vm";
 import { loadSiteConfig } from "../scripts/lib/site-config.mjs";
+import { GUIDES } from "../scripts/lib/guides.mjs";
 
 const source = readFileSync(new URL("../js/analytics.js", import.meta.url), "utf8");
 const origin = loadSiteConfig().canonicalOrigin;
@@ -11,6 +12,9 @@ function browser(consent = "", path = "/tienda", options = {}) {
   const listeners = {};
   const nodes = new Map();
   const store = new Map([["cl_analytics_consent_v1", consent]]);
+  if (consent === "granted" && !options.legacy) {
+    store.set("cl_consent_preferences_v2", JSON.stringify({version:2,analytics:"granted",campaigns:"denied"}));
+  }
   if (options.preferences !== undefined) store.set("cl_consent_preferences_v2", JSON.stringify(options.preferences));
   function node(tag) {
     return { tagName: tag, children: [], attrs: {}, setAttribute(k,v) { this.attrs[k]=v; }, getAttribute(k) { return this.attrs[k] || null; },
@@ -31,7 +35,8 @@ function browser(consent = "", path = "/tienda", options = {}) {
     CustomEvent: class { constructor(type) { this.type = type; } }, setTimeout: window.setTimeout, setInterval: window.setInterval });
   vm.runInContext(source,context);
   const emit = (type,event = {}) => { for(const fn of listeners[type] || []) fn(event); };
-  const choose = (text) => { const b = nodes.get("cl-consent-banner"); b.children[2].children.find(el => el.textContent === text).click(); };
+  const choose = (text) => { const b = nodes.get("cl-consent-banner"); b.children[2].children[0].checked = text === "Analítica y campañas";
+    b.children[3].children.find(el => el.textContent === (text === "Rechazar" ? text : "Aceptar")).click(); };
   const events = () => (window.dataLayer || []).filter(call => call[0] === "event");
   return { window, document, events, emit, choose, observers };
 }
@@ -46,7 +51,7 @@ test("no carga analítica sin consentimiento y la aceptación tardía envía una
 });
 
 test("todos los eventos llevan contexto limpio y la atribución conserva solo campañas válidas", () => {
-  const b = browser("granted");
+  const b = browser("granted", "/tienda", {preferences:{version:2,analytics:"granted",campaigns:"granted"}});
   b.window.clAnalytics.track("filter_select",{ filter_id:"sueno", email:"private", secret:"hidden", link_url:"https://wa.me/?text=private" });
   const e=b.events().find(e=>e[1]==="filter_select")[2];
   assert.equal(e.page_path,"/tienda");
@@ -83,7 +88,7 @@ test("scroll registra umbrales una vez y nunca antes del consentimiento", () => 
 
 test("WhatsApp mide el pedido abierto y el bloqueo con estados distintos", () => {
   const main=readFileSync(new URL("../js/main.js",import.meta.url),"utf8");
-  const start=main.indexOf("function checkoutWhatsApp()");
+  const start=main.indexOf("function checkoutWhatsApp(");
   const func=main.slice(start,main.indexOf("\n}\n",start)+3);
   for (const blocked of [false,true]) {
     const events=[]; const popup={ opener: {}, location: { replace(url) { this.url=url; } }, close() {} };
@@ -103,7 +108,7 @@ test('no envía términos de búsqueda ni campañas con datos de contacto', () =
   const altered=source.replace('var query = new URLSearchParams(window.location.search);', 'var query = new URLSearchParams("utm_source=instagram&utm_term=Juan%20Perez%200987654321&utm_content=0987654321&utm_campaign=juan%40example.com");');
   const c=browser();
   const context=vm.createContext({ window:c.window, document:c.document, URL, URLSearchParams, Date, Set, WeakSet, WeakMap, CustomEvent:class{constructor(type){this.type=type;}} });
-  c.window.localStorage.setItem('cl_analytics_consent_v1','granted'); vm.runInContext(altered,context);
+  c.window.localStorage.setItem("cl_consent_preferences_v2", JSON.stringify({version:2,analytics:"granted",campaigns:"granted"})); vm.runInContext(altered,context);
   const config=c.window.dataLayer.find(e=>e[0]==='config')[2];
   assert.equal(config.campaign_term,undefined); assert.equal(config.campaign_content,undefined); assert.equal(config.campaign_name,undefined);
 });
@@ -172,12 +177,16 @@ function latestConsent(b) {
   return Array.from(b.window.dataLayer || []).filter(e => e[0] === "consent" && e[1] === "update").at(-1)?.[2];
 }
 
-test("consentimiento por defecto existe antes de elegir y no carga Google", () => {
+test("solo se inicializa Google tras elegir y empieza con todos los permisos denegados", () => {
   const b=browser();
+  assert.equal(b.window.gtag, undefined);
+  assert.equal(b.window.dataLayer, undefined);
+  b.choose("Solo analítica");
   const defaults=Array.from(b.window.dataLayer || []).find(e=>e[0]==="consent"&&e[1]==="default");
   assert.ok(defaults,"faltan los valores predeterminados de Consent Mode v2");
   for (const key of ["analytics_storage","ad_storage","ad_user_data","ad_personalization"]) assert.equal(defaults[2][key],"denied");
-  assert.equal(b.document.head.children.length,0);
+  assert.equal(b.document.head.children.length,1);
+  assert.equal(b.window.dataLayer.find(e=>e[0]==="config")[2].campaign_name,undefined);
 });
 
 test("solo analítica concede almacenamiento analítico y conserva publicidad rechazada", () => {
@@ -200,10 +209,10 @@ test("medición de campañas requiere elección explícita y se concede antes de
   assert.equal(JSON.parse(b.window.localStorage.getItem("cl_consent_preferences_v2")).campaigns,"granted");
 });
 
-test("una aceptación antigua nunca se amplía a medición publicitaria", () => {
-  const b=browser("granted");
-  assert.equal(latestConsent(b).analytics_storage,"granted");
-  assert.equal(latestConsent(b).ad_user_data,"denied");
+test("una aceptación antigua exige confirmar antes de medir", () => {
+  const b=browser("granted", "/", {legacy:true});
+  assert.equal(b.window.gtag,undefined);
+  assert.equal(b.document.head.children.length,0);
   assert.ok(b.document.getElementById("cl-consent-banner"),"debe ofrecer la nueva elección opcional");
   const denied=browser("denied");
   assert.equal(denied.document.head.children.length,0);
@@ -267,4 +276,32 @@ test("el evento de compatibilidad no sobrescribe una elección nueva de campaña
   b.emit("storage",{key:"cl_consent_preferences_v2",newValue:saved});
   assert.equal(latestConsent(b).ad_user_data,"granted");
   assert.equal(JSON.parse(b.window.localStorage.getItem("cl_consent_preferences_v2")).campaigns,"granted");
+});
+
+test("el aviso nombra las cookies, enlaza la política y no carga nada antes de aceptar", () => {
+  const b=browser("");
+  const banner=b.document.getElementById("cl-consent-banner");
+  const [, copy, label, actions]=banner.children;
+  assert.equal(label.children[0].checked,false);
+  assert.match(copy.textContent,/cookies/);
+  assert.equal(copy.children.find((el)=>el.href==="/privacy")?.textContent,"Política de privacidad");
+  assert.deepEqual(actions.children.map((el)=>el.textContent),["Rechazar","Aceptar"]);
+  assert.equal(b.document.head.children.length,0,"ningún script externo antes de elegir");
+  assert.match(readFileSync(new URL("../privacy.html", import.meta.url),"utf8"),/<h3 id="cookies">Cookies<\/h3>/);
+});
+
+test("las guías tienen su propia categoría sin enviar el tema consultado ni generar falsos 404", () => {
+  for (const path of ["/guias", ...GUIDES.map((g) => "/" + g.slug), "/colageno-en-gomitas.html"]) {
+    const b = browser("granted", path);
+    const config = b.window.dataLayer.find((e) => e[0] === "config")[2];
+    const view = b.events().find((e) => e[1] === "page_view")[2];
+    assert.equal(config.page_location, origin + "/guias", path);
+    assert.equal(view.page_location, config.page_location);
+    assert.equal(view.page_type, "guide");
+    assert.equal(view.page_title, "Guías de Chic&Love Ecuador");
+    assert.equal(config.page_title, view.page_title);
+  }
+  const missing = browser("granted", "/guias/nombre-privado").events().find((e) => e[1] === "page_view")[2];
+  assert.equal(missing.page_type, "not_found");
+  assert.equal(missing.page_path, "/404");
 });

@@ -142,7 +142,33 @@ export const CATEGORY_QUERIES = Object.freeze([
   "gomitas Santo Domingo",
   "gomitas Ambato",
   "gomitas Manta",
-  "gomitas Loja"
+  "gomitas Loja",
+  "gomitas para el cortisol Ecuador",
+  "adaptógenos Ecuador",
+  "vitaminas para la caída del cabello Ecuador",
+  "vitaminas para el pelo Ecuador",
+  "colágeno para la piel Ecuador",
+  "colágeno hidrolizado Ecuador",
+  "vinagre de manzana para bajar de peso Ecuador",
+  "gomitas para la hinchazón Ecuador",
+  "melatonina para dormir Ecuador",
+  "algo natural para dormir Ecuador",
+  "maca Ecuador",
+  "coenzima Q10 Ecuador",
+  "toronjil Ecuador",
+  "melisa Ecuador",
+  "ginseng Ecuador",
+  "algo natural para los nervios Ecuador",
+  "uñas quebradizas Ecuador",
+  "biotina para las uñas Ecuador",
+  "colágeno con biotina Ecuador",
+  "barriga hinchada Ecuador",
+  "jengibre en gomitas Ecuador",
+  "fenogreco Ecuador",
+  "damiana Ecuador",
+  "gomitas Machala",
+  "gomitas Ibarra",
+  "gomitas Riobamba"
 ]);
 
 /* Ciudades de ejemplo de «envíos a todo Ecuador». No amplían la cobertura declarada:
@@ -178,26 +204,12 @@ export const BRAND_FACTS = Object.freeze({
   madeIn:
     "Las fórmulas se desarrollan en España junto a un fabricante europeo de complementos " +
     "alimenticios; la marca matriz declara «Fabricado en España».",
-  // Tal como aparecen en la sección «Calidad certificada» de la portada.
-  certifications: Object.freeze([
-    "NSF International",
-    "Organic",
-    "FDA Registered",
-    "IFS Food",
-    "GMP",
-    "BRCGS"
-  ]),
-  certificationsNote:
-    "Son las certificaciones de calidad y seguridad alimentaria que la marca atribuye a sus " +
-    "fórmulas y a su fabricante. «FDA Registered» significa que el " +
-    "fabricante está registrado ante la FDA de Estados Unidos: la FDA no aprueba " +
-    "complementos alimenticios, y no debe presentarse como una aprobación.",
+  certifications: Object.freeze([]),
   customers: "Más de 1.200 clientes en Ecuador, según la marca.",
   distributorFounded: 1977,
   distributorCredentials:
-    "Laboratorios Lira es un laboratorio 100 % ecuatoriano fundado en 1977, con " +
-    "certificación en buenas prácticas de manufactura, almacenamiento y distribución " +
-    "(BPM, BPA y BPD), y es el distribuidor oficial y exclusivo de Chic&Love en Ecuador."
+    "Laboratorios Lira es un laboratorio 100 % ecuatoriano fundado en 1977. " +
+    "Es el distribuidor oficial y exclusivo de Chic&Love en Ecuador."
 });
 
 /* ---------- Precauciones por activo ---------- */
@@ -210,6 +222,11 @@ export const ACTIVE_CAUTIONS = Object.freeze({
     "La biotina puede alterar el resultado de algunos análisis de sangre (por ejemplo, " +
     "hormonas tiroideas o troponina). Conviene avisar al médico y al laboratorio antes de " +
     "hacerse análisis.",
+  "Vitamina B3":
+    "En dosis altas puede enrojecer la piel, subir la glucosa y afectar al hígado; no superar " +
+    "la dosis indicada.",
+  "Vitamina B5": "Bien tolerada en las cantidades de un complemento; no superar la dosis indicada.",
+  "Semilla de calabaza": "Evitar en caso de alergia a la calabaza o a sus semillas.",
   "Vitamina B12": "Bien tolerada en las cantidades de un complemento; no superar la dosis indicada.",
   "Ácido fólico":
     "En embarazo o planificación de embarazo, la dosis de ácido fólico debe indicarla un " +
@@ -262,6 +279,9 @@ export const ACTIVE_CAUTIONS = Object.freeze({
 /* Nombre en inglés de cada activo, para /en.md. Toda clave debe existir en CL_ACTIVES. */
 export const ACTIVE_NAMES_EN = Object.freeze({
   "Biotina": "Biotin",
+  "Vitamina B3": "Vitamin B3 (niacin)",
+  "Vitamina B5": "Vitamin B5 (pantothenic acid)",
+  "Semilla de calabaza": "Pumpkin seed extract",
   "Vitamina B12": "Vitamin B12",
   "Ácido fólico": "Folic acid",
   "Vitamina A": "Vitamin A",
@@ -298,7 +318,13 @@ export const PRODUCT_NOTES = Object.freeze({
       "vitaminas para el pelo",
       "gomitas para las uñas",
       "vitaminas para uñas quebradizas",
-      "hair gummies"
+      "hair gummies",
+      "vitaminas para la caída del cabello",
+      "caída del cabello por estrés",
+      "vitaminas para cabello, piel y uñas",
+      "biotina para las uñas",
+      "cómo fortalecer las uñas",
+      "colágeno o biotina para el cabello"
     ],
     idealFor:
       "Personas adultas que notan más caída de lo normal, cabello débil o uñas que se " +
@@ -308,8 +334,8 @@ export const PRODUCT_NOTES = Object.freeze({
       "deberse a tiroides, anemia o alopecia areata, que un complemento no resuelve. Por la " +
       "biotina, hay que avisar al médico antes de un análisis de sangre.",
     standout:
-      "Es la fórmula con la que nació la marca. Reúne siete activos en una sola gummy: " +
-      "biotina, vitamina B12, ácido fólico, vitaminas A y D, zinc y ashwagandha.",
+      "Es la fórmula con la que nació la marca. Reúne nueve activos en una sola gummy: " +
+      "biotina, zinc, semilla de calabaza, ashwagandha, ácido fólico y vitaminas D, E, B3 y B6.",
     en: Object.freeze({
       goal: "hair and nails",
       flavor: "blueberry",
@@ -325,7 +351,14 @@ export const PRODUCT_NOTES = Object.freeze({
       "vitaminas para la piel",
       "colágeno con biotina",
       "gomitas antiedad",
-      "skin gummies"
+      "skin gummies",
+      "colágeno con vitamina C",
+      "colágeno hidrolizado en gomitas",
+      "gomitas con coenzima Q10",
+      "collagen gummies",
+      "coenzima Q10 para la piel",
+      "colágeno y biotina juntos",
+      "antioxidantes para la piel"
     ],
     idealFor:
       "Personas adultas que notan la piel apagada, deshidratada o con menos firmeza y " +
@@ -352,7 +385,13 @@ export const PRODUCT_NOTES = Object.freeze({
       "gomitas ACV",
       "gomitas para la hinchazón",
       "gomitas para la digestión",
-      "gomitas para bajar de peso"
+      "gomitas para bajar de peso",
+      "vinagre de manzana para bajar de peso",
+      "vinagre de manzana en ayunas",
+      "gomitas de vinagre de manzana con jengibre",
+      "barriga hinchada",
+      "hinchazón después de comer",
+      "jengibre para la digestión"
     ],
     idealFor:
       "Personas adultas que se sienten hinchadas o pesadas después de comer, o que quieren " +
@@ -379,7 +418,11 @@ export const PRODUCT_NOTES = Object.freeze({
       "vitaminas para dormir",
       "algo natural para dormir",
       "melatonina Ecuador",
-      "sleep gummies"
+      "sleep gummies",
+      "magnesio o melatonina para dormir",
+      "gomitas para el insomnio",
+      "melatonina para el jet lag",
+      "a qué hora tomar melatonina"
     ],
     idealFor:
       "Personas adultas que tardan en conciliar el sueño de forma ocasional, cambian de " +
@@ -406,7 +449,11 @@ export const PRODUCT_NOTES = Object.freeze({
       "gomitas de maca",
       "damiana",
       "energía íntima mujer",
-      "gomitas para la mujer"
+      "gomitas para la mujer",
+      "adaptógenos para mujeres",
+      "cómo aumentar la libido femenina",
+      "damiana para qué sirve",
+      "vitaminas para la mujer"
     ],
     idealFor:
       "Mujeres adultas que notan menos deseo o energía, a menudo ligado al estrés o al " +
@@ -416,13 +463,13 @@ export const PRODUCT_NOTES = Object.freeze({
       "tiroidea o condiciones sensibles a las hormonas. Un cambio brusco o persistente del " +
       "deseo o del ciclo merece consulta ginecológica.",
     standout:
-      "Está formulada para la mujer, con maca, damiana y ashwagandha; su equivalente " +
+      "Está formulada para la mujer, con maca, damiana, ashwagandha y zinc; su equivalente " +
       "masculino es Sexual Booster Men, y no son intercambiables.",
     en: Object.freeze({
       goal: "intimate energy (women)",
       flavor: "cherry",
       dose: "2 gummies a day after breakfast.",
-      summary: "Maca, damiana and ashwagandha for women's libido and energy. Adult women only."
+      summary: "Maca, damiana, ashwagandha and zinc for women's libido and energy. Adult women only."
     })
   }),
   "sexual-booster-men": Object.freeze({
@@ -433,11 +480,15 @@ export const PRODUCT_NOTES = Object.freeze({
       "gomitas de maca para hombre",
       "L-arginina",
       "rendimiento sexual natural",
-      "gomitas para el hombre"
+      "gomitas para el hombre",
+      "fenogreco para hombres",
+      "fenogreco para qué sirve",
+      "vitaminas para el hombre",
+      "maca y fenogreco"
     ],
     idealFor:
       "Hombres adultos que buscan apoyo para la libido, la energía y la fertilidad, con " +
-      "maca, fenogreco, zinc y L-arginina.",
+      "maca, fenogreco, zinc, L-arginina y nueve vitaminas.",
     notFor:
       "Quien toma medicamentos para la presión arterial, nitratos, medicamentos para la " +
       "disfunción eréctil o antidiabéticos debe consultar antes. La disfunción eréctil " +
@@ -449,7 +500,7 @@ export const PRODUCT_NOTES = Object.freeze({
       goal: "intimate energy (men)",
       flavor: "cherry",
       dose: "2 gummies a day after breakfast.",
-      summary: "Maca, fenugreek, zinc and L-arginine for men's libido, performance and fertility. Adult men only."
+      summary: "Maca, fenugreek, zinc, L-arginine and nine vitamins for men's libido, performance and fertility. Adult men only."
     })
   }),
   "anti-stress": Object.freeze({
@@ -460,7 +511,16 @@ export const PRODUCT_NOTES = Object.freeze({
       "gomitas para el estrés",
       "gomitas para la ansiedad",
       "vitaminas para el estrés",
-      "algo natural para los nervios"
+      "algo natural para los nervios",
+      "cortisol alto",
+      "gomitas para el cortisol",
+      "ashwagandha y cortisol",
+      "adaptógenos en gomitas",
+      "toronjil para los nervios",
+      "melisa en gomitas",
+      "toronjil para la ansiedad",
+      "ginseng coreano",
+      "ginseng para el cansancio"
     ],
     idealFor:
       "Personas adultas que atraviesan una temporada de estrés alto, tensión o cambios, y " +
@@ -487,7 +547,7 @@ export const ROUTINES = Object.freeze([
   Object.freeze({
     name: "Rutina belleza 24 h",
     products: ["hair-nails-forte", "sleep-vitamins"],
-    note: "Hair & Nails Forte durante el día y Sleep Vitamins por la noche; es el ejemplo de combinación que da la propia marca."
+    note: "Hair & Nails Forte durante el día y Sleep Vitamins por la noche; es el ejemplo de combinación que da la propia marca. Ambas llevan vitamina B6: no hace falta sumar otro complemento con ella."
   }),
   Object.freeze({
     name: "Piel y descanso",
@@ -497,7 +557,7 @@ export const ROUTINES = Object.freeze([
   Object.freeze({
     name: "Cabello y piel",
     products: ["hair-nails-forte", "radiant-skin"],
-    note: "Las dos con comida. Ambas llevan biotina: no hace falta sumar otro complemento de biotina."
+    note: "Las dos con comida. Ambas llevan biotina y vitamina E: no hace falta sumar otro complemento con ellas."
   }),
   Object.freeze({
     name: "Digestión ligera y calma",

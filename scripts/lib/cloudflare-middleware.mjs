@@ -35,7 +35,15 @@ function withNegotiationHeaders(headers, markdownPath) {
   return merged;
 }
 
-export function createPagesMiddleware({ canonicalOrigin, cloudflare }) {
+/* `/css/*` y `/js/*` se guardan un año. Mientras un despliegue se propaga, un nodo con la
+   versión anterior puede recibir ya la URL con el token nuevo: respondería con el archivo
+   viejo y Cloudflare lo guardaría bajo ese token (pasó el 30-12-2026 con story.js). Por eso
+   solo es cacheable lo que se pide con el token de este mismo despliegue. */
+function isForeignAsset(url, assetToken) {
+  return /^\/(?:css|js)\//.test(url.pathname) && url.searchParams.get("v") !== assetToken;
+}
+
+export function createPagesMiddleware({ canonicalOrigin, cloudflare, assetToken }) {
   const pagesHost = cloudflare.projectName + ".pages.dev";
 
   return async function onRequest(context) {
@@ -50,6 +58,12 @@ export function createPagesMiddleware({ canonicalOrigin, cloudflare }) {
     }
     const response = await respond(context);
     const headers = searchHeaders(url, response.status, response.headers);
+    // Impide que el proxy inyecte Web Analytics antes de que el visitante decida.
+    // También cubre rutas sin extensión y respuestas HTML de error.
+    if (/^text\/html\b/i.test(headers.get("Content-Type") || "")) {
+      headers.set("Cache-Control", "public, max-age=0, must-revalidate, no-transform");
+    }
+    if (isForeignAsset(url, assetToken)) headers.set("Cache-Control", "no-store");
     // Las previews siguen disponibles para revisar cambios, sin entrar al índice.
     if (url.hostname.endsWith("." + pagesHost)) headers.set("X-Robots-Tag", "noindex");
     return new Response(context.request.method === "HEAD" ? null : response.body, {

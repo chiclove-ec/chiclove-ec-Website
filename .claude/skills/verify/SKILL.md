@@ -58,6 +58,9 @@ Flujos que importan:
   `/anti-stress.html`.
 - Móvil 320px y 390px: burger abre menú; `document.documentElement.scrollWidth - document.documentElement.clientWidth` debe ser exactamente 0.
 - Uniformidad visual: verificar que se respetan los tokens y principios de [`docs/estandares-de-diseno-y-desarrollo.md`](../../../docs/estandares-de-diseno-y-desarrollo.md) (paleta `--paper`/`--card`/`--ink`, botones en píldora, micro-interacciones hover).
+- Gomita: la portada debe funcionar igual con WebGL, sin él (`--disable-3d-apis`) y con `reducedMotion: "reduce"`.
+  Un Chromium sin tarjeta gráfica (SwiftShader) enseña la imagen fija a propósito. Para ver ahí el 3D, haz que
+  `WebGLRenderingContext.prototype.getParameter` devuelva otro nombre para `0x9246` con `addInitScript`.
 
 ## Gotchas
 

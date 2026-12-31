@@ -1,7 +1,7 @@
 # Tienda Chic&Love Ecuador — catálogo completo
 
 > Las siete fórmulas de Chic&Love disponibles en Ecuador, en gomitas (gummies), con precio,
-> objetivo, sabor, dosis y activos. Precio de catálogo por frasco de 60 gummies: $29.99, pack x2 $49.99, pack x3 $74.99. Envío gratis en compras desde $49,99. IVA incluido.
+> objetivo, sabor, dosis y activos. Precio de catálogo por frasco de 60 gummies: $29.99, pack x2 $49.99, pack x3 $74.99. Envío gratis en compras desde $49.99. IVA incluido.
 
 Los pedidos se cierran por WhatsApp (+593 98 759 1741) con pago por
 transferencia bancaria. Los precios publicados incluyen IVA y son los vigentes en la tienda.
@@ -11,27 +11,29 @@ Puedes solicitar una devolución o cambio dentro de los 15 días hábiles poster
 
 ## Hair & Nails Forte
 
-Cabello más fuerte. Uñas de acero. La fórmula forte con biotina, ashwagandha y extracto de semilla de calabaza pensada para el cuidado diario de cabello y uñas.
+Biotina y zinc para tu rutina diaria. La fórmula forte con biotina, ashwagandha y extracto de semilla de calabaza pensada para el cuidado diario de cabello y uñas.
 
 - **Objetivo:** Cabello y uñas
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Arándanos
 - **Dosis:** 2 gummies al día después de la comida.
+- **Duración:** Un frasco dura unos 30 días.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
-- **Activos:** Biotina, Vitamina B12, Ácido fólico, Vitamina A, Vitamina D, Ashwagandha, Zinc
+- **Activos:** Biotina, Zinc, Semilla de calabaza, Ashwagandha, Vitamina D, Vitamina E, Vitamina B3, Vitamina B6, Ácido fólico
 - **Se busca como:** gomitas para el cabello, gomitas de biotina, gomitas para la caída del cabello, vitaminas para el pelo
 - **Ficha completa:** [hair-nails-forte.md](https://chiclove-ec.com/hair-nails-forte.md), [versión HTML](https://chiclove-ec.com/hair-nails-forte)
 
 ## Radiant Skin Vitamins
 
-Tu piel, en modo glow. Colágeno, coenzima Q10 y biotina en una gummy para acompañar tu rutina de cuidado de la piel.
+Colágeno y vitamina C en sabor frutos rojos. Colágeno, coenzima Q10 y biotina en una gummy para acompañar tu rutina de cuidado de la piel.
 
 - **Objetivo:** Piel radiante
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Frutos rojos
 - **Dosis:** 2 gummies al día después de la comida.
+- **Duración:** Un frasco dura unos 30 días.
 - **Distintivos:** Sin gluten, Sin lactosa
 - **Activos:** Colágeno, Coenzima Q10, Biotina, Vitamina C, Vitamina E
 - **Se busca como:** gomitas de colágeno, colágeno en gomitas, gomitas para la piel, vitaminas para la piel
@@ -39,13 +41,14 @@ Tu piel, en modo glow. Colágeno, coenzima Q10 y biotina en una gummy para acomp
 
 ## Vinagre de Manzana
 
-Digestión ligera. Vinagre de manzana con extracto de jengibre en gummies, sin el sabor ácido del vinagre líquido.
+Vinagre y jengibre con sabor a manzana. Vinagre de manzana con extracto de jengibre en gummies, sin el sabor ácido del vinagre líquido.
 
 - **Objetivo:** Digestión y balance
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Manzana
 - **Dosis:** 2 gummies en ayunas, o 1 gummy después de la comida.
+- **Duración:** Un frasco dura entre 30 y 60 días.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
 - **Activos:** Vinagre de manzana, Extracto de jengibre
 - **Se busca como:** gomitas de vinagre de manzana, vinagre de manzana en gomitas, apple cider vinegar gummies, gomitas ACV
@@ -53,13 +56,14 @@ Digestión ligera. Vinagre de manzana con extracto de jengibre en gummies, sin e
 
 ## Sleep Vitamins
 
-Duerme profundo. Despierta increíble. Melatonina + vitamina B6 para acompañar tu rutina de descanso.
+Melatonina y vitamina B6 para la noche. Melatonina + vitamina B6 para acompañar tu rutina de descanso.
 
 - **Objetivo:** Sueño reparador
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Fresa
 - **Dosis:** 1–3 gummies al día antes de dormir según tu patrón de sueño.
+- **Duración:** Un frasco dura entre 20 y 60 días.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
 - **Activos:** Melatonina, Vitamina B6
 - **Se busca como:** gomitas de melatonina, melatonina en gomitas, gomitas para dormir, vitaminas para dormir
@@ -67,29 +71,31 @@ Duerme profundo. Despierta increíble. Melatonina + vitamina B6 para acompañar 
 
 ## Sexual Booster Women
 
-Enciende tu energía. Maca y damiana 100% naturales que se usan tradicionalmente para acompañar la energía y el deseo.
+Maca y damiana con sabor a cereza. Maca, damiana, ashwagandha y zinc en una fórmula para la rutina íntima de mujeres adultas.
 
 - **Objetivo:** Energía íntima
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Cereza
 - **Dosis:** 2 gummies al día después del desayuno.
+- **Duración:** Un frasco dura unos 30 días.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
-- **Activos:** Maca, Damiana, Ashwagandha
+- **Activos:** Maca, Damiana, Ashwagandha, Zinc
 - **Se busca como:** gomitas para la libido femenina, maca para mujeres, vitaminas para el deseo sexual femenino, gomitas de maca
 - **Ficha completa:** [sexual-booster-women.md](https://chiclove-ec.com/sexual-booster-women.md), [versión HTML](https://chiclove-ec.com/sexual-booster-women)
 
 ## Sexual Booster Men
 
-Rendimiento al máximo. Maca y fenogreco con zinc y L-arginina para acompañar la energía del hombre adulto.
+Maca, fenogreco y zinc en cada gummy. Maca y fenogreco con zinc y L-arginina para acompañar la energía del hombre adulto.
 
 - **Objetivo:** Energía íntima
 - **Precio:** $29.99, pack x2 $49.99, pack x3 $74.99
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Cereza
 - **Dosis:** 2 gummies al día después del desayuno.
+- **Duración:** Un frasco dura unos 30 días.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
-- **Activos:** Maca, Fenogreco, Zinc, L-arginina
+- **Activos:** Maca, Fenogreco, Zinc, L-arginina, Vitamina A, Vitamina C, Vitamina D, Vitamina E, Vitamina B5, Vitamina B6, Biotina, Ácido fólico, Vitamina B12
 - **Se busca como:** gomitas para la libido masculina, maca para hombres, vitaminas para la fertilidad masculina, gomitas de maca para hombre
 - **Ficha completa:** [sexual-booster-men.md](https://chiclove-ec.com/sexual-booster-men.md), [versión HTML](https://chiclove-ec.com/sexual-booster-men)
 
@@ -102,6 +108,7 @@ Serenidad para días intensos. Ashwagandha, melisa y ginseng para acompañar las
 - **Disponibilidad:** Disponible. La disponibilidad se confirma por WhatsApp; no hay stock en tiempo real.
 - **Sabor:** Naranja
 - **Dosis:** 2 gummies al día durante periodos de mucha exigencia.
+- **Duración:** Un frasco dura unos 30 días.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
 - **Activos:** Ashwagandha, Melisa, Ginseng
 - **Se busca como:** gomitas de ashwagandha, ashwagandha en gomitas, ashwagandha Ecuador, gomitas para el estrés

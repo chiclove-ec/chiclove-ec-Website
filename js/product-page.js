@@ -21,6 +21,8 @@
   var inStock = clInStock(product);
 
   // Tema de acento por producto
+  // La dirección heredada (?id=) no trae la fórmula en el HTML: de ella salen sus colores.
+  document.body.setAttribute("data-product-id", product.id);
   document.documentElement.style.setProperty("--a", product.accent);
   document.documentElement.style.setProperty("--a-dark", product.accentDark);
   document.documentElement.style.setProperty("--a-soft", product.soft);
@@ -107,7 +109,7 @@
     var savePack2 = originalPack2 - product.pricePack;
     var savePack3 = originalPack3 - product.pricePack3;
     variants = [
-      { key: "uno", name: "1 frasco", sub: promo ? "Antes " + clMoney(product.price) + ", ahorras " + clMoney(saveSingle) : "60 gummies para 1 mes", price: singlePrice, badge: promo ? "−" + clPromoPercent(product) + "%" : "" }
+      { key: "uno", name: "1 frasco", sub: promo ? "Antes " + clMoney(product.price) + ", ahorras " + clMoney(saveSingle) : clBottleLabel(product), price: singlePrice, badge: promo ? "−" + clPromoPercent(product) + "%" : "" }
     ];
     // Durante una promo de solo frasco los packs no se ofrecen: costarían más que
     // comprar la misma cantidad de frascos sueltos al precio promocional.
@@ -294,6 +296,8 @@
     window.addEventListener("resize", queueStickyUpdate);
     updateSticky();
   }
+
+  document.body.classList.add("pd-ready");
 
   // Relacionados: excluir el producto actual y re-renderizar
   var related = document.getElementById("related-grid");

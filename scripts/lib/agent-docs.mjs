@@ -212,8 +212,6 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
         "), RUC " + CL_LEGAL.ruc + ", " + CL_LEGAL.address + ". " + BRAND_FACTS.distributorCredentials,
       "- **Marca y origen:** " + BRAND_FACTS.parentBrand + ", marca de " + BRAND_FACTS.parentCountry +
         " fundada por " + BRAND_FACTS.founder + " (" + BRAND_FACTS.parentSite + "). " + BRAND_FACTS.madeIn,
-      "- **Certificaciones que publica la marca:** " + BRAND_FACTS.certifications.join(", ") + ". " +
-        BRAND_FACTS.certificationsNote,
       "- **Clientes:** " + BRAND_FACTS.customers,
       "- **Devoluciones:** " + returnsRuleEs(CL_LEGAL.returnDays) + ". " + RETURNS_OPENED_ES,
       "- **Canales oficiales:** WhatsApp " + whatsapp + ", Instagram @" + catalog.CL_INSTAGRAM +
@@ -236,13 +234,13 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
     const q = query.toLowerCase();
     if (EXAMPLE_CITIES.some((city) => q.includes(city.toLowerCase()))) return Q_CITIES;
     if (/vegan|sin gluten/.test(q)) return Q_VEGAN;
-    if (/mujeres|hombres|maca/.test(q)) return Q_GENDER;
+    if (/mujeres|hombres|maca|fenogreco|damiana/.test(q)) return Q_GENDER;
     const byActive = [
-      [/colágeno|piel/, "radiant-skin"],
-      [/melatonina|dormir/, "sleep-vitamins"],
-      [/ashwagandha|estrés/, "anti-stress"],
-      [/vinagre de manzana|digestión/, "vinagre-de-manzana"],
-      [/biotina|cabello|uñas/, "hair-nails-forte"]
+      [/colágeno|piel|q10/, "radiant-skin"],
+      [/melatonina|dormir|sueño/, "sleep-vitamins"],
+      [/ashwagandha|estrés|cortisol|adaptógeno|toronjil|melisa|ginseng|nervios/, "anti-stress"],
+      [/vinagre de manzana|digestión|hinchazón|hinchada|jengibre|peso/, "vinagre-de-manzana"],
+      [/biotina|cabello|pelo|uñas/, "hair-nails-forte"]
     ].find(([pattern]) => pattern.test(q));
     return byActive ? productHeading(byId(byActive[1])) : Q_WHERE;
   }
@@ -356,7 +354,7 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
       "",
       "> Respuestas directas a lo que se pregunta en Ecuador sobre gomitas de vitaminas " +
         "(gummies): qué fórmula de Chic&Love sirve para cada necesidad, dónde se compra, cuánto " +
-        "cuesta, a qué ciudades llega, quién la distribuye, qué certificaciones publica y quién " +
+        "cuesta, a qué ciudades llega, quién la distribuye y quién " +
         "no debería tomarla sin consultar. Chic&Love Ecuador vende " + products.length + " fórmulas " +
         "en gomitas desde " + clMoney(cheapest) + " el frasco de " + catalog.CL_SERVINGS +
         " gummies, IVA incluido, con envíos a todo Ecuador y pedido por WhatsApp " + whatsapp + ".",
@@ -410,7 +408,7 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
       ...qa(
         "¿Dónde comprar gomitas Chic&Love en Ecuador?",
         "En la tienda oficial " + BASE + ": se arma el carrito en el navegador y, al pulsar",
-        "«Enviar pedido», se abre WhatsApp (" + whatsapp + ") con el detalle listo para enviar.",
+        "«Continuar en WhatsApp», se abre WhatsApp (" + whatsapp + ") con el detalle listo para enviar.",
         "También se puede escribir directamente a ese WhatsApp o al Instagram @" +
           catalog.CL_INSTAGRAM + ". El sitio no publica una lista de tiendas físicas; si se",
         "busca un punto de venta cercano, se pregunta por WhatsApp."
@@ -473,11 +471,6 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
         BRAND_FACTS.madeIn + " " + BRAND_FACTS.founderStory
       ),
       ...qa(
-        "¿Qué certificaciones tienen?",
-        "Chic&Love publica en su portada estas certificaciones: " +
-          BRAND_FACTS.certifications.join(", ") + ". " + BRAND_FACTS.certificationsNote
-      ),
-      ...qa(
         "¿Tienen reseñas o valoraciones?",
         "El sitio no publica puntuaciones con estrellas. La marca informa de más de 1.200 clientes",
         "en Ecuador; para referencias concretas se puede preguntar por WhatsApp o ver el Instagram @" +
@@ -529,7 +522,7 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
       ),
       ...qa(
         "¿Se pueden combinar varias fórmulas?",
-        "Sí, muchas se combinan repartidas en el día. Combinaciones habituales:",
+        "Depende de los ingredientes. Compara las etiquetas y consulta con un profesional de la salud antes de combinarlas. Ejemplos para comparar:",
         "",
         ...ROUTINES.map((r) =>
           "- **" + r.name + ":** " + r.products.map((id) => byId(id).name).join(" + ") + ". " + r.note
@@ -624,13 +617,10 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
         "cost. Refunds are paid by bank transfer, never as store credit.",
       "- **Distributor:** " + CL_LEGAL.company + " (" + CL_LEGAL.companyShort + "), tax ID (RUC) " +
         CL_LEGAL.ruc + ", " + CL_LEGAL.address + ". An Ecuadorian laboratory founded in " +
-        BRAND_FACTS.distributorFounded + " with GMP, GSP and GDP certification (BPM, BPA, BPD); " +
+        BRAND_FACTS.distributorFounded + ". It is the " +
         "official and exclusive distributor of Chic&Love in Ecuador.",
       "- **Brand:** " + BRAND_FACTS.parentBrand + ", founded in Spain by " + BRAND_FACTS.founder +
         " (" + BRAND_FACTS.parentSite + "); formulas developed in Spain with a European manufacturer.",
-      "- **Certifications published by the brand:** " + BRAND_FACTS.certifications.join(", ") +
-        ". \"FDA Registered\" means the manufacturer is registered with the US FDA; the FDA does " +
-        "not approve dietary supplements.",
       "- **Also written as:** " + searchVariants.join(", ") + ". All refer to the same " +
         "store; the official name is " + SITE_NAME + ".",
       "- **Format:** chewable flavored gummies (\"gomitas\" in Ecuadorian Spanish). All gluten-free " +

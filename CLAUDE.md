@@ -91,15 +91,39 @@ deduzcas ni prometas una fecha de llegada.
    `--r-md`, `--r-sm`, píldora 999px). En móvil (320px y 390px), jamás permitir desbordamiento
    horizontal (`scrollWidth - clientWidth === 0`). La guía canónica exhaustiva está en
    [`docs/estandares-de-diseno-y-desarrollo.md`](docs/estandares-de-diseno-y-desarrollo.md).
+   El dueño rechazó en diciembre de 2026 un rediseño a color pleno: quiere **estos colores y todas sus
+   secciones**, más las gomitas y la portada que se muerde. No quites secciones ni cambies la paleta sin
+   que lo pida.
 
 ## Guías para buscadores
 
 `/guias` y las páginas por activo (`/melatonina-en-gomitas`, etc.) salen de
-`scripts/lib/guides.mjs` con `npm run gen`; no edites su HTML. Son contenido de salud:
-cada afirmación lleva su fuente abierta y comprobada, se dice lo que **no** está
-demostrado y nunca se promete alivio ni curación (art. 46 de la normativa ARCSA de
-suplementos). Los precios salen del catálogo. Una guía nueva se añade también en
-`MARKDOWN_TWINS` y en `publicFiles`; `tests/guides.test.mjs` lo vigila.
+`scripts/lib/guides.mjs` y `scripts/lib/guides-more.mjs` con `npm run gen`; no edites su HTML. Son contenido de salud:
+cada afirmación lleva su fuente abierta y comprobada y nunca se promete alivio ni curación (art. 46 de la
+normativa ARCSA de suplementos). El dueño pidió en diciembre de 2026 que apoyen la compra: primero lo
+que el ingrediente aporta, después los límites y precauciones en una frase neutra, y al final la
+fórmula que lo lleva. Resumir un límite sí; callar uno que cambie lo que el cliente puede esperar o su
+seguridad, no. Los precios salen del catálogo. Una guía nueva se añade también en
+`MARKDOWN_TWINS`, en `publicFiles` y en un tema de `GUIDE_TOPICS`; `tests/guides.test.mjs` lo vigila.
+
+Las preguntas propias de cada ficha (la búsqueda del ingrediente, con enlace a su guía) viven en
+`scripts/lib/product-questions.mjs`. Dos guías nunca comparten la primera `keyword`: competirían entre sí.
+
+Las guías de tendencia (cortisol, magnesio o melatonina, caída del cabello, vinagre y peso) siguen
+la misma regla: si el tema habla de algo que no vendemos, la guía lo dice. Cada una lleva `keywords`
+y `actives`, que van al JSON-LD (`Article`, `WebPage` y `FAQPage`). El `FAQPage` repite lo visible y
+Google ya no lo enseña como resultado enriquecido (lo retiró en 2026): sirve a otros buscadores.
+Primero `npm run gen` y después `npm run bump-assets`, que necesita el HTML nuevo en disco.
+
+Cada guía abre con tres hallazgos y un botón de compra (`findings` y `offer`); las fichas enseñan los suyos. Los
+hallazgos viven en `scripts/lib/guide-findings.mjs`: cifra real, en quién se midió, enlace al estudio y, si no hubo
+placebo o se probó una mezcla, se dice ahí mismo. La nota `FINDINGS_NOTE` no se quita. El dueño pidió en diciembre
+de 2026 que las guías den ganas de comprar: beneficio primero, tono cercano. No cites el ensayo de vinagre y peso
+retirado (PubMed 38966098) ni la revisión que lo incluye (41010525). En la fórmula de vinagre, lo estudiado para la
+inflamación es el jengibre, no el vinagre.
+
+El `<title>` de una guía cabe en 60 caracteres **con la marca puesta**: `title` tiene 40 como mucho, empieza por lo que
+se busca y no repite «Ecuador», que ya va en la marca. `description`, de 100 a 155, da el beneficio con su estudio.
 
 ## Estándares de diseño y estética para agentes
 
@@ -122,6 +146,9 @@ especificación de [`docs/estandares-de-diseno-y-desarrollo.md`](docs/estandares
   - Tarjetas `.pcard`: radio `--r-md` (20px), fondo `--card`, lift de botella WebP transparente en hover.
   - Secciones y ancho: contenedor universal `.wrap` (`min(1180px, calc(100% - 48px))`), espaciado vertical consistente con `.section`.
   - Animaciones: clase `.reveal` con `IntersectionObserver`, respetando `prefers-reduced-motion`.
+- **La gomita:** cada producto lleva `gummy` en `js/products.js` (forma, color e imágenes). `js/gomita.js`
+  la dibuja en WebGL y las imágenes `gomita-*.webp` la sustituyen sin WebGL o con «reducir movimiento».
+  Acompaña al frasco sobre el fondo crema; no lo sustituye.
 - **Mobile-First obligatorio:**
   - Comprobar en 320px, 390px y 768px.
   - Cero desbordamiento horizontal: `scrollWidth - clientWidth === 0`.
@@ -188,7 +215,8 @@ Nunca le añadas un disparador automático, o cada push publicaría dos veces.
 
 - **El aviso de privacidad nunca tapa una acción de compra.** Tapó el botón del carrito en
   todos los móviles hasta noviembre de 2026, y esas visitas eran invisibles en GA4 (sin
-  consentimiento no se mide). `body.ui-locked` lo oculta y `body.pd-sticky-on` lo sube; el
+  consentimiento no se mide). `body.ui-locked` lo oculta y `body.pd-sticky-on` lo sube; en la portada
+  móvil, `body.is-buying` lo aparta mientras se ven botones de compra; el
   mensaje de WhatsApp no pide datos personales. Lo vigila `tests/checkout-conversion.test.mjs`;
   el plan y el diagnóstico están en `docs/superpowers/plans/2026-11-08-checkout-y-confianza.md`.
 - **Nada de `aggregateRating` ni `review` mientras no haya reseñas reales.** Search

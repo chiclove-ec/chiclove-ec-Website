@@ -124,11 +124,8 @@ test("el comando marca y repone de principio a fin, y reponer lo deja como estab
     // Se parte de todo disponible, falte lo que falte hoy en la tienda.
     stock("reponer", "todos");
     assertPublished(root, []);
-    // El token y la fecha de modificación avanzan a propósito; todo lo demás debe volver igual.
-    const page = () =>
-      read("anti-stress.html", root)
-        .replace(/\?v=[\d-]+/g, "")
-        .replaceAll(JSON.parse(read("site.config.json", root)).contentModified, "<modificado>");
+    // Marcar y reponer cambian el token de caché y la fecha de modificación: lo demás debe volver igual.
+    const page = () => read("anti-stress.html", root).replace(/\?v=[\d-]+/g, "").replace(/"dateModified":"[\d-]+"/g, "");
     const before = page();
     const token = JSON.parse(read("asset-version.json", root)).token;
 

@@ -163,7 +163,7 @@ const CL_PRODUCTS = [
     perDay: 2,
     name: "Hair & Nails Forte",
     short: "Hair & Nails",
-    tagline: "Cabello más fuerte. Uñas de acero.",
+    tagline: "Biotina y zinc para tu rutina diaria.",
     desc: "La fórmula forte con biotina, ashwagandha y extracto de semilla de calabaza pensada para el cuidado diario de cabello y uñas.",
     accent: "#8C6FC9",
     accentDark: "#6A4FA8",
@@ -178,6 +178,7 @@ const CL_PRODUCTS = [
     storeSmall: "assets/img/store-hair-nails-640.webp",
     hero: "assets/img/hero-hair-nails.webp",
     heroSmall: "assets/img/hero-hair-nails-640.webp",
+    gummy: { shape: "osito", tint: "#8a3fb0", image: "assets/img/gomita-hair-nails.webp", imageSmall: "assets/img/gomita-hair-nails-240.webp" },
     splashWidth: 1160,
     goal: "cabello",
     goalLabel: "Cabello y uñas",
@@ -185,9 +186,9 @@ const CL_PRODUCTS = [
       "La biotina y el zinc contribuyen al mantenimiento del cabello en condiciones normales.",
       "El zinc contribuye al mantenimiento de las uñas en condiciones normales.",
       "Acompaña tu rutina de cuidado de cabello y uñas.",
-      "Vitaminas del grupo B, vitamina A y vitamina D en dos gummies al día."
+      "Con vitaminas D, E, B3, B6 y B9 en dos gummies al día."
     ],
-    actives: ["Biotina", "Vitamina B12", "Ácido fólico", "Vitamina A", "Vitamina D", "Ashwagandha", "Zinc"],
+    actives: ["Biotina", "Zinc", "Semilla de calabaza", "Ashwagandha", "Vitamina D", "Vitamina E", "Vitamina B3", "Vitamina B6", "Ácido fólico"],
     dose: "2 gummies al día después de la comida."
   },
   {
@@ -195,7 +196,7 @@ const CL_PRODUCTS = [
     perDay: 2,
     name: "Radiant Skin Vitamins",
     short: "Radiant Skin",
-    tagline: "Tu piel, en modo glow.",
+    tagline: "Colágeno y vitamina C en sabor frutos rojos.",
     desc: "Colágeno, coenzima Q10 y biotina en una gummy para acompañar tu rutina de cuidado de la piel.",
     accent: "#E88998",
     accentDark: "#B44F64",
@@ -210,6 +211,7 @@ const CL_PRODUCTS = [
     storeSmall: "assets/img/store-radiant-skin-640.webp",
     hero: "assets/img/hero-radiant-skin.webp",
     heroSmall: "assets/img/hero-radiant-skin-640.webp",
+    gummy: { shape: "corazon", tint: "#e0142f", image: "assets/img/gomita-radiant-skin.webp", imageSmall: "assets/img/gomita-radiant-skin-240.webp" },
     splashWidth: 946,
     goal: "piel",
     goalLabel: "Piel radiante",
@@ -227,7 +229,7 @@ const CL_PRODUCTS = [
     perDay: [1, 2],
     name: "Vinagre de Manzana",
     short: "Vinagre",
-    tagline: "Digestión ligera.",
+    tagline: "Vinagre y jengibre con sabor a manzana.",
     desc: "Vinagre de manzana con extracto de jengibre en gummies, sin el sabor ácido del vinagre líquido.",
     accent: "#35B34A",
     accentDark: "#1D712D",
@@ -242,6 +244,7 @@ const CL_PRODUCTS = [
     storeSmall: "assets/img/store-acv-640.webp",
     hero: "assets/img/hero-acv.webp",
     heroSmall: "assets/img/hero-acv-640.webp",
+    gummy: { shape: "disco", tint: "#4fae2e", image: "assets/img/gomita-acv.webp", imageSmall: "assets/img/gomita-acv-240.webp" },
     splashWidth: 1118,
     goal: "digestion",
     goalLabel: "Digestión y balance",
@@ -259,7 +262,7 @@ const CL_PRODUCTS = [
     perDay: [1, 3],
     name: "Sleep Vitamins",
     short: "Sleep",
-    tagline: "Duerme profundo. Despierta increíble.",
+    tagline: "Melatonina y vitamina B6 para la noche.",
     desc: "Melatonina + vitamina B6 para acompañar tu rutina de descanso.",
     accent: "#4FA8D8",
     accentDark: "#256A92",
@@ -274,6 +277,7 @@ const CL_PRODUCTS = [
     storeSmall: "assets/img/store-sleep-640.webp",
     hero: "assets/img/hero-sleep.webp",
     heroSmall: "assets/img/hero-sleep-640.webp",
+    gummy: { shape: "luna", tint: "#19b3b5", image: "assets/img/gomita-sleep.webp", imageSmall: "assets/img/gomita-sleep-240.webp" },
     splashWidth: 955,
     goal: "sueno",
     goalLabel: "Sueño reparador",
@@ -293,8 +297,8 @@ const CL_PRODUCTS = [
     audienceLabel: "Mujeres adultas",
     name: "Sexual Booster Women",
     short: "Booster Her",
-    tagline: "Enciende tu energía.",
-    desc: "Maca y damiana 100% naturales que se usan tradicionalmente para acompañar la energía y el deseo.",
+    tagline: "Maca y damiana con sabor a cereza.",
+    desc: "Maca, damiana, ashwagandha y zinc en una fórmula para la rutina íntima de mujeres adultas.",
     accent: "#B3538F",
     accentDark: "#8C3A6E",
     soft: "#F7EAF2",
@@ -308,6 +312,7 @@ const CL_PRODUCTS = [
     storeSmall: "assets/img/store-sexual-w-640.webp",
     hero: "assets/img/hero-sexual-w.webp",
     heroSmall: "assets/img/hero-sexual-w-640.webp",
+    gummy: { shape: "mora", tint: "#a3185f", image: "assets/img/gomita-sexual-w.webp", imageSmall: "assets/img/gomita-sexual-w-240.webp" },
     splashWidth: 1235,
     goal: "energia",
     goalLabel: "Energía íntima",
@@ -315,9 +320,9 @@ const CL_PRODUCTS = [
       "La maca se usa tradicionalmente como apoyo de la libido.",
       "La damiana se usa tradicionalmente como tónico.",
       "Con ashwagandha, planta de uso tradicional en periodos de estrés.",
-      "Maca y damiana: ingredientes activos 100% naturales."
+      "Sabor a cereza en un formato masticable."
     ],
-    actives: ["Maca", "Damiana", "Ashwagandha"],
+    actives: ["Maca", "Damiana", "Ashwagandha", "Zinc"],
     dose: "2 gummies al día después del desayuno."
   },
   {
@@ -327,7 +332,7 @@ const CL_PRODUCTS = [
     audienceLabel: "Hombres adultos",
     name: "Sexual Booster Men",
     short: "Booster Him",
-    tagline: "Rendimiento al máximo.",
+    tagline: "Maca, fenogreco y zinc en cada gummy.",
     desc: "Maca y fenogreco con zinc y L-arginina para acompañar la energía del hombre adulto.",
     accent: "#2E7FC2",
     accentDark: "#1F5C90",
@@ -342,16 +347,17 @@ const CL_PRODUCTS = [
     storeSmall: "assets/img/store-sexual-m-640.webp",
     hero: "assets/img/hero-sexual-m.webp",
     heroSmall: "assets/img/hero-sexual-m-640.webp",
+    gummy: { shape: "mora", tint: "#a11432", image: "assets/img/gomita-sexual-m.webp", imageSmall: "assets/img/gomita-sexual-m-240.webp" },
     splashWidth: 1100,
     goal: "energia",
     goalLabel: "Energía íntima",
     benefits: [
       "La maca se usa tradicionalmente como apoyo de la libido.",
       "El zinc contribuye a la fertilidad y la reproducción normales.",
-      "Maca, fenogreco, zinc y L-arginina en una sola fórmula.",
-      "Ingredientes activos 100% naturales."
+      "Con L-arginina y vitaminas A, C, D, E y del grupo B en la misma gummy.",
+      "Gummies masticables con sabor a cereza."
     ],
-    actives: ["Maca", "Fenogreco", "Zinc", "L-arginina"],
+    actives: ["Maca", "Fenogreco", "Zinc", "L-arginina", "Vitamina A", "Vitamina C", "Vitamina D", "Vitamina E", "Vitamina B5", "Vitamina B6", "Biotina", "Ácido fólico", "Vitamina B12"],
     dose: "2 gummies al día después del desayuno."
   },
   {
@@ -374,6 +380,7 @@ const CL_PRODUCTS = [
     storeSmall: "assets/img/store-antistress-640.webp",
     hero: "assets/img/hero-antistress.webp",
     heroSmall: "assets/img/hero-antistress-640.webp",
+    gummy: { shape: "osito", tint: "#e0561f", image: "assets/img/gomita-antistress.webp", imageSmall: "assets/img/gomita-antistress-240.webp" },
     splashWidth: 939,
     goal: "calma",
     goalLabel: "Calma y enfoque",
@@ -408,6 +415,22 @@ const CL_ACTIVES = Object.freeze({
     wikipedia: "https://es.wikipedia.org/wiki/Biotina",
     wikidata: "https://www.wikidata.org/wiki/Q181354"
   }),
+  "Vitamina B3": Object.freeze({
+    kind: "vitamina",
+    aka: ["Niacina"],
+    what: "Vitamina hidrosoluble del grupo B.",
+    role: "Contribuye al mantenimiento normal de la piel y al metabolismo energético.",
+    wikipedia: "https://es.wikipedia.org/wiki/Vitamina_B3",
+    wikidata: "https://www.wikidata.org/wiki/Q134658"
+  }),
+  "Vitamina B5": Object.freeze({
+    kind: "vitamina",
+    aka: ["Ácido pantoténico"],
+    what: "Vitamina hidrosoluble del grupo B.",
+    role: "Contribuye a reducir el cansancio y al metabolismo energético normal.",
+    wikipedia: "https://es.wikipedia.org/wiki/Vitamina_B5",
+    wikidata: "https://www.wikidata.org/wiki/Q179894"
+  }),
   "Vitamina B12": Object.freeze({
     kind: "vitamina",
     aka: ["Cobalamina"],
@@ -434,7 +457,7 @@ const CL_ACTIVES = Object.freeze({
   }),
   "Vitamina D": Object.freeze({
     kind: "vitamina",
-    aka: ["Colecalciferol", "Vitamina D3"],
+    aka: ["Calciferol"],
     what: "Vitamina liposoluble.",
     role: "Participa en la absorción del calcio y en el funcionamiento del sistema inmunitario.",
     wikipedia: "https://es.wikipedia.org/wiki/Vitamina_D",
@@ -447,6 +470,14 @@ const CL_ACTIVES = Object.freeze({
     role: "Se emplea tradicionalmente para acompañar periodos de estrés.",
     wikipedia: "https://es.wikipedia.org/wiki/Withania_somnifera",
     wikidata: "https://www.wikidata.org/wiki/Q852660"
+  }),
+  "Semilla de calabaza": Object.freeze({
+    kind: "extracto botánico",
+    aka: ["Pepita de calabaza", "Semilla de zapallo"],
+    what: "Extracto de la semilla de la calabaza, que en Ecuador se conoce como zapallo.",
+    role: "Su aceite se ha estudiado para el cuidado del cabello; esta fórmula lleva el extracto.",
+    wikipedia: "https://es.wikipedia.org/wiki/Pepita_de_calabaza",
+    wikidata: "https://www.wikidata.org/wiki/Q3056521"
   }),
   "Zinc": Object.freeze({
     kind: "mineral",
@@ -578,32 +609,32 @@ const CL_GOAL_GUIDE = Object.freeze({
   cabello: Object.freeze({
     question: "¿Qué tomo para la caída del cabello o las uñas quebradizas?",
     chooseIf: "Notas más pelo del normal en el cepillo, el cabello quebradizo, o uñas que se parten y crecen despacio.",
-    keywords: ["caída del cabello", "cabello quebradizo", "uñas frágiles", "crecimiento del cabello", "biotina"]
+    keywords: ["caída del cabello", "cabello quebradizo", "uñas frágiles", "crecimiento del cabello", "biotina", "vitaminas para el pelo", "caída del cabello por estrés", "uñas quebradizas"]
   }),
   piel: Object.freeze({
     question: "¿Qué tomo para la piel apagada o con pérdida de firmeza?",
     chooseIf: "Buscas luminosidad, hidratación y elasticidad trabajadas desde dentro, no solo con cosmética.",
-    keywords: ["piel apagada", "elasticidad", "colágeno bebible", "glow", "antiedad"]
+    keywords: ["piel apagada", "elasticidad", "colágeno para la piel", "glow", "antiedad", "colágeno con vitamina C", "coenzima Q10", "piel luminosa"]
   }),
   digestion: Object.freeze({
     question: "¿Qué tomo para la hinchazón o la digestión pesada?",
     chooseIf: "Te sientes hinchada o hinchado después de comer, o quieres acompañar un plan de control de peso.",
-    keywords: ["hinchazón", "digestión pesada", "control de peso", "vinagre de manzana", "apetito"]
+    keywords: ["hinchazón", "digestión pesada", "control de peso", "vinagre de manzana", "apetito", "gomitas ACV", "jengibre", "vientre inflamado"]
   }),
   sueno: Object.freeze({
     question: "¿Qué tomo para dormir mejor?",
     chooseIf: "Tardas en conciliar el sueño o te despiertas sin sensación de descanso.",
-    keywords: ["insomnio ocasional", "conciliar el sueño", "descanso", "melatonina", "jet lag"]
+    keywords: ["insomnio ocasional", "conciliar el sueño", "descanso", "melatonina", "jet lag", "gomitas para dormir", "higiene del sueño", "rutina de noche"]
   }),
   energia: Object.freeze({
     question: "¿Qué tomo para la libido y la energía íntima?",
     chooseIf: "Buscas apoyo de la libido y de la energía. Hay una fórmula para mujeres y otra para hombres: no son intercambiables.",
-    keywords: ["libido", "energía íntima", "deseo", "maca", "vitalidad"]
+    keywords: ["libido", "energía íntima", "deseo", "maca", "vitalidad", "bienestar íntimo", "adaptógenos"]
   }),
   calma: Object.freeze({
     question: "¿Qué tomo para el estrés o la ansiedad del día a día?",
     chooseIf: "Atraviesas una temporada de estrés alto o de tensión sostenida y quieres acompañarla.",
-    keywords: ["estrés", "ansiedad leve", "cortisol", "ashwagandha", "concentración"]
+    keywords: ["estrés", "ansiedad leve", "cortisol", "ashwagandha", "concentración", "cortisol y estrés", "adaptógenos", "melisa", "agotamiento por estrés"]
   })
 });
 
@@ -628,10 +659,32 @@ function clBottleDuration(product) {
   };
 }
 
+/* Lo que dice el botón de «1 frasco». Un mes solo si la pauta es fija de 2 al día. */
+function clBottleLabel(product) {
+  var days = clBottleDuration(product);
+  var time = days.min !== days.max ? ", de " + days.min + " a " + days.max + " días"
+    : days.min === 30 ? " para 1 mes" : " para " + days.min + " días";
+  return CL_SERVINGS + " gummies" + time;
+}
+
 function clActiveInfo(name) {
   var info = CL_ACTIVES[name];
   if (!info) throw new Error("Activo sin ficha en CL_ACTIVES: " + name);
   return info;
+}
+
+// La tienda inicial y la vista filtrada usan el mismo encuadre y el mismo texto.
+function clCardContent(product, page) {
+  var store = page === "store" || page === "product";
+  var radiantStore = page === "store" && product.id === "radiant-skin";
+  return {
+    title: radiantStore ? product.name + " con colágeno" : product.name,
+    benefit: radiantStore ? "La vitamina C contribuye a la formación normal de colágeno." : product.tagline,
+    alt: product.name,
+    image: store ? product.store : product.splash,
+    imageSmall: store ? product.storeSmall : product.splashSmall,
+    width: store ? 900 : product.splashWidth, height: store ? 988 : 1600
+  };
 }
 
 function clFindProduct(id) {
@@ -798,5 +851,5 @@ function clMoney(n) {
 }
 
 function clFreeShippingLabel() {
-  return "$" + CL_FREE_SHIPPING.toFixed(2).replace(".", ",");
+  return clMoney(CL_FREE_SHIPPING);
 }

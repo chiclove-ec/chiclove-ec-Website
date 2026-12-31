@@ -96,6 +96,26 @@ El sitio utiliza una **pila de fuentes nativa del sistema**, prescindiendo de pe
 - **Cuerpo de texto (`body`, `p`):** Se renderizan con `var(--font-body)`. Peso regular `400` o semibold `600`, `line-height: 1.6`, tamaño base de `16px`.
 - **Escalado fluido:** Uso de `clamp()` para transiciones naturales entre móvil y escritorio sin saltos abruptos (ej. `clamp(30px, 4.4vw, 46px)` para encabezados principales).
 
+### 2.6. Las gomitas (`js/gomita.js`)
+
+En diciembre de 2026 se probó un rediseño a color pleno (rosa y rojo, letra gorda) y el dueño lo rechazó:
+quería sus colores y sus secciones de antes, y conservar solo las gomitas y la portada nueva. De ahí salen
+estas reglas:
+
+- **El fondo sigue siendo papel crema** con los tonos suaves de cada fórmula. El color fuerte lo ponen la
+  gomita y el frasco, nunca una pantalla entera.
+- **La gomita acompaña al frasco, no lo sustituye.** Sale en la portada, junto a cada frasco de «Encuentra tu
+  fórmula», en la esquina de las tarjetas, en la escena de ingredientes, en las guías, en «Cómo elegir», en el 404 y en
+  «Un día en gomitas».
+- **Ninguna sección se quita** (manifiesto con frascos, ritual de tres pasos, comunidad, certificaciones,
+  preguntas, guías) sin que el dueño lo pida.
+- `CLGomita.create(canvas)` la dibuja en WebGL. Hay **un solo lienzo**, que `story.js` mueve entre el hueco
+  `[data-goma-slot]` de la portada y los `.fs-gummy` de cada escena; baja de resolución si el equipo va lento
+  y se detiene fuera de pantalla. Sin WebGL, sin tarjeta gráfica (`isSoftware` en `js/gomita.js`) o con
+  «reducir movimiento», quedan las imágenes `gomita-*.webp`.
+- Una fórmula nueva necesita su `gummy` en `js/products.js` (forma, color y dos imágenes) y su línea
+  `--gomita` en `css/styles.css`; lo vigila `tests/identidad.test.mjs`.
+
 ---
 
 ## 3. Guía de Componentes y Patrones UI
@@ -155,13 +175,18 @@ progreso de scroll de cada sección en propiedades CSS y la hoja de estilos las 
 
 | Gancho HTML | Propiedad | Efecto |
 |---|---|---|
-| `data-hero-scrub` | `--hp` | Los frascos del hero se separan y la portada se aleja |
+| `.bocado` | `--leave` | La gomita de la portada se muerde tres veces y con cada mordisco se completa la frase «El bienestar, en su versión más dulce.» Su composición fijada depende de `html.with-motion`, que pone `js/frame-guard.js` antes de pintar: si la activara `story.js`, la portada saltaría al cargar |
 | `data-manifesto` + `data-words` | `--mp` | Las palabras del manifiesto se encienden una a una |
 | `data-formula-story` | `--lp` | Una escena fijada por fórmula, pintada desde `CL_PRODUCTS` (precio, pauta, activos y «Añadir»). Cada escena tiene enlace propio (`/#elige-<id>`, actualizado con `replaceState`) y se recorre con las flechas mientras está fijada |
 | `data-actives-story` | `--ap` | En la ficha, un activo por escena desde `CL_ACTIVES`, con órbita alrededor del frasco |
+| `.promesas` | — | Panel de confianza montado sobre el final de la portada. Ningún dato de confianza va suelto entre dos escenas |
+| `data-dia` | `--sun-*`, `--night` | De la mañana a la noche: el sol y la luna son gomitas y cada momento dice qué se toma. Las dosis repiten el catálogo (`tests/identidad.test.mjs`) |
 | `data-stack-card` | `--sp` | Las tarjetas del ritual se apilan y la de abajo se retira |
 | `data-cinema` | `--cin`, `--ctext` | La foto de comunidad se abre a pantalla completa |
 | `data-parallax` | `--pp` | Parallax suave de fotografías |
+| `.findings`, `.guide-buy`, `.guide-cards` y «Cómo elegir» (`initReading()`) | `--in`, `--pass` | Páginas de lectura: las tarjetas se asientan al entrar y el frasco o la gomita gira al pasar. Se mueve el contenido que ya existe, sin añadir adornos |
+| `initNavSpy()` | `.is-here` | El menú de escritorio subraya la parte de la portada que se está viendo (Ayuda, Guías) |
+| `.benefits`, `.ritual`, `.faq-section`, `.guias-home` | `--g1`, `--g2` | Resplandor de la paleta que nace y muere dentro de cada sección |
 | `data-chapter="…"` | — | Nombra el capítulo de la sección (solo marca semántica; el sitio ya no muestra índice lateral ni barra de progreso) |
 
 Reglas: las escenas que pinta JavaScript van con `hidden` en el HTML (sin JS no ocupan espacio y la
@@ -291,6 +316,6 @@ flowchart TD
 - [ ] ¿Se evitó cualquier estilo inline (`style="..."`) o script inline?
 - [ ] ¿Si se tocó CSS o JS, se actualizó el token `?v=` en todos los HTMLs?
 - [ ] ¿Si se tocó el catálogo `js/products.js`, se ejecutó `npm run gen`?
-- [ ] ¿Se ejecutó `npm run check` y los 196+ tests de `node:test` pasan con éxito?
+- [ ] ¿Se ejecutó `npm run check` y los tests de `node:test` pasan con éxito?
 - [ ] ¿La interfaz móvil mantiene `scrollWidth === clientWidth` a 320px y 390px?
 - [ ] ¿El diff de git contiene únicamente los archivos previstos sin residuos accidentales?

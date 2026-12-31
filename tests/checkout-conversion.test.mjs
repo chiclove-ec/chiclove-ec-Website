@@ -71,12 +71,12 @@ test("el mensaje lleva el pedido, el total y una sola pregunta, sin formulario d
   assert.equal(
     message([{ id: "anti-stress", variant: "uno", qty: 1 }]),
     [
-      "Hola Chic&Love, quiero hacer este pedido:",
+      "¡Hola! Quisiera hacer este pedido.",
       "",
       "1 frasco de *Anti-Stress Gummies*: $23.99 (promo −20%)",
       "",
       "*Total: $23.99* más envío, IVA incluido",
-      "¿Me confirman disponibilidad y el costo de envío? Mi ciudad es:"
+      "¿Me confirman la disponibilidad y cuánto costaría el envío?"
     ].join("\n")
   );
 });
@@ -88,13 +88,13 @@ test("con varios productos y envío gratis, cada línea dice cantidad, precio vi
       { id: "radiant-skin", variant: "uno", qty: 1 }
     ]),
     [
-      "Hola Chic&Love, quiero hacer este pedido:",
+      "¡Hola! Quisiera hacer este pedido.",
       "",
       "2 frascos de *Anti-Stress Gummies*: $47.98 (promo −20%)",
       "1 frasco de *Radiant Skin Vitamins*: $23.99 (promo −20%)",
       "",
       "*Total: $71.97* con envío gratis, IVA incluido",
-      "¿Me confirman disponibilidad? Mi ciudad es:"
+      "¿Me confirman si está disponible y cuándo llegaría?"
     ].join("\n")
   );
 });
@@ -106,13 +106,13 @@ test("sin promo, los packs y el descuento por cantidad se nombran tal cual se co
       { id: "sleep-vitamins", variant: "uno", qty: 2 }
     ], JANUARY),
     [
-      "Hola Chic&Love, quiero hacer este pedido:",
+      "¡Hola! Quisiera hacer este pedido.",
       "",
       "1 pack de 3 frascos de *Hair & Nails Forte*: $74.99",
       "2 frascos de *Sleep Vitamins*: $49.99 (descuento por pack)",
       "",
       "*Total: $124.98* con envío gratis, IVA incluido",
-      "¿Me confirman disponibilidad? Mi ciudad es:"
+      "¿Me confirman si está disponible y cuándo llegaría?"
     ].join("\n")
   );
 });
@@ -128,7 +128,7 @@ test("el mensaje nunca pide datos personales ni lleva emojis (regla 9)", () => {
       assert.doesNotMatch(text, /nombre:|tel[eé]fono|c[eé]dula|ruc|e-?mail|correo|direcci[oó]n|datos de entrega/i);
       assert.doesNotMatch(text, /\p{Extended_Pictographic}/u, "WhatsApp convierte los emojis de la URL en U+FFFD");
       assert.doesNotMatch(text, /\n\n\n/, "sin saltos dobles que alarguen el cuadro de texto");
-      assert.match(text, /Mi ciudad es:$/, "el único dato que se pide va al final, donde queda el cursor");
+      assert.match(text, /[?]$/, "la pregunta se puede enviar sin rellenar datos");
       assert.ok(!text.includes("·"), "sin separadores «·»: frases normales");
     }
   }
@@ -136,8 +136,8 @@ test("el mensaje nunca pide datos personales ni lleva emojis (regla 9)", () => {
 
 /* ---------- el botón y lo que pasa después ---------- */
 
-test("el botón dice «Enviar pedido» en el carrito y en todos los textos publicados", () => {
-  assert.match(mainSource, /"Enviar pedido por WhatsApp"/);
+test("el botón dice «Continuar en WhatsApp» en el carrito y en todos los textos publicados", () => {
+  assert.match(mainSource, /"Continuar en WhatsApp"/);
   const sources = [...loadPublicFiles()].filter((file) => /\.(html|md|txt|json|js)$/.test(file));
   sources.push(
     "README.md",
@@ -152,9 +152,9 @@ test("el botón dice «Enviar pedido» en el carrito y en todos los textos publi
 });
 
 test("el carrito explica los tres pasos con frases claras y sin «·»", () => {
-  assert.match(mainSource, /"Así sigue tu pedido"/);
-  assert.match(mainSource, /"Se abre WhatsApp con tu pedido ya escrito\. Solo envíalo\."/);
-  assert.match(mainSource, /"Pagas por transferencia solo cuando confirmemos tu pedido\."/);
+  assert.match(mainSource, /Revisa y envía el mensaje en el chat/);
+  assert.match(mainSource, /Pagas después por transferencia/);
+  assert.match(mainSource, /var checkout = makeEl\("a", "btn btn-wa btn-wide"\)/);
   assert.doesNotMatch(mainSource, /no tiene costo|no se cobra/, "no debe sonar a envío gratis");
   assert.doesNotMatch(mainSource, /Antes de confirmar podrás revisar el total de tu compra\./);
   assert.ok(!mainSource.includes("·"), "main.js no usa «·» en ningún texto");
@@ -173,9 +173,9 @@ test("el aviso de privacidad se aparta mientras el carrito o el menú están abi
 });
 
 test("en las fichas móviles el aviso sube por encima de la barra fija de compra", () => {
-  assert.match(css, /body\.fs-on \.cl-consent-banner\s*\{[^}]*display:\s*none/);
   assert.match(css, /body\.pd-sticky-on \.cl-consent-banner\s*\{[^}]*bottom:/);
   assert.match(read("js/product-page.js"), /classList\.toggle\("pd-sticky-on", shouldShow\)/);
+  assert.doesNotMatch(css, /is-buying .*cl-consent-banner/);
 });
 
 test("mientras el aviso está abierto, el final de la página sigue siendo legible", () => {
@@ -200,7 +200,11 @@ test("tras pulsar el botón, el carrito ofrece reabrir el chat con el pedido", (
       elements,
       open: () => (opened ? popup : null)
     });
-    context.checkoutWhatsApp();
+    const link = {};
+    let prevented = false;
+    context.checkoutWhatsApp({ currentTarget: link, preventDefault() { prevented = true; } });
+    assert.equal(prevented, opened, "si se bloquea la ventana se sigue el enlace directamente");
+    assert.equal(link.href, elements["cart-fallback-link"].href);
     assert.equal(elements["cart-fallback"].hidden, false, opened ? "WhatsApp abierto" : "ventana bloqueada");
     const url = new URL(elements["cart-fallback-link"].href);
     assert.equal(url.hostname, "wa.me");
@@ -298,4 +302,22 @@ test("«Añadir al carrito» no se recorta en el móvil: etiqueta corta y nunca 
   assert.match(css, /\.pd-buy \.btn \{[^}]*min-width: max-content/);
   assert.match(css, /\.pd-add-short \{ display: none; \}/);
   assert.match(css, /@media \(max-width: 459px\) \{[^}]*\.pd-add-long \{ display: none; \}[^}]*\.pd-add-short \{ display: inline; \}/);
+});
+
+test("el carrito conserva la compra en esta página si el navegador bloquea el almacenamiento", () => {
+  for (const blockRead of [true, false]) {
+    const { context } = storefront();
+    const denied = () => { throw new Error("Almacenamiento bloqueado"); };
+    if (blockRead) context.localStorage.getItem = denied;
+    context.localStorage.setItem = denied;
+    const order = [{ id: "vinagre-de-manzana", variant: "uno", qty: 2 }];
+    context.cartSave(order);
+    const cart = context.cartLoad();
+    assert.equal(cart.length, 1);
+    assert.match(context.whatsappOrderMessage(cart), /2 frascos de \*Vinagre de Manzana\*/);
+    cart[0].qty = 7;
+    assert.equal(context.cartLoad()[0].qty, 2);
+    context.cartSave([]);
+    assert.equal(context.cartLoad().length, 0);
+  }
 });

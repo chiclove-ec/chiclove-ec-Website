@@ -11,9 +11,8 @@ This is an English summary of https://chiclove-ec.com/, whose content is in Span
 - **Shipping:** anywhere in Ecuador (Quito, Guayaquil, Cuenca, Santo Domingo, Ambato, Manta and the rest of the country), free from $49.99. Cost and delivery time depend on the area; they are calculated with the courier for the exact address and confirmed on WhatsApp before payment.
 - **Payment:** bank transfer, confirmed on WhatsApp. The website does not take cards.
 - **Returns:** within 15 business days of delivery, only if unopened (seal, wrapping and labels intact). Opened bottles cannot be returned for hygiene reasons, except damaged, incomplete, wrong or defective items, which are replaced or refunded at no cost. Refunds are paid by bank transfer, never as store credit.
-- **Distributor:** LIRA LABORATORIOS INDUSTRIALES REPRESENTACIONES Y AGENCIAS S.A. (Laboratorios Lira S.A.), tax ID (RUC) 1790336352001, José Vinueza E8-152 y Av. Interoceánica, Quito, Pichincha, Ecuador. An Ecuadorian laboratory founded in 1977 with GMP, GSP and GDP certification (BPM, BPA, BPD); official and exclusive distributor of Chic&Love in Ecuador.
+- **Distributor:** LIRA LABORATORIOS INDUSTRIALES REPRESENTACIONES Y AGENCIAS S.A. (Laboratorios Lira S.A.), tax ID (RUC) 1790336352001, José Vinueza E8-152 y Av. Interoceánica, Quito, Pichincha, Ecuador. An Ecuadorian laboratory founded in 1977. It is the official and exclusive distributor of Chic&Love in Ecuador.
 - **Brand:** Chic&Love Wellness, founded in Spain by Verónica Corrales (https://chiclove.com/); formulas developed in Spain with a European manufacturer.
-- **Certifications published by the brand:** NSF International, Organic, FDA Registered, IFS Food, GMP, BRCGS. "FDA Registered" means the manufacturer is registered with the US FDA; the FDA does not approve dietary supplements.
 - **Also written as:** Chic&Love Ecuador, Chic & Love Ecuador, Chic and Love Ecuador, Chic y Love Ecuador, ChicyLove Ecuador, Chic Love Ecuador, ChicLove Ecuador, Chiclove Ecuador, Chic&Love, Chic & Love, Chic and Love, Chic y Love, Chic Love, ChicLove, Chic&Love EC, Chic & Love EC, Chic and Love EC, Chic y Love EC, Chic Love EC, ChicLove EC, Chiclove EC, Chic&Love Quito, Chic and Love Quito, Chic y Love Quito, Chic Love Quito, ChicLove Quito, Chic&Love gomitas, Chic y Love gomitas, Chic Love gomitas, Chic&Love vitaminas, Chic&Love Guayaquil, Chic Love Guayaquil, ChicLove Guayaquil, Chic&Love Cuenca, Chic Love Cuenca, Chic and Love gomitas, Chic and Love vitaminas, Chic Love vitaminas, ChicLove gomitas, ChicLove vitaminas, Chic&Love tienda oficial, Chick and Love Ecuador, Chick Love Ecuador, Chick&Love Ecuador, Chik Love Ecuador, Chic n Love Ecuador, Shic Love Ecuador, chiclove-ec, chiclove-ec.com. All refer to the same store; the official name is Chic&Love Ecuador.
 - **Format:** chewable flavored gummies ("gomitas" in Ecuadorian Spanish). All gluten-free and lactose-free; all vegan except Radiant Skin Vitamins (bovine collagen). For adults.
 
@@ -22,7 +21,7 @@ This is an English summary of https://chiclove-ec.com/, whose content is in Span
 ### Hair & Nails Forte
 
 - **For:** hair and nails. Biotin-based formula for hair fall, weak hair and brittle nails.
-- **Actives:** Biotin, Vitamin B12, Folic acid, Vitamin A, Vitamin D, Ashwagandha (Withania somnifera), Zinc.
+- **Actives:** Biotin, Zinc, Pumpkin seed extract, Ashwagandha (Withania somnifera), Vitamin D, Vitamin E, Vitamin B3 (niacin), Vitamin B6, Folic acid.
 - **How to take:** 2 gummies a day after a meal. A bottle lasts about 30 days.
 - **Flavor:** blueberry.
 - **Price:** $29.99 per bottle of 60 gummies (2-pack $49.99, 3-pack $74.99), VAT included.
@@ -61,8 +60,8 @@ This is an English summary of https://chiclove-ec.com/, whose content is in Span
 
 ### Sexual Booster Women
 
-- **For:** intimate energy (women) — adult women only. Maca, damiana and ashwagandha for women's libido and energy. Adult women only.
-- **Actives:** Maca (Lepidium meyenii), Damiana (Turnera diffusa), Ashwagandha (Withania somnifera).
+- **For:** intimate energy (women) — adult women only. Maca, damiana, ashwagandha and zinc for women's libido and energy. Adult women only.
+- **Actives:** Maca (Lepidium meyenii), Damiana (Turnera diffusa), Ashwagandha (Withania somnifera), Zinc.
 - **How to take:** 2 gummies a day after breakfast. A bottle lasts about 30 days.
 - **Flavor:** cherry.
 - **Price:** $29.99 per bottle of 60 gummies (2-pack $49.99, 3-pack $74.99), VAT included.
@@ -71,8 +70,8 @@ This is an English summary of https://chiclove-ec.com/, whose content is in Span
 
 ### Sexual Booster Men
 
-- **For:** intimate energy (men) — adult men only. Maca, fenugreek, zinc and L-arginine for men's libido, performance and fertility. Adult men only.
-- **Actives:** Maca (Lepidium meyenii), Fenugreek, Zinc, L-arginine.
+- **For:** intimate energy (men) — adult men only. Maca, fenugreek, zinc, L-arginine and nine vitamins for men's libido, performance and fertility. Adult men only.
+- **Actives:** Maca (Lepidium meyenii), Fenugreek, Zinc, L-arginine, Vitamin A, Vitamin C, Vitamin D, Vitamin E, Vitamin B5 (pantothenic acid), Vitamin B6, Biotin, Folic acid, Vitamin B12.
 - **How to take:** 2 gummies a day after breakfast. A bottle lasts about 30 days.
 - **Flavor:** cherry.
 - **Price:** $29.99 per bottle of 60 gummies (2-pack $49.99, 3-pack $74.99), VAT included.

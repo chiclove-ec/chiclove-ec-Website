@@ -115,3 +115,26 @@ test("llms.txt y agents.md enlazan el perfil ai.txt", () => {
     assert.ok(read(file).includes(BASE + "ai.txt"), `${file} no enlaza ai.txt`);
   }
 });
+
+test("la tienda usa la foto de catálogo de cada frasco en la carga inicial y al filtrar", () => {
+  const cards = initialCards("tienda.html");
+  for (const product of catalog.CL_PRODUCTS) {
+    const card = cards.find(html => html.includes('data-product-id="' + product.id + '"'));
+    const content = catalog.clCardContent(product, "store");
+    assert.equal(content.imageSmall, product.storeSmall, product.id);
+    assert.equal(content.image, product.store, product.id);
+    assert.ok(card.includes('src="' + product.storeSmall + '"'), product.id);
+    assert.ok(card.includes('srcset="' + product.storeSmall + ' 640w, ' + product.store + ' 900w"'), product.id);
+  }
+});
+
+test("Radiant Skin presenta el colágeno y la función de la vitamina C en la tienda", () => {
+  const product = catalog.CL_PRODUCTS.find(p => p.id === "radiant-skin");
+  const card = initialCards("tienda.html").find(html => html.includes('data-product-id="radiant-skin"'));
+  const content = catalog.clCardContent(product, "store");
+  assert.ok(card.includes(content.title));
+  assert.ok(card.includes(content.benefit));
+  assert.match(content.benefit, /vitamina C contribuye .*colágeno/);
+  assert.match(content.title, /Radiant Skin Vitamins con colágeno/);
+  assert.equal(catalog.clCardContent(product, "home").image, product.splash);
+});

@@ -19,7 +19,10 @@ import { loadCatalog, projectRoot as root } from "./lib/catalog.mjs";
 import { anchorFor, createAgentDocs, spanishDate } from "./lib/agent-docs.mjs";
 import { AGENT_CONTENT_REVIEWED, BRAND_FACTS, CATEGORY_QUERIES, EXAMPLE_CITIES, FORMAT_SYNONYMS, PRODUCT_NOTES, ROUTINES, ACTIVE_CAUTIONS } from "./lib/agent-knowledge.mjs";
 import { createGuidePages } from "./lib/guide-pages.mjs";
-import { GUIDES, GUIDES_HUB, guideForProduct } from "./lib/guides.mjs";
+import { plainText } from "./lib/plain-text.mjs";
+import { PRODUCT_QUESTIONS } from "./lib/product-questions.mjs";
+import { findingsForProduct, findingsHtml, findingsMarkdown } from "./lib/guide-findings.mjs";
+import { GUIDES, GUIDES_HUB, guideForProduct, guidesForProduct } from "./lib/guides.mjs";
 import { renderProductGrid } from "./lib/product-card.mjs";
 import { RETURNS_OPENED_ES, SHIPPING_ZONE_ES, returnPolicy, returnsRuleEs } from "./lib/return-policy.mjs";
 import { REGIONAL_ALIASES, loadSiteConfig, pagePath } from "./lib/site-config.mjs";
@@ -46,17 +49,19 @@ function availabilityText(p) {
 const schemaAvailability = (p) => "https://schema.org/" + (catalog.clInStock(p) ? "InStock" : "OutOfStock");
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-/* La palabra con la que se busca cada fórmula va PRIMERO en el <title> y en el H1: Google
-   corta los títulos largos y lo primero es lo único que se lee siempre. `lead` es esa
-   frase; `name` añade el nombre de la fórmula cuando no la repite ya. */
+/* `title`: el nombre de la fórmula y la palabra con la que se busca, en 60 caracteres con la
+   marca puesta. Lleva SIEMPRE el nombre: quien busca «chic and love hair and nails» está a
+   punto de comprar, y ahí compiten farmacias que lo escriben entero (24 dic 2026: 8.ª en
+   Ecuador, con Medicity primera). La búsqueda genérica la cubren además las guías.
+   `lead` es la frase del H1 y abre también la descripción de búsqueda. */
 const productSearch = {
-  "hair-nails-forte": { lead: "Gomitas de biotina para cabello y uñas", name: "Hair & Nails Forte" },
-  "radiant-skin": { lead: "Gomitas de colágeno para la piel", name: "Radiant Skin" },
-  "vinagre-de-manzana": { lead: "Gomitas de vinagre de manzana con jengibre" },
-  "sleep-vitamins": { lead: "Gomitas de melatonina con vitamina B6", name: "Sleep Vitamins" },
-  "sexual-booster-women": { lead: "Gomitas de maca y damiana para mujeres" },
-  "sexual-booster-men": { lead: "Gomitas de maca y fenogreco para hombres" },
-  "anti-stress": { lead: "Gomitas de ashwagandha y melisa", name: "Anti-Stress" }
+  "hair-nails-forte": { title: "Hair & Nails Forte: gomitas de biotina", lead: "Gomitas de biotina y zinc para cabello y uñas" },
+  "radiant-skin": { title: "Radiant Skin: gomitas de colágeno", lead: "Gomitas de colágeno y biotina para la piel" },
+  "vinagre-de-manzana": { title: "Gomitas de Vinagre de Manzana x 60", lead: "Gomitas de vinagre de manzana con jengibre" },
+  "sleep-vitamins": { title: "Sleep Vitamins: gomitas de melatonina", lead: "Gomitas de melatonina para adultos", detail: "con vitamina B6" },
+  "sexual-booster-women": { title: "Sexual Booster Women: gomitas de maca", lead: "Gomitas de maca y damiana para mujeres adultas" },
+  "sexual-booster-men": { title: "Sexual Booster Men: gomitas de maca", lead: "Gomitas de maca y fenogreco para hombres adultos" },
+  "anti-stress": { title: "Anti-Stress: gomitas de ashwagandha", lead: "Gomitas de ashwagandha con melisa y ginseng" }
 };
 
 const catalog = loadCatalog();
@@ -111,6 +116,37 @@ function renderStoreGrid(html) {
   );
 }
 
+// Los filtros van en el HTML para que la rejilla no baje cuando cargue main.js.
+function renderStoreChips(html) {
+  const pattern = /(<div class="chips" data-chips [^>]*>)[\s\S]*?(<\/div>)/;
+  if (!pattern.test(html)) throw new Error("tienda.html: falta la barra de filtros data-chips");
+  const chips = catalog.CL_GOALS.map((goal, i) =>
+    '          <button class="chip' + (i ? "" : " on") + '" type="button" data-analytics-filter="' + esc(goal.id) +
+    '" aria-pressed="' + !i + '">' + esc(goal.label) + "</button>");
+  return html.replace(pattern, (match, open, close) => open + "\n" + chips.join("\n") + "\n        " + close);
+}
+
+// La tabla permanece completa aunque el visitante filtre las tarjetas por objetivo.
+function renderStorePrices(html) {
+  const available = catalog.CL_PRODUCTS.filter(catalog.clInStock);
+  const price = available.length
+    ? "Desde " + clMoney(Math.min(...available.map((p) => clSinglePrice(p)))) + " con IVA"
+    : "Consulta disponibilidad";
+  const description = "Compara gomitas de biotina, colágeno, melatonina y más. " + price +
+    " por " + catalog.CL_SERVINGS + " gomitas. Pide por WhatsApp. Envío gratis desde " + clFreeShippingLabel() + ".";
+  const rows = catalog.CL_PRODUCTS.map((p) => {
+    const { min, max } = catalog.clBottleDuration(p);
+    const days = min === max ? min : min + "–" + max;
+    return '              <tr><th scope="row"><a href="' + pagePath(p.id + ".html") + '">' + esc(p.name) +
+      "</a><small>" + esc(p.flavor) + "</small></th><td>" + days + ' días</td><td data-bottle-price="' +
+      p.id + '">' + (catalog.clInStock(p) ? esc(clMoney(clSinglePrice(p))) : "Agotado") + "</td></tr>";
+  });
+  const page = html.replace(/(<meta (?:name="description"|property="og:description") content=")[^"]*(")/g,
+    (_, open, close) => open + esc(description) + close);
+  const note = "Cada frasco contiene " + catalog.CL_SERVINGS + " gomitas. La duración depende de la pauta indicada en la etiqueta. Los precios incluyen IVA.";
+  return replaceInner(setText(page, "price-note", note), "price-rows", "\n" + rows.join("\n") + "\n            ");
+}
+
 function renderRelatedGrid(html, product) {
   return replaceGrid(
     html,
@@ -133,7 +169,7 @@ function variantsMarkup(p) {
       name: "1 frasco",
       sub: promo
         ? "Antes " + clMoney(p.price) + ", ahorras " + clMoney(p.price - singlePrice)
-        : "60 gummies para 1 mes",
+        : catalog.clBottleLabel(p),
       price: singlePrice,
       badge: promo ? "−" + clPromoPercent(p) + "%" : ""
     }
@@ -238,10 +274,13 @@ function productMarkdown(p, url) {
     "",
     ...p.benefits.map((benefit) => "- " + benefit),
     "",
+    "## Lo que ha visto la ciencia",
+    "",
+    ...findingsMarkdown(findingsForProduct(p.id)),
     "## Cómo comprarlo",
     "",
-    "Tu carrito se prepara directamente en tu navegador. Cuando pulsas «Enviar pedido»,",
-    "continúas en WhatsApp con el detalle de tu compra listo para enviar. Allí confirmamos",
+    "Tu carrito se prepara directamente en tu navegador. Al pulsar «Continuar en WhatsApp»",
+    "verás el detalle de tu compra listo para enviar. Allí confirmamos",
     "disponibilidad, dirección de entrega y datos para la transferencia. La web no procesa pagos",
     "con tarjeta. Los precios publicados incluyen IVA y son los vigentes en la tienda. Antes de",
     "confirmar tu pedido podrás revisar el total de tu compra. Ver [/contact.md](" + BASE + "contact.md).",
@@ -280,14 +319,13 @@ function homeMarkdown() {
   return [
     "# " + SITE_NAME + " — vitaminas en gummies",
     "",
-    "> Tienda oficial de Chic&Love en Ecuador: siete fórmulas de complementos alimenticios en",
+    "> " + SITE_NAME + " es la tienda oficial de la marca en el país. Ofrece siete fórmulas en",
     "> formato gummy para cabello y uñas, piel, digestión, sueño, energía íntima y calma. Desde " +
       clMoney(cheapest) + " el frasco de 60 gummies, pedidos por WhatsApp (" +
       catalog.clWhatsAppDisplay() + ") y envíos a todo el país.",
     "",
     "Chic&Love llama «gummies» a lo que en Ecuador se conoce como gomitas o vitaminas masticables.",
-    "Si buscaste Chic y Love, Chic y Love Ecuador o Chic Love EC, esta es la tienda oficial",
-    "de Chic&Love en Ecuador. [Ver otras formas de búsqueda](" + BASE + "respuestas.md#" +
+    "[Ver otras formas de búsqueda de la marca](" + BASE + "respuestas.md#" +
       anchorFor(agentDocs.brandQuestion) + ").",
     "Las fórmulas se desarrollan en España con activos naturales (biotina, colágeno, coenzima Q10,",
     "melatonina, maca, ashwagandha, vinagre de manzana) y se distribuyen en Ecuador a través de",
@@ -297,6 +335,8 @@ function homeMarkdown() {
     "consentimiento.",
     "",
     "## Colección",
+    "",
+    "[Comparar precios, sabores y duración de los frascos](" + BASE + "tienda#precios)",
     "",
     ...catalog.CL_PRODUCTS.map(
       (p) =>
@@ -310,13 +350,17 @@ function homeMarkdown() {
     "  se confirman productos, dirección y pago por transferencia.",
     "- **¿Hacen envíos a todo Ecuador?** Sí, a todo el país. Envío gratis en compras desde " +
       clFreeShippingLabel() + ". IVA incluido. " + SHIPPING_ZONE_ES,
-    "- **¿Cuánto dura un frasco?** Cada frasco trae 60 gummies; con 2 al día dura alrededor de un mes.",
+    "- **¿Cuánto dura un frasco?** Cada frasco trae 60 gummies; con 2 al día dura un mes.",
+    "  " + catalog.CL_PRODUCTS.filter((p) => Array.isArray(p.perDay)).map((p) => {
+      const { min, max } = catalog.clBottleDuration(p);
+      return p.name + " dura de " + min + " a " + max + " días, según cuántas tomes.";
+    }).join(" "),
     "- **¿Hay opciones veganas y sin gluten?** Todas son sin gluten y sin lactosa, y todas son",
     "  veganas excepto Radiant Skin, cuyo colágeno es de origen bovino.",
     "- **¿Cuándo se notan los resultados?** Cada fórmula es diferente. Los resultados pueden variar",
     "  según la persona, la constancia y el estilo de vida. Sigue siempre la recomendación de uso",
     "  de tu producto.",
-    "- **¿Se pueden combinar fórmulas?** Sí; ante medicación o condiciones médicas, consultar antes",
+    "- **¿Se pueden combinar fórmulas?** Algunas comparten activos. Antes de combinarlas, consulta",
     "  con un profesional de la salud.",
     "- **¿Se aceptan devoluciones?** Sí: " + returnsRuleEs(catalog.CL_LEGAL.returnDays) + ". " +
       RETURNS_OPENED_ES,
@@ -376,6 +420,7 @@ function storeMarkdown() {
       "- **Disponibilidad:** " + availabilityText(p),
       "- **Sabor:** " + p.flavor,
       "- **Dosis:** " + p.dose,
+      "- **Duración:** " + bottleDurationLabel(p) + ".",
       "- **Distintivos:** " + p.badges.join(", "),
       "- **Activos:** " + p.actives.join(", "),
       "- **Se busca como:** " + PRODUCT_NOTES[p.id].searchTerms.slice(0, 4).join(", "),
@@ -420,11 +465,6 @@ function productFaq(p) {
       : "entre " + duration.min + " y " + duration.max + " días, según la cantidad que tomes";
   const vegan = p.badges.includes("Vegano");
   const siblings = catalog.CL_PRODUCTS.filter((o) => o.goal === p.goal && o.id !== p.id);
-  const nightly = catalog.CL_PRODUCTS.find((o) => o.goal === "sueno");
-  const isNightly = p.goal === "sueno";
-  const companion = isNightly ? catalog.CL_PRODUCTS[0] : nightly;
-  const dayName = (isNightly ? companion : p).short;
-  const nightName = (isNightly ? p : companion).short;
 
   return [
     "## Preguntas frecuentes sobre " + p.name,
@@ -441,7 +481,7 @@ function productFaq(p) {
     "",
     "**¿Cuánto cuesta y cuánto vale el envío?**  ",
     packLadder(p) + ". IVA incluido. Envíos a todo Ecuador, gratis en compras desde " +
-      clFreeShippingLabel() + ".",
+      clFreeShippingLabel() + ". [Comparar precios y duración](" + BASE + "tienda#precios).",
     "",
     "**¿Es vegano? ¿Tiene gluten o lactosa?**  ",
     vegan
@@ -457,18 +497,22 @@ function productFaq(p) {
     "",
     "Ficha de cada activo, con su entidad en Wikidata: [/ingredientes.md](" + BASE + "ingredientes.md).",
     "",
+    ...PRODUCT_QUESTIONS[p.id].flatMap(([question, answer]) => [
+      "**" + question + "**  ",
+      answer.map((part) => typeof part === "string" ? part : "[" + part.text + "](" + BASE + part.slug + ")").join(""),
+      ""
+    ]),
     "**¿Cuándo se notan los resultados?**  ",
     "Depende de la persona, la constancia y el estilo de vida; no hay un plazo garantizado. " +
       "Lo que sí se recomienda es mantener la pauta a diario y no superarla.",
     "",
     "**¿Se puede combinar con otras fórmulas de Chic&Love?**  ",
-    "Sí, muchas se combinan sin problema: por ejemplo " + dayName + " durante el día y " +
-      nightName + " por la noche." +
+    "Depende de los activos de cada fórmula. Comprueba si se repiten y consulta las cantidades en las etiquetas." +
       (siblings.length
         ? " Ojo con " + siblings.map((o) => o.name).join(" y ") +
           ": comparte objetivo con esta fórmula y están pensadas para públicos distintos, no para tomarse juntas."
         : "") +
-      " Si tomas medicación o tienes una condición médica, consúltalo antes con un profesional de la salud.",
+      " Antes de combinarlas, consulta con un profesional de la salud.",
     "",
     "**¿Tiene contraindicaciones?**  ",
     "Es un complemento alimenticio, no un medicamento: no trata ni previene enfermedades. " +
@@ -491,9 +535,22 @@ function productFaq(p) {
 /* Las mismas preguntas, visibles en la ficha HTML. Es el texto que responde a las búsquedas
    largas («cómo se toman las gomitas de melatonina», «cuánto cuestan en Ecuador») y sale
    del catálogo: sin precios escritos a mano y sin afirmaciones que la marca no publique. */
+function productScienceMarkup(p) {
+  const guide = guideForProduct(p.id);
+  return [
+    "",
+    '        <div class="section-head reveal">',
+    '          <span class="eyebrow">Sus ingredientes, en estudios</span>',
+    '          <h2 id="pd-science-title">Lo que ha visto la ciencia</h2>',
+    "        </div>",
+    findingsHtml(findingsForProduct(p.id), p.id, "        "),
+    '        <p class="pd-faq-more reveal"><a class="btn btn-ghost" href="' + guide.slug + '">' + esc(guide.linkText) + "</a></p>",
+    "      "
+  ].join("\n");
+}
+
 function productFaqMarkup(p) {
   const notes = PRODUCT_NOTES[p.id];
-  const guide = guideForProduct(p.id);
   const vegan = p.badges.includes("Vegano");
   const lead = productSearch[p.id].lead.replace(/^Gomitas/, "las gomitas");
   const items = [
@@ -502,9 +559,9 @@ function productFaqMarkup(p) {
       esc(p.dose) + " Cada frasco trae " + catalog.CL_SERVINGS + " gomitas de sabor " +
         esc(p.flavor.toLowerCase()) + ". " + esc(bottleDurationLabel(p)) + " con la pauta indicada."
     ]],
-    ["¿Cuánto cuestan en Ecuador?", [
+    ["¿Cuál es el precio en Ecuador?", [
       esc(p.name) + ": " + esc(packLadder(p)) + ". IVA incluido. " + (catalog.clInStock(p) ? "" : "Agotado por ahora: escríbenos por WhatsApp y te avisamos cuando vuelva. ") + "Envío gratis en compras desde " +
-        esc(clFreeShippingLabel()) + ". Si tu compra no llega a ese monto, el costo del envío depende de la zona y te lo confirmamos antes de pagar."
+        esc(clFreeShippingLabel()) + '. Si tu compra no llega a ese monto, el costo del envío depende de la zona y te lo confirmamos antes de pagar. <a href="tienda#precios">Compara precios y duración de los frascos</a>.'
     ]],
     ["¿Hacen envíos a Quito, Guayaquil y Cuenca?", [
       "Sí, enviamos a todo el Ecuador. " + esc(SHIPPING_ZONE_ES) + " El pedido se cierra por WhatsApp y se paga con transferencia bancaria."
@@ -517,7 +574,9 @@ function productFaqMarkup(p) {
       vegan
         ? "Son veganas, sin gluten y sin lactosa."
         : "Son sin gluten y sin lactosa, pero no son veganas: su colágeno es de origen bovino."
-    ]]
+    ]],
+    ...PRODUCT_QUESTIONS[p.id].map(([question, answer]) => [question, [answer.map((part) =>
+      typeof part === "string" ? esc(part) : '<a href="' + part.slug + '">' + esc(part.text) + "</a>").join("")]])
   ];
   return [
     "",
@@ -530,9 +589,31 @@ function productFaqMarkup(p) {
       "          <details>\n            <summary>" + esc(question) + '</summary>\n            <div class="faq-body">' +
       paragraphs.map((text) => "<p>" + text + "</p>").join("") + "</div>\n          </details>"),
     "        </div>",
-    '        <p class="pd-faq-more reveal"><a href="' + guide.slug + '">' + esc(guide.linkText) + "</a></p>",
+    '        <p class="pd-faq-more reveal">' + guidesForProduct(p.id).map((guide) =>
+      '<a class="btn btn-ghost" href="' + guide.slug + '">' + esc(guide.linkText) + "</a>").join(" ") + "</p>",
     "      "
   ].join("\n");
+}
+
+/* FAQPage de la ficha, leído del mismo HTML que se publica: no puede decir otra cosa que
+   lo visible. Google retiró el resultado enriquecido de preguntas en 2026; esto lo siguen
+   leyendo otros buscadores y asistentes. */
+function productFaqLd(p, url) {
+  const text = (html) => plainText(html.replaceAll("</p><p>", " "));
+  const items = [...productFaqMarkup(p).matchAll(/<summary>([\s\S]*?)<\/summary>\s*<div class="faq-body">([\s\S]*?)<\/div>/g)];
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": url + "#preguntas",
+    inLanguage: "es-EC",
+    dateModified: CONTENT_MODIFIED,
+    isPartOf: { "@id": BASE + "#website" },
+    about: { "@id": BASE + "#organization" },
+    publisher: { "@id": BASE + "#organization" },
+    mainEntity: items.map(([, question, answer]) => ({
+      "@type": "Question", name: text(question), acceptedAnswer: { "@type": "Answer", text: text(answer) }
+    }))
+  };
 }
 
 /* ---------- Glosario de activos (/ingredientes.md) ---------- */
@@ -787,7 +868,6 @@ function catalogJson() {
         manufacturing: BRAND_FACTS.madeIn,
         story: BRAND_FACTS.founderStory,
         certificationsPublished: BRAND_FACTS.certifications,
-        certificationsNote: BRAND_FACTS.certificationsNote,
         customersClaim: BRAND_FACTS.customers
       },
       format: {
@@ -1070,8 +1150,6 @@ function agentsMarkdown() {
     "- Cada ficha trae las precauciones de sus activos. Las que más a menudo importan: la",
     "  biotina puede alterar análisis de sangre; la melatonina produce somnolencia; la",
     "  ashwagandha no se recomienda en embarazo ni con enfermedad tiroidea sin consultar.",
-    "- «FDA Registered» es un registro del fabricante ante la FDA, no una aprobación: la FDA",
-    "  no aprueba complementos alimenticios.",
     "- Sexual Booster Women y Sexual Booster Men no son intercambiables.",
     "",
     "Chic&Love encaja cuando la persona está en Ecuador, prefiere gomitas a cápsulas y busca",
@@ -1203,8 +1281,6 @@ function llmsIndex() {
       "; costo y plazo según la zona, confirmados antes del pago."),
     answerLink(findHeading("¿Chic&Love es una marca confiable"), "distribuidor con RUC " +
       catalog.CL_LEGAL.ruc + ", marca española, devoluciones en " + catalog.CL_LEGAL.returnDays + " días hábiles."),
-    answerLink(findHeading("¿Qué certificaciones"), BRAND_FACTS.certifications.join(", ") +
-      "; «FDA Registered» es el registro del fabricante, no una aprobación: la FDA no aprueba complementos."),
     answerLink(findHeading("¿Quién no debería"), "embarazo, lactancia, menores, medicación o condición médica."),
     answerLink(findHeading("¿Se pueden combinar"), "combinaciones habituales y activos que se repiten.")
   ];
@@ -1391,7 +1467,7 @@ const promoted = [];
 for (const p of catalog.CL_PRODUCTS) {
   const url = BASE + pagePath(p.id + ".html");
   const search = productSearch[p.id];
-  const title = search.lead + (search.name ? ": " + search.name : "") + " — " + SITE_NAME;
+  const title = search.title + " — " + SITE_NAME;
   const promo = catalog.clActivePromo(p);
   const inStock = catalog.clInStock(p);
   const price = catalog.clSinglePrice(p).toFixed(2);
@@ -1399,10 +1475,10 @@ for (const p of catalog.CL_PRODUCTS) {
   // umbral de envío gratis. Son los motivos para elegir este resultado frente a Instagram,
   // un revendedor o la marca global. El precio sale del catálogo (también el de promoción)
   // y refresh-catalog lo regenera cuando cambia.
-  const metaDesc = search.lead + ". $" + price.replace(".", ",") +
-    " el frasco de " + catalog.CL_SERVINGS + " gomitas, IVA incluido. " + (inStock
-      ? "Tienda oficial en Ecuador, envío gratis desde " + clFreeShippingLabel() + "."
-      : "Agotado por ahora: te avisamos por WhatsApp.");
+  const metaDesc = search.lead + ". " + catalog.CL_SERVINGS + " unidades " +
+    (search.detail || "sabor " + p.flavor.toLowerCase()) + " por $" + price + " con IVA. " + (inStock
+    ? "Tienda oficial en Ecuador, envío gratis desde " + clFreeShippingLabel() + "."
+    : "Agotado por ahora: te avisamos.");
   const ogDesc = p.tagline + " " + p.desc;
   const imgAlt = "Frasco de " + p.name;
   if (promo && inStock) promoted.push(p.id + " a $" + price + " hasta " + promo.priceValidUntil);
@@ -1423,7 +1499,17 @@ for (const p of catalog.CL_PRODUCTS) {
     sku: p.id,
     image: productImages(BASE, p),
     brand: { "@type": "Brand", name: "Chic&Love" },
-    category: p.goalLabel,
+    // Categoría propia y la de la taxonomía de Google, que es la que usa para agrupar
+    // resultados de compra (documentada para `Product.category`).
+    category: [
+      p.goalLabel,
+      {
+        "@type": "CategoryCode",
+        inCodeSet: "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        codeValue: "Health & Beauty > Health Care > Fitness & Nutrition > Vitamins & Supplements"
+      }
+    ],
+    size: catalog.CL_SERVINGS + " gomitas",
     url: url,
     mainEntityOfPage: { "@id": url },
     nonProprietaryName: "Complemento alimenticio en gummies — " + p.goalLabel,
@@ -1442,7 +1528,9 @@ for (const p of catalog.CL_PRODUCTS) {
       geographicArea: { "@type": "Country", name: "Ecuador" },
       ...(p.audience ? { suggestedGender: p.audience } : {})
     },
-    keywords: [p.goalLabel, ...(guide ? guide.keywords : []), ...p.actives].join(", "),
+    // Sin repetidos: «melatonina» es a la vez palabra clave y activo.
+    keywords: [...new Map([p.goalLabel, search.lead, ...(guide ? guide.keywords : []), ...p.actives]
+      .map((word) => [word.toLowerCase(), word])).values()].join(", "),
     additionalProperty: [
       { "@type": "PropertyValue", name: "Sabor", value: p.flavor },
       { "@type": "PropertyValue", name: "Unidades por envase", value: catalog.CL_SERVINGS, unitText: "gummies" },
@@ -1515,12 +1603,14 @@ for (const p of catalog.CL_PRODUCTS) {
     "@id": url,
     url,
     name: title,
+    description: metaDesc,
     inLanguage: "es-EC",
     dateModified: CONTENT_MODIFIED,
     isPartOf: { "@id": BASE + "#website" },
     about: { "@id": BASE + "#organization" },
     publisher: { "@id": BASE + "#organization" },
     mainEntity: { "@id": productId(p) },
+    relatedLink: guidesForProduct(p.id).map((g) => BASE + g.slug),
     primaryImageOfPage: frontPhotoObject(BASE, p, url + "#imagen-principal"),
     thumbnailUrl: BASE + frontPhoto(p, "square").path,
     breadcrumb: { "@id": url + "#breadcrumb" }
@@ -1594,7 +1684,7 @@ for (const p of catalog.CL_PRODUCTS) {
   html = html.replace(
     /<img id="pd-img"[^>]*>/,
     '<img id="pd-img" src="' + p.heroSmall + '" srcset="' + p.heroSmall + " 640w, " + p.hero +
-      ' 1080w" sizes="(max-width: 720px) 84vw, (max-width: 1024px) 440px, 520px" alt="' + esc(imgAlt) +
+      ' 1080w" sizes="(max-width: 720px) 70vw, (max-width: 1024px) 440px, 500px" alt="' + esc(imgAlt) +
       '" width="1080" height="1350" decoding="async" fetchpriority="high">'
   );
   html = html.replace('<body class="page-product">', '<body class="page-product" data-product-id="' + p.id + '">');
@@ -1613,6 +1703,7 @@ for (const p of catalog.CL_PRODUCTS) {
     '  <script type="application/ld+json">' + JSON.stringify(productLd) + "</script>\n" +
       '  <script type="application/ld+json">' + JSON.stringify(pageLd) + "</script>\n" +
       '  <script type="application/ld+json">' + JSON.stringify(activesLd) + "</script>\n" +
+      '  <script type="application/ld+json">' + JSON.stringify(productFaqLd(p, url)).replace(/</g, "\\u003c") + "</script>\n" +
       '  <script type="application/ld+json">' + JSON.stringify(breadcrumbLd) + "</script>\n" +
       favAnchor
   );
@@ -1623,6 +1714,7 @@ for (const p of catalog.CL_PRODUCTS) {
   html = setText(html, "pd-name", p.name);
   html = setText(html, "pd-kw", search.lead);
   html = replaceInner(html, "pd-faq", productFaqMarkup(p));
+  html = replaceInner(html, "pd-science", productScienceMarkup(p));
   html = setText(html, "pd-tagline", p.tagline);
   html = setText(html, "pd-desc", p.desc);
   html = setText(html, "pd-flavor", "Sabor " + p.flavor.toLowerCase());
@@ -1639,6 +1731,15 @@ for (const p of catalog.CL_PRODUCTS) {
     /(<p class="pd-buy-label">)[\s\S]*?(<\/p>)/,
     "$1" + (!inStock ? "Agotado por ahora" : singleVariant ? "Tu presentación" : "Elige tu presentación") + "$2"
   );
+
+  // La ficha estática conserva precio y pedido si no arranca el selector.
+  if (inStock) {
+    const request = "¡Hola! Quisiera pedir un frasco de " + p.name + ". ¿Me confirman la disponibilidad y el envío?";
+    const direct = '<div class="pd-direct"><p>Un frasco de ' + catalog.CL_SERVINGS + ' gummies por <strong>' +
+      esc(clMoney(clSinglePrice(p))) + '</strong> con IVA.</p><a class="btn btn-primary" data-whatsapp-link data-whatsapp-text="' +
+      esc(request) + '">Pedir por WhatsApp</a></div>';
+    html = html.replace('<p class="pd-buy-label">', () => direct + '\n          <p class="pd-buy-label">');
+  }
 
   // Agotado: la compra se cambia por el aviso por WhatsApp, igual que applyStock() en
   // product-page.js. El href lo escribe fillContactLinks desde data-whatsapp-text.
@@ -1719,33 +1820,59 @@ function sitemapXml() {
 
 // Las guías van antes que la portada y el índice completo, que las enlazan e incluyen.
 const aboutHtml = readFileSync(resolve(root, "about.html"), "utf8");
-const chrome = [aboutHtml.slice(0, aboutHtml.indexOf("<main>")), aboutHtml.slice(aboutHtml.indexOf("</main>") + "</main>".length).trimStart()];
+const chrome = [aboutHtml.slice(0, aboutHtml.indexOf("<main ")), aboutHtml.slice(aboutHtml.indexOf("</main>") + "</main>".length).trimStart()];
 const guidePages = createGuidePages({ catalog, BASE, SITE_NAME, CONTENT_MODIFIED, pagePath, chrome, shareImage: SHARE_IMAGES.wide.path });
 for (const file of guidePages.files()) {
   writeFileSync(resolve(root, file.name + ".html"), file.html);
   writeFileSync(resolve(root, file.name + ".md"), file.markdown);
 }
 
+/* La portada enseña solo un adelanto; el resto se despliega. Los enlaces siguen en el HTML. */
+const HOME_GUIDES = 3;
+
 /* La portada enlaza las guías: sin un enlace desde una página con autoridad, Google tarda
    mucho en descubrirlas y en darles peso. */
 function renderHomeGuides(html) {
   const pattern = /(<!-- guias:start -->)[\s\S]*?(\n *<!-- guias:end -->)/;
   if (!pattern.test(html)) throw new Error("La portada perdió el bloque de guías");
-  // Cada guía lleva el color y el frasco de la fórmula de la que habla; la general, ninguno.
-  const cards = GUIDES.map((g) => {
-    const product = g.products.length > 2 ? null : catalog.CL_PRODUCTS.find((p) => p.id === g.products[0]);
-    const bottle = product
-      ? '<img src="' + product.splashSmall + '" alt="" width="' + product.splashWidth + '" height="1600" loading="lazy" decoding="async">'
-      : "";
-    return '          <li' + (product ? ' data-formula="' + product.id + '"' : "") + '><a href="' + g.slug + '"><strong>' +
-      esc(g.h1) + "</strong><span>" + esc(g.summary) + "</span>" + bottle + "</a></li>";
-  });
+  const cards = GUIDES.map((g) =>
+    '          <li><a href="' + g.slug + '" data-product-id="' + g.products[0] + '"><strong>' + esc(g.h1) + "</strong><span>" + esc(g.summary) + "</span></a></li>");
   return html.replace(pattern, (_, open, close) =>
-    open + '\n        <ul class="guide-cards guide-shelf">\n' + cards.join("\n") + "\n        </ul>" + close);
+    open + '\n        <ul class="guide-cards reveal">\n' + cards.slice(0, HOME_GUIDES).join("\n") + "\n        </ul>" +
+    '\n        <details class="guide-more">\n          <summary class="btn btn-ghost">' +
+    '<span class="guide-more-open">Ver las otras ' + (cards.length - HOME_GUIDES) + ' guías</span>' +
+    '<span class="guide-more-close">Ver menos</span></summary>' +
+    '\n        <ul class="guide-cards">\n' + cards.slice(HOME_GUIDES).join("\n") + "\n        </ul>\n        </details>" + close);
 }
 
-writeFileSync(resolve(root, "index.html"), renderHomeGuides(renderHomeGrid(homeTemplate)));
-writeFileSync(resolve(root, "tienda.html"), renderStoreGrid(storeTemplate));
+/* Los precios sueltos de la portada (portada y foto editorial), escritos en el HTML con el
+   mismo marcado que js/main.js: sin JavaScript también se lee el precio, no «Consulta». */
+function renderHomePrices(html) {
+  const replaceOnce = (source, pattern, build) => {
+    if (!pattern.test(source)) throw new Error("La portada perdió un precio: " + pattern);
+    return source.replace(pattern, build);
+  };
+  const from = replaceOnce(html, /(<strong data-single-start>)[^<]*(<\/strong>)/, (_, open, close) =>
+    open + "Desde " + esc(clMoney(catalog.clCurrentSingleMinimum())) + close);
+  return replaceOnce(
+    from,
+    /(<a class="media-shop"[^>]*aria-label=")[^"]*("[^>]*data-editorial-product="([^"]+)">[\s\S]*?data-editorial-price>)[\s\S]*?(<\/small>)/,
+    (_, open, middle, id, close) => {
+      const p = catalog.CL_PRODUCTS.find((product) => product.id === id);
+      if (!p) throw new Error("La portada enlaza un producto que no existe: " + id);
+      const price = clMoney(clSinglePrice(p));
+      const promo = clActivePromo(p);
+      const label = "Ver " + p.name + " por " + price + (promo ? ", precio normal " + clMoney(p.price) : "");
+      const markup = promo
+        ? "<del>" + esc(clMoney(p.price)) + "</del><span>" + esc(price) + "</span><em>−" + clPromoPercent(p) + "%</em>"
+        : esc(price);
+      return open + esc(label) + middle + markup + close;
+    }
+  );
+}
+
+writeFileSync(resolve(root, "index.html"), renderHomePrices(renderHomeGuides(renderHomeGrid(homeTemplate))));
+writeFileSync(resolve(root, "tienda.html"), renderStorePrices(renderStoreGrid(renderStoreChips(storeTemplate))));
 writeFileSync(resolve(root, "index.md"), homeMarkdown());
 writeFileSync(resolve(root, "tienda.md"), storeMarkdown());
 writeFileSync(resolve(root, "guia-de-eleccion.md"), choiceGuideMarkdown());
@@ -1786,7 +1913,12 @@ function syncCatalogOffer() {
     const html = readFileSync(resolve(root, file), "utf8");
     if (!pattern.test(html)) continue;
     // Con función de reemplazo: el texto lleva «$49.99», y «$4» sería un grupo.
-    const next = html.replace(pattern, (_, open, close) => open + offer + close);
+    const next = html
+      .replace(/(<(?:span|strong)\b[^>]* data-catalog-offer>)[^<]*(<\/\w+>)/g, (_, open, close) => open + offer + close)
+      .replace(/(<span data-single-start>)[^<]*(<\/span>)/g,
+        (_, open, close) => open + "Desde " + esc(clMoney(catalog.clCurrentSingleMinimum())) + close)
+      .replace(/(<span data-free-shipping-short>)[^<]*(<\/span>)/g,
+        (_, open, close) => open + "Envío gratis en compras desde " + esc(clFreeShippingLabel()) + ". IVA incluido." + close);
     if (next !== html) writeFileSync(resolve(root, file), next);
     pages++;
   }

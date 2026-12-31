@@ -37,7 +37,8 @@ propio y `dist/` (el único artefacto publicable) se arma copiando por lista bla
 | `js/products.js` | **Catálogo: nombres, precios, textos, colores — edita aquí** |
 | `js/main.js` | Navegación, carrito (localStorage) y checkout por WhatsApp |
 | `js/product-page.js` | Render de la página de producto |
-| `js/story.js` | Scrollytelling: escenas fijadas (fórmulas en la portada, activos en cada ficha), parallax y barra de compra móvil |
+| `js/story.js` | Scrollytelling: la gomita que se muerde, las escenas de cada fórmula, el día en gomitas, los activos de cada ficha y la barra de compra móvil |
+| `js/gomita.js` | Dibuja en WebGL la gomita translúcida de cada fórmula; sin WebGL quedan las imágenes `gomita-*.webp` |
 | `js/analytics.js` | Consentimiento y eventos de analítica (GA4) |
 | `js/frame-guard.js` | Guard anti-frame para hosts sin cabeceras configurables |
 | `css/styles.css` | Todos los estilos |
@@ -120,6 +121,11 @@ que toda página debe pedirlos con el token vigente y el token debe cambiar con 
 `asset-version.json` guarda el token y el SHA-256 de cada archivo; si uno cambia sin token
 nuevo, la prueba falla. `npm run bump-assets` sube el token en todas las páginas y anota las
 huellas en un solo paso.
+
+Mientras un despliegue se propaga, un nodo de Cloudflare con la versión anterior puede recibir ya
+la URL con el token nuevo. El middleware responde `no-store` a todo `/css/*` y `/js/*` pedido con
+un token que no sea el de su propio despliegue, para que el archivo viejo no quede guardado un año
+bajo el token nuevo.
 
 `tests/site-origin.test.mjs` cuida el dominio: que `site.config.json` sea válido, que el
 código no lo incruste, que nada publicado nombre un dominio ajeno, que la reescritura mueva
@@ -247,7 +253,7 @@ petición, así que sigue siendo correcto en cualquier dominio o preview.
 
 ## Cómo funciona la compra
 
-No hay backend: el carrito vive en `localStorage` y "Enviar pedido" abre
+No hay backend: el carrito vive en `localStorage` y "Continuar en WhatsApp" abre
 WhatsApp con el pedido ya redactado (productos, cantidades y total).
 Para cambiar el número, edita `CL_WHATSAPP` en `js/products.js`.
 
@@ -289,18 +295,23 @@ redirección habitual de las URLs `.html`.
 
 `site.config.json → brandName` declara **Chic&Love Ecuador**. `npm run gen` lo publica
 en `WebSite.name`, `Organization.name`, los títulos, `og:site_name` y el catálogo.
-La portada usa la misma escritura en su contenido visible. Las alternativas de
+La portada publica un único bloque `WebSite` antes del catálogo. La página y las
+preguntas frecuentes lo referencian por `@id`. Las alternativas de
 `WebSite.alternateName` conservan «Ecuador» para identificar esta tienda regional.
 
-Después de publicar, `npm run audit:search` comprueba las 14 URLs del sitemap como
-Googlebot, sus canónicas y metadatos, robots.txt, la verificación, los 404, los gemelos
-markdown y las redirecciones. Solo realiza peticiones públicas de lectura; no consulta
-Search Console ni demuestra que una URL esté indexada.
+Después de publicar, `npm run audit:search` comprueba todas las URL del sitemap con
+el agente de usuario de Googlebot, sus canónicas y metadatos, robots.txt, la verificación,
+los 404, los gemelos markdown y las redirecciones. Solo realiza peticiones públicas de
+lectura. Para ver la copia que Google procesó, abre **Inspección de URLs → Ver página
+rastreada** en Search Console y busca `WebSite` en el HTML.
 
 El nombre situado sobre la dirección en Google es el **nombre del sitio**, distinto
 del título azul de cada página. [Google lo elige automáticamente](https://developers.google.com/search/docs/appearance/site-names)
 y Search Console no tiene un campo para cambiarlo. Tras publicar, inspecciona la
-portada en vivo y solicita su indexación. El procesamiento puede tardar días o semanas.
+portada en vivo y solicita su indexación una vez. El procesamiento puede tardar días o semanas.
+Revisa también **Enlaces → Texto de enlace más frecuente** para identificar referencias
+externas con nombres distintos. Confirma el resultado en la Búsqueda de Google leyendo
+el nombre junto al icono de la portada.
 Las exclusiones «Página con redirección» de HTTP, www y `.html` son esperadas si su
 destino es la URL canónica. Una página «Rastreada: actualmente sin indexar» necesita
 revisión individual; no se arregla retirándola ni solicitándola repetidamente.
@@ -708,6 +719,8 @@ Principios clave que todo agente y desarrollador debe seguir:
   y los acentos de las 7 fórmulas).
 - **Tipografía de sistema:** `ui-rounded`/`system-ui` fluido con `clamp()`. Sin Google Fonts para respetar
   la CSP y maximizar la velocidad.
+- **Las gomitas ponen el color:** portada que se muerde y una gomita con la forma de cada fórmula, sobre el papel
+  crema de siempre. No sustituyen a los frascos ni a las secciones.
 - **Sin estilos inline:** La CSP no permite `unsafe-inline`. Toda variación visual se apoya en clases de utilidad.
 - **Mobile-First estricto:** Cero desbordamiento horizontal (`scrollWidth - clientWidth === 0`) verificado en 320px y 390px.
 - **Verificación obligatoria:** Ejecución de `npm run gen && npm run check` antes de cualquier commit o pull request.
@@ -716,7 +729,7 @@ Principios clave que todo agente y desarrollador debe seguir:
 
 - CSP cerrada por defecto (`default-src 'none'`), sin `unsafe-inline` ni `unsafe-eval`,
   con `object-src`/`base-uri`/`form-action`/`frame-ancestors` en `'none'`. Los únicos
-  orígenes de terceros permitidos son los de Google Analytics y Clarity, y solo se
+  orígenes de terceros permitidos son los de Google Analytics, y solo se
   contactan tras el consentimiento. `npm test` comprueba que la misma CSP esté escrita
   en `_headers`, en `vercel.json` y en el `<meta>` de cada página.
 - Cabeceras HTTP para CSP, clickjacking, MIME sniffing, referrer, permisos del

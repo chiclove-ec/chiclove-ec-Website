@@ -35,7 +35,24 @@ export const MARKDOWN_TWINS = Object.freeze({
   "/colageno-en-gomitas.html": "/colageno-en-gomitas.md",
   "/ashwagandha-en-gomitas.html": "/ashwagandha-en-gomitas.md",
   "/maca-en-gomitas.html": "/maca-en-gomitas.md",
-  "/vitaminas-en-gomitas-ecuador.html": "/vitaminas-en-gomitas-ecuador.md"
+  "/vitaminas-en-gomitas-ecuador.html": "/vitaminas-en-gomitas-ecuador.md",
+  "/cortisol-y-estres.html": "/cortisol-y-estres.md",
+  "/magnesio-o-melatonina-para-dormir.html": "/magnesio-o-melatonina-para-dormir.md",
+  "/como-dormir-mejor.html": "/como-dormir-mejor.md",
+  "/vitaminas-para-la-caida-del-cabello.html": "/vitaminas-para-la-caida-del-cabello.md",
+  "/vinagre-de-manzana-para-bajar-de-peso.html": "/vinagre-de-manzana-para-bajar-de-peso.md",
+  "/toronjil-para-los-nervios.html": "/toronjil-para-los-nervios.md",
+  "/ginseng-para-que-sirve.html": "/ginseng-para-que-sirve.md",
+  "/colageno-o-biotina.html": "/colageno-o-biotina.md",
+  "/coenzima-q10-para-la-piel.html": "/coenzima-q10-para-la-piel.md",
+  "/unas-quebradizas.html": "/unas-quebradizas.md",
+  "/hinchazon-abdominal.html": "/hinchazon-abdominal.md",
+  "/fenogreco-para-hombres.html": "/fenogreco-para-hombres.md",
+  "/libido-femenina.html": "/libido-femenina.md",
+  "/a-que-hora-tomar-las-vitaminas.html": "/a-que-hora-tomar-las-vitaminas.md",
+  "/opiniones-chic-and-love.html": "/opiniones-chic-and-love.md",
+  "/biotina-para-que-sirve.html": "/biotina-para-que-sirve.md",
+  "/vitaminas-para-mujeres.html": "/vitaminas-para-mujeres.md"
 });
 
 /** Normaliza la ruta pedida al archivo HTML publicado que le corresponde. */

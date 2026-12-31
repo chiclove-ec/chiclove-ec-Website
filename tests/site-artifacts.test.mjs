@@ -9,6 +9,7 @@ import { loadCatalog, projectRoot } from "../scripts/lib/catalog.mjs";
 import { loadSiteConfig, pagePath, pageFile } from "../scripts/lib/site-config.mjs";
 import { MARKDOWN_TWINS } from "../scripts/lib/markdown-negotiation.mjs";
 import { hasVisibleText } from "../scripts/lib/contact-links.mjs";
+import { plainText } from "../scripts/lib/plain-text.mjs";
 
 const BASE = loadSiteConfig().base;
 const escapeRe = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -32,6 +33,34 @@ function visibleText(html) {
 const htmlPages = Object.keys(MARKDOWN_TWINS).map((path) => path.slice(1));
 const markdownFiles = Object.values(MARKDOWN_TWINS).map((path) => path.slice(1));
 const TRUST_ANCHORS = ["about", "contact", "privacy", "terms"];
+
+test("cada página tiene un título, una descripción y un H1 propios, y enlaces internos válidos", () => {
+  const pages = new Map(htmlPages.map((file) => [BASE + pagePath(file), read(file)]));
+  const fields = [
+    /<title>([^<]+)<\/title>/g,
+    /<meta name="description"[^>]*content="([^"]+)"/g,
+    /<h1\b[^>]*>([\s\S]*?)<\/h1>/g
+  ];
+  for (const pattern of fields) {
+    const seen = new Map();
+    for (const [url, html] of pages) {
+      const matches = [...html.matchAll(pattern)];
+      assert.equal(matches.length, 1, url + " necesita una única coincidencia de " + pattern);
+      const value = plainText(matches[0][1]);
+      assert.ok(value && !seen.has(value), url + " comparte texto con " + seen.get(value));
+      seen.set(value, url);
+    }
+  }
+  for (const [url, html] of pages) {
+    for (const [, href] of html.matchAll(/<a\s[^>]*\bhref="([^"]+)"/g)) {
+      const target = new URL(href, url);
+      if (target.origin + "/" !== BASE || target.pathname.includes(".")) continue;
+      const destination = pages.get(target.origin + target.pathname);
+      assert.ok(destination, url + " apunta a una página inexistente " + href);
+      if (target.hash) assert.ok(destination.includes('id="' + target.hash.slice(1) + '"'), url + " perdió el destino " + href);
+    }
+  }
+});
 
 /* ---------- Contacto legible sin JavaScript ---------- */
 
@@ -74,6 +103,7 @@ test("los enlaces de WhatsApp e Instagram funcionan sin JavaScript y dicen lo mi
       if (!whatsapp && !instagram) continue;
       count += 1;
       const text = attributes.match(/\sdata-whatsapp-text="([^"]*)"/)?.[1];
+      if (whatsapp) assert.doesNotMatch(text ?? defaultMessage, /soy\s|\.{3}|…|__|:$/i, page);
       const expected = whatsapp
         ? catalog.clWhatsAppUrl(text === undefined ? defaultMessage : decode(text))
         : catalog.clInstagramUrl();

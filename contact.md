@@ -25,7 +25,7 @@ al público: la venta y el seguimiento se hacen por WhatsApp.
 
 ## Qué canal usar según el caso
 
-- **Hacer un pedido:** armar el carrito en la tienda y pulsar «Enviar pedido»; se abre WhatsApp
+- **Hacer un pedido:** armar el carrito en la tienda y pulsar «Continuar en WhatsApp» para abrir el chat
   con el detalle escrito. También se puede escribir directamente y el equipo lo arma.
 - **Elegir producto:** indicar el objetivo (caída del cabello, piel, sueño, digestión, energía o
   estrés) y el equipo recomienda fórmula y dosis.
@@ -39,13 +39,13 @@ al público: la venta y el seguimiento se hacen por WhatsApp.
 
 ## Cómo termina un pedido
 
-El carrito se prepara directamente en el navegador. Al pulsar «Enviar pedido», la compra
+El carrito se prepara directamente en el navegador. Al pulsar «Continuar en WhatsApp», la compra
 continúa en WhatsApp con el detalle listo para enviar. Allí confirmamos disponibilidad, dirección
 de entrega y datos para la **transferencia bancaria**. La web no procesa pagos con tarjeta y el
 despacho se hace una vez confirmado el pago.
 
 - $29.99 por frasco de 60 gummies; packs de dos ($49.99) y tres frascos ($74.99).
-- Envíos a todo Ecuador. Envío gratis en compras desde $49,99. IVA incluido. El costo y el plazo
+- Envíos a todo Ecuador. Envío gratis en compras desde $49.99. IVA incluido. El costo y el plazo
   de entrega dependen de la zona y se confirman antes del pago.
 - Los precios publicados incluyen IVA y son los vigentes en la tienda. Antes de confirmar el
   pedido se puede revisar el total de la compra.
@@ -66,6 +66,7 @@ completas están en los [términos de compra](https://chiclove-ec.com/terms.md).
 
 - [Índice para agentes](https://chiclove-ec.com/llms.txt)
 - [Información de la empresa](https://chiclove-ec.com/about.md)
+- [Comparar precios y duración de los frascos](https://chiclove-ec.com/tienda#precios)
 - [Catálogo completo](https://chiclove-ec.com/tienda.md)
 - [Términos de compra](https://chiclove-ec.com/terms.md)
 - [Versión HTML de esta página](https://chiclove-ec.com/contact)

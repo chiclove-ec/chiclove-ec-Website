@@ -15,14 +15,10 @@ function productUrl(product, baseUrl) {
   return String(baseUrl || "") + encodeURIComponent(pagePath(product.id + ".html"));
 }
 
-export function renderProductCard(product, { page = "home", headingLevel = 3, baseUrl = "" } = {}) {
+export function renderProductCard(product, { page = "home", headingLevel = 3, baseUrl = "", priority = false } = {}) {
   const heading = Number(headingLevel) === 2 ? "h2" : "h3";
   const url = productUrl(product, baseUrl);
-  const isStoreImage = page === "store" || page === "product";
-  const image = isStoreImage ? product.store : product.splash;
-  const imageSmall = isStoreImage ? product.storeSmall : product.splashSmall;
-  const width = isStoreImage ? 900 : product.splashWidth;
-  const height = isStoreImage ? 1361 : 1600;
+  const { title, benefit, image, imageSmall, width, height, alt } = catalog.clCardContent(product, page);
   const inStock = catalog.clInStock(product);
   // Agotado manda sobre la promoción, igual que en productCard (js/main.js).
   const promo = inStock ? catalog.clActivePromo(product) : null;
@@ -39,7 +35,7 @@ export function renderProductCard(product, { page = "home", headingLevel = 3, ba
 
   // Sin href: lo escribe fillContactLinks (gen-jsonld) desde data-whatsapp-text.
   const action = inStock
-    ? '<a class="add-btn" href="' + escapeHtml(url) + '" aria-label="Ver ' + escapeHtml(product.name) + '">Ver producto</a>'
+    ? '<a class="add-btn" href="' + escapeHtml(url) + '" aria-label="Ver producto, ' + escapeHtml(product.name) + '">Ver producto</a>'
     : '<a class="add-btn" data-whatsapp-link data-whatsapp-text="' + escapeHtml(catalog.clRestockMessage(product)) +
       '" data-analytics-context="restock" aria-label="Avísame por WhatsApp cuando vuelva ' + escapeHtml(product.name) + '">Avísame</a>';
 
@@ -48,12 +44,13 @@ export function renderProductCard(product, { page = "home", headingLevel = 3, ba
     (inStock ? "" : '<span class="pcard-stock-tag">Agotado</span>') +
     (promo ? '<span class="pcard-promo-tag">−' + escapeHtml(catalog.clPromoPercent(product)) + "%</span>" : "") +
     '<a class="pcard-img" href="' + escapeHtml(url) + '" aria-label="Ver ' + escapeHtml(product.name) + '">' +
-      '<img src="' + escapeHtml(imageSmall) + '" srcset="' + escapeHtml(imageSmall) + " 640w, " + escapeHtml(image) + " " + width + 'w" sizes="(max-width: 720px) 80vw, 280px" alt="' + escapeHtml(product.name) + '" width="' + width + '" height="' + height + '" loading="lazy" decoding="async">' +
+      '<img src="' + escapeHtml(imageSmall) + '" srcset="' + escapeHtml(imageSmall) + " 640w, " + escapeHtml(image) + " " + width + 'w" sizes="(max-width: 720px) 80vw, 280px" alt="' + escapeHtml(alt) + '" width="' + width + '" height="' + height + '" ' +
+        (priority ? 'fetchpriority="high"' : 'loading="lazy"') + ' decoding="async">' +
     "</a>" +
     '<div class="pcard-body">' +
       '<div class="pcard-rating">Sabor ' + escapeHtml(product.flavor) + ", 60 gummies</div>" +
-      "<" + heading + '><a href="' + escapeHtml(url) + '">' + escapeHtml(product.name) + "</a></" + heading + ">" +
-      '<p class="ptagline">' + escapeHtml(product.tagline) + "</p>" +
+      "<" + heading + '><a href="' + escapeHtml(url) + '">' + escapeHtml(title) + "</a></" + heading + ">" +
+      '<p class="ptagline">' + escapeHtml(benefit) + "</p>" +
       '<div class="pcard-foot"><div class="pcard-price"><div class="pcard-price-head"><strong class="pcard-now-price">' + escapeHtml(catalog.clMoney(singlePrice)) + "</strong>" +
         (promo ? '<del class="pcard-was-price">' + escapeHtml(catalog.clMoney(product.price)) + "</del>" : "") +
         '</div><small class="pcard-vat">' + escapeHtml(catalog.CL_VAT_NOTE) + "</small>" + priceMarkup +
@@ -66,6 +63,7 @@ export function renderProductGrid(products, options = {}) {
   return products
     .filter((product) => product.id !== exclude && (filter === "todos" || product.goal === filter))
     .slice(0, limit)
-    .map((product) => renderProductCard(product, options))
+    // Solo en la tienda el primer frasco está en la parte inicial de la página.
+    .map((product, index) => renderProductCard(product, { ...options, priority: options.page === "store" && index === 0 }))
     .join("\n");
 }
