@@ -496,3 +496,8 @@ test("la portada publica la etiqueta de verificación de Search Console", () => 
     );
   }
 });
+
+test("el 404 visible no enseña archivos técnicos al cliente", () => {
+  const body = read("404.html").split("<body>")[1];
+  assert.doesNotMatch(body, /href="[^"]*\.(?:txt|md|xml)"/);
+});
