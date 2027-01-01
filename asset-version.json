@@ -1,8 +1,8 @@
 {
   "$comment": "Token ?v= vigente y SHA-256 del CSS y el JS que identifica. /css/* y /js/* se sirven con caché inmutable de un año: no edites esto a mano; tras tocar CSS o JS, ejecuta npm run bump-assets. Lo vigila tests/asset-cache.test.mjs.",
-  "token": "20270101-26",
+  "token": "20270101-29",
   "sha256": {
-    "css/styles.css": "82f166c2873e77827661910eee49538bc5df216758ba7934b2deb23e31adbeb9",
+    "css/styles.css": "48b7826e8ad239109bab4baed4964412b6625ef83a33d93b00c92c2028f3075e",
     "js/analytics.js": "b87ed49dd18af98a73452757748e24a9d4f31c2a2e8368f9e174890b5b5c3f8d",
     "js/frame-guard.js": "24e25d19b97f970330929d7651665dfb2cff8dbc82f59b8abdcaa24c4c4fc9d5",
     "js/gomita.js": "1e02c18abc0da7df8fae5353be70b0c6fbd870758ece4c4cabc21438e7ecc44b",
