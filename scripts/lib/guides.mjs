@@ -993,8 +993,8 @@ export const GUIDES = Object.freeze([
 /** Las guías por tema, para agrupar /guias y enlazar cada una con las de su tema. */
 export const GUIDE_TOPICS = Object.freeze([
   ["Dormir bien y bajar el ritmo", ["melatonina-en-gomitas", "magnesio-o-melatonina-para-dormir", "como-dormir-mejor", "cortisol-y-estres", "ginseng-para-que-sirve", "ashwagandha-en-gomitas", "toronjil-para-los-nervios"]],
-  ["Cabello, piel y uñas", ["gomitas-para-cabello-y-unas", "vitaminas-para-la-caida-del-cabello", "unas-quebradizas", "biotina-para-que-sirve", "colageno-o-biotina", "colageno-en-gomitas", "coenzima-q10-para-la-piel"]],
-  ["Digestión y peso", ["hinchazon-abdominal", "vinagre-de-manzana-en-gomitas", "vinagre-de-manzana-para-bajar-de-peso"]],
+  ["Cabello, piel y uñas", ["gomitas-para-cabello-y-unas", "vitaminas-para-la-caida-del-cabello", "unas-quebradizas", "biotina-para-que-sirve", "colageno-o-biotina", "colageno-en-gomitas", "coenzima-q10-para-la-piel", "vitamina-c-para-la-piel", "zinc-para-que-sirve"]],
+  ["Digestión y peso", ["hinchazon-abdominal", "jengibre-para-que-sirve", "vinagre-de-manzana-en-gomitas", "vinagre-de-manzana-para-bajar-de-peso"]],
   ["Energía y deseo", ["maca-en-gomitas", "libido-femenina", "fenogreco-para-hombres"]],
   ["Elegir y tomar tus gomitas", ["vitaminas-en-gomitas-ecuador", "vitaminas-para-mujeres", "a-que-hora-tomar-las-vitaminas", "opiniones-chic-and-love"]]
 ].map(([title, slugs]) => Object.freeze({

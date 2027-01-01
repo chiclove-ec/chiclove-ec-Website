@@ -34,7 +34,10 @@ export const GUIDE_PATHS = Object.freeze([
   "/a-que-hora-tomar-las-vitaminas",
   "/opiniones-chic-and-love",
   "/biotina-para-que-sirve",
-  "/vitaminas-para-mujeres"
+  "/vitaminas-para-mujeres",
+  "/jengibre-para-que-sirve",
+  "/vitamina-c-para-la-piel",
+  "/zinc-para-que-sirve"
 ]);
 
 export const VERIFICATION_FILES = Object.freeze({

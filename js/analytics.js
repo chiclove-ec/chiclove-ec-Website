@@ -49,7 +49,7 @@
     "/magnesio-o-melatonina-para-dormir", "/melatonina-en-gomitas", "/opiniones-chic-and-love",
     "/toronjil-para-los-nervios", "/unas-quebradizas", "/vinagre-de-manzana-en-gomitas",
     "/vinagre-de-manzana-para-bajar-de-peso", "/vitaminas-en-gomitas-ecuador", "/vitaminas-para-la-caida-del-cabello",
-    "/vitaminas-para-mujeres"
+    "/vitaminas-para-mujeres", "/jengibre-para-que-sirve", "/vitamina-c-para-la-piel", "/zinc-para-que-sirve"
   ]);
 
   function safePath(path) {

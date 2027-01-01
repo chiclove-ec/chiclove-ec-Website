@@ -52,7 +52,10 @@ export const MARKDOWN_TWINS = Object.freeze({
   "/a-que-hora-tomar-las-vitaminas.html": "/a-que-hora-tomar-las-vitaminas.md",
   "/opiniones-chic-and-love.html": "/opiniones-chic-and-love.md",
   "/biotina-para-que-sirve.html": "/biotina-para-que-sirve.md",
-  "/vitaminas-para-mujeres.html": "/vitaminas-para-mujeres.md"
+  "/vitaminas-para-mujeres.html": "/vitaminas-para-mujeres.md",
+  "/jengibre-para-que-sirve.html": "/jengibre-para-que-sirve.md",
+  "/vitamina-c-para-la-piel.html": "/vitamina-c-para-la-piel.md",
+  "/zinc-para-que-sirve.html": "/zinc-para-que-sirve.md"
 });
 
 /** Normaliza la ruta pedida al archivo HTML publicado que le corresponde. */
