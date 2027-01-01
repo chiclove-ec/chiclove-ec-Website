@@ -351,3 +351,14 @@ test("el carrito vacío lleva a cada fórmula y sus gomitas solo se piden al abr
   assert.match(mainSource, /contains\("open"\)\) fillEmptyCart\(\)/);
   assert.equal(mainSource.match(/fillEmptyCart\(\)/g).length, 3);
 });
+
+test("la gomita de las guías acompaña con precio del catálogo y se aparta de las tarjetas de compra", () => {
+  const story = read("js/story.js");
+  const dock = story.slice(story.indexOf("function initGuideDock"), story.indexOf("/* ---------- arranque"));
+  assert.match(dock, /clInStock\(product\)/, "no se ofrece una fórmula agotada");
+  assert.match(dock, /clSinglePrice\(product\)/, "el precio sale del catálogo");
+  assert.match(dock, /!offerInView/, "no compite con una tarjeta de compra a la vista");
+  assert.match(dock, /dock\.inert = !visible/, "oculta, no recibe el foco");
+  assert.match(dock, /classList\.toggle\("pd-sticky-on", visible\)/, "el aviso de privacidad sube por encima");
+  assert.match(dock, /if \(reduceMotion\) return;/);
+});

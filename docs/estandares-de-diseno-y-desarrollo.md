@@ -161,6 +161,7 @@ todo lo publicado y los generadores.
 - Botón de checkout principal («Enviar pedido por WhatsApp») que genera la URL codificada de WhatsApp (`https://wa.me/593987591741?text=...`) con el pedido en una línea por producto, el total y una sola pregunta final. El mensaje **nunca** pide datos personales. En los textos del carrito y del mensaje se escriben frases normales.
 - Encima del botón, «Así sigue tu pedido» (tres pasos numerados); debajo, la línea de quién vende (`clSellerLine()`, con el enlace para comprobar el WhatsApp en la web del laboratorio), y tras pulsar, el plan B (`.cart-fallback`: «Copiar pedido» y «Abrir de nuevo»). En la cabecera, la píldora «¿Dudas?».
 - Con un solo frasco y packs vigentes, `.cart-offer` ofrece el segundo al precio de pack del catálogo, en una línea y con los colores de la fórmula. Vacío, el carrito enseña las siete gomitas con su objetivo; se pintan al abrirlo.
+- En las guías, `.guide-dock` lleva la gomita de la fórmula, que pierde un bocado en cada tramo leído, con el precio y el botón. Va abajo en móvil y tablet y en el margen derecho desde 1240 px. Se aparta cuando hay una tarjeta de compra a la vista y nunca ofrece una fórmula agotada.
 - Ningún elemento fijo puede tapar `#cart-checkout` ni la barra `.pd-sticky`: el aviso de privacidad se oculta con `body.ui-locked` y sube con `body.pd-sticky-on`. En pantallas de 720 px de alto o menos, el carrito se desplaza entero y el botón va antes de los pasos.
 
 ### 3.5. Revelado Progresivo (`.reveal`)
