@@ -2897,6 +2897,10 @@ html.story-ready .page-product .pd-actives { display: none; }
 
 /* La colección repite las siete escenas: solo se ve si estas no están activas
    (sin JavaScript), y así queda para buscadores y lectores. */
+/* Mientras carga, story.js aún no la ha ocultado: si se dibuja, quedan cerca fotos grandes
+   que el celular descarga sin necesitarlas. Así espera a estar a la vista; sin story.js
+   aparece al acercarse. */
+.page-home #productos { content-visibility: auto; contain-intrinsic-size: auto 1200px; }
 .has-formula-story .page-home #productos,
 html.has-formula-story body.page-home #productos { display: none; }
 

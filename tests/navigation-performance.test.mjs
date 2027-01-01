@@ -100,6 +100,20 @@ test("la portada no fuerza siete descargas de frascos al inicio", () => {
   assert.doesNotMatch(formulas, /\.loading = "eager"/);
 });
 
+test("toda foto con versiones declara su tamaño antes: si no, se descarga la grande", () => {
+  let found = 0;
+  for (const file of ["js/main.js", "js/product-page.js", "js/story.js"]) {
+    const source = readFileSync(resolve(file), "utf8");
+    for (const match of source.matchAll(/(\w+)\.srcset = (?!group\.imageNarrow)/g)) { // esa es una sola foto
+      // Dentro de la misma preparación: las pocas líneas anteriores.
+      const before = source.slice(Math.max(0, match.index - 320), match.index);
+      assert.ok(before.includes(`${match[1]}.sizes = `), `${file}: ${match[0]}`);
+      found += 1;
+    }
+  }
+  assert.ok(found >= 5);
+});
+
 test("los filtros de la tienda ya vienen en el HTML y la rejilla no baja al cargar", () => {
   const store = readFileSync(new URL("../tienda.html", import.meta.url), "utf8");
   const bar = store.match(/<div class="chips" data-chips [^>]*>([\s\S]*?)<\/div>/)[1];

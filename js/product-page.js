@@ -63,9 +63,9 @@
   }
 
   var img = document.getElementById("pd-img");
-  img.src = product.hero;
-  img.srcset = product.heroSmall + " 640w, " + product.hero + " 1080w";
   img.sizes = "(max-width: 720px) 70vw, (max-width: 1024px) 440px, 500px";
+  img.srcset = product.heroSmall + " 640w, " + product.hero + " 1080w";
+  img.src = product.hero;
   img.alt = "Frasco de " + product.name;
   document.getElementById("pd-sticky-img").src = product.bottle;
   document.getElementById("pd-sticky-img").alt = product.name;

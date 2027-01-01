@@ -89,8 +89,9 @@ function revealLazyImage(image) {
   var sourceSet = image.getAttribute("data-lazy-srcset");
   var sizes = image.getAttribute("data-lazy-sizes");
   var safeSourceSet = sourceSet ? safeLazyImageSrcset(sourceSet) : "";
-  if (safeSourceSet) image.srcset = safeSourceSet;
+  // sizes antes que srcset: sin él, el navegador pide la versión grande.
   if (sizes) image.sizes = sizes;
+  if (safeSourceSet) image.srcset = safeSourceSet;
   image.src = safeSource;
   image.removeAttribute("data-lazy-src");
   image.removeAttribute("data-lazy-srcset");
@@ -967,9 +968,9 @@ function promoBand(band, eager) {
   var media = makeEl("div", "promo-band-media");
   var image = makeEl("img");
   var imageSmall = group ? group.imageSmall : product.storeSmall;
+  image.sizes = "(max-width: 720px) 38vw, 360px";
   image.src = imageSmall;
   image.srcset = imageSmall + " 640w, " + (group ? group.image : product.store) + " 900w";
-  image.sizes = "(max-width: 720px) 38vw, 360px";
   image.width = 900;
   image.height = 988;
   image.alt = "";
