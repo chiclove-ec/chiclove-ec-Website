@@ -12,7 +12,20 @@ import { loadCatalog, projectRoot } from "../scripts/lib/catalog.mjs";
 const read = (file) => readFileSync(resolve(projectRoot, file), "utf8");
 const css = read("css/styles.css").replace(/\/\*[\s\S]*?\*\//g, "");
 const pages = readdirSync(projectRoot).filter((file) => file.endsWith(".html") && !file.startsWith("google"));
-const clean = (html) => html.replace(/<!--[\s\S]*?-->/g, "").replace(/<(script|style|template)\b[\s\S]*?<\/\1>/g, "");
+/* El HTML sin lo que no se ve. Recorre el texto de principio a fin: un bloque que empieza se
+   salta hasta su cierre, y uno sin cerrar es un fallo de la página. */
+const HIDDEN = [["<!--", "-->"], ["<script", "</script>"], ["<style", "</style>"], ["<template", "</template>"]];
+function clean(html) {
+  let out = "";
+  for (let at = 0; at < html.length;) {
+    const block = HIDDEN.find(([open]) => html.startsWith(open, at));
+    const next = block ? html.indexOf(block[1], at) : html.indexOf("<", at + 1);
+    assert.ok(!block || next > at, "bloque sin cerrar: " + html.slice(at, at + 60));
+    if (!block) out += html.slice(at, next < 0 ? html.length : next);
+    at = next < 0 ? html.length : next + (block ? block[1].length : 0);
+  }
+  return out;
+}
 const text = (html) => html.replace(/<img\b[^>]*\balt="([^"]*)"[^>]*>/g, " $1 ").replace(/<[^>]+>/g, " ").replace(/&\w+;/g, " ").trim();
 const attr = (tag, name) => (tag.match(new RegExp("\\s" + name + '="([^"]*)"')) || [])[1];
 
