@@ -1615,6 +1615,17 @@ main:focus { outline: none; box-shadow: none; }
   .section-head-row { align-items: flex-start; }
 }
 
+/* Tablet y celular acostado: foto y compra lado a lado, para que nombre, precio y botón
+   no queden debajo de una foto que llena la pantalla. */
+@media (min-width: 721px) and (max-width: 1024px) {
+  .pd-grid { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr); gap: 32px; }
+  .pd-stage { max-width: none; }
+  .pd-buy .btn { min-width: 0; padding-inline: 18px; }
+}
+@media (min-width: 721px) and (max-width: 1024px) and (min-height: 700px) {
+  .pd-stage { position: sticky; top: 130px; }
+}
+
 @media (min-width: 901px) and (max-width: 1024px) {
   #productos .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .products-grid.is-seven .pcard:last-child { grid-column: 2; }
@@ -3597,7 +3608,7 @@ h1, h2, h3 { font-kerning: normal; font-feature-settings: "kern" 1; }
 .cl-consent-banner input { flex: none; width: 18px; height: 18px; accent-color: var(--ink); }
 .cl-consent-actions { grid-column: 2; grid-row: 1 / 4; display: flex; gap: 8px; }
 .cl-consent-actions .btn { flex: 1; padding: 10px 18px; min-height: 44px; font-size: 14px; }
-.footer [data-privacy-settings] { font: inherit; color: inherit; }
+.footer [data-privacy-settings] { min-height: 24px; font: inherit; color: inherit; }
 .footer [data-privacy-settings]:hover { color: white; }
 body.ui-locked .cl-consent-banner { display: none; }
 body:has(> .cl-consent-banner) .footer { padding-bottom: 180px; }
