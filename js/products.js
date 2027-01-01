@@ -410,6 +410,7 @@ const CL_ACTIVES = Object.freeze({
   "Biotina": Object.freeze({
     kind: "vitamina",
     aka: ["Vitamina B7", "Vitamina B8", "Biotin"],
+    akaVisible: ["Vitamina B7"], // lo que lee el cliente; `aka` completo es para buscadores
     what: "Vitamina hidrosoluble del grupo B.",
     role: "Se asocia al mantenimiento normal del cabello, la piel y las mucosas.",
     wikipedia: "https://es.wikipedia.org/wiki/Biotina",
@@ -490,6 +491,7 @@ const CL_ACTIVES = Object.freeze({
   "Colágeno": Object.freeze({
     kind: "proteína",
     aka: ["Collagen"],
+    akaVisible: [],
     what: "Proteína estructural mayoritaria de la piel y el tejido conectivo. El de esta fórmula es de origen bovino, y es la única excepción vegana del catálogo.",
     role: "Se toma como aporte proteico asociado a la firmeza y la elasticidad de la piel.",
     wikipedia: "https://es.wikipedia.org/wiki/Col%C3%A1geno",
@@ -522,6 +524,7 @@ const CL_ACTIVES = Object.freeze({
   "Vinagre de manzana": Object.freeze({
     kind: "fermentado",
     aka: ["Vinagre de sidra de manzana", "Apple cider vinegar", "ACV"],
+    akaVisible: ["Vinagre de sidra de manzana"],
     what: "Vinagre de la fermentación del zumo de manzana; su componente principal es el ácido acético.",
     role: "Se toma tradicionalmente como acompañamiento de la digestión y del control del apetito.",
     wikipedia: "https://es.wikipedia.org/wiki/Vinagre_de_sidra_de_manzana",
@@ -538,6 +541,7 @@ const CL_ACTIVES = Object.freeze({
   "Melatonina": Object.freeze({
     kind: "hormona",
     aka: ["N-acetil-5-metoxitriptamina"],
+    akaVisible: [],
     what: "Hormona que el cuerpo produce al anochecer y que regula el ciclo de sueño y vigilia.",
     role: "Se asocia a reducir el tiempo necesario para conciliar el sueño.",
     wikipedia: "https://es.wikipedia.org/wiki/Melatonina",
@@ -585,7 +589,7 @@ const CL_ACTIVES = Object.freeze({
   }),
   "Melisa": Object.freeze({
     kind: "extracto botánico",
-    aka: ["Melissa officinalis", "Toronjil", "Hierba limón"],
+    aka: ["Melissa officinalis", "Toronjil"],
     what: "Planta aromática de la familia de la menta.",
     role: "Se usa tradicionalmente para favorecer la calma.",
     wikipedia: "https://es.wikipedia.org/wiki/Melissa_officinalis",

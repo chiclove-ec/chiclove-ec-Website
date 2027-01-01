@@ -282,7 +282,7 @@ embarazo, lactancia o una condición médica, consultar con un profesional de la
 
 - **Qué es:** Planta aromática de la familia de la menta.
 - **Tipo:** extracto botánico
-- **También se llama:** Melissa officinalis, Toronjil, Hierba limón
+- **También se llama:** Melissa officinalis, Toronjil
 - **Con qué se asocia:** Se usa tradicionalmente para favorecer la calma.
 - **Precauciones:** Puede sumar efecto a los sedantes; consultar si se toman, o si hay hipotiroidismo en tratamiento.
 - **Se busca como:** gomitas de melisa, melisa en gomitas, melisa en Ecuador
