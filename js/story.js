@@ -1344,6 +1344,82 @@
     };
   }
 
+  /* ---------- guías: la gomita que se muerde mientras lees ----------
+     Acompaña entre la primera tarjeta de compra y el pie: cada tramo leído le quita un
+     bocado, y el precio y el botón quedan a mano. Se aparta cuando una tarjeta de compra
+     está a la vista. Abajo en móvil y tablet, al costado en escritorio (styles.css). */
+  function initGuideDock() {
+    if (!document.body.classList.contains("page-guide")) return;
+    var offers = Array.from(document.querySelectorAll(".guide-buy"));
+    var end = document.getElementById("fuentes");
+    var footer = document.querySelector(".footer");
+    if (!offers.length || !end || !footer) return;
+    var products = Array.from(offers[0].querySelectorAll("[data-guide-buy]")).map(function (row) {
+      return clFindProduct(row.getAttribute("data-product-id"));
+    }).filter(function (product) { return product && clInStock(product); });
+    if (!products.length) return;
+    var single = products.length === 1;
+
+    var dock = makeEl("div", "guide-dock");
+    dock.setAttribute("role", "region");
+    dock.setAttribute("aria-label", "Compra rápida");
+    dock.setAttribute("data-product-id", products[0].id);
+    dock.inert = true;
+    var gummy = makeEl("span", "guide-dock-gummy");
+    gummy.setAttribute("aria-hidden", "true");
+    var copy = makeEl("span", "guide-dock-copy");
+    var title = makeEl("strong", "", single ? products[0].name : "");
+    var note = makeEl("small", "", single ? "" : "Por frasco, " + CL_VAT_NOTE);
+    copy.append(title, note);
+    var action = makeEl(single ? "button" : "a", "btn btn-accent", single ? "Añadir" : "Ver precios");
+    if (single) {
+      action.type = "button";
+      action.setAttribute("aria-label", "Añadir al carrito, " + products[0].name);
+      action.addEventListener("click", function () { cartAdd(products[0].id, "uno", 1); });
+    } else {
+      action.href = "#compra";
+    }
+    dock.append(gummy, copy, action);
+    document.body.appendChild(dock);
+
+    function refreshPrice() {
+      var lowest = Math.min.apply(null, products.map(function (product) { return clSinglePrice(product); }));
+      if (single) note.textContent = clMoney(lowest) + ", " + CL_VAT_NOTE;
+      else title.textContent = "Desde " + clMoney(lowest);
+    }
+    refreshPrice();
+    document.addEventListener("cl:promotionchange", refreshPrice);
+
+    var visible = false;
+    var progress = 0;
+    return {
+      measure: function () {
+        var first = offers[0].getBoundingClientRect();
+        var offerInView = offers.some(function (offer) {
+          var r = offer.getBoundingClientRect();
+          return r.top < viewportH && r.bottom > 0;
+        });
+        visible = first.bottom <= 0 && !offerInView && footer.getBoundingClientRect().top > viewportH;
+        // 0 al dejar atrás la primera tarjeta; 1 cuando las fuentes llegan a media pantalla.
+        var total = end.getBoundingClientRect().top - first.bottom - viewportH / 2;
+        progress = clamp(-first.bottom / Math.max(total, 1), 0, 1);
+      },
+      update: function () {
+        if (dock.inert === visible) {
+          dock.classList.toggle("show", visible);
+          dock.inert = !visible;
+          // El aviso de privacidad sube por encima de la barra para no tapar «Añadir».
+          document.body.classList.toggle("pd-sticky-on", visible);
+        }
+        if (reduceMotion) return;
+        [0.08, 0.38, 0.7].forEach(function (from, i) {
+          setVar(gummy, "--b" + (i + 1), clamp((progress - from) / 0.16, 0, 1));
+        });
+        setVar(gummy, "--turn", progress);
+      }
+    };
+  }
+
   /* ---------- arranque ---------- */
   document.addEventListener("DOMContentLoaded", function () {
     document.documentElement.classList.add("story-ready");
@@ -1355,7 +1431,7 @@
     initShelfProgress();
     initFaqMore();
     initNavSpy();
-    var dock = initDock();
+    var dock = initDock() || initGuideDock();
     var marquee;
     var headlines;
 
