@@ -1440,7 +1440,9 @@ document.addEventListener("DOMContentLoaded", function () {
     var onScroll = function () { header.classList.toggle("scrolled", window.scrollY > 8); };
     clScrollScheduler.subscribe(onScroll);
     window.addEventListener("scroll", clScrollScheduler.request, { passive: true });
-    onScroll();
+    // La primera lectura espera al primer fotograma, cuando ya nadie toca el DOM: leer
+    // aquí obligaba a maquetar la página entera una vez por script.
+    clScrollScheduler.request();
   }
 
   var cartBtn = document.getElementById("cart-open");

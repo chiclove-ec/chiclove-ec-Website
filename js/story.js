@@ -720,6 +720,88 @@
     });
   }
 
+  /* ---------- ficha: cuánto dura el frasco ----------
+     Las 60 gomitas se encienden día a día al bajar. Días, pauta y presentaciones salen del
+     catálogo; con «reducir movimiento» el frasco se ve completo y solo cambia el texto. */
+  function initSupplyStory() {
+    var section = document.querySelector("[data-supply]");
+    if (!section || typeof CL_PRODUCTS === "undefined" || typeof clBottleDuration !== "function") return;
+    var product = currentProduct();
+    var range = [].concat(product.perDay);
+    var low = Math.min.apply(null, range);
+    var high = Math.max.apply(null, range);
+    var perDay = clamp(2, low, high);
+    var columns = 10;
+    var rows = CL_SERVINGS / columns;
+    var jar = section.querySelector("[data-supply-gummies]");
+    var taken = jar.querySelector(".supply-taken");
+    var title = section.querySelector("[data-supply-title]");
+    var text = section.querySelector("[data-supply-text]");
+    var caption = section.querySelector("[data-supply-day]");
+    var doses = section.querySelector("[data-supply-doses]");
+    var cta = section.querySelector("[data-supply-cta]");
+    var progress = reduceMotion ? 1 : 0;
+    var shown = -1;
+
+    section.setAttribute("data-product-id", product.id);
+    jar.querySelectorAll("span").forEach(function (layer) {
+      layer.style.backgroundImage = 'url("' + product.gummy.imageSmall + '")';
+    });
+
+    // Cada día enciende su ración: filas completas más la parte tomada de la fila en curso.
+    function paintDay() {
+      var days = CL_SERVINGS / perDay;
+      var day = clamp(Math.ceil(progress * days), 1, days);
+      if (day === shown) return;
+      shown = day;
+      var count = day * perDay;
+      var row = Math.min(Math.floor(count / columns), rows - 1);
+      var x = (count - row * columns) / columns * 100 + "%";
+      var top = row / rows * 100 + "%";
+      var bottom = (row + 1) / rows * 100 + "%";
+      taken.style.clipPath = "polygon(0 0, 100% 0, 100% " + top + ", " + x + " " + top + ", " + x + " " + bottom + ", 0 " + bottom + ")";
+      caption.textContent = "Día " + day + " de " + days;
+    }
+    function write() {
+      var days = CL_SERVINGS / perDay;
+      var packs = clInStock(product) && clHasPacks(product);
+      title.textContent = CL_SERVINGS + " gomitas para " + days + " días";
+      text.textContent = "Con " + perDay + (perDay === 1 ? " gomita" : " gomitas") + " al día, un frasco te dura " + days + " días." +
+        (packs ? " El pack x2 alcanza para " + days * 2 + " días y el pack x3, para " + days * 3 + "." : "");
+      cta.hidden = !clInStock(product);
+      shown = -1;
+      paintDay();
+    }
+
+    if (high > low) {
+      for (var amount = low; amount <= high; amount++) doses.appendChild(doseButton(amount));
+      doses.hidden = false;
+    }
+    function doseButton(amount) {
+      var button = makeEl("button", "chip" + (amount === perDay ? " on" : ""), amount + " al día");
+      button.type = "button";
+      button.setAttribute("aria-pressed", String(amount === perDay));
+      button.addEventListener("click", function () {
+        perDay = amount;
+        Array.from(doses.children).forEach(function (other) {
+          other.classList.toggle("on", other === button);
+          other.setAttribute("aria-pressed", String(other === button));
+        });
+        write();
+      });
+      return button;
+    }
+
+    write();
+    section.hidden = false;
+    document.addEventListener("cl:promotionchange", write);
+    if (reduceMotion) return;
+    addScrubber(jar, function (rect) {
+      progress = clamp((viewportH * 0.86 - rect.top) / (viewportH * 0.62), 0, 1);
+      paintDay();
+    });
+  }
+
   /* ---------- tienda: los filtros acompañan el scroll ---------- */
   function initStickyFilters() {
     var chips = document.querySelector(".page-store [data-chips]");
@@ -738,9 +820,16 @@
     });
   }
 
+  // El CSS ya trae la altura habitual: solo se escribe si la real es otra, porque cambiar
+  // una variable de la raíz recalcula los estilos de toda la página.
   function measureSiteTop() {
     var siteTop = document.querySelector(".site-top");
-    if (siteTop) document.documentElement.style.setProperty("--site-top-h", siteTop.offsetHeight + "px");
+    if (!siteTop) return;
+    var root = document.documentElement;
+    var height = siteTop.offsetHeight + "px";
+    if (window.getComputedStyle(root).getPropertyValue("--site-top-h").trim() !== height) {
+      root.style.setProperty("--site-top-h", height);
+    }
   }
 
   /* ---------- estante móvil: cuánto queda por deslizar ---------- */
@@ -768,7 +857,8 @@
       window.requestAnimationFrame(update);
     }, { passive: true });
     window.addEventListener("resize", update, { passive: true });
-    update();
+    pending = true;
+    window.requestAnimationFrame(update);
   }
 
   /* ---------- tarjetas de producto: inclinación 3D y reflejo que siguen al cursor ---------- */
@@ -1215,10 +1305,10 @@
   /* ---------- arranque ---------- */
   document.addEventListener("DOMContentLoaded", function () {
     document.documentElement.classList.add("story-ready");
-    measureSiteTop();
     if (!reduceMotion && document.querySelector("[data-goma-slot]")) initGoma();
     initFormulaStory();
     initActivesStory();
+    initSupplyStory();
     initStickyFilters();
     initShelfProgress();
     initFaqMore();
@@ -1247,7 +1337,10 @@
       document.querySelectorAll("[data-words]").forEach(function (text) { text.classList.add("is-lit"); });
     }
 
+    var siteTopMeasured = false;
     function frame() {
+      // Primera lectura del arranque, ya con el DOM completo: una sola maquetación para todos.
+      if (!siteTopMeasured) { siteTopMeasured = true; measureSiteTop(); }
       measureScrubbers();
       if (dock) dock.measure();
       if (headlines) headlines.measure();
@@ -1269,6 +1362,6 @@
       measureSiteTop();
       requestFrame();
     }, { passive: true });
-    frame();
+    requestFrame();
   });
 })();

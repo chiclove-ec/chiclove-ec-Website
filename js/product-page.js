@@ -294,7 +294,7 @@
     if (scheduler) scheduler.subscribe(updateSticky);
     window.addEventListener("scroll", queueStickyUpdate, { passive: true });
     window.addEventListener("resize", queueStickyUpdate);
-    updateSticky();
+    queueStickyUpdate();
   }
 
   document.body.classList.add("pd-ready");
