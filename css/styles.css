@@ -4491,8 +4491,9 @@ main :is(.section-head, .split, .faq-aside, .cta-copy, .cta-banner, .about-hero 
 .doc .guide-buy h3 a { color: var(--ink); text-decoration: none; }
 .doc .guide-buy h3 a:hover { text-decoration: underline; }
 .doc .guide-buy p { margin-top: 4px; font-size: 15px; line-height: 1.45; color: var(--ink-2); }
-.doc .guide-buy .guide-buy-price { font-size: 14px; color: var(--muted); }
-.doc .guide-buy .guide-buy-price strong { margin-right: 6px; font-size: 19px; color: var(--ink); }
+/* Flex: si la duración no cabe junto al precio, baja entera en vez de partirse. */
+.doc .guide-buy .guide-buy-price { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 10px; font-size: 14px; color: var(--muted); }
+.doc .guide-buy .guide-buy-price strong { font-size: 19px; color: var(--ink); }
 .doc .guide-buy .btn { color: #fff; text-decoration: none; }
 .page-guide .doc .guide-buy + h2 { margin-top: 56px; }
 
