@@ -321,3 +321,33 @@ test("el carrito conserva la compra en esta página si el navegador bloquea el a
     assert.equal(context.cartLoad().length, 0);
   }
 });
+
+test("con un frasco, el carrito ofrece el segundo al precio de pack del catálogo", () => {
+  const node = (tag, className, text) => ({
+    text: text || "", kids: [], style: { setProperty() {} }, dataset: {}, addEventListener() {},
+    append(...kids) { this.kids.push(...kids); }
+  });
+  const words = (item) => [item.text, ...item.kids.map(words)].join(" ");
+  const offer = (cart, now) => {
+    const { context } = storefront({ now, cart });
+    context.makeEl = node;
+    return context.cartPairOffer(cart);
+  };
+  for (const product of catalog.CL_PRODUCTS) {
+    const one = { id: product.id, variant: "uno", qty: 1 };
+    const text = words(offer([one], JANUARY));
+    assert.ok(text.includes(`$${product.pricePack.toFixed(2)}`), product.id);
+    assert.equal(/envío gratis/i.test(text), product.pricePack >= catalog.CL_FREE_SHIPPING, product.id);
+    assert.equal(offer([{ ...one, qty: 2 }], JANUARY), null);
+    assert.equal(offer([{ ...one, variant: "pack" }], JANUARY), null);
+  }
+  const [a, b] = catalog.CL_PRODUCTS.map(({ id }) => ({ id, variant: "uno", qty: 1 }));
+  assert.equal(offer([a, b], JANUARY), null, "con dos fórmulas no se ofrece un pack");
+  assert.equal(offer([{ id: "radiant-skin", variant: "uno", qty: 1 }], NOVEMBER), null, "sin packs no hay oferta");
+});
+
+test("el carrito vacío lleva a cada fórmula y sus gomitas solo se piden al abrirlo", () => {
+  assert.match(mainSource, /classList\.add\("open"\);\n  fillEmptyCart\(\);/);
+  assert.match(mainSource, /contains\("open"\)\) fillEmptyCart\(\)/);
+  assert.equal(mainSource.match(/fillEmptyCart\(\)/g).length, 3);
+});
