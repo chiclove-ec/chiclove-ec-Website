@@ -6,8 +6,8 @@
 ## Filosofía
 
 Chic&Love nació con una idea simple: cuidarse tiene que ser fácil, rico y constante. Por eso las
-vitaminas vienen en formato gummy, con fórmulas de calidad europea —biotina, colágeno, melatonina,
-maca, ashwagandha— en el formato más disfrutable que existe.
+vitaminas vienen en formato gummy, con fórmulas de calidad europea (biotina, colágeno, melatonina,
+maca, ashwagandha) en el formato más disfrutable que existe.
 
 - **Fórmulas con propósito:** siete productos, siete objetivos claros. Nada de multivitamínicos
   genéricos.
