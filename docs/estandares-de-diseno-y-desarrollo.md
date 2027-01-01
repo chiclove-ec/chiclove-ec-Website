@@ -241,6 +241,11 @@ document.documentElement.scrollWidth - document.documentElement.clientWidth === 
 - Todos los elementos interactivos (botones, enlaces, selectores, chips) deben tener un tamaño táctil mínimo de **44 × 44 px**.
 - Los botones principales en fichas de producto móviles deben quedar accesibles y cómodos para el pulgar.
 
+### 4.4. Teclado, lectura y peso de las fotos
+- Nada fijo en pantalla tapa el elemento enfocado: `scroll-padding-bottom` reserva el hueco de la barra de compra.
+- Texto pequeño en color de fórmula: `--a-dark` con un poco de tinta (`color-mix`), siempre a 4.5:1 o más. Lo vigila `tests/accesibilidad.test.mjs`.
+- Cada foto lleva una copia cercana a su tamaño real en pantalla (`srcset` y `sizes`): logo de 322 px, frasco con líquido de 480 px, frasco pequeño `-mini`.
+
 ---
 
 ## 5. Reglas Técnicas y Arquitectura Inquebrantable
