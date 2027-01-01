@@ -21,10 +21,13 @@
 - [¿Colágeno con biotina o biotina con zinc?](https://chiclove-ec.com/colageno-o-biotina): Colágeno para la piel, biotina y zinc para el cabello y las uñas: cuál va contigo.
 - [Colágeno en gomitas: qué aporta a tu piel](https://chiclove-ec.com/colageno-en-gomitas): Hidratación, elasticidad y por qué el colágeno va con vitamina C.
 - [Coenzima Q10 para la piel: para qué sirve y cómo tomarla](https://chiclove-ec.com/coenzima-q10-para-la-piel): Qué se ha visto en la piel con este antioxidante que tu cuerpo ya produce.
+- [Vitamina C para la piel: para qué sirve y cómo tomarla](https://chiclove-ec.com/vitamina-c-para-la-piel): Por qué tu piel la necesita para hacer colágeno, y si va en sérum o en gomita.
+- [¿Para qué sirve el zinc? Cabello, uñas, piel y defensas](https://chiclove-ec.com/zinc-para-que-sirve): Qué hace por tu cabello, tus uñas y tu piel, y cuánto necesitas al día.
 
 ## Digestión y peso
 
 - [Hinchazón abdominal: por qué pasa y qué puedes hacer](https://chiclove-ec.com/hinchazon-abdominal): Por qué te sientes inflado y qué se ha visto con el jengibre.
+- [¿Para qué sirve el jengibre y cómo se toma?](https://chiclove-ec.com/jengibre-para-que-sirve): Digestión, inflamación y cólicos: lo que se ha medido con esta raíz.
 - [¿Para qué sirven las gomitas de vinagre de manzana?](https://chiclove-ec.com/vinagre-de-manzana-en-gomitas): Jengibre y vinagre de manzana: qué se ha visto con la digestión y la inflamación.
 - [¿Sirve el vinagre de manzana para bajar de peso?](https://chiclove-ec.com/vinagre-de-manzana-para-bajar-de-peso): Hambre, glucosa y un plan sencillo que puedes sostener.
 

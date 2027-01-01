@@ -952,5 +952,271 @@ export const MORE_GUIDES = [
       ["Pu y colaboradores, Nutrients 2023: colágeno", "https://pubmed.ncbi.nlm.nih.gov/37432180/"],
       ["Oficina para la Salud de la Mujer de EE. UU.: vitaminas y minerales", "https://womenshealth.gov/healthy-eating/how-eat-health/vitamins-and-minerals-women"]
     ]
+  },
+  {
+    slug: "jengibre-para-que-sirve",
+    published: "2027-01-01",
+    reviewed: "2027-01-01",
+    reviewedLabel: "1 de enero de 2027",
+    crumb: "Jengibre",
+    title: "Jengibre: para qué sirve y beneficios",
+    h1: "¿Para qué sirve el jengibre y cómo se toma?",
+    linkText: "Guía: jengibre, para qué sirve",
+    summary: "Digestión, inflamación y cólicos: lo que se ha medido con esta raíz.",
+    description:
+      "Digestión más cómoda que con placebo y menos marcadores de inflamación en 29 ensayos: para qué sirve el jengibre y cómo tomarlo cada día.",
+    intro:
+      "El jengibre es de las raíces más estudiadas para después de comer. Con sus extractos se han visto digestiones más cómodas, menos marcadores de inflamación y cólicos menstruales más suaves que con placebo. Aquí tienes qué se midió en cada caso y cómo sumarlo a tu día.",
+    products: ["vinagre-de-manzana"],
+    findings: ["jengibreDigestion", "jengibreInflamacion", "jengibreColicos"],
+    findingsTitle: "Lo que se ha medido con jengibre",
+    offer: {
+      "vinagre-de-manzana": "Tu jengibre de cada día con vinagre de manzana, en una gomita con sabor a manzana."
+    },
+    keywords: ["jengibre para qué sirve", "beneficios del jengibre", "jengibre para la digestión", "jengibre para la inflamación", "jengibre para los cólicos", "té de jengibre para qué sirve", "jengibre contraindicaciones", "gomitas de jengibre"],
+    actives: ["Extracto de jengibre", "Vinagre de manzana"],
+    sections: [
+      {
+        h: "Jengibre para la digestión",
+        p: [
+          "En un [ensayo de 12 semanas con 80 personas con digestión pesada](https://pubmed.ncbi.nlm.nih.gov/40878144/), el extracto de jengibre mejoró la indigestión, el reflujo y el estreñimiento más que el placebo. En [otro con 126 personas](https://pubmed.ncbi.nlm.nih.gov/25954317/), junto con alcachofa, redujo la llenura y la hinchazón.",
+          "Si lo tuyo es levantarte de la mesa con la barriga inflada, lee [qué hacer con la hinchazón](hinchazon-abdominal)."
+        ]
+      },
+      {
+        h: "Jengibre para la inflamación",
+        p: [
+          "Aquí se mide en la sangre. Una [revisión de 29 ensayos](https://pubmed.ncbi.nlm.nih.gov/41123858/) encontró niveles más bajos de proteína C reactiva, que sube cuando el cuerpo está inflamado. Una [revisión de 2026](https://pubmed.ncbi.nlm.nih.gov/42178586/), que juntó 36 publicaciones, llegó a lo mismo. Son cambios en un análisis: el dolor o una enfermedad los valora tu médico."
+        ]
+      },
+      {
+        h: "Jengibre para los cólicos menstruales",
+        p: [
+          "Un [análisis de 2024](https://pubmed.ncbi.nlm.nih.gov/38770631/) reunió 12 estudios: con jengibre, el dolor fue más suave y más corto que con placebo. El [NCCIH](https://www.nccih.nih.gov/health/ginger) también recoge este posible beneficio. Los estudios probaron jengibre solo, con su propia dosis, y todavía hacen falta ensayos mejores."
+        ]
+      },
+      {
+        h: "¿Y para las náuseas?",
+        p: [
+          "Es su uso más conocido. Según el [NCCIH](https://www.nccih.nih.gov/health/ginger), puede ayudar con las náuseas del embarazo, siempre que lo apruebe tu médico. Para el mareo en viajes, la mayoría de los estudios no vio ayuda."
+        ]
+      },
+      {
+        h: "Cómo tomar jengibre cada día",
+        ul: [
+          "En la cocina: rallado en sopas, salteados o aderezos.",
+          "En infusión: unas rodajas en agua caliente después de almorzar.",
+          "En gomitas: una después de la comida, sin pelar ni hervir nada. La etiqueta de [Vinagre de Manzana](vinagre-de-manzana) también permite 2 en ayunas; elige una sola pauta."
+        ],
+        p: ["La mejor forma es la que repites. Estas tres son fáciles de mantener:"]
+      },
+      {
+        h: "Antes de tomarlo",
+        ul: [
+          "Puede causar molestias abdominales, acidez, diarrea o irritación en la boca y la garganta.",
+          "Consulta antes si tomas medicinas, sobre todo anticoagulantes o para la diabetes, o si tienes cálculos biliares, reflujo o gastritis activa.",
+          "En el embarazo y la lactancia, solo con indicación médica."
+        ]
+      },
+      {
+        h: "Jengibre y vinagre de manzana, juntos",
+        p: [
+          "[Vinagre de Manzana](vinagre-de-manzana) de Chic&Love lleva extracto de jengibre y vinagre de manzana, sin el picor de la raíz ni el trago ácido. Es vegana y cabe en la cartera. En la guía del [vinagre de manzana en gomitas](vinagre-de-manzana-en-gomitas) ves qué aporta cada uno."
+        ]
+      }
+    ],
+    faq: [
+      ["¿Para qué sirve el jengibre?", "Lo más estudiado es la digestión: con extracto de jengibre hubo menos indigestión que con placebo. También se han visto menos marcadores de inflamación en la sangre y cólicos menstruales más suaves."],
+      ["¿El jengibre desinflama?", "En una revisión de 29 ensayos bajaron tres marcadores de inflamación que se miden en la sangre, más en personas con alguna condición de salud. No reemplaza un tratamiento."],
+      ["¿El jengibre sirve para bajar de peso?", "Por sí solo no. En un estudio piloto con 10 hombres quitó algo de hambre después del desayuno; el peso depende de la alimentación y el movimiento."],
+      ["¿Se puede tomar jengibre todos los días?", "Se ha usado de forma segura en muchos estudios, uno de ellos de 12 semanas. Puede dar acidez o molestias abdominales, y si tomas medicinas, consulta antes."],
+      ["¿Cuándo es mejor tomar jengibre, antes o después de comer?", "Depende de la preparación. En uno de los ensayos se tomó antes de las comidas. La etiqueta de nuestras gomitas indica 1 después de la comida o 2 en ayunas."]
+    ],
+    sources: [
+      ["Baek y colaboradores, Food Funct 2025: jengibre", "https://pubmed.ncbi.nlm.nih.gov/40878144/"],
+      ["Giacosa y colaboradores, 2015: jengibre y alcachofa", "https://pubmed.ncbi.nlm.nih.gov/25954317/"],
+      ["Musazadeh y colaboradores, Diabetol Metab Syndr 2026: jengibre", "https://pubmed.ncbi.nlm.nih.gov/42178586/"],
+      ["Mansour y colaboradores, Metabolism 2012: jengibre", "https://pubmed.ncbi.nlm.nih.gov/22538118/"],
+      ["NCCIH: jengibre", "https://www.nccih.nih.gov/health/ginger"]
+    ]
+  },
+  {
+    slug: "vitamina-c-para-la-piel",
+    published: "2027-01-01",
+    reviewed: "2027-01-01",
+    reviewedLabel: "1 de enero de 2027",
+    crumb: "Vitamina C y piel",
+    title: "Vitamina C para la piel: beneficios",
+    h1: "Vitamina C para la piel: para qué sirve y cómo tomarla",
+    linkText: "Guía: vitamina C para la piel",
+    summary: "Por qué tu piel la necesita para hacer colágeno, y si va en sérum o en gomita.",
+    description:
+      "Menos arrugas y piel menos seca entre quienes comían más vitamina C, en 4025 mujeres. Cómo tomarla, en sérum o en gomitas con colágeno.",
+    intro:
+      "Tu piel usa vitamina C para fabricar colágeno, la proteína que le da firmeza. Tu cuerpo no la produce ni la guarda, así que la necesita cada día. Radiant Skin Vitamins la une con colágeno, coenzima Q10, biotina y vitamina E en dos gomitas de frutos rojos.",
+    products: ["radiant-skin"],
+    findings: ["vitaminaCPiel", "vitaminaCArrugas", "vitaminaCColageno"],
+    offer: {
+      "radiant-skin": "Vitamina C con el colágeno que ayuda a formar, más coenzima Q10, biotina y vitamina E."
+    },
+    keywords: ["vitamina C para la piel", "beneficios de la vitamina C en la piel", "vitamina C y colágeno", "vitamina C para la cara", "vitamina C para qué sirve", "tomar vitamina C para la piel", "gomitas de vitamina C"],
+    actives: ["Vitamina C", "Colágeno", "Vitamina E"],
+    sections: [
+      {
+        h: "Qué hace la vitamina C en tu piel",
+        p: [
+          "Ayuda a [formar colágeno](https://medlineplus.gov/spanish/ency/article/002404.htm), a sanar heridas y a frenar parte del daño de los radicales libres, que aumentan con el humo del tabaco y la contaminación. Una [revisión sobre vitamina C y piel](https://pubmed.ncbi.nlm.nih.gov/28805671/) explica que la piel sana la contiene en concentraciones altas."
+        ]
+      },
+      {
+        h: "Vitamina C y arrugas: qué se ha visto",
+        p: [
+          "Dermatólogos examinaron la piel de [4025 mujeres de 40 a 74 años](https://pubmed.ncbi.nlm.nih.gov/17921406/). Las que comían más vitamina C tenían menos probabilidad de verse con arrugas o con la piel seca, también al tener en cuenta la edad y el sol. Muestra una relación; un buen cuidado general también influye."
+        ]
+      },
+      {
+        h: "Con colágeno, mejor acompañada",
+        p: [
+          "En un [ensayo de 16 semanas con 87 mujeres](https://pubmed.ncbi.nlm.nih.gov/38931263/), 5 g diarios de colágeno con vitamina C mejoraron la densidad de la piel, su textura y las arrugas más que el placebo. La hidratación y la elasticidad no cambiaron en ese estudio. Compara siempre esa cantidad con la que indica la etiqueta de tu suplemento.",
+          "Más detalles en la guía del [colágeno en gomitas](colageno-en-gomitas)."
+        ]
+      },
+      {
+        h: "¿Sérum o gomita?",
+        p: [
+          "Hacen cosas distintas. El sérum actúa en la zona donde lo aplicas, y una [revisión de 2025](https://pubmed.ncbi.nlm.nih.gov/40776734/) señala que en la piel ha mostrado más efecto que la vitamina tomada. La que comes o tomas llega por la sangre y cubre lo que tu cuerpo necesita para formar colágeno. Puedes usar las dos."
+        ]
+      },
+      {
+        h: "Dónde encontrarla cada día",
+        p: ["En Ecuador es fácil llenar el plato de vitamina C. Cruda o al vapor conserva más:"],
+        ul: [
+          "Frutas: naranja, kiwi, papaya, mango, piña y fresas.",
+          "Verduras: brócoli, pimiento, col, espinaca y tomate.",
+          "En gomitas: dos al día de [Radiant Skin Vitamins](radiant-skin) después de la comida."
+        ]
+      },
+      {
+        h: "Antes de tomarla",
+        ul: [
+          "No se recomiendan más de 2000 miligramos al día: puede causar malestar estomacal y diarrea y, pocas veces, piedras en los riñones.",
+          "Radiant Skin lleva biotina: avisa al laboratorio antes de un análisis de sangre.",
+          "También lleva coenzima Q10: consulta si tomas warfarina, insulina o un tratamiento contra el cáncer.",
+          "En el embarazo y la lactancia, solo con indicación médica."
+        ]
+      },
+      {
+        h: "Tu vitamina C, con todo su equipo",
+        p: [
+          "[Radiant Skin Vitamins](radiant-skin) reúne vitamina C, colágeno, [coenzima Q10](coenzima-q10-para-la-piel), biotina y vitamina E. Son dos gomitas de frutos rojos después de la comida, y el protector solar de siempre."
+        ]
+      }
+    ],
+    faq: [
+      ["¿Para qué sirve la vitamina C en la piel?", "Para formar colágeno, que le da estructura, y como antioxidante frente a parte del daño del sol y la contaminación."],
+      ["¿Es mejor la vitamina C en crema o tomada?", "Son complementarias. En la piel, el sérum ha mostrado más efecto en la zona donde se aplica; la vitamina que comes es la que tu cuerpo usa para formar colágeno."],
+      ["¿Se puede tomar vitamina C con colágeno?", "Sí, y tiene sentido: el cuerpo necesita vitamina C para formar su propio colágeno. Radiant Skin lleva las dos en la misma gomita."],
+      ["¿A qué hora se toma la vitamina C?", "A la hora que mejor recuerdes. La etiqueta de Radiant Skin indica dos gomitas después de la comida."],
+      ["¿La vitamina C aclara las manchas?", "Se ha estudiado sobre todo en crema o sérum. Para una mancha nueva o que cambia, lo primero es el dermatólogo, y el protector solar cada mañana."],
+      ["¿La vitamina C evita los resfriados?", "Para la mayoría de las personas, no. Quienes la toman con regularidad podrían tener resfriados un poco más cortos, según MedlinePlus."]
+    ],
+    sources: [
+      ["MedlinePlus: vitamina C", "https://medlineplus.gov/spanish/ency/article/002404.htm"],
+      ["Pullar y colaboradores, Nutrients 2017: vitamina C y piel", "https://pubmed.ncbi.nlm.nih.gov/28805671/"],
+      ["Makhakhe, S Afr Fam Pract 2025: vitamina C y piel", "https://pubmed.ncbi.nlm.nih.gov/40776734/"],
+      ["NCCIH: coenzima Q10", "https://www.nccih.nih.gov/health/coenzyme-q10"]
+    ]
+  },
+  {
+    slug: "zinc-para-que-sirve",
+    published: "2027-01-01",
+    reviewed: "2027-01-01",
+    reviewedLabel: "1 de enero de 2027",
+    crumb: "Zinc",
+    title: "Zinc: para qué sirve y beneficios",
+    h1: "¿Para qué sirve el zinc? Cabello, uñas, piel y defensas",
+    linkText: "Guía: zinc, para qué sirve",
+    summary: "Qué hace por tu cabello, tus uñas y tu piel, y cuánto necesitas al día.",
+    description:
+      "Cabello, uñas y piel: para qué sirve el zinc, cuánto necesitas al día y qué dicen las encuestas de Ecuador. Con biotina, en gomitas.",
+    intro:
+      "El zinc es un mineral pequeño con mucho trabajo: ayuda a mantener tu cabello, tus uñas y tu piel, y tus defensas lo necesitan para funcionar bien. En Ecuador, las encuestas muestran que a muchas mujeres les falta. Hair & Nails Forte lo combina con biotina en dos gomitas de arándanos al día.",
+    products: ["hair-nails-forte"],
+    findings: ["nutrientesCabello", "zincEcuador", "zincPiel"],
+    offer: {
+      "hair-nails-forte": "Zinc y biotina para tu cabello y tus uñas, en 2 gomitas con sabor a arándanos."
+    },
+    keywords: ["zinc para qué sirve", "beneficios del zinc", "zinc para el cabello", "zinc para la piel", "zinc para las uñas", "zinc para mujeres", "falta de zinc síntomas", "gomitas de zinc"],
+    actives: ["Zinc", "Biotina"],
+    sections: [
+      {
+        h: "Zinc para el cabello y las uñas",
+        p: [
+          "El zinc contribuye al mantenimiento normal del cabello y las uñas, y la pérdida de cabello está entre los signos de que falta, según [MedlinePlus](https://medlineplus.gov/spanish/ency/article/002416.htm). En una [revisión con 4931 personas](https://pubmed.ncbi.nlm.nih.gov/39739356/), quienes tenían alopecia areata, la caída en parches, mostraron menos zinc en la sangre que las personas sanas.",
+          "Si ya tienes suficiente, más zinc no acelera el crecimiento. Las otras causas están en [vitaminas para la caída del cabello](vitaminas-para-la-caida-del-cabello)."
+        ]
+      },
+      {
+        h: "Zinc para la piel",
+        p: [
+          "También contribuye al mantenimiento normal de la piel y ayuda a cicatrizar. En personas con acné, una [revisión de ensayos](https://pubmed.ncbi.nlm.nih.gov/32860489/) encontró menos granitos inflamados en quienes usaron zinc, en crema o tomado. Un acné que duele o deja marcas merece una cita con el dermatólogo."
+        ]
+      },
+      {
+        h: "¿Te falta zinc? Pasa más de lo que parece",
+        p: [
+          "Una [revisión de encuestas nacionales](https://pubmed.ncbi.nlm.nih.gov/26125198/) de Ecuador, México, Colombia y Guatemala encontró que entre el 19 % y el 56 % de los niños menores de 6 años y las mujeres de 12 a 49 tenía poco zinc. Un análisis de sangre y tu médico lo confirman. Estas señales pueden tener otras causas:"
+        ],
+        ul: [
+          "Se te cae más el cabello.",
+          "Las heridas tardan en sanar.",
+          "Te enfermas con frecuencia.",
+          "Notas menos los sabores o los olores."
+        ]
+      },
+      {
+        h: "Cuánto zinc necesitas y dónde está",
+        p: ["La referencia diaria para adultos es de 8 miligramos en mujeres y 11 en hombres, contando la comida. En el embarazo y la lactancia sube. Lo encuentras en:"],
+        ul: [
+          "Carnes de res, cerdo y cordero, y la parte oscura del pollo.",
+          "Fréjol, lenteja, nueces y granos enteros, aunque de las plantas se aprovecha menos.",
+          "Un suplemento, si comes poca carne o eres vegetariano."
+        ]
+      },
+      {
+        h: "¿Y para los resfriados?",
+        p: [
+          "La [revisión Cochrane de 2024](https://pubmed.ncbi.nlm.nih.gov/38719213/), con 34 estudios, concluye que el zinc quizá no evita resfriarse y que podría acortar un resfriado que ya empezó. La mitad de esos estudios usó pastillas para chupar, no gomitas."
+        ]
+      },
+      {
+        h: "Antes de tomarlo",
+        ul: [
+          "Mucho zinc de una vez puede causar diarrea, cólicos y vómito. El exceso por largo tiempo puede bajar el cobre, el hierro o el magnesio.",
+          "Si ya tomas un multivitamínico, suma cuánto zinc trae.",
+          "Algunos antibióticos no se llevan bien con él: con la [tetraciclina](https://medlineplus.gov/spanish/druginfo/meds/a682098-es.html) hay que separar las horas. Pregunta a tu médico.",
+          "Hair & Nails Forte lleva también biotina, que altera algunos análisis de sangre, y ashwagandha: no la tomes en el embarazo, la lactancia o con enfermedades del hígado, autoinmunes o de la tiroides sin indicación médica."
+        ]
+      },
+      {
+        h: "Tu zinc, con biotina y sabor a arándanos",
+        p: [
+          "[Hair & Nails Forte](hair-nails-forte) reúne zinc, [biotina](biotina-para-que-sirve), semilla de calabaza, ashwagandha y vitaminas D y E. Es vegana y se toma después de la comida, dos gomitas al día."
+        ]
+      }
+    ],
+    faq: [
+      ["¿Para qué sirve el zinc en la mujer?", "Ayuda a mantener el cabello, las uñas y la piel, apoya las defensas y contribuye a la fertilidad normal. En el embarazo y la lactancia se necesita más."],
+      ["¿Para qué sirve el zinc en el hombre?", "Para lo mismo, y además contribuye a mantener niveles normales de testosterona. La referencia diaria es de 11 miligramos."],
+      ["¿El zinc hace crecer el cabello?", "Ayuda a mantenerlo normal y su falta puede notarse en la caída. Si no te falta, tomar más no lo hace crecer más rápido."],
+      ["¿Se puede tomar zinc con biotina?", "Sí. Se complementan para el cabello y las uñas, y Hair & Nails Forte los lleva juntos."],
+      ["¿Cuándo es mejor tomar el zinc?", "Sigue la etiqueta de tu fórmula. La de Hair & Nails Forte indica dos gomitas después de la comida, y así es fácil recordarlo."]
+    ],
+    sources: [
+      ["MedlinePlus: zinc en la dieta", "https://medlineplus.gov/spanish/ency/article/002416.htm"],
+      ["Wu y colaboradores, J Cosmet Dermatol 2025: zinc y alopecia areata", "https://pubmed.ncbi.nlm.nih.gov/39739356/"],
+      ["Cochrane 2024: zinc y resfriado común", "https://pubmed.ncbi.nlm.nih.gov/38719213/"],
+      ["MedlinePlus: tetraciclina", "https://medlineplus.gov/spanish/druginfo/meds/a682098-es.html"]
+    ]
   }
 ];
