@@ -4393,6 +4393,11 @@ main :is(.section-head, .split, .faq-aside, .cta-copy, .cta-banner, .about-hero 
   .as-stage::after { right: calc(50% - var(--as-r) - 12px); bottom: 4%; width: 92px; }
 }
 
+/* Teléfonos bajos y estrechos: los frascos taparían la firma del manifiesto, y el rótulo
+   de Comunidad se partía en dos líneas separando su número. */
+@media (max-width: 720px) and (max-height: 700px) { .manifesto-sign { display: none; } }
+@media (max-width: 380px) { .cinema .cta-kicker { font-size: 10px; letter-spacing: 0.05em; white-space: nowrap; } }
+
 .footer-legal { color: rgba(255, 255, 255, 0.6); }
 .doc-facts + p { margin-top: 24px; }
 .pd-faq-more .btn { text-align: center; }
