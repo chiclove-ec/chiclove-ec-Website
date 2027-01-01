@@ -402,10 +402,10 @@
     visual.appendChild(makeEl("span", "fs-orb"));
     var image = makeEl("img", "fs-bottle");
     // El tamaño va antes que las versiones: sin él, el navegador elige la foto grande.
-    image.sizes = "(max-width: 720px) 46vw, 420px";
+    image.sizes = "(max-width: 720px) 37vw, 420px";
     image.loading = "lazy";
     image.src = product.splashSmall;
-    image.srcset = product.splashSmall + " 640w, " + product.splash + " " + product.splashWidth + "w";
+    image.srcset = product.splashMini + " 480w, " + product.splashSmall + " 640w, " + product.splash + " " + product.splashWidth + "w";
     image.width = product.splashWidth;
     image.height = 1600;
     image.alt = "Frasco de " + product.name;
@@ -1257,6 +1257,8 @@
         photo.decoding = "async";
         photo.width = 640;
         photo.height = Math.round(1600 * 640 / product.splashWidth);
+        photo.sizes = "(max-width: 720px) 104px, 320px";
+        photo.srcset = product.splashMini + " 480w, " + product.splashSmall + " 640w";
         photo.src = product.splashSmall;
         shot.appendChild(photo);
       });
