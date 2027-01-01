@@ -643,7 +643,8 @@
     panel.setAttribute("aria-label", (index + 1) + " de " + total + ": " + name);
     panel.appendChild(makeEl("span", "as-kind", capitalize(info.kind)));
     panel.appendChild(makeEl("h3", "as-name", name));
-    if (info.aka && info.aka.length) panel.appendChild(makeEl("p", "as-aka", "También: " + info.aka.join(", ")));
+    var aliases = info.akaVisible || info.aka || [];
+    if (aliases.length) panel.appendChild(makeEl("p", "as-aka", "También: " + aliases.join(", ")));
     panel.appendChild(makeEl("p", "as-what", info.what + " " + info.role));
     if (info.wikipedia) {
       var source = makeEl("a", "as-source", "Saber más en Wikipedia");

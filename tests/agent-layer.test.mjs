@@ -83,6 +83,7 @@ test("cada activo declara entidad externa verificable en Wikidata y Wikipedia", 
     );
     assert.ok(info.kind && info.what && info.role, `${name}: ficha incompleta`);
     assert.ok(Array.isArray(info.aka) && info.aka.length > 0, `${name}: falta algún sinónimo`);
+    for (const alias of info.akaVisible || []) assert.ok(info.aka.includes(alias), `${name}: ${alias} no está en aka`);
   }
 
   const qids = Object.values(catalog.CL_ACTIVES).map((info) => info.wikidata);
