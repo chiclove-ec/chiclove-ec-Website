@@ -1462,6 +1462,8 @@ p, li { text-wrap: pretty; }
 }
 .section.about-philosophy { padding-top: 64px; }
 .page-about .split > div > p + p { margin-top: 12px; }
+/* Los párrafos que siguen al primero llevan su mismo tono y tamaño: es un solo texto. */
+.page-about .split .lead ~ p:not([class]) { color: var(--muted); font-size: 17px; }
 .about-tile {
   position: relative;
   overflow: hidden;
@@ -1825,6 +1827,7 @@ main:focus { outline: none; box-shadow: none; }
   .split-media { border-radius: 26px; aspect-ratio: 4 / 4.25; }
   .split h2 { margin-top: 10px; font-size: 32px; }
   .split .lead { margin-top: 12px; font-size: 15px; }
+  .page-about .split .lead ~ p:not([class]) { font-size: 15px; }
   .feature-list { --feature-line-height: 18px; margin-top: 20px; gap: 12px; }
   .feature-list li { gap: 11px; }
   .feature-list .f-ico { width: 36px; height: 36px; border-radius: 11px; }
