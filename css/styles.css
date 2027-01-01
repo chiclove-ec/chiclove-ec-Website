@@ -4464,7 +4464,7 @@ main :is(.section-head, .split, .faq-aside, .cta-copy, .cta-banner, .about-hero 
 .is-reading.guide-cards a::before, .page-store .doc .is-reading > li[data-product-id]::before { rotate: calc((var(--pass, 0.5) - 0.5) * 110deg); }
 
 /* Enlaces dentro de una frase: fluyen con el texto, sin abrir huecos entre líneas. */
-.feature-list p .text-link { display: inline; min-height: 0; padding-bottom: 1px; font-size: inherit; white-space: normal; }
+:is(.feature-list, .split) p .text-link { display: inline; min-height: 0; padding-bottom: 1px; font-size: inherit; white-space: normal; }
 
 /* ---------- Aviso de cookies: nunca encima de lo enfocado ----------
    Al recorrer la página con el teclado, el navegador deja el botón enfocado
@@ -4487,4 +4487,26 @@ body:has(.cinema :focus-visible) > .cl-consent-banner { translate: 0 calc(100% +
   .cl-consent-actions { margin-top: 0; }
   .cl-consent-actions .btn { padding-inline: 18px; }
   html:has(> body > .cl-consent-banner) { scroll-padding-bottom: 100px; }
+}
+
+/* Ficha: las 60 gomitas del frasco, día a día (story.js, initSupplyStory). Dos capas con la
+   misma imagen repetida; la de arriba se recorta hasta la ración del día. */
+.pd-supply[hidden] { display: none; }
+.supply-grid { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr); align-items: center; gap: clamp(32px, 6vw, 88px); }
+.supply-copy h2 { margin-top: 14px; font-size: clamp(30px, 4.4vw, 46px); }
+#pd-variants { scroll-margin-top: 48px; }
+.supply-copy p { max-width: 440px; margin-top: 18px; color: var(--ink-2); font-size: 17px; line-height: 1.6; }
+.supply-doses { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.supply-doses[hidden] { display: none; }
+.supply-doses .chip { min-height: 44px; }
+.supply-doses .chip.on { border-color: var(--a-dark); background: var(--a-dark); }
+.supply-copy .btn { margin-top: 24px; }
+.supply-jar { padding: clamp(14px, 2.4vw, 30px); border: 1px solid var(--line); border-radius: var(--r-lg); background: linear-gradient(160deg, var(--soft), var(--card) 70%); }
+.supply-gummies { position: relative; aspect-ratio: 10 / 6; }
+.supply-gummies span { position: absolute; inset: 0; background-repeat: repeat; background-size: 10% calc(100% / 6); }
+.supply-rest { opacity: 0.16; }
+.supply-taken { transition: clip-path 0.3s ease-out; }
+.supply-jar figcaption { margin-top: 14px; color: var(--a-dark); font-family: var(--font-display); font-size: clamp(20px, 2.2vw, 28px); font-weight: 800; font-variant-numeric: tabular-nums; text-align: center; }
+@media (max-width: 900px) {
+  .supply-grid { grid-template-columns: minmax(0, 1fr); }
 }

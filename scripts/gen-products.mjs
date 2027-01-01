@@ -589,7 +589,7 @@ function productFaqMarkup(p) {
       "          <details>\n            <summary>" + esc(question) + '</summary>\n            <div class="faq-body">' +
       paragraphs.map((text) => "<p>" + text + "</p>").join("") + "</div>\n          </details>"),
     "        </div>",
-    '        <p class="pd-faq-more reveal">' + guidesForProduct(p.id).map((guide) =>
+    '        <p class="pd-faq-more reveal">' + guidesForProduct(p.id).filter((guide) => guide !== guideForProduct(p.id)).map((guide) =>
       '<a class="btn btn-ghost" href="' + guide.slug + '">' + esc(guide.linkText) + "</a>").join(" ") + "</p>",
     "      "
   ].join("\n");

@@ -181,6 +181,7 @@ progreso de scroll de cada sección en propiedades CSS y la hoja de estilos las 
 | `data-actives-story` | `--ap` | En la ficha, un activo por escena desde `CL_ACTIVES`, con órbita alrededor del frasco |
 | `.promesas` | — | Panel de confianza montado sobre el final de la portada. Ningún dato de confianza va suelto entre dos escenas |
 | `data-dia` | `--sun-*`, `--night` | De la mañana a la noche: el sol y la luna son gomitas y cada momento dice qué se toma. Las dosis repiten el catálogo (`tests/identidad.test.mjs`) |
+| `data-supply` | — | En la ficha, las 60 gomitas del frasco se encienden día a día al bajar. Días, pauta y presentaciones salen de `perDay` y `CL_SERVINGS`; si la pauta es un rango, la persona elige cuántas toma. Sin precios: un precio por día sería calculado |
 | `data-stack-card` | `--sp` | Las tarjetas del ritual se apilan y la de abajo se retira |
 | `data-cinema` | `--cin`, `--ctext` | La foto de comunidad se abre a pantalla completa |
 | `data-parallax` | `--pp` | Parallax suave de fotografías |

@@ -92,3 +92,19 @@ test("sin tarjeta gráfica queda la gomita fija y no se dibuja en 3D", () => {
     assert.ok(create(name), name);
   }
 });
+
+test("«Tu frasco, día a día»: la rejilla cuadra con la pauta y no anuncia ningún precio", () => {
+  const { CL_PRODUCTS, CL_SERVINGS } = loadCatalog();
+  for (const product of CL_PRODUCTS) {
+    const html = read(product.id + ".html");
+    const section = html.match(/<section class="section pd-supply"[\s\S]*?<\/section>/)?.[0];
+    assert.ok(section, product.id);
+    assert.match(section, /data-supply hidden/, "sin JavaScript no ocupa espacio");
+    assert.match(section, /href="#pd-variants"/);
+    const [low, high = low] = [].concat(product.perDay);
+    for (let dose = low; dose <= high; dose++) assert.equal(CL_SERVINGS % dose, 0, `${product.id}: ${dose} al día no da días enteros`);
+  }
+  const story = read("js/story.js");
+  const scene = story.slice(story.indexOf("function initSupplyStory"), story.indexOf("function initStickyFilters"));
+  assert.doesNotMatch(scene, /clMoney|price/i);
+});
