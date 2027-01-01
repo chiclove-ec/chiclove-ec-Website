@@ -122,3 +122,10 @@ test("los filtros de la tienda ya vienen en el HTML y la rejilla no baja al carg
   assert.deepEqual(chips, Array.from(loadCatalog().CL_GOALS, (goal, i) => [goal.id, String(i === 0), goal.label]));
   assert.doesNotMatch(mainSource, /bar\.appendChild/);
 });
+
+test("las escenas fijadas se leen quietas con el celular acostado y vuelven al enderezarlo", () => {
+  const story = readFileSync(resolve("js/story.js"), "utf8");
+  assert.equal(story.match(/followRotation\(function/g).length, 2, "portada y ficha");
+  assert.match(story, /matchMedia\("\(orientation: landscape\)"\)/);
+  assert.equal(story.match(/if \(still\) return;/g).length, 2, "quieta, la escena no sigue el scroll");
+});

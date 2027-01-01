@@ -4007,6 +4007,15 @@ html.story-ready .manifesto-copy { transform: translate3d(0, calc((1 - var(--me,
 .formula-story.is-static .fs-bottle { position: relative; height: 100%; transform: none; }
 .formula-story.is-static .fs-orb { transform: none; }
 @media (min-width: 901px) { .formula-story.is-static .fs-scene { grid-template-rows: auto; } }
+/* Celular acostado: frasco a un lado y compra al otro, sin que el frasco se salga de su hueco. */
+.formula-story.is-static .fs-visual { grid-template-rows: minmax(0, 1fr); }
+.formula-story.is-static .fs-bottle { min-height: 0; max-height: 100%; }
+.formula-story.is-static .fs-scene { scroll-margin-top: 12px; }
+@media (min-width: 601px) and (max-width: 900px) and (max-height: 540px) {
+  .formula-story.is-static .fs-pin { padding-block: 48px; }
+  .formula-story.is-static .fs-scene { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); grid-template-rows: auto; align-items: center; gap: 28px; }
+}
+@media (min-width: 601px) { .actives-story.is-static .as-panels { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 32px; } }
 
 /* La foto no aporta altura propia: su proporción intrínseca estiraba las tarjetas del
    carrusel y dejaba un hueco entre el nombre y el precio. */
@@ -4373,6 +4382,15 @@ main :is(.section-head, .split, .faq-aside, .cta-copy, .cta-banner, .about-hero 
   .fs-gummy { right: 8%; bottom: 0; width: min(34%, 20svh); }
   .fs-orbit li:nth-child(2) { top: 30%; bottom: auto; }
   .pcard .pcard-img::after, .page-store .pcard .pcard-img::after, .page-product .pcard .pcard-img::after { right: 2px; bottom: 0; width: 56px; height: 56px; }
+}
+
+/* Tableta en vertical: la gomita acompaña al frasco en vez de quedar suelta en el borde,
+   y no tapa el nombre del ingrediente que tiene encima. */
+@media (min-width: 601px) and (max-width: 900px) {
+  .fs-gummy { right: calc(50% - 230px); bottom: 0; width: min(150px, 16svh); }
+  .fs-orbit li:nth-child(2) { top: 26%; bottom: auto; }
+  .formula-story.is-static .fs-gummy { right: 4%; width: 74px; }
+  .as-stage::after { right: calc(50% - var(--as-r) - 12px); bottom: 4%; width: 92px; }
 }
 
 .footer-legal { color: rgba(255, 255, 255, 0.6); }

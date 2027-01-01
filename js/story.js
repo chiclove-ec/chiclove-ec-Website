@@ -87,6 +87,17 @@
     return clamp((viewportH - rect.top) / (viewportH + rect.height), 0, 1);
   }
 
+  // Con poca altura (celular acostado) una escena fijada no cabe: se lee quieta, una tras otra.
+  // Solo se vuelve a decidir al girar: la barra del navegador también cambia el alto al bajar.
+  function followRotation(tooShort, setStill) {
+    setStill(tooShort());
+    var landscape = window.matchMedia("(orientation: landscape)");
+    if (landscape.addEventListener) landscape.addEventListener("change", function () {
+      viewportH = window.innerHeight;
+      setStill(tooShort());
+    });
+  }
+
   function addScrubber(el, update, measure) {
     if (!el) return;
     scrubbers.push({ el: el, update: update, measure: measure, rect: null, data: null });
@@ -532,8 +543,9 @@
       if (counter) counter.textContent = String(index + 1).padStart(2, "0");
     }
 
+    var still = false;
     function goTo(index) {
-      if (reduceMotion) {
+      if (still) {
         scenes[index].scrollIntoView({ block: "start" });
         return;
       }
@@ -543,11 +555,35 @@
       window.scrollTo({ top: top + travel * ((index + 0.5) / total), behavior: "smooth" });
     }
 
-    if (reduceMotion || viewportH < 540) {
-      section.classList.add("is-static");
-      scenes.forEach(function (scene) { scene.classList.add("is-active"); });
-      return;
+    var pinned = false;
+    function setStill(value) {
+      still = value;
+      pinned = false;
+      section.classList.toggle("is-static", still);
+      if (still) scenes.forEach(function (scene) {
+        scene.classList.add("is-active");
+        scene.classList.remove("is-past");
+        scene.inert = false;
+      });
+      else {
+        var index = Math.max(current, 0);
+        current = -1;
+        activate(index);
+      }
     }
+    var initial = products.findIndex(function (product) { return window.location.hash === "#elige-" + product.id; });
+    if (reduceMotion) setStill(true);
+    else followRotation(function () { return viewportH < 540; }, setStill);
+    if (initial !== -1) {
+      // Se espera a que la página termine de colocarse antes de saltar a la escena.
+      window.addEventListener("load", function () {
+        if (still) { scenes[initial].scrollIntoView({ block: "start" }); return; }
+        var top = section.getBoundingClientRect().top + window.scrollY;
+        var travel = section.offsetHeight - viewportH;
+        window.scrollTo(0, top + travel * ((initial + 0.5) / total));
+      }, { once: true });
+    }
+    if (reduceMotion) return;
 
     // Reserva el espacio real del aviso aunque el texto ocupe varias líneas.
     // El margen se aplica solo mientras el aviso exista, sin alterar la altura
@@ -563,7 +599,6 @@
 
     // Cada escena tiene dirección propia (#elige-<fórmula>) para compartirla; se
     // actualiza con replaceState, así no llena el historial mientras se hace scroll.
-    var pinned = false;
     function sceneHash(index) { return "#elige-" + products[index].id; }
     function syncHash(index) {
       if (!window.history || !window.history.replaceState) return;
@@ -590,18 +625,9 @@
       goTo(next);
     });
 
-    activate(0);
-    var initial = products.findIndex(function (product) { return window.location.hash === "#elige-" + product.id; });
-    if (initial !== -1) {
-      // Se espera a que la página termine de colocarse antes de saltar a la escena.
-      window.addEventListener("load", function () {
-        var top = section.getBoundingClientRect().top + window.scrollY;
-        var travel = section.offsetHeight - viewportH;
-        window.scrollTo(0, top + travel * ((initial + 0.5) / total));
-      }, { once: true });
-    }
     var lastMeasuredScene = -1;
     addScrubber(section, function (rect) {
+      if (still) return;
       var p = pinnedProgress(rect);
       var exact = p * total;
       var index = clamp(Math.floor(exact), 0, total - 1);
@@ -694,13 +720,22 @@
     });
     section.hidden = false;
 
-    if (reduceMotion) {
-      section.classList.add("is-static");
-      panels.forEach(function (panel) { panel.classList.add("is-active"); });
-      return;
-    }
-
+    var still = false;
     var current = -1;
+    function setStill(value) {
+      still = value;
+      section.classList.toggle("is-static", still);
+      if (still) panels.forEach(function (panel) {
+        panel.classList.add("is-active");
+        panel.classList.remove("is-past");
+        panel.inert = false;
+      });
+      else {
+        var index = Math.max(current, 0);
+        current = -1;
+        activate(index);
+      }
+    }
     function activate(index) {
       if (index === current) return;
       current = index;
@@ -714,8 +749,13 @@
       });
       if (counter) counter.textContent = String(index + 1).padStart(2, "0");
     }
-    activate(0);
+    if (reduceMotion) {
+      setStill(true);
+      return;
+    }
+    followRotation(function () { return viewportH < 500 && window.innerWidth > viewportH; }, setStill);
     addScrubber(section, function (rect) {
+      if (still) return;
       var p = pinnedProgress(rect);
       activate(clamp(Math.floor(p * total), 0, total - 1));
       if (bottle) setVar(bottle, "--ap", p);
