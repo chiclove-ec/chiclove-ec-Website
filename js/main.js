@@ -594,6 +594,7 @@ function openCart() {
   var drawer = document.getElementById("cart-drawer");
   document.getElementById("cart-overlay").classList.add("open");
   drawer.classList.add("open");
+  fillEmptyCart();
   drawer.setAttribute("aria-hidden", "false");
   drawer.inert = false;
   document.body.classList.add("ui-locked");
@@ -621,6 +622,55 @@ function closeCart() {
   var trigger = document.getElementById("cart-open");
   if (trigger) trigger.setAttribute("aria-expanded", "false");
   if (trigger && shouldRestoreFocus) trigger.focus();
+}
+
+/* Con un solo frasco, el segundo igual ya sale a precio de pack: se dice y se añade de un toque.
+   Los importes son los del catálogo; sin packs (promoción de frasco suelto) no hay oferta. */
+function cartPairOffer(items) {
+  var it = items.length === 1 ? items[0] : null;
+  if (!it || it.variant !== "uno" || it.qty !== 1) return null;
+  var product = clFindProduct(it.id);
+  if (!clHasPacks(product)) return null;
+  var total = clBestSingleBundle(product, 2).total;
+  var offer = makeEl("button", "cart-offer");
+  offer.type = "button";
+  offer.style.setProperty("--a", product.accent);
+  offer.style.setProperty("--a-dark", product.accentDark);
+  var text = makeEl("span", "cart-offer-text");
+  text.append(
+    makeEl("strong", "", "Lleva dos por " + clMoney(total)),
+    makeEl("span", "", total >= CL_FREE_SHIPPING ? "Con envío gratis" : "Precio de pack x2")
+  );
+  offer.append(text, makeEl("span", "cart-offer-cta", "Añadir otro"));
+  offer.dataset.cartRow = 0;
+  offer.dataset.cartAction = "plus";
+  offer.addEventListener("click", function () { cartSetQty(it.id, it.variant, 2); });
+  return offer;
+}
+
+/* El carrito vacío ayuda a empezar: cada gomita lleva a su fórmula. Se pinta al abrirlo,
+   para que ninguna página descargue estas imágenes sin necesitarlas. */
+function fillEmptyCart() {
+  var empty = document.querySelector("#cart-items .cart-empty");
+  if (!empty || empty.querySelector(".cart-goals")) return;
+  var list = makeEl("ul", "cart-goals");
+  CL_PRODUCTS.forEach(function (product) {
+    var link = makeEl("a");
+    link.href = encodeURIComponent(product.id);
+    var gummy = makeEl("img");
+    gummy.src = product.gummy.imageSmall;
+    gummy.alt = "";
+    gummy.width = 240;
+    gummy.height = 240;
+    gummy.decoding = "async";
+    var text = makeEl("span");
+    text.append(makeEl("strong", "", product.goalLabel), makeEl("span", "", product.name));
+    link.append(gummy, text);
+    var item = makeEl("li");
+    item.appendChild(link);
+    list.appendChild(item);
+  });
+  empty.appendChild(list);
 }
 
 function renderCart() {
@@ -651,11 +701,9 @@ function renderCart() {
   }
   if (!items.length) {
     var empty = makeEl("div", "cart-empty");
-    empty.appendChild(makeEl("div", "empty-mark", "0"));
-    var emptyText = makeEl("p", "", "Tu carrito está vacío.");
-    emptyText.append(document.createElement("br"), document.createTextNode("Tus vitaminas favoritas te esperan."));
-    empty.appendChild(emptyText);
+    empty.append(makeEl("p", "cart-empty-title", "Tu carrito está vacío"), makeEl("p", "", "¿Qué quieres cuidar primero?"));
     box.appendChild(empty);
+    if (document.getElementById("cart-drawer").classList.contains("open")) fillEmptyCart();
   } else {
     items.forEach(function (it, index) {
       var p = clFindProduct(it.id);
@@ -701,12 +749,15 @@ function renderCart() {
       remove.addEventListener("click", function () { cartRemove(it.id, it.variant); });
       box.appendChild(row);
     });
+    var offer = cartPairOffer(items);
+    if (offer) box.appendChild(offer);
   }
   var addMore = makeEl("a", "btn btn-ghost btn-wide cart-add-more");
   addMore.href = "tienda";
   var addMoreIcon = makeEl("span", "cart-add-more-icon", "+");
   addMoreIcon.setAttribute("aria-hidden", "true");
-  addMore.append(addMoreIcon, document.createTextNode("Añadir más productos"));
+  if (items.length) addMore.appendChild(addMoreIcon);
+  addMore.append(document.createTextNode(items.length ? "Añadir más productos" : "Ver toda la tienda"));
   var temporary = temporaryCart !== null && items.length > 0;
   if (temporary) {
     box.appendChild(makeEl("p", "cart-soldout", "Tu navegador bloquea el almacenamiento. Envía el pedido antes de salir de esta página."));
