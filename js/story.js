@@ -390,10 +390,11 @@
     var visual = makeEl("div", "fs-visual");
     visual.appendChild(makeEl("span", "fs-orb"));
     var image = makeEl("img", "fs-bottle");
+    // El tamaño va antes que las versiones: sin él, el navegador elige la foto grande.
+    image.sizes = "(max-width: 720px) 46vw, 420px";
     image.loading = "lazy";
     image.src = product.splashSmall;
     image.srcset = product.splashSmall + " 640w, " + product.splash + " " + product.splashWidth + "w";
-    image.sizes = "(max-width: 720px) 46vw, 420px";
     image.width = product.splashWidth;
     image.height = 1600;
     image.alt = "Frasco de " + product.name;
@@ -673,9 +674,9 @@
     orbit.style.setProperty("--n", total);
     if (totalLabel) totalLabel.textContent = "/ " + String(total).padStart(2, "0");
     if (bottle) {
+      bottle.sizes = "(max-width: 900px) 40vw, 360px";
       bottle.src = product.splashSmall;
       bottle.srcset = product.splashSmall + " 640w, " + product.splash + " " + product.splashWidth + "w";
-      bottle.sizes = "(max-width: 900px) 40vw, 360px";
       bottle.width = product.splashWidth;
     }
 
