@@ -32,7 +32,7 @@ El ácido acético le da su sabor característico. Una [revisión de ensayos](ht
 
 ## ¿En ayunas o después de comer?
 
-La etiqueta de [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana) indica dos alternativas. Con dos gomitas en ayunas, un frasco de 60 dura 30 días. Con una después de la comida, dura 60 días. Elige una sola pauta.
+La etiqueta de [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana) indica dos alternativas. Con dos gomitas en ayunas, un frasco de 60 rinde 30 días. Con una después de la comida, rinde 60 días. Elige una sola pauta.
 
 La cantidad de ácido acético de una gomita puede variar entre fórmulas. Evita convertir cucharadas de vinagre líquido en gomitas. Lee también [qué se sabe sobre el vinagre de manzana y el peso](https://chiclove-ec.com/vinagre-de-manzana-para-bajar-de-peso).
 
@@ -48,7 +48,7 @@ La cantidad de ácido acético de una gomita puede variar entre fórmulas. Evita
 
 ## Dónde comprar en Ecuador
 
-[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
+[Comparar precios y cuánto rinde cada frasco](https://chiclove-ec.com/tienda#precios)
 
 - [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Vinagre y jengibre con sabor a manzana. $29.99 el frasco, IVA incluido.
 

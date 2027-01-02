@@ -71,7 +71,7 @@ de entrega y datos para la transferencia. La web no procesa pagos con tarjeta.
 - [Contacto y atención al cliente](https://chiclove-ec.com/contact.md)
 - [Política de privacidad](https://chiclove-ec.com/privacy.md)
 - [Términos de compra](https://chiclove-ec.com/terms.md)
-- [Comparar precios y duración de los frascos](https://chiclove-ec.com/tienda#precios)
+- [Comparar precios y cuánto rinde cada frasco](https://chiclove-ec.com/tienda#precios)
 - [Catálogo completo](https://chiclove-ec.com/tienda.md)
 - [Nuestra historia](https://chiclove-ec.com/nosotros.md)
 - [Versión HTML de esta página](https://chiclove-ec.com/about)

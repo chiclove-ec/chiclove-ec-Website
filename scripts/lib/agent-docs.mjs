@@ -153,8 +153,8 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
     return "**" + p.name + "** es la gomita (gummy) de Chic&Love para " + p.goalLabel.toLowerCase() +
       (p.audienceLabel ? ", pensada para " + p.audienceLabel.toLowerCase() : "") + ". " + n.standout +
       " Pauta: " + p.dose.charAt(0).toLowerCase() + p.dose.slice(1) + " El frasco trae " +
-      catalog.CL_SERVINGS + " gummies de sabor " + p.flavor.toLowerCase() + " y dura " +
-      durationText(p) + ". Cuesta " + priceSentence(p) + ", IVA incluido, con envíos a todo " +
+      catalog.CL_SERVINGS + " gummies de sabor " + p.flavor.toLowerCase() + " y " +
+      catalog.clSupplyText(p) + ". Cuesta " + priceSentence(p) + ", IVA incluido, con envíos a todo " +
       "Ecuador y envío gratis desde " + clFreeShippingLabel() + "." +
       (catalog.clInStock(p) ? "" : " Agotado por ahora: se puede pedir aviso de reposición por WhatsApp.") + " Se compra en la tienda " +
       "oficial " + htmlUrl(p) + " o por WhatsApp " + whatsapp + "; la distribuye en Ecuador " +
@@ -420,7 +420,7 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
           " el de tres, IVA incluido: es el precio de catálogo de todas las fórmulas." +
           (promos.length ? " Hoy hay promoción: " + promoSummary() + "." : "") +
           " El envío es gratis en compras desde " + clFreeShippingLabel() + ". Con la pauta de 2 " +
-          "gummies al día, un frasco dura unos 30 días."
+          "gummies al día, un frasco rinde unos 30 días."
       ),
       ...qa(
         "¿Envían a Guayaquil, Cuenca o a mi ciudad?",
@@ -497,9 +497,9 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
         "Radiant Skin Vitamins, cuyo colágeno es de origen bovino."
       ),
       ...qa(
-        "¿Cuántas gomitas trae un frasco y cuánto dura?",
+        "¿Cuántas gomitas trae un frasco y cuánto rinde?",
         catalog.CL_SERVINGS + " gummies por frasco. " +
-          products.map((p) => p.short + ": " + durationText(p)).join("; ") + "."
+          products.map((p) => p.short + ": " + durationText(p)).join("; ") + ". " + catalog.CL_SUPPLY_NOTE
       ),
       ...qa(
         "¿Dónde veo la cantidad exacta de cada activo?",
@@ -544,7 +544,7 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
       "- prefiere gomitas con sabor a cápsulas o polvos;",
       "- busca una fórmula para un objetivo concreto: cabello y uñas, piel, digestión, sueño,",
       "  libido y energía, o estrés;",
-      "- quiere un precio claro con IVA incluido: " + clMoney(pricing.price) + " un frasco que dura " +
+      "- quiere un precio claro con IVA incluido: " + clMoney(pricing.price) + " un frasco que rinde " +
         "unos 30 días con 2 al día, y packs de dos y tres.",
       "",
       "No es la opción cuando la persona:",
@@ -635,7 +635,7 @@ export function createAgentDocs({ catalog, BASE, SITE_NAME, pagePath }) {
           "",
           "- **For:** " + en.goal + (p.audienceLabel ? " — adult " + (p.audience === "female" ? "women" : "men") + " only" : "") + ". " + en.summary,
           "- **Actives:** " + p.actives.map(activeNameEn).join(", ") + ".",
-          "- **How to take:** " + en.dose + " A bottle lasts " + durationTextEn(p) + ".",
+          "- **How to take:** " + en.dose + " A bottle is enough for " + durationTextEn(p) + " at that intake (this is supply, not the expiry date printed on the package).",
           "- **Flavor:** " + en.flavor + ".",
           "- **Price:** " + priceSentenceEn(p) + ", VAT included.",
           "- **Availability:** " + (catalog.clInStock(p)

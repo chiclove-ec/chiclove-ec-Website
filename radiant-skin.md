@@ -9,11 +9,11 @@
 - **Dosis recomendada:** 2 gummies al día después de la comida.
 - **Distintivos:** Sin gluten, Sin lactosa
 - **Activos:** Colágeno, Coenzima Q10, Biotina, Vitamina C, Vitamina E
-- **Formato:** gomitas masticables (gummies), adultos; el frasco dura unos 30 días con la pauta indicada.
+- **Formato:** gomitas masticables (gummies), adultos; el frasco rinde unos 30 días tomando 2 al día. Es el tiempo que tarda en acabarse, no la fecha de vencimiento, que va impresa en el envase.
 
 ## Resumen para citar
 
-**Radiant Skin Vitamins** es la gomita (gummy) de Chic&Love para piel radiante. Es la única fórmula del catálogo con colágeno, y lo combina con coenzima Q10, biotina y vitaminas C y E; la vitamina C contribuye a la formación normal de colágeno. Pauta: 2 gummies al día después de la comida. El frasco trae 60 gummies de sabor frutos rojos y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/radiant-skin o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
+**Radiant Skin Vitamins** es la gomita (gummy) de Chic&Love para piel radiante. Es la única fórmula del catálogo con colágeno, y lo combina con coenzima Q10, biotina y vitaminas C y E; la vitamina C contribuye a la formación normal de colágeno. Pauta: 2 gummies al día después de la comida. El frasco trae 60 gummies de sabor frutos rojos y rinde unos 30 días tomando 2 al día. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/radiant-skin o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
 
 ## Para quién es y para quién no
 
@@ -80,10 +80,10 @@ Es la fórmula de Chic&Love para piel radiante. Acompaña el cuidado de la piel 
 2 gummies al día después de la comida. Cada frasco trae 60 gummies de sabor frutos rojos.
 
 **¿Cuánto dura un frasco?**  
-Con la pauta recomendada, unos 30 días.
+Con la pauta recomendada, unos 30 días. Es el tiempo que tarda en acabarse, no la fecha de vencimiento, que va impresa en el envase.
 
 **¿Cuánto cuesta y cuánto vale el envío?**  
-1 frasco $29.99, pack x2 (2 frascos) $49.99, pack x3 (3 frascos) $74.99. IVA incluido. Envíos a todo Ecuador, gratis en compras desde $49.99. [Comparar precios y duración](https://chiclove-ec.com/tienda#precios).
+1 frasco $29.99, pack x2 (2 frascos) $49.99, pack x3 (3 frascos) $74.99. IVA incluido. Envíos a todo Ecuador, gratis en compras desde $49.99. [Comparar precios y cuánto rinde cada frasco](https://chiclove-ec.com/tienda#precios).
 
 **¿Es vegano? ¿Tiene gluten o lactosa?**  
 Sin gluten y sin lactosa. No es apto para veganos: el colágeno de esta fórmula es de origen bovino. Es el único producto no vegano del catálogo.

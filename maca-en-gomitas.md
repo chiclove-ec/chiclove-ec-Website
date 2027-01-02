@@ -45,7 +45,7 @@ Después del desayuno y con constancia: en el ensayo con maca, la diferencia apa
 
 ## Dónde comprar en Ecuador
 
-[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
+[Comparar precios y cuánto rinde cada frasco](https://chiclove-ec.com/tienda#precios)
 
 - [Sexual Booster Women](https://chiclove-ec.com/sexual-booster-women): Maca y damiana con sabor a cereza. $29.99 el frasco, IVA incluido.
 - [Sexual Booster Men](https://chiclove-ec.com/sexual-booster-men): Maca, fenogreco y zinc en cada gummy. $29.99 el frasco, IVA incluido.

@@ -1,6 +1,6 @@
 # Vitaminas en gomitas en Ecuador: cómo elegir la tuya
 
-> Cabello y uñas, piel, descanso, digestión, calma o deseo: elige por lo que quieres cuidar y tendrás tu fórmula. Aquí ves qué aporta cada ingrediente, a qué sabe, cuánto dura el frasco y qué mirar en la etiqueta.
+> Cabello y uñas, piel, descanso, digestión, calma o deseo: elige por lo que quieres cuidar y tendrás tu fórmula. Aquí ves qué aporta cada ingrediente, a qué sabe, cuánto rinde el frasco y qué mirar en la etiqueta.
 
 ## Funciones y estudios de los ingredientes
 
@@ -21,9 +21,9 @@ La evidencia se refiere a los ingredientes y las preparaciones estudiadas. Los r
 
 ## Cómo comparar el precio de dos frascos
 
-Comprueba primero cuántas gomitas trae el frasco y cuántas indica la etiqueta para un día. Por ejemplo, 60 unidades a razón de dos diarias alcanzan para 30 días. Dos frascos con el mismo precio pueden durar tiempos distintos.
+Comprueba primero cuántas gomitas trae el frasco y cuántas indica la etiqueta para un día. Por ejemplo, 60 unidades a razón de dos diarias alcanzan para 30 días. Dos frascos con el mismo precio pueden rendir tiempos distintos.
 
-Puedes [comparar el precio, el sabor y la duración de cada fórmula](https://chiclove-ec.com/tienda#precios). Para saber cuánto pagarás en total, indica tu ciudad y sector por WhatsApp y espera la confirmación del envío antes de transferir.
+Puedes [comparar el precio, el sabor y cuánto rinde cada fórmula](https://chiclove-ec.com/tienda#precios). Para saber cuánto pagarás en total, indica tu ciudad y sector por WhatsApp y espera la confirmación del envío antes de transferir.
 
 ## Por qué en gomita
 
@@ -33,7 +33,7 @@ Puedes [comparar el precio, el sabor y la duración de cada fórmula](https://ch
 
 ## Qué mirar en la etiqueta
 
-- La dosis diaria y cuántas gomitas trae el frasco: así sabes cuánto te dura.
+- La dosis diaria y cuántas gomitas trae el frasco: así sabes cuánto te rinde.
 - Los activos, para no repetir el mismo en dos productos.
 - Si es vegana y si lleva gluten o lactosa.
 
@@ -51,7 +51,7 @@ Compara las siete fórmulas de Chic&Love Ecuador en [la tienda](https://chiclove
 
 ## Dónde comprar en Ecuador
 
-[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
+[Comparar precios y cuánto rinde cada frasco](https://chiclove-ec.com/tienda#precios)
 
 - [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
 - [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Melatonina y vitamina B6 para la noche. $29.99 el frasco, IVA incluido.

@@ -365,18 +365,18 @@
       price.appendChild(makeEl("del", "", clMoney(product.price)));
       price.appendChild(makeEl("span", "fs-badge", "−" + clPromoPercent(product) + "% en " + (promo.campaignLabel || promo.monthLabel)));
     }
-    // Una sola línea de datos: sabor, cuánto dura el frasco (de `perDay`) e IVA.
+    // Una sola línea de datos: sabor, cuánto rinde el frasco (de `perDay`) e IVA.
     var meta = ["Sabor " + product.flavor.toLowerCase()];
     if (typeof clBottleDuration === "function") {
       var duration = clBottleDuration(product);
-      meta.push("dura " + (duration.min === duration.max ? "unos " + duration.min : duration.min + "–" + duration.max) + " días");
+      meta.push("rinde " + (duration.min === duration.max ? "unos " + duration.min : duration.min + "–" + duration.max) + " días");
     }
     meta.push(CL_VAT_NOTE);
     price.appendChild(makeEl("small", "", meta.join(", ")));
     // Fuera de promoción (o con una que mantenga los packs) se enseña el ahorro por volumen,
     // con los precios tal cual están en el catálogo: nunca un precio por unidad calculado.
     if (inStock && typeof clHasPacks === "function" && clHasPacks(product)) {
-      price.appendChild(makeEl("span", "fs-packs", "Pack x2 " + clMoney(product.pricePack) + " y pack x3 " + clMoney(product.pricePack3)));
+      price.appendChild(makeEl("span", "fs-packs", "2 frascos por " + clMoney(product.pricePack) + " y 3 por " + clMoney(product.pricePack3)));
     }
   }
 
@@ -762,7 +762,7 @@
     });
   }
 
-  /* ---------- ficha: cuánto dura el frasco ----------
+  /* ---------- ficha: cuánto rinde el frasco ----------
      Las 60 gomitas se encienden día a día al bajar. Días, pauta y presentaciones salen del
      catálogo; con «reducir movimiento» el frasco se ve completo y solo cambia el texto. */
   function initSupplyStory() {
@@ -808,8 +808,8 @@
       var days = CL_SERVINGS / perDay;
       var packs = clInStock(product) && clHasPacks(product);
       title.textContent = CL_SERVINGS + " gomitas para " + days + " días";
-      text.textContent = "Con " + perDay + (perDay === 1 ? " gomita" : " gomitas") + " al día, un frasco te dura " + days + " días." +
-        (packs ? " El pack x2 alcanza para " + days * 2 + " días y el pack x3, para " + days * 3 + "." : "");
+      text.textContent = "Con " + perDay + (perDay === 1 ? " gomita" : " gomitas") + " al día, un frasco te rinde " + days + " días." +
+        (packs ? " El pack x2 alcanza para " + days * 2 + " días y el pack x3, para " + days * 3 + "." : "") + " " + CL_SUPPLY_NOTE;
       cta.hidden = !clInStock(product);
       shown = -1;
       paintDay();

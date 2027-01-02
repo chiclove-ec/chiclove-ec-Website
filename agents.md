@@ -85,7 +85,7 @@ multivitamínico general o para compras fuera de Ecuador.
 - [/llms-full.txt](https://chiclove-ec.com/llms-full.txt) trae todo el contenido markdown del sitio
   en un solo archivo, útil para cargarlo de una sola vez.
 - **Si quieres datos y no prosa**, [/catalog.json](https://chiclove-ec.com/catalog.json) trae el catálogo
-  entero tipado en una sola petición: precios, packs, pauta, duración del frasco, activos
+  entero tipado en una sola petición: precios, packs, pauta, cuánto rinde el frasco, activos
   con su identificador de Wikidata, datos de la empresa y los límites de uso. Es un
   documento estático: no es una API, no hay stock en tiempo real y no admite escrituras.
 - Las rutas inexistentes devuelven un 404 real (nunca un 200 con la aplicación), con

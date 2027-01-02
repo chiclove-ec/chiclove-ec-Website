@@ -14,7 +14,7 @@ consentimiento.
 
 ## Colección
 
-[Comparar precios, sabores y duración de los frascos](https://chiclove-ec.com/tienda#precios)
+[Comparar precios, sabores y cuánto rinde cada frasco](https://chiclove-ec.com/tienda#precios)
 
 - [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte.md): Biotina y zinc para tu rutina diaria. Cabello y uñas, sabor arándanos, $29.99.
 - [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin.md): Colágeno y vitamina C en sabor frutos rojos. Piel radiante, sabor frutos rojos, $29.99.
@@ -29,8 +29,8 @@ consentimiento.
 - **¿Cómo hago un pedido?** Se arma el carrito en la tienda y se finaliza por WhatsApp, donde
   se confirman productos, dirección y pago por transferencia.
 - **¿Hacen envíos a todo Ecuador?** Sí, a todo el país. Envío gratis en compras desde $49.99. IVA incluido. El costo y el plazo de entrega dependen de la zona o sector de destino: se calculan con el operador logístico para la dirección exacta y se confirman por WhatsApp antes del pago.
-- **¿Cuánto dura un frasco?** Cada frasco trae 60 gummies; con 2 al día dura un mes.
-  Vinagre de Manzana dura de 30 a 60 días, según cuántas tomes. Sleep Vitamins dura de 20 a 60 días, según cuántas tomes.
+- **¿Cuánto dura un frasco?** Cada frasco trae 60 gummies; con 2 al día rinde un mes. Es el tiempo que tarda en acabarse, no la fecha de vencimiento, que va impresa en el envase.
+  Vinagre de Manzana rinde de 30 a 60 días, según cuántas tomes. Sleep Vitamins rinde de 20 a 60 días, según cuántas tomes.
 - **¿Hay opciones veganas y sin gluten?** Todas son sin gluten y sin lactosa, y todas son
   veganas excepto Radiant Skin, cuyo colágeno es de origen bovino.
 - **¿Cuándo se notan los resultados?** Cada fórmula es diferente. Los resultados pueden variar

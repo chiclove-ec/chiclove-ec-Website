@@ -55,12 +55,7 @@
   document.getElementById("pd-flavor").textContent = "Sabor " + product.flavor.toLowerCase();
   document.getElementById("pd-dose").textContent = product.dose;
   var pdDuration = document.getElementById("pd-duration");
-  if (pdDuration) {
-    var duration = clBottleDuration(product);
-    pdDuration.textContent = "Un frasco dura " + (duration.min === duration.max
-      ? "unos " + duration.min
-      : "entre " + duration.min + " y " + duration.max) + " días";
-  }
+  if (pdDuration) pdDuration.textContent = "El frasco " + clSupplyText(product);
 
   var img = document.getElementById("pd-img");
   img.sizes = "(max-width: 720px) 70vw, (max-width: 1024px) 440px, 500px";
@@ -115,8 +110,8 @@
     // comprar la misma cantidad de frascos sueltos al precio promocional.
     if (inStock && clHasPacks(product)) {
       variants.push(
-        { key: "pack", name: "Pack x2 frascos", sub: "Antes " + clMoney(originalPack2), price: product.pricePack, badge: "Ahorra " + clMoney(savePack2) },
-        { key: "pack3", name: "Pack x3 frascos", sub: "Antes " + clMoney(originalPack3), price: product.pricePack3, badge: "Ahorra " + clMoney(savePack3) }
+        { key: "pack", name: "Pack x2 frascos", sub: "Por separado " + clMoney(originalPack2), price: product.pricePack, badge: "Ahorra " + clMoney(savePack2) },
+        { key: "pack3", name: "Pack x3 frascos", sub: "Por separado " + clMoney(originalPack3), price: product.pricePack3, badge: "Ahorra " + clMoney(savePack3) }
       );
     }
 

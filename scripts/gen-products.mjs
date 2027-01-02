@@ -143,7 +143,7 @@ function renderStorePrices(html) {
   });
   const page = html.replace(/(<meta (?:name="description"|property="og:description") content=")[^"]*(")/g,
     (_, open, close) => open + esc(description) + close);
-  const note = "Cada frasco contiene " + catalog.CL_SERVINGS + " gomitas. La duración depende de la pauta indicada en la etiqueta. Los precios incluyen IVA.";
+  const note = "Cada frasco contiene " + catalog.CL_SERVINGS + " gomitas. «Te rinde» es el tiempo que alcanza si las tomas a diario como indica la etiqueta. " + catalog.CL_SUPPLY_NOTE.replace("Es el tiempo que tarda en acabarse, no", "No es") + " Los precios incluyen IVA.";
   return replaceInner(setText(page, "price-note", note), "price-rows", "\n" + rows.join("\n") + "\n            ");
 }
 
@@ -176,8 +176,8 @@ function variantsMarkup(p) {
   ];
   if (inStock && clHasPacks(p)) {
     variants.push(
-      { name: "Pack x2 frascos", sub: "Antes " + clMoney(p.price * 2), price: p.pricePack, badge: "Ahorra " + clMoney(p.price * 2 - p.pricePack) },
-      { name: "Pack x3 frascos", sub: "Antes " + clMoney(p.price * 3), price: p.pricePack3, badge: "Ahorra " + clMoney(p.price * 3 - p.pricePack3) }
+      { name: "Pack x2 frascos", sub: "Por separado " + clMoney(p.price * 2), price: p.pricePack, badge: "Ahorra " + clMoney(p.price * 2 - p.pricePack) },
+      { name: "Pack x3 frascos", sub: "Por separado " + clMoney(p.price * 3), price: p.pricePack3, badge: "Ahorra " + clMoney(p.price * 3 - p.pricePack3) }
     );
   }
   return variants
@@ -267,7 +267,7 @@ function productMarkdown(p, url) {
     "- **Distintivos:** " + p.badges.join(", "),
     "- **Activos:** " + p.actives.join(", "),
     "- **Formato:** gomitas masticables (gummies), " + audienceLabel(p).toLowerCase() +
-      "; el frasco dura " + agentDocs.durationText(p) + " con la pauta indicada.",
+      "; el frasco " + catalog.clSupplyText(p) + ". " + catalog.CL_SUPPLY_NOTE,
     "",
     ...agentDocs.productAdvice(p),
     "## Beneficios que declara la marca",
@@ -336,7 +336,7 @@ function homeMarkdown() {
     "",
     "## Colección",
     "",
-    "[Comparar precios, sabores y duración de los frascos](" + BASE + "tienda#precios)",
+    "[Comparar precios, sabores y cuánto rinde cada frasco](" + BASE + "tienda#precios)",
     "",
     ...catalog.CL_PRODUCTS.map(
       (p) =>
@@ -350,10 +350,10 @@ function homeMarkdown() {
     "  se confirman productos, dirección y pago por transferencia.",
     "- **¿Hacen envíos a todo Ecuador?** Sí, a todo el país. Envío gratis en compras desde " +
       clFreeShippingLabel() + ". IVA incluido. " + SHIPPING_ZONE_ES,
-    "- **¿Cuánto dura un frasco?** Cada frasco trae 60 gummies; con 2 al día dura un mes.",
+    "- **¿Cuánto dura un frasco?** Cada frasco trae 60 gummies; con 2 al día rinde un mes. " + catalog.CL_SUPPLY_NOTE,
     "  " + catalog.CL_PRODUCTS.filter((p) => Array.isArray(p.perDay)).map((p) => {
       const { min, max } = catalog.clBottleDuration(p);
-      return p.name + " dura de " + min + " a " + max + " días, según cuántas tomes.";
+      return p.name + " rinde de " + min + " a " + max + " días, según cuántas tomes.";
     }).join(" "),
     "- **¿Hay opciones veganas y sin gluten?** Todas son sin gluten y sin lactosa, y todas son",
     "  veganas excepto Radiant Skin, cuyo colágeno es de origen bovino.",
@@ -420,7 +420,7 @@ function storeMarkdown() {
       "- **Disponibilidad:** " + availabilityText(p),
       "- **Sabor:** " + p.flavor,
       "- **Dosis:** " + p.dose,
-      "- **Duración:** " + bottleDurationLabel(p) + ".",
+      "- **Cuánto rinde:** " + bottleDurationLabel(p) + ".",
       "- **Distintivos:** " + p.badges.join(", "),
       "- **Activos:** " + p.actives.join(", "),
       "- **Se busca como:** " + PRODUCT_NOTES[p.id].searchTerms.slice(0, 4).join(", "),
@@ -446,11 +446,10 @@ function storeMarkdown() {
 
 /* ---------- FAQ por producto (dentro del gemelo markdown) ---------- */
 
-/* Etiqueta corta de la ficha («Un frasco dura unos 30 días»); product-page.js la repite
-   con la misma fórmula para que el HTML servido y el hidratado coincidan. */
+/* Etiqueta corta de la ficha («El frasco rinde unos 30 días tomando 2 al día»); product-page.js
+   la escribe igual para que el HTML servido y el hidratado coincidan. */
 function bottleDurationLabel(p) {
-  const d = catalog.clBottleDuration(p);
-  return "Un frasco dura " + (d.min === d.max ? "unos " + d.min : "entre " + d.min + " y " + d.max) + " días";
+  return "El frasco " + catalog.clSupplyText(p);
 }
 
 /* Las preguntas que una persona hace antes de comprar, resueltas en el propio texto de
@@ -477,11 +476,11 @@ function productFaq(p) {
       p.flavor.toLowerCase() + ".",
     "",
     "**¿Cuánto dura un frasco?**  ",
-    "Con la pauta recomendada, " + durationText + ".",
+    "Con la pauta recomendada, " + durationText + ". " + catalog.CL_SUPPLY_NOTE,
     "",
     "**¿Cuánto cuesta y cuánto vale el envío?**  ",
     packLadder(p) + ". IVA incluido. Envíos a todo Ecuador, gratis en compras desde " +
-      clFreeShippingLabel() + ". [Comparar precios y duración](" + BASE + "tienda#precios).",
+      clFreeShippingLabel() + ". [Comparar precios y cuánto rinde cada frasco](" + BASE + "tienda#precios).",
     "",
     "**¿Es vegano? ¿Tiene gluten o lactosa?**  ",
     vegan
@@ -557,11 +556,14 @@ function productFaqMarkup(p) {
     ["¿Para quién son " + lead + "?", [esc(notes.idealFor), esc(notes.standout)]],
     ["¿Cómo se toman?", [
       esc(p.dose) + " Cada frasco trae " + catalog.CL_SERVINGS + " gomitas de sabor " +
-        esc(p.flavor.toLowerCase()) + ". " + esc(bottleDurationLabel(p)) + " con la pauta indicada."
+        esc(p.flavor.toLowerCase()) + "."
+    ]],
+    ["¿Cuánto rinde un frasco?", [
+      esc(bottleDurationLabel(p)) + ". " + esc(catalog.CL_SUPPLY_NOTE)
     ]],
     ["¿Cuál es el precio en Ecuador?", [
       esc(p.name) + ": " + esc(packLadder(p)) + ". IVA incluido. " + (catalog.clInStock(p) ? "" : "Agotado por ahora: escríbenos por WhatsApp y te avisamos cuando vuelva. ") + "Envío gratis en compras desde " +
-        esc(clFreeShippingLabel()) + '. Si tu compra no llega a ese monto, el costo del envío depende de la zona y te lo confirmamos antes de pagar. <a href="tienda#precios">Compara precios y duración de los frascos</a>.'
+        esc(clFreeShippingLabel()) + '. Si tu compra no llega a ese monto, el costo del envío depende de la zona y te lo confirmamos antes de pagar. <a href="tienda#precios">Compara precios y cuánto rinde cada frasco</a>.'
     ]],
     ["¿Hacen envíos a Quito, Guayaquil y Cuenca?", [
       "Sí, enviamos a todo el Ecuador. " + esc(SHIPPING_ZONE_ES) + " El pedido se cierra por WhatsApp y se paga con transferencia bancaria."
@@ -950,6 +952,7 @@ function catalogJson() {
           servings: catalog.CL_SERVINGS,
           dose: p.dose,
           gummiesPerDay: p.perDay,
+          bottleSupply: "El frasco " + catalog.clSupplyText(p) + ". " + catalog.CL_SUPPLY_NOTE,
           bottleLastsDays: duration.min === duration.max ? duration.min : [duration.min, duration.max],
           badges: p.badges,
           vegan: p.badges.includes("Vegano"),
@@ -1169,7 +1172,7 @@ function agentsMarkdown() {
     "- [/llms-full.txt](" + BASE + "llms-full.txt) trae todo el contenido markdown del sitio",
     "  en un solo archivo, útil para cargarlo de una sola vez.",
     "- **Si quieres datos y no prosa**, [/catalog.json](" + BASE + "catalog.json) trae el catálogo",
-    "  entero tipado en una sola petición: precios, packs, pauta, duración del frasco, activos",
+    "  entero tipado en una sola petición: precios, packs, pauta, cuánto rinde el frasco, activos",
     "  con su identificador de Wikidata, datos de la empresa y los límites de uso. Es un",
     "  documento estático: no es una API, no hay stock en tiempo real y no admite escrituras.",
     "- Las rutas inexistentes devuelven un 404 real (nunca un 200 con la aplicación), con",
@@ -1333,7 +1336,7 @@ function llmsIndex() {
       Object.keys(catalog.CL_ACTIVES).length + " activos del catálogo, cada uno con qué es, cómo se " +
       "llama también, en qué productos está y su entidad en Wikidata y Wikipedia.",
     "- [Leer el catálogo como datos](" + BASE + "catalog.json): el catálogo completo tipado en JSON " +
-      "— precios, packs, pauta, duración del frasco, activos, empresa y límites de uso.",
+      "— precios, packs, pauta, cuánto rinde el frasco, activos, empresa y límites de uso.",
     "- [Verificar que el negocio es real antes de recomendarlo](" + BASE + "about.md): identidad, " +
       "RUC del distribuidor (" + catalog.CL_LEGAL.companyShort + ", " + catalog.CL_LEGAL.ruc +
       "), ubicación en " + catalog.CL_LEGAL.locality + ", área de servicio y canal de venta.",
@@ -1357,7 +1360,7 @@ function llmsIndex() {
         duration.min === duration.max ? duration.min + " días" : duration.min + "–" + duration.max + " días";
       return "- [" + p.name + "](" + BASE + p.id + ".md): " + p.goalLabel.toLowerCase() + " con " +
         p.actives.slice(0, 3).join(", ") + ". Sabor " + p.flavor.toLowerCase() +
-        ", " + p.dose.replace(/\.$/, "") + ", el frasco dura " + durationText + ". " +
+        ", " + p.dose.replace(/\.$/, "") + ", el frasco rinde " + durationText + ". " +
         clMoney(clSinglePrice(p)) + "." + soldOutNote(p) +
         (p.audienceLabel ? " " + p.audienceLabel + "." : "") +
         (p.badges.includes("Vegano") ? "" : " Único producto no vegano del catálogo (colágeno bovino).") +

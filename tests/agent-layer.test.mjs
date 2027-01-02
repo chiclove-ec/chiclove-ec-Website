@@ -6,7 +6,7 @@
 // para que una edición del catálogo no deje una copia atrás: es exactamente el fallo que
 // tenía llms.txt cuando se escribía a mano (anunciaba un precio y agents.md otro).
 import { strict as assert } from "node:assert";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { test } from "node:test";
 
@@ -602,13 +602,31 @@ test("el volcado completo incluye la guía y el glosario", () => {
   }
 });
 
-test("el botón de «1 frasco» dice lo que dura según la pauta de cada fórmula", () => {
+test("el botón de «1 frasco» dice cuánto rinde según la pauta de cada fórmula", () => {
   for (const product of catalog.CL_PRODUCTS) {
     const { min, max } = catalog.clBottleDuration(product);
     const label = catalog.clBottleLabel(product);
-    assert.match(label, min === max ? /^60 gummies para (1 mes|\d+ días)$/ : new RegExp(`^60 gummies, de ${min} a ${max} días$`));
+    assert.match(label, min === max ? /^60 gummies, rinden (1 mes|\d+ días)$/ : new RegExp(`^60 gummies, rinden de ${min} a ${max} días$`));
     const html = read(product.id + ".html");
     const oneBottle = html.match(/<span class="v-name">1 frasco[\s\S]*?<span class="v-sub">([^<]*)</)[1];
     if (!oneBottle.startsWith("Antes ")) assert.equal(oneBottle, label, product.id);
   }
+});
+
+/* «Dura 30 días», a secas, se lee como fecha de vencimiento. Lo que se publica es cuánto
+   rinde el frasco con su toma diaria, y dónde está de verdad el vencimiento. */
+test("lo que rinde un frasco no se confunde con su fecha de vencimiento", () => {
+  const shown = (file) => read(file).replace(/<[^>]+>/g, " ");
+  const files = readdirSync(projectRoot).filter((file) => file.endsWith(".html") && !file.startsWith("google"));
+  for (const file of [...files, "index.md", "tienda.md", "respuestas.md", "llms.txt"]) {
+    assert.doesNotMatch(shown(file), /(?:frascos?|te) duran? |, dura (?:unos )?\d|precios(?:, sabores)? y duración/i, file);
+  }
+  assert.match(catalog.CL_SUPPLY_NOTE, /no la fecha de vencimiento/);
+  for (const product of catalog.CL_PRODUCTS) {
+    const page = shown(product.id + ".html");
+    assert.ok(page.includes("El frasco " + catalog.clSupplyText(product)), product.id);
+    assert.ok(page.includes(catalog.CL_SUPPLY_NOTE), product.id);
+  }
+  assert.match(shown("tienda.html"), /No es la fecha de vencimiento, que va impresa en el envase/);
+  assert.match(shown("index.html"), /no la fecha de vencimiento, que va impresa en el envase/);
 });

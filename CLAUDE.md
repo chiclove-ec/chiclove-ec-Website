@@ -238,6 +238,9 @@ Nunca le añadas un disparador automático, o cada push publicaría dos veces.
   `catalog.json` y el markdown. Solo se cambia con `npm run stock` y porque lo dijo el dueño; en el
   código se consulta con `clInStock()`. Los textos siguen diciendo que se confirma por WhatsApp.
   Las pruebas tienen que pasar con cualquier producto agotado: corren en el build de Cloudflare.
+- **El frasco «rinde», no «dura».** «Dura 30 días» se lee como fecha de vencimiento (lo pidió corregir el
+  dueño en enero de 2027). Usa `clSupplyText()` y `CL_SUPPLY_NOTE` (`js/products.js`), siempre con la toma
+  diaria al lado; el precio de varios frascos sueltos es «Por separado», no «Antes».
 - **Ningún artefacto publica un precio calculado.** Solo existen los tres del catálogo
   (frasco, pack x2, pack x3) y el umbral de envío gratis; un precio por unidad derivado
   (`49.99 / 2`) sería una oferta que nadie puede comprar. Dos pruebas lo exigen, una

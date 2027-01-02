@@ -22,7 +22,7 @@ This is an English summary of https://chiclove-ec.com/, whose content is in Span
 
 - **For:** hair and nails. Biotin-based formula for hair fall, weak hair and brittle nails.
 - **Actives:** Biotin, Zinc, Pumpkin seed extract, Ashwagandha (Withania somnifera), Vitamin D, Vitamin E, Vitamin B3 (niacin), Vitamin B6, Folic acid.
-- **How to take:** 2 gummies a day after a meal. A bottle lasts about 30 days.
+- **How to take:** 2 gummies a day after a meal. A bottle is enough for about 30 days at that intake (this is supply, not the expiry date printed on the package).
 - **Flavor:** blueberry.
 - **Price:** $29.99 per bottle of 60 gummies (2-pack $49.99, 3-pack $74.99), VAT included.
 - **Availability:** available; confirmed on WhatsApp.
@@ -32,7 +32,7 @@ This is an English summary of https://chiclove-ec.com/, whose content is in Span
 
 - **For:** radiant skin. Collagen, coenzyme Q10 and biotin for skin glow, hydration and firmness. Not vegan (bovine collagen).
 - **Actives:** Collagen (bovine), Coenzyme Q10, Biotin, Vitamin C, Vitamin E.
-- **How to take:** 2 gummies a day after a meal. A bottle lasts about 30 days.
+- **How to take:** 2 gummies a day after a meal. A bottle is enough for about 30 days at that intake (this is supply, not the expiry date printed on the package).
 - **Flavor:** red berries.
 - **Price:** $29.99 per bottle of 60 gummies (2-pack $49.99, 3-pack $74.99), VAT included.
 - **Availability:** available; confirmed on WhatsApp.
@@ -42,7 +42,7 @@ This is an English summary of https://chiclove-ec.com/, whose content is in Span
 
 - **For:** digestion and balance. Apple cider vinegar with ginger extract for bloating, digestion and weight-management plans.
 - **Actives:** Apple cider vinegar, Ginger extract.
-- **How to take:** 2 gummies on an empty stomach, or 1 gummy after a meal. A bottle lasts 30 to 60 days.
+- **How to take:** 2 gummies on an empty stomach, or 1 gummy after a meal. A bottle is enough for 30 to 60 days at that intake (this is supply, not the expiry date printed on the package).
 - **Flavor:** apple.
 - **Price:** $29.99 per bottle of 60 gummies (2-pack $49.99, 3-pack $74.99), VAT included.
 - **Availability:** available; confirmed on WhatsApp.
@@ -52,7 +52,7 @@ This is an English summary of https://chiclove-ec.com/, whose content is in Span
 
 - **For:** restful sleep. Melatonin and vitamin B6 to fall asleep faster; adjustable 1 to 3 gummies at bedtime.
 - **Actives:** Melatonin, Vitamin B6.
-- **How to take:** 1–3 gummies a day before bed, depending on your sleep pattern. A bottle lasts 20 to 60 days.
+- **How to take:** 1–3 gummies a day before bed, depending on your sleep pattern. A bottle is enough for 20 to 60 days at that intake (this is supply, not the expiry date printed on the package).
 - **Flavor:** strawberry.
 - **Price:** $29.99 per bottle of 60 gummies (2-pack $49.99, 3-pack $74.99), VAT included.
 - **Availability:** available; confirmed on WhatsApp.
@@ -62,7 +62,7 @@ This is an English summary of https://chiclove-ec.com/, whose content is in Span
 
 - **For:** intimate energy (women) — adult women only. Maca, damiana, ashwagandha and zinc for women's libido and energy. Adult women only.
 - **Actives:** Maca (Lepidium meyenii), Damiana (Turnera diffusa), Ashwagandha (Withania somnifera), Zinc.
-- **How to take:** 2 gummies a day after breakfast. A bottle lasts about 30 days.
+- **How to take:** 2 gummies a day after breakfast. A bottle is enough for about 30 days at that intake (this is supply, not the expiry date printed on the package).
 - **Flavor:** cherry.
 - **Price:** $29.99 per bottle of 60 gummies (2-pack $49.99, 3-pack $74.99), VAT included.
 - **Availability:** available; confirmed on WhatsApp.
@@ -72,7 +72,7 @@ This is an English summary of https://chiclove-ec.com/, whose content is in Span
 
 - **For:** intimate energy (men) — adult men only. Maca, fenugreek, zinc, L-arginine and nine vitamins for men's libido, performance and fertility. Adult men only.
 - **Actives:** Maca (Lepidium meyenii), Fenugreek, Zinc, L-arginine, Vitamin A, Vitamin C, Vitamin D, Vitamin E, Vitamin B5 (pantothenic acid), Vitamin B6, Biotin, Folic acid, Vitamin B12.
-- **How to take:** 2 gummies a day after breakfast. A bottle lasts about 30 days.
+- **How to take:** 2 gummies a day after breakfast. A bottle is enough for about 30 days at that intake (this is supply, not the expiry date printed on the package).
 - **Flavor:** cherry.
 - **Price:** $29.99 per bottle of 60 gummies (2-pack $49.99, 3-pack $74.99), VAT included.
 - **Availability:** available; confirmed on WhatsApp.
@@ -82,7 +82,7 @@ This is an English summary of https://chiclove-ec.com/, whose content is in Span
 
 - **For:** calm and focus. Ashwagandha, lemon balm and ginseng for everyday stress and tension.
 - **Actives:** Ashwagandha (Withania somnifera), Lemon balm (Melissa officinalis), Ginseng (Panax ginseng).
-- **How to take:** 2 gummies a day during periods of high stress and/or anxiety. A bottle lasts about 30 days.
+- **How to take:** 2 gummies a day during periods of high stress and/or anxiety. A bottle is enough for about 30 days at that intake (this is supply, not the expiry date printed on the package).
 - **Flavor:** orange.
 - **Price:** $29.99 per bottle of 60 gummies (2-pack $49.99, 3-pack $74.99), VAT included.
 - **Availability:** available; confirmed on WhatsApp.

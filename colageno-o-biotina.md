@@ -24,7 +24,7 @@ Cuando falta, puede haber caída del cabello y uñas quebradizas, según [Medlin
 
 - Para la piel, [Radiant Skin](https://chiclove-ec.com/radiant-skin) combina colágeno bovino, biotina, coenzima Q10 y vitaminas C y E. Tiene sabor a frutos rojos.
 - Para cabello y uñas, [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte) combina biotina y zinc. Es vegana y tiene sabor a arándanos.
-- Si ya usas un suplemento, revisa cuánto aporta cada porción de biotina. Puedes [comparar precios y duración de los frascos](https://chiclove-ec.com/tienda#precios).
+- Si ya usas un suplemento, revisa cuánto aporta cada porción de biotina. Puedes [comparar precios y cuánto rinde cada frasco](https://chiclove-ec.com/tienda#precios).
 
 ## ¿Se pueden tomar juntos?
 
@@ -42,7 +42,7 @@ Radiant Skin combina colágeno y biotina. Si te interesa añadir otra fórmula, 
 
 ## Dónde comprar en Ecuador
 
-[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
+[Comparar precios y cuánto rinde cada frasco](https://chiclove-ec.com/tienda#precios)
 
 - [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos. $29.99 el frasco, IVA incluido.
 - [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.

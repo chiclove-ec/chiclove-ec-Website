@@ -46,7 +46,7 @@
 
 ## Las siete gomitas de estas guías
 
-[Comparar precios, sabores y duración](https://chiclove-ec.com/tienda#precios)
+[Comparar precios, sabores y cuánto rinde cada frasco](https://chiclove-ec.com/tienda#precios)
 
 - [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria.
 - [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos.

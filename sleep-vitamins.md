@@ -9,11 +9,11 @@
 - **Dosis recomendada:** 1–3 gummies al día antes de dormir según tu patrón de sueño.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
 - **Activos:** Melatonina, Vitamina B6
-- **Formato:** gomitas masticables (gummies), adultos; el frasco dura entre 20 y 60 días con la pauta indicada.
+- **Formato:** gomitas masticables (gummies), adultos; el frasco rinde entre 20 y 60 días, según cuántas tomes al día. Es el tiempo que tarda en acabarse, no la fecha de vencimiento, que va impresa en el envase.
 
 ## Resumen para citar
 
-**Sleep Vitamins** es la gomita (gummy) de Chic&Love para sueño reparador. Es la única fórmula nocturna del catálogo y la de pauta más ajustable, según el patrón de sueño de cada persona. Combina melatonina y vitamina B6. Pauta: 1–3 gummies al día antes de dormir según tu patrón de sueño. El frasco trae 60 gummies de sabor fresa y dura entre 20 y 60 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/sleep-vitamins o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
+**Sleep Vitamins** es la gomita (gummy) de Chic&Love para sueño reparador. Es la única fórmula nocturna del catálogo y la de pauta más ajustable, según el patrón de sueño de cada persona. Combina melatonina y vitamina B6. Pauta: 1–3 gummies al día antes de dormir según tu patrón de sueño. El frasco trae 60 gummies de sabor fresa y rinde entre 20 y 60 días, según cuántas tomes al día. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/sleep-vitamins o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
 
 ## Para quién es y para quién no
 
@@ -77,10 +77,10 @@ Es la fórmula de Chic&Love para sueño reparador. La melatonina contribuye a di
 1–3 gummies al día antes de dormir según tu patrón de sueño. Cada frasco trae 60 gummies de sabor fresa.
 
 **¿Cuánto dura un frasco?**  
-Con la pauta recomendada, entre 20 y 60 días, según la cantidad que tomes.
+Con la pauta recomendada, entre 20 y 60 días, según la cantidad que tomes. Es el tiempo que tarda en acabarse, no la fecha de vencimiento, que va impresa en el envase.
 
 **¿Cuánto cuesta y cuánto vale el envío?**  
-1 frasco $29.99, pack x2 (2 frascos) $49.99, pack x3 (3 frascos) $74.99. IVA incluido. Envíos a todo Ecuador, gratis en compras desde $49.99. [Comparar precios y duración](https://chiclove-ec.com/tienda#precios).
+1 frasco $29.99, pack x2 (2 frascos) $49.99, pack x3 (3 frascos) $74.99. IVA incluido. Envíos a todo Ecuador, gratis en compras desde $49.99. [Comparar precios y cuánto rinde cada frasco](https://chiclove-ec.com/tienda#precios).
 
 **¿Es vegano? ¿Tiene gluten o lactosa?**  
 Sin gluten, sin lactosa y apto para veganos.
