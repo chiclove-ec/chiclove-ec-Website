@@ -8,7 +8,10 @@ import { pagePath } from "./site-config.mjs";
      consumidor, en no más de treinta días, aunque ya esté abierto.
    - Art. 43: ninguna cláusula puede limitar esos derechos.
    El JSON-LD declara 15 días: los 15 hábiles son siempre al menos 15 naturales, así que
-   el dato estructurado nunca promete más de lo que la tienda da. */
+   el dato estructurado nunca promete más de lo que la tienda da.
+   Los términos de compra dicen el resto: en una devolución voluntaria el envío lo paga el
+   cliente y su costo depende de la zona (por eso no se declara ningún importe), y se devuelve
+   el valor pagado o se cambia por otra fórmula. */
 export function returnPolicy({ base, returnDays }) {
   return {
     "@type": "MerchantReturnPolicy",
@@ -19,6 +22,9 @@ export function returnPolicy({ base, returnDays }) {
     returnMethod: "https://schema.org/ReturnByMail",
     itemCondition: "https://schema.org/NewCondition",
     itemDefectReturnFees: "https://schema.org/FreeReturn",
+    returnPolicyCountry: "EC",
+    customerRemorseReturnFees: "https://schema.org/ReturnFeesCustomerResponsibility",
+    refundType: ["https://schema.org/FullRefund", "https://schema.org/ExchangeRefund"],
     merchantReturnLink: base + pagePath("terms.html") + "#devoluciones"
   };
 }
