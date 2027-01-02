@@ -46,7 +46,7 @@ Sigue la dosis de la etiqueta y úsala en las temporadas de más exigencia: se h
 
 ## Dónde comprar en Ecuador
 
-[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
+[Comparar precios y cuánto rinde cada frasco](https://chiclove-ec.com/tienda#precios)
 
 - [Anti-Stress Gummies](https://chiclove-ec.com/anti-stress): Serenidad para días intensos. $29.99 el frasco, IVA incluido.
 

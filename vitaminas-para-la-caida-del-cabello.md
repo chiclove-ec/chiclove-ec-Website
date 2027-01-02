@@ -53,7 +53,7 @@ Si se te cae rápido o en parches, si hay dolor, picazón o escamas, o si tambi�
 
 ## Dónde comprar en Ecuador
 
-[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
+[Comparar precios y cuánto rinde cada frasco](https://chiclove-ec.com/tienda#precios)
 
 - [Hair & Nails Forte](https://chiclove-ec.com/hair-nails-forte): Biotina y zinc para tu rutina diaria. $29.99 el frasco, IVA incluido.
 

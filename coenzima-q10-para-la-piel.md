@@ -41,7 +41,7 @@ La [vitamina C](https://medlineplus.gov/spanish/ency/article/002404.htm) es nece
 
 ## Dónde comprar en Ecuador
 
-[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
+[Comparar precios y cuánto rinde cada frasco](https://chiclove-ec.com/tienda#precios)
 
 - [Radiant Skin Vitamins](https://chiclove-ec.com/radiant-skin): Colágeno y vitamina C en sabor frutos rojos. $29.99 el frasco, IVA incluido.
 

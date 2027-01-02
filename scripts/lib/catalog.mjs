@@ -56,7 +56,7 @@ export function loadCatalog({ now = process.env.CL_NOW, outOfStock } = {}) {
       "\nthis.CL_ACTIVES=CL_ACTIVES; this.clActiveInfo=clActiveInfo;" +
       "\nthis.CL_GOAL_GUIDE=CL_GOAL_GUIDE; this.CL_SERVINGS=CL_SERVINGS;" +
       "\nthis.CL_GOALS=CL_GOALS; this.CL_PRODUCT_PRICING=CL_PRODUCT_PRICING;" +
-      "\nthis.clBottleDuration=clBottleDuration; this.clBottleLabel=clBottleLabel;" +
+      "\nthis.clBottleDuration=clBottleDuration; this.clBottleLabel=clBottleLabel; this.clSupplyText=clSupplyText; this.CL_SUPPLY_NOTE=CL_SUPPLY_NOTE;" +
       "\nthis.CL_PROMOS=CL_PROMOS; this.CL_PROMO_GROUPS=CL_PROMO_GROUPS;" +
       "\nthis.clPromotedProducts=clPromotedProducts; this.clPromoBands=clPromoBands;" +
       "\nthis.clCatalogOfferText=clCatalogOfferText; this.clNextPromoBoundary=clNextPromoBoundary;" +

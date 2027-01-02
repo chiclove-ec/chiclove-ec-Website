@@ -48,7 +48,7 @@ La mejor forma es la que repites. Estas tres son fáciles de mantener:
 
 ## Dónde comprar en Ecuador
 
-[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
+[Comparar precios y cuánto rinde cada frasco](https://chiclove-ec.com/tienda#precios)
 
 - [Vinagre de Manzana](https://chiclove-ec.com/vinagre-de-manzana): Vinagre y jengibre con sabor a manzana. $29.99 el frasco, IVA incluido.
 

@@ -43,7 +43,7 @@ Si dormir mal afecta tus días o dura un mes o más, pide una cita. La [terapia 
 
 ## Dónde comprar en Ecuador
 
-[Comparar precios y duración](https://chiclove-ec.com/tienda#precios)
+[Comparar precios y cuánto rinde cada frasco](https://chiclove-ec.com/tienda#precios)
 
 - [Sleep Vitamins](https://chiclove-ec.com/sleep-vitamins): Melatonina y vitamina B6 para la noche. $29.99 el frasco, IVA incluido.
 

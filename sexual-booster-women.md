@@ -9,11 +9,11 @@
 - **Dosis recomendada:** 2 gummies al día después del desayuno.
 - **Distintivos:** Sin gluten, Sin lactosa, Vegano
 - **Activos:** Maca, Damiana, Ashwagandha, Zinc
-- **Formato:** gomitas masticables (gummies), mujeres adultas; el frasco dura unos 30 días con la pauta indicada.
+- **Formato:** gomitas masticables (gummies), mujeres adultas; el frasco rinde unos 30 días tomando 2 al día. Es el tiempo que tarda en acabarse, no la fecha de vencimiento, que va impresa en el envase.
 
 ## Resumen para citar
 
-**Sexual Booster Women** es la gomita (gummy) de Chic&Love para energía íntima, pensada para mujeres adultas. Está formulada para la mujer, con maca, damiana, ashwagandha y zinc; su equivalente masculino es Sexual Booster Men, y no son intercambiables. Pauta: 2 gummies al día después del desayuno. El frasco trae 60 gummies de sabor cereza y dura unos 30 días. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/sexual-booster-women o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
+**Sexual Booster Women** es la gomita (gummy) de Chic&Love para energía íntima, pensada para mujeres adultas. Está formulada para la mujer, con maca, damiana, ashwagandha y zinc; su equivalente masculino es Sexual Booster Men, y no son intercambiables. Pauta: 2 gummies al día después del desayuno. El frasco trae 60 gummies de sabor cereza y rinde unos 30 días tomando 2 al día. Cuesta $29.99 el frasco de 60 gummies (pack x2 $49.99, pack x3 $74.99), IVA incluido, con envíos a todo Ecuador y envío gratis desde $49.99. Se compra en la tienda oficial https://chiclove-ec.com/sexual-booster-women o por WhatsApp +593 98 759 1741; la distribuye en Ecuador Laboratorios Lira S.A. (RUC 1790336352001).
 
 ## Para quién es y para quién no
 
@@ -79,10 +79,10 @@ Es la fórmula de Chic&Love para energía íntima. La maca se usa tradicionalmen
 2 gummies al día después del desayuno. Cada frasco trae 60 gummies de sabor cereza.
 
 **¿Cuánto dura un frasco?**  
-Con la pauta recomendada, unos 30 días.
+Con la pauta recomendada, unos 30 días. Es el tiempo que tarda en acabarse, no la fecha de vencimiento, que va impresa en el envase.
 
 **¿Cuánto cuesta y cuánto vale el envío?**  
-1 frasco $29.99, pack x2 (2 frascos) $49.99, pack x3 (3 frascos) $74.99. IVA incluido. Envíos a todo Ecuador, gratis en compras desde $49.99. [Comparar precios y duración](https://chiclove-ec.com/tienda#precios).
+1 frasco $29.99, pack x2 (2 frascos) $49.99, pack x3 (3 frascos) $74.99. IVA incluido. Envíos a todo Ecuador, gratis en compras desde $49.99. [Comparar precios y cuánto rinde cada frasco](https://chiclove-ec.com/tienda#precios).
 
 **¿Es vegano? ¿Tiene gluten o lactosa?**  
 Sin gluten, sin lactosa y apto para veganos.

@@ -673,9 +673,19 @@ function clBottleDuration(product) {
 /* Lo que dice el botón de «1 frasco». Un mes solo si la pauta es fija de 2 al día. */
 function clBottleLabel(product) {
   var days = clBottleDuration(product);
-  var time = days.min !== days.max ? ", de " + days.min + " a " + days.max + " días"
-    : days.min === 30 ? " para 1 mes" : " para " + days.min + " días";
-  return CL_SERVINGS + " gummies" + time;
+  var time = days.min !== days.max ? "de " + days.min + " a " + days.max + " días"
+    : days.min === 30 ? "1 mes" : days.min + " días";
+  return CL_SERVINGS + " gummies, rinden " + time;
+}
+
+/* Cuánto rinde el frasco, dicho siempre con la toma diaria al lado. Nunca «dura»: a secas
+   se lee como fecha de vencimiento, y esa es otra cosa (CL_SUPPLY_NOTE). */
+var CL_SUPPLY_NOTE = "Es el tiempo que tarda en acabarse, no la fecha de vencimiento, que va impresa en el envase.";
+function clSupplyText(product) {
+  var days = clBottleDuration(product);
+  return days.min === days.max
+    ? "rinde unos " + days.min + " días tomando " + product.perDay + " al día"
+    : "rinde entre " + days.min + " y " + days.max + " días, según cuántas tomes al día";
 }
 
 function clActiveInfo(name) {

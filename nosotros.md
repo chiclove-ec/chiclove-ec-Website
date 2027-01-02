@@ -31,7 +31,7 @@ exclusivo de Chic&Love en Ecuador**.
 
 ## Enlaces
 
-- [Comparar precios y duración de los frascos](https://chiclove-ec.com/tienda#precios)
+- [Comparar precios y cuánto rinde cada frasco](https://chiclove-ec.com/tienda#precios)
 - [Catálogo completo](https://chiclove-ec.com/tienda.md)
 - [Información de la empresa](https://chiclove-ec.com/about.md)
 - [Contacto](https://chiclove-ec.com/contact.md)

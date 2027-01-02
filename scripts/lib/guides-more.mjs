@@ -197,7 +197,7 @@ export const MORE_GUIDES = [
         ul: [
           "Para la piel, [Radiant Skin](radiant-skin) combina colágeno bovino, biotina, coenzima Q10 y vitaminas C y E. Tiene sabor a frutos rojos.",
           "Para cabello y uñas, [Hair & Nails Forte](hair-nails-forte) combina biotina y zinc. Es vegana y tiene sabor a arándanos.",
-          "Si ya usas un suplemento, revisa cuánto aporta cada porción de biotina. Puedes [comparar precios y duración de los frascos](tienda#precios)."
+          "Si ya usas un suplemento, revisa cuánto aporta cada porción de biotina. Puedes [comparar precios y cuánto rinde cada frasco](tienda#precios)."
         ]
       },
       {

@@ -249,8 +249,8 @@ const machineNodes = [
     url: BASE + "catalog.json",
     name: "Catálogo " + SITE_NAME + " en JSON",
     description:
-      "El catálogo completo tipado en una sola petición: precios y packs, pauta diaria, duración " +
-      "del frasco, activos con su identificador de Wikidata, datos de la empresa y límites de " +
+      "El catálogo completo tipado en una sola petición: precios y packs, pauta diaria, cuánto rinde " +
+      "el frasco, activos con su identificador de Wikidata, datos de la empresa y límites de " +
       "uso. Documento estático y público; no es una API y no expone stock en tiempo real.",
     encodingFormat: "application/json",
     inLanguage: "es-EC",

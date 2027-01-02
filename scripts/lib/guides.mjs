@@ -176,7 +176,7 @@ export const GUIDES = Object.freeze([
       {
         h: "¿En ayunas o después de comer?",
         p: [
-          "La etiqueta de [Vinagre de Manzana](vinagre-de-manzana) indica dos alternativas. Con dos gomitas en ayunas, un frasco de 60 dura 30 días. Con una después de la comida, dura 60 días. Elige una sola pauta.",
+          "La etiqueta de [Vinagre de Manzana](vinagre-de-manzana) indica dos alternativas. Con dos gomitas en ayunas, un frasco de 60 rinde 30 días. Con una después de la comida, rinde 60 días. Elige una sola pauta.",
           "La cantidad de ácido acético de una gomita puede variar entre fórmulas. Evita convertir cucharadas de vinagre líquido en gomitas. Lee también [qué se sabe sobre el vinagre de manzana y el peso](vinagre-de-manzana-para-bajar-de-peso)."
         ]
       },
@@ -551,7 +551,7 @@ export const GUIDES = Object.freeze([
     description:
       "Cabello, piel, sueño, digestión, estrés o deseo: qué gomita va con cada objetivo, qué mirar en la etiqueta y dónde comprarla en Ecuador.",
     intro:
-      "Cabello y uñas, piel, descanso, digestión, calma o deseo: elige por lo que quieres cuidar y tendrás tu fórmula. Aquí ves qué aporta cada ingrediente, a qué sabe, cuánto dura el frasco y qué mirar en la etiqueta.",
+      "Cabello y uñas, piel, descanso, digestión, calma o deseo: elige por lo que quieres cuidar y tendrás tu fórmula. Aquí ves qué aporta cada ingrediente, a qué sabe, cuánto rinde el frasco y qué mirar en la etiqueta.",
     products: ["hair-nails-forte", "sleep-vitamins", "vinagre-de-manzana"],
     findings: ["nutrientesCabello", "melatoninaAntes", "vitaminaCPiel"],
     findingsTitle: "Funciones y estudios de los ingredientes",
@@ -577,8 +577,8 @@ export const GUIDES = Object.freeze([
       {
         h: "Cómo comparar el precio de dos frascos",
         p: [
-          "Comprueba primero cuántas gomitas trae el frasco y cuántas indica la etiqueta para un día. Por ejemplo, 60 unidades a razón de dos diarias alcanzan para 30 días. Dos frascos con el mismo precio pueden durar tiempos distintos.",
-          "Puedes [comparar el precio, el sabor y la duración de cada fórmula](tienda#precios). Para saber cuánto pagarás en total, indica tu ciudad y sector por WhatsApp y espera la confirmación del envío antes de transferir."
+          "Comprueba primero cuántas gomitas trae el frasco y cuántas indica la etiqueta para un día. Por ejemplo, 60 unidades a razón de dos diarias alcanzan para 30 días. Dos frascos con el mismo precio pueden rendir tiempos distintos.",
+          "Puedes [comparar el precio, el sabor y cuánto rinde cada fórmula](tienda#precios). Para saber cuánto pagarás en total, indica tu ciudad y sector por WhatsApp y espera la confirmación del envío antes de transferir."
         ]
       },
       {
@@ -592,7 +592,7 @@ export const GUIDES = Object.freeze([
       {
         h: "Qué mirar en la etiqueta",
         ul: [
-          "La dosis diaria y cuántas gomitas trae el frasco: así sabes cuánto te dura.",
+          "La dosis diaria y cuántas gomitas trae el frasco: así sabes cuánto te rinde.",
           "Los activos, para no repetir el mismo en dos productos.",
           "Si es vegana y si lleva gluten o lactosa."
         ]
