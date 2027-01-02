@@ -308,6 +308,9 @@ test("la política estándar de devoluciones enlaza sus condiciones desde la por
     returnMethod: "https://schema.org/ReturnByMail",
     itemCondition: "https://schema.org/NewCondition",
     itemDefectReturnFees: "https://schema.org/FreeReturn",
+    returnPolicyCountry: "EC",
+    customerRemorseReturnFees: "https://schema.org/ReturnFeesCustomerResponsibility",
+    refundType: ["https://schema.org/FullRefund", "https://schema.org/ExchangeRefund"],
     merchantReturnLink: BASE + pagePath("terms.html") + "#devoluciones"
   });
   assert.match(read("terms.html"), /id="devoluciones"/);
